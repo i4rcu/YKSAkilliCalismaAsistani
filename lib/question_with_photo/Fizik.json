@@ -1,0 +1,6290 @@
+[
+  {
+    "id": "833f5632",
+    "answer": 3,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "259f9416",
+    "answer": 0,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e893c6ec",
+    "answer": 1,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "873a6d21",
+    "answer": 2,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c20df14f",
+    "answer": 1,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8e1575ef",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "35b6c885",
+    "answer": 3,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6d05be86",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c0889b42",
+    "answer": 1,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7789ae4e",
+    "answer": 2,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ee6bcf58",
+    "answer": 2,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e3dbac97",
+    "answer": 0,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "82f47722",
+    "answer": 3,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d207bc0e",
+    "answer": 3,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4c2bb43c",
+    "answer": 0,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e51a43c9",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a02b8b1a",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "62875862",
+    "answer": 1,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2d58b518",
+    "answer": 4,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c293a382",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a41a763c",
+    "answer": 4,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d9891823",
+    "answer": 1,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0004a3bd",
+    "answer": 1,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b7691aa2",
+    "answer": 3,
+    "topic": "Simple Harmonic Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1640ceb3",
+    "answer": 1,
+    "topic": "Uniform Electric Field and Capacitance",
+    "subject": "Fizik"
+  },
+  {
+    "id": "219e61f7",
+    "answer": 1,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2a51fedc",
+    "answer": 0,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a5de8c33",
+    "answer": 1,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d55bf121",
+    "answer": 4,
+    "topic": "Atomic Physics and Radioactivity",
+    "subject": "Fizik"
+  },
+  {
+    "id": "31f79c50",
+    "answer": 3,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f30d0205",
+    "answer": 0,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "24178ae7",
+    "answer": 3,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8d530047",
+    "answer": 3,
+    "topic": "Heat and Temperature",
+    "subject": "Fizik"
+  },
+  {
+    "id": "177c17d5",
+    "answer": 1,
+    "topic": "Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0a67fba9",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "24e67ab3",
+    "answer": 3,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e02925a0",
+    "answer": 2,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cfb61b8b",
+    "answer": 4,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ba16e14a",
+    "answer": 4,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "bbcdbfcc",
+    "answer": 2,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e5f18144",
+    "answer": 1,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3a4a137e",
+    "answer": 1,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "04381e14",
+    "answer": 3,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fd5d9015",
+    "answer": 0,
+    "topic": "Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c8a10be0",
+    "answer": 0,
+    "topic": "Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "21c95868",
+    "answer": 4,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f4d2bc30",
+    "answer": 4,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5173adaf",
+    "answer": 1,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2024b4f1",
+    "answer": 4,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a0396a6e",
+    "answer": 4,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7526c45e",
+    "answer": 2,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ab9f8086",
+    "answer": 3,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b97b256d",
+    "answer": 0,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "651f93a9",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9c11ca96",
+    "answer": 1,
+    "topic": "Introduction to Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1f191688",
+    "answer": 4,
+    "topic": "Electostatics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6a40894e",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7fa4ba9f",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1a4b4ec3",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "dff209f0",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d705aa95",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "926031c4",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ac1e0325",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0184a32c",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1cfb90a0",
+    "answer": 1,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4d9f342a",
+    "answer": 4,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a6cab42c",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "429db6b7",
+    "answer": 2,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9bd4d307",
+    "answer": 2,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2d44bd28",
+    "answer": 4,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "77153592",
+    "answer": 0,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8a1174c3",
+    "answer": 2,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e6fc0c23",
+    "answer": 3,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1c9c69a9",
+    "answer": 0,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "90b05491",
+    "answer": 2,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f0a993c4",
+    "answer": 2,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c1aa0ea8",
+    "answer": 3,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4d54d94c",
+    "answer": 3,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e4cc31cf",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "65c08ef3",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5bd62b93",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "298d863e",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e83fa123",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b3b3955f",
+    "answer": 4,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e3ca8f06",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a5637b46",
+    "answer": 4,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "360dc6d0",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a332d604",
+    "answer": 1,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cac6241a",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "bdc1cb8c",
+    "answer": 4,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "36ad4db4",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "03156390",
+    "answer": 1,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b1d89c34",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6bf96900",
+    "answer": 4,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c6f09766",
+    "answer": 1,
+    "topic": "Uniform Electric Field and Capacitance",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e5847451",
+    "answer": 4,
+    "topic": "Uniform Electric Field and Capacitance",
+    "subject": "Fizik"
+  },
+  {
+    "id": "df599914",
+    "answer": 2,
+    "topic": "Uniform Electric Field and Capacitance",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c4349182",
+    "answer": 2,
+    "topic": "Uniform Electric Field and Capacitance",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3396b434",
+    "answer": 1,
+    "topic": "Uniform Electric Field and Capacitance",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4aae12c0",
+    "answer": 3,
+    "topic": "Uniform Electric Field and Capacitance",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3c8e020f",
+    "answer": 0,
+    "topic": "Uniform Electric Field and Capacitance",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9f99d7b8",
+    "answer": 2,
+    "topic": "Uniform Electric Field and Capacitance",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cadecb30",
+    "answer": 0,
+    "topic": "Uniform Electric Field and Capacitance",
+    "subject": "Fizik"
+  },
+  {
+    "id": "dc56c085",
+    "answer": 1,
+    "topic": "Uniform Electric Field and Capacitance",
+    "subject": "Fizik"
+  },
+  {
+    "id": "daa31071",
+    "answer": 2,
+    "topic": "Uniform Electric Field and Capacitance",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1332113c",
+    "answer": 1,
+    "topic": "Uniform Electric Field and Capacitance",
+    "subject": "Fizik"
+  },
+  {
+    "id": "59cea7da",
+    "answer": 0,
+    "topic": "Uniform Electric Field and Capacitance",
+    "subject": "Fizik"
+  },
+  {
+    "id": "843bdc6b",
+    "answer": 1,
+    "topic": "Uniform Electric Field and Capacitance",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a081651b",
+    "answer": 1,
+    "topic": "Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7cb96f3a",
+    "answer": 1,
+    "topic": "Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "04954690",
+    "answer": 2,
+    "topic": "Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c462f65d",
+    "answer": 1,
+    "topic": "Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "84dd6f1f",
+    "answer": 0,
+    "topic": "Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "157e2ff4",
+    "answer": 1,
+    "topic": "Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "14dc1ff0",
+    "answer": 4,
+    "topic": "Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a1149409",
+    "answer": 0,
+    "topic": "Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a791bbd6",
+    "answer": 1,
+    "topic": "Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2c75169c",
+    "answer": 3,
+    "topic": "Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "74f7ccd9",
+    "answer": 2,
+    "topic": "Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d4685a7c",
+    "answer": 2,
+    "topic": "Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "89eb925c",
+    "answer": 1,
+    "topic": "Electostatics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "075faee9",
+    "answer": 4,
+    "topic": "Electostatics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "359849d3",
+    "answer": 2,
+    "topic": "Electostatics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b0666234",
+    "answer": 4,
+    "topic": "Electostatics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a319ce78",
+    "answer": 4,
+    "topic": "Electostatics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6427e88e",
+    "answer": 3,
+    "topic": "Electostatics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7b91fb33",
+    "answer": 3,
+    "topic": "Electostatics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7c2ef508",
+    "answer": 2,
+    "topic": "Electostatics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "dd92630f",
+    "answer": 4,
+    "topic": "Electostatics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "20ff7382",
+    "answer": 1,
+    "topic": "Electostatics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1b02b97d",
+    "answer": 2,
+    "topic": "Electostatics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a6066d0d",
+    "answer": 3,
+    "topic": "Electostatics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6c0ad53b",
+    "answer": 2,
+    "topic": "Electostatics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f97a347c",
+    "answer": 0,
+    "topic": "Electostatics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "757d918e",
+    "answer": 4,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f9efe2b1",
+    "answer": 3,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e14c680e",
+    "answer": 4,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f29ef07e",
+    "answer": 3,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "99d4681c",
+    "answer": 2,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a0fbae59",
+    "answer": 2,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1058f230",
+    "answer": 4,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8d0dd4bc",
+    "answer": 4,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d943f7ca",
+    "answer": 2,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0c29bb34",
+    "answer": 2,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c577f6d3",
+    "answer": 2,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e618d1ea",
+    "answer": 0,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a65f1de8",
+    "answer": 4,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e984b691",
+    "answer": 2,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "77310f66",
+    "answer": 3,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fdc9e635",
+    "answer": 0,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "73fd62a7",
+    "answer": 4,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c8c107c5",
+    "answer": 1,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b354e0d0",
+    "answer": 2,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2c37e28f",
+    "answer": 4,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "77b45adc",
+    "answer": 0,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b90cd687",
+    "answer": 3,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "96f15f3b",
+    "answer": 3,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "32e97a6f",
+    "answer": 2,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f3e157e2",
+    "answer": 3,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5fd5226f",
+    "answer": 4,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1339e2ed",
+    "answer": 0,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "05489957",
+    "answer": 4,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "150fb707",
+    "answer": 0,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "48b9ffc3",
+    "answer": 0,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "51373e77",
+    "answer": 4,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f8c3a3c1",
+    "answer": 2,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8c9e8e68",
+    "answer": 3,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d3d40ba2",
+    "answer": 2,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6ee48fa9",
+    "answer": 1,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ee0483b0",
+    "answer": 1,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cf0651c8",
+    "answer": 3,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e6370dcc",
+    "answer": 2,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7af922b9",
+    "answer": 4,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8b74e1b9",
+    "answer": 3,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "bbfcf6fd",
+    "answer": 0,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ca644f5b",
+    "answer": 2,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3f74b007",
+    "answer": 4,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "31c74cef",
+    "answer": 3,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d3151cf8",
+    "answer": 2,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "595131eb",
+    "answer": 3,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b4e819be",
+    "answer": 1,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f2282d09",
+    "answer": 2,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4fef6b95",
+    "answer": 3,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "59fc3081",
+    "answer": 4,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2b186c94",
+    "answer": 3,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e47636c2",
+    "answer": 2,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d705559f",
+    "answer": 3,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1919c52a",
+    "answer": 1,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "03bbb537",
+    "answer": 1,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d041c8f5",
+    "answer": 0,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "bb18311d",
+    "answer": 1,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "62a4672c",
+    "answer": 1,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c73add41",
+    "answer": 1,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f45bdf95",
+    "answer": 3,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1682db1f",
+    "answer": 2,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9735e1cc",
+    "answer": 4,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "87501058",
+    "answer": 2,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a3cef932",
+    "answer": 0,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b6b4b9f1",
+    "answer": 0,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "653888b7",
+    "answer": 2,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b1294a46",
+    "answer": 2,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e5db3542",
+    "answer": 1,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c363a95c",
+    "answer": 3,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "55cd790e",
+    "answer": 4,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7c2f2692",
+    "answer": 3,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "903bc0bd",
+    "answer": 0,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5422b0f1",
+    "answer": 0,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cc370863",
+    "answer": 1,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "353b437d",
+    "answer": 0,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "503d247e",
+    "answer": 1,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4808a40b",
+    "answer": 1,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "048d6b07",
+    "answer": 1,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "bb7051b6",
+    "answer": 0,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2934cae2",
+    "answer": 1,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2a718904",
+    "answer": 0,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "762cc808",
+    "answer": 1,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b197c3dd",
+    "answer": 4,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b8421994",
+    "answer": 1,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2c296091",
+    "answer": 3,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "57334938",
+    "answer": 0,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "41595114",
+    "answer": 1,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "287675f3",
+    "answer": 0,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4f876a90",
+    "answer": 0,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f5cce807",
+    "answer": 1,
+    "topic": "Electric Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b31590e9",
+    "answer": 4,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "937436c5",
+    "answer": 4,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "bab3af88",
+    "answer": 1,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "96e5c37c",
+    "answer": 2,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "63a265d3",
+    "answer": 4,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "dbd18925",
+    "answer": 4,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c75d6212",
+    "answer": 3,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8528d922",
+    "answer": 0,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0d9895c6",
+    "answer": 2,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ddc8edcd",
+    "answer": 0,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "17acf1af",
+    "answer": 4,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0fb0d8b6",
+    "answer": 3,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e355884a",
+    "answer": 4,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6d55c42d",
+    "answer": 2,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d544709a",
+    "answer": 0,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6ea57556",
+    "answer": 4,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "64a06873",
+    "answer": 0,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "efecbbe4",
+    "answer": 2,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "df4c76ad",
+    "answer": 1,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "be4e5be8",
+    "answer": 3,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e8f356ff",
+    "answer": 2,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7884523b",
+    "answer": 4,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "41d528f9",
+    "answer": 0,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "35136946",
+    "answer": 4,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "903eba51",
+    "answer": 0,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "48eefa25",
+    "answer": 3,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f6e5d3a9",
+    "answer": 1,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "beb13516",
+    "answer": 4,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0bcce699",
+    "answer": 2,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "92b38943",
+    "answer": 0,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "03a0662e",
+    "answer": 2,
+    "topic": "Buoyant Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "55c06428",
+    "answer": 4,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1b8284a2",
+    "answer": 3,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "11b0bca7",
+    "answer": 4,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cb1bf5aa",
+    "answer": 1,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fb113497",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d73db6e5",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4b03bb6b",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1ad66895",
+    "answer": 0,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "768ad919",
+    "answer": 3,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "df4507a7",
+    "answer": 3,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0b1cf454",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3d34c19e",
+    "answer": 0,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cb92fdaf",
+    "answer": 4,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6071ca1d",
+    "answer": 4,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0dea9f32",
+    "answer": 1,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "11629d1a",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fd04551f",
+    "answer": 3,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9486ffa0",
+    "answer": 4,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d9fb5c07",
+    "answer": 0,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fb7eb520",
+    "answer": 1,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "96eb956e",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "66bd7d5f",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4a21cb31",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "913de0ee",
+    "answer": 4,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "aca9f531",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "90342cb1",
+    "answer": 3,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "401f2cf2",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "de50afe7",
+    "answer": 1,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5db58941",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b0928550",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cbff197f",
+    "answer": 0,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "56d5f4bc",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0b2ec4b9",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ce36ab88",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f0e9c6b9",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a731829f",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "dc0599c2",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "256aa492",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "19e7391e",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0ec7258d",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "bd45b19e",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "55fb5558",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9e71b3c3",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c46caf06",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3bf3a527",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "51e10d84",
+    "answer": 0,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "aabcc9e6",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e04edbf5",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9c44b593",
+    "answer": 4,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "51353cbe",
+    "answer": 3,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7c2f8107",
+    "answer": 3,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "77915583",
+    "answer": 3,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7971af85",
+    "answer": 2,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a93739a2",
+    "answer": 2,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "edc7ee59",
+    "answer": 2,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d82453c9",
+    "answer": 4,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8b300972",
+    "answer": 0,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f2097619",
+    "answer": 2,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "370f7145",
+    "answer": 0,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e6fbf1be",
+    "answer": 1,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "dbefcbe2",
+    "answer": 1,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0d455ce5",
+    "answer": 3,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e01fa686",
+    "answer": 2,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "76ff1499",
+    "answer": 2,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c6421e75",
+    "answer": 4,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "088c9dc6",
+    "answer": 0,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "41c34849",
+    "answer": 2,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ede58bae",
+    "answer": 1,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4be16853",
+    "answer": 3,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "aee50203",
+    "answer": 4,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2c097073",
+    "answer": 3,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ea2ec640",
+    "answer": 1,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8f2b2d6c",
+    "answer": 1,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "56acfa3c",
+    "answer": 3,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "44534e41",
+    "answer": 3,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "44825c22",
+    "answer": 2,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "253d1072",
+    "answer": 3,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "85748ba3",
+    "answer": 4,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "570532f9",
+    "answer": 2,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5b177950",
+    "answer": 2,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c91c8643",
+    "answer": 3,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "064d3367",
+    "answer": 3,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e0e9e53d",
+    "answer": 1,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "83db8992",
+    "answer": 2,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "579b8255",
+    "answer": 0,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2c58b9e2",
+    "answer": 4,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "801067b5",
+    "answer": 1,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b815af2a",
+    "answer": 1,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "155d56c0",
+    "answer": 3,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "caed9e12",
+    "answer": 3,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "14e6b05f",
+    "answer": 1,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c2369c76",
+    "answer": 4,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4fe32830",
+    "answer": 2,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "60bfda6c",
+    "answer": 2,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5f10e64a",
+    "answer": 3,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "559e70e6",
+    "answer": 3,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9578d47b",
+    "answer": 1,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "02abc2e6",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d0b16548",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7dbe9927",
+    "answer": 4,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e8306c0d",
+    "answer": 4,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "86e7f73e",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "01fa3212",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9d333c21",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "43b7b0e5",
+    "answer": 4,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d2699cb3",
+    "answer": 4,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0e0d9552",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "042953e6",
+    "answer": 1,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "58166b3c",
+    "answer": 1,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2056035e",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ef0b90a8",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4bfe93c5",
+    "answer": 4,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a025bf6f",
+    "answer": 0,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8bcedc90",
+    "answer": 1,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "be2cd011",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cc2a3de7",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a83ba403",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a8ab2b1e",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "36c2f3d7",
+    "answer": 1,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2d31240c",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ea7d6d99",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4af9edfa",
+    "answer": 0,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "95341ec8",
+    "answer": 1,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8d274ed0",
+    "answer": 4,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f167797b",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e4e03c6f",
+    "answer": 0,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3b4c605d",
+    "answer": 1,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "662a8530",
+    "answer": 2,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "045c7c87",
+    "answer": 0,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "675030b2",
+    "answer": 0,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1ec3e31f",
+    "answer": 1,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c7c59b6d",
+    "answer": 3,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "bb6dda5c",
+    "answer": 1,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2a41e337",
+    "answer": 1,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e609200a",
+    "answer": 2,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "18c0c2d5",
+    "answer": 4,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f8e64072",
+    "answer": 0,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "715f74c4",
+    "answer": 3,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8881a7f0",
+    "answer": 4,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fb387168",
+    "answer": 4,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "25281dc1",
+    "answer": 3,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "aa0447c5",
+    "answer": 4,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "36c4755b",
+    "answer": 0,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b849f046",
+    "answer": 4,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "62e4f8e0",
+    "answer": 4,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a8fb405e",
+    "answer": 0,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "57318d35",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "520b081e",
+    "answer": 3,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "77d116be",
+    "answer": 1,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "aee70a63",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3a695719",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "66094267",
+    "answer": 4,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d104d782",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "01e824e8",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "da09d5a8",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "eed6fab4",
+    "answer": 1,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4741eed1",
+    "answer": 4,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "36a80e02",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a76e4943",
+    "answer": 1,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "772a4484",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "07b1a413",
+    "answer": 4,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2bfa7216",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "65efcd70",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0f7f642d",
+    "answer": 4,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4bfe2a6c",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cf7894e9",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8048f384",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6f83f71c",
+    "answer": 2,
+    "topic": "Ohm’s Law and Electrical Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e00ba7ba",
+    "answer": 3,
+    "topic": "Ohm’s Law and Electrical Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "72d81c7e",
+    "answer": 3,
+    "topic": "Ohm’s Law and Electrical Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cb8d146e",
+    "answer": 1,
+    "topic": "Ohm’s Law and Electrical Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1e8941de",
+    "answer": 4,
+    "topic": "Ohm’s Law and Electrical Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "568ef750",
+    "answer": 3,
+    "topic": "Ohm’s Law and Electrical Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "494225f9",
+    "answer": 4,
+    "topic": "Ohm’s Law and Electrical Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f3068b60",
+    "answer": 3,
+    "topic": "Ohm’s Law and Electrical Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "871f0815",
+    "answer": 4,
+    "topic": "Ohm’s Law and Electrical Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "833cc925",
+    "answer": 0,
+    "topic": "Ohm’s Law and Electrical Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9f6e4142",
+    "answer": 4,
+    "topic": "Ohm’s Law and Electrical Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7d7b5998",
+    "answer": 3,
+    "topic": "Ohm’s Law and Electrical Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "67d10cd6",
+    "answer": 3,
+    "topic": "Ohm’s Law and Electrical Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "73f7ae03",
+    "answer": 2,
+    "topic": "Ohm’s Law and Electrical Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "41ca232e",
+    "answer": 4,
+    "topic": "Ohm’s Law and Electrical Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2d48d18c",
+    "answer": 3,
+    "topic": "Ohm’s Law and Electrical Circuits",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f2cb9395",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cc220acf",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "80c5d9d8",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6884b323",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b66268ad",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3de6f8ea",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ecac2917",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "52036fe9",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b8fbea32",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fe790a3e",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0c29d721",
+    "answer": 0,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f65c60e7",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c932aaac",
+    "answer": 0,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "48f30776",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ce07b610",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "18e9f42f",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4a708430",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fe29240f",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2513181e",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c3b9a0f2",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ebbc2b2e",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fea82509",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "760112d1",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "94327b56",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7434e831",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "25dfa87c",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ddeb8adc",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0c86e546",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "565ae1d1",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "73a61ffc",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ddbaee0e",
+    "answer": 2,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8c452d45",
+    "answer": 2,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b7820c6f",
+    "answer": 3,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a8d818a6",
+    "answer": 1,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "181fdd08",
+    "answer": 2,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7d8c71fe",
+    "answer": 1,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "19ffa6ed",
+    "answer": 0,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7ce9e5d3",
+    "answer": 3,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4667b192",
+    "answer": 0,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "76498562",
+    "answer": 4,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8f3d060e",
+    "answer": 4,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e2b60391",
+    "answer": 2,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e009b648",
+    "answer": 4,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "05ee7213",
+    "answer": 3,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f8487b3c",
+    "answer": 2,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9b57bfee",
+    "answer": 2,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "18341419",
+    "answer": 2,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e27dc190",
+    "answer": 3,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a956b294",
+    "answer": 2,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "11edbcc7",
+    "answer": 3,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7b0611f6",
+    "answer": 0,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "258dcb15",
+    "answer": 4,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d2f9540c",
+    "answer": 3,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "bdc7b630",
+    "answer": 0,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e50dbb35",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f957869a",
+    "answer": 3,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fd39bdc6",
+    "answer": 4,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5e2f546c",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "65561995",
+    "answer": 3,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c5d3d358",
+    "answer": 4,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a3bc63bb",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f94f7d7d",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7e7bd1d0",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6806bebf",
+    "answer": 1,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1e15e6f5",
+    "answer": 4,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fe7f58d1",
+    "answer": 4,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2a01e012",
+    "answer": 3,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2889613f",
+    "answer": 2,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4edd5a44",
+    "answer": 4,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "84be8376",
+    "answer": 3,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "076c5e42",
+    "answer": 4,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c2516926",
+    "answer": 4,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a0310db3",
+    "answer": 3,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e24f644a",
+    "answer": 2,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9db68a59",
+    "answer": 0,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5cbde2d0",
+    "answer": 0,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8b729b03",
+    "answer": 4,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c488bedc",
+    "answer": 3,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8495a20e",
+    "answer": 4,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2506cd4d",
+    "answer": 0,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "93d67b14",
+    "answer": 3,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e560ea46",
+    "answer": 4,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ec5678b5",
+    "answer": 4,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f92d18cb",
+    "answer": 4,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "20a739d8",
+    "answer": 0,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2920866d",
+    "answer": 1,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "11c674ac",
+    "answer": 4,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f75ad42f",
+    "answer": 2,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e2a059f6",
+    "answer": 4,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ed56a637",
+    "answer": 2,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8748b14f",
+    "answer": 0,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "933ffede",
+    "answer": 1,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "54c94559",
+    "answer": 2,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8e30f4f9",
+    "answer": 3,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ddc463f8",
+    "answer": 1,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4e6bd0c3",
+    "answer": 3,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "363ae7f4",
+    "answer": 3,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0ec745bd",
+    "answer": 1,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ffd070d5",
+    "answer": 1,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c1ce0f48",
+    "answer": 0,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "42ba5214",
+    "answer": 4,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "63c14415",
+    "answer": 0,
+    "topic": "Uniformly Accelerated Motion in One Dimension",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8dcadc24",
+    "answer": 3,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7aa0ef9c",
+    "answer": 0,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fe8cf694",
+    "answer": 3,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cc24a2bd",
+    "answer": 2,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d7ee5d0a",
+    "answer": 0,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "20b0e01d",
+    "answer": 3,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "06a17636",
+    "answer": 2,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "086e5cb5",
+    "answer": 0,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9066f6c1",
+    "answer": 2,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4fb14d31",
+    "answer": 2,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "18e66321",
+    "answer": 0,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ff434a7a",
+    "answer": 2,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "49f00372",
+    "answer": 2,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "68cfefd6",
+    "answer": 3,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8068e0a5",
+    "answer": 4,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9eb55c4c",
+    "answer": 2,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "601ca0cc",
+    "answer": 1,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0a7be567",
+    "answer": 3,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3a797abe",
+    "answer": 0,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f06def8d",
+    "answer": 1,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5df5e6e2",
+    "answer": 4,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d26dc0ce",
+    "answer": 4,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5f97dd41",
+    "answer": 1,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "25e766b2",
+    "answer": 2,
+    "topic": "Impulse and Linear Momentum",
+    "subject": "Fizik"
+  },
+  {
+    "id": "16d9d442",
+    "answer": 3,
+    "topic": "Heat and Temperature",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d496b1af",
+    "answer": 2,
+    "topic": "Heat and Temperature",
+    "subject": "Fizik"
+  },
+  {
+    "id": "dd218867",
+    "answer": 0,
+    "topic": "Heat and Temperature",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1602f688",
+    "answer": 3,
+    "topic": "Heat and Temperature",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4d999d97",
+    "answer": 2,
+    "topic": "Heat and Temperature",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cc515409",
+    "answer": 4,
+    "topic": "Heat and Temperature",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5e6432a0",
+    "answer": 0,
+    "topic": "Heat and Temperature",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6c5ec097",
+    "answer": 1,
+    "topic": "Heat and Temperature",
+    "subject": "Fizik"
+  },
+  {
+    "id": "bd8514eb",
+    "answer": 3,
+    "topic": "Heat and Temperature",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4ecf4044",
+    "answer": 4,
+    "topic": "Heat and Temperature",
+    "subject": "Fizik"
+  },
+  {
+    "id": "66bfef01",
+    "answer": 3,
+    "topic": "Heat and Temperature",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2f63a5cf",
+    "answer": 1,
+    "topic": "Heat and Temperature",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2428d16e",
+    "answer": 0,
+    "topic": "Heat and Temperature",
+    "subject": "Fizik"
+  },
+  {
+    "id": "162a0368",
+    "answer": 2,
+    "topic": "Heat and Temperature",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5c5cd70a",
+    "answer": 4,
+    "topic": "Heat and Temperature",
+    "subject": "Fizik"
+  },
+  {
+    "id": "24d9c476",
+    "answer": 1,
+    "topic": "Heat and Temperature",
+    "subject": "Fizik"
+  },
+  {
+    "id": "569c410d",
+    "answer": 2,
+    "topic": "Heat and Temperature",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7e719d9a",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3a3a7982",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6dc695fd",
+    "answer": 0,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "93c48654",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "df5058d4",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0647f761",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "59227e6e",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "12bcc23a",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f9d6dc05",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d36ee50d",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f516f0f0",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "43c02537",
+    "answer": 0,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4c945760",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8624257c",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "acd5fb8d",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "01a82c18",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4ed9707b",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "73e692d3",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "eb3212e8",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e6c9b9cd",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7ba88ac4",
+    "answer": 4,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fa3b20c7",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fec0b155",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "88cafd28",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "467e7f23",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d58e68a6",
+    "answer": 4,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c7e27293",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fb52945a",
+    "answer": 1,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6db751fe",
+    "answer": 0,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "31e1adb3",
+    "answer": 1,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6cd4735c",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "07cec752",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f9504942",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "da474f69",
+    "answer": 4,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c05cea79",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "dab2c5fc",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cc0612f9",
+    "answer": 1,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d303c9c5",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b7cdba4e",
+    "answer": 4,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9296ba6a",
+    "answer": 4,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0e4a1258",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "89416249",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d4fc732e",
+    "answer": 0,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5a4d8a13",
+    "answer": 0,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4c9bc354",
+    "answer": 3,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "aee88077",
+    "answer": 2,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "bbd5ae2b",
+    "answer": 3,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "723feb85",
+    "answer": 3,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "bbbb5134",
+    "answer": 0,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1618cd62",
+    "answer": 4,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9551808b",
+    "answer": 3,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5aa925b3",
+    "answer": 2,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8fc9f12c",
+    "answer": 4,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b28c28e2",
+    "answer": 3,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "03b32a1a",
+    "answer": 3,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "786f254a",
+    "answer": 4,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "83dda63f",
+    "answer": 3,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fd57ee48",
+    "answer": 3,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8f2186db",
+    "answer": 3,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "728f28c1",
+    "answer": 2,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "741ef461",
+    "answer": 4,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a0f58f90",
+    "answer": 2,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7344dd67",
+    "answer": 2,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "70f24942",
+    "answer": 0,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3cb28dde",
+    "answer": 2,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7507e69a",
+    "answer": 3,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fff202b2",
+    "answer": 4,
+    "topic": "Refraction and Lenses",
+    "subject": "Fizik"
+  },
+  {
+    "id": "931a5208",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "631ec228",
+    "answer": 4,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "dd97d184",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6de8e45b",
+    "answer": 4,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "385fc758",
+    "answer": 4,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c7c35f0f",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "35778f79",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d592f688",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "145fb04c",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "67f00e2f",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4ad368b1",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "72d41d9e",
+    "answer": 1,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e1fc35d4",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1deec09e",
+    "answer": 0,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c9378fb7",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "31ce5404",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ac0e1d0a",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "88c48d47",
+    "answer": 3,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "af1fcb67",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "deae1bd9",
+    "answer": 2,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "16050197",
+    "answer": 1,
+    "topic": "Electric Force and Electric Field",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8357a47e",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "751df4af",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5b56030a",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b359c3c6",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ac7ac40b",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "18101a8f",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fe64e709",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "004d8efe",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0fd3b68e",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "99cb4101",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e5144b66",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a0b5066c",
+    "answer": 1,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "30c8b14d",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2fd07579",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8db5ab8a",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "86a31b06",
+    "answer": 1,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d42ab5e3",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7229a156",
+    "answer": 4,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "db3f5240",
+    "answer": 2,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "03246fed",
+    "answer": 2,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "548ef45e",
+    "answer": 1,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9f77f26f",
+    "answer": 0,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4d784bcb",
+    "answer": 4,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a937af38",
+    "answer": 2,
+    "topic": "Simple Harmonic Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0d8ea2fe",
+    "answer": 3,
+    "topic": "Simple Harmonic Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "57a26416",
+    "answer": 3,
+    "topic": "Simple Harmonic Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "445b5212",
+    "answer": 4,
+    "topic": "Simple Harmonic Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d2b33f45",
+    "answer": 2,
+    "topic": "Simple Harmonic Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "bed9aa05",
+    "answer": 3,
+    "topic": "Simple Harmonic Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d1b6f1ae",
+    "answer": 2,
+    "topic": "Simple Harmonic Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "73924e0c",
+    "answer": 1,
+    "topic": "Simple Harmonic Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "04d471d6",
+    "answer": 2,
+    "topic": "Simple Harmonic Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b235fc27",
+    "answer": 0,
+    "topic": "Simple Harmonic Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ba5017e2",
+    "answer": 2,
+    "topic": "Simple Harmonic Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d2864e2e",
+    "answer": 2,
+    "topic": "Simple Harmonic Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e381dfbc",
+    "answer": 2,
+    "topic": "Simple Harmonic Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "86deab9c",
+    "answer": 3,
+    "topic": "Simple Harmonic Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cbc1001c",
+    "answer": 2,
+    "topic": "Simple Harmonic Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "692ef218",
+    "answer": 3,
+    "topic": "Simple Harmonic Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "83cf6857",
+    "answer": 2,
+    "topic": "Simple Harmonic Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "04883fef",
+    "answer": 3,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "dc92007f",
+    "answer": 1,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fa11ee9a",
+    "answer": 4,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0ff20c82",
+    "answer": 1,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2b833bf5",
+    "answer": 4,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "30b3391e",
+    "answer": 4,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c0178ba7",
+    "answer": 0,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "adbb220b",
+    "answer": 3,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8b761925",
+    "answer": 4,
+    "topic": "Plane Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e1459fc3",
+    "answer": 4,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ff5ba8dc",
+    "answer": 1,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b02f4755",
+    "answer": 4,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3b081b30",
+    "answer": 1,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ee444d0c",
+    "answer": 1,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "79a466e9",
+    "answer": 2,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "bf14516e",
+    "answer": 0,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c4a5e95e",
+    "answer": 1,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "33f16249",
+    "answer": 1,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "42699ae0",
+    "answer": 4,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6f156aee",
+    "answer": 3,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3dcebd19",
+    "answer": 0,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c4127208",
+    "answer": 4,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "321e9487",
+    "answer": 0,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "84370312",
+    "answer": 4,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8625c361",
+    "answer": 4,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b062cb67",
+    "answer": 2,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "121a0d06",
+    "answer": 0,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3069ac96",
+    "answer": 4,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "736a4db1",
+    "answer": 4,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "223aecb3",
+    "answer": 0,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1cc3b30a",
+    "answer": 0,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "71707e70",
+    "answer": 2,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ae516a10",
+    "answer": 4,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1b826621",
+    "answer": 3,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b00a1f95",
+    "answer": 4,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "54a14dc7",
+    "answer": 0,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8b8cf9d5",
+    "answer": 1,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ff29d4da",
+    "answer": 4,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3b9dd6fc",
+    "answer": 0,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "dcfd8041",
+    "answer": 0,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "02960c04",
+    "answer": 2,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1cb23650",
+    "answer": 2,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "961bdaf9",
+    "answer": 2,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "177ead4c",
+    "answer": 0,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "44e0ba5e",
+    "answer": 3,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5800b033",
+    "answer": 4,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "44650d3b",
+    "answer": 3,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4723067e",
+    "answer": 3,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fb99d0dc",
+    "answer": 0,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "be639822",
+    "answer": 4,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "30399c58",
+    "answer": 2,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8727604a",
+    "answer": 1,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3521a5a0",
+    "answer": 3,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4e44d91d",
+    "answer": 3,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cd52095e",
+    "answer": 0,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1c22871c",
+    "answer": 3,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "776b5066",
+    "answer": 1,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8cddc7eb",
+    "answer": 1,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "73972544",
+    "answer": 4,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "deadb931",
+    "answer": 1,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b6d8f93d",
+    "answer": 3,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a3fb9ab8",
+    "answer": 3,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1df13250",
+    "answer": 0,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "02e7eb33",
+    "answer": 1,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7fd17b40",
+    "answer": 1,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "80bea2f7",
+    "answer": 4,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7183626b",
+    "answer": 3,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b3914ce7",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7929184b",
+    "answer": 3,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "64eb150b",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1557e953",
+    "answer": 0,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "157ec3a6",
+    "answer": 4,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "eb74f4f8",
+    "answer": 0,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "39256b96",
+    "answer": 1,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2e3aba52",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9e119ae4",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "75efe10f",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "dc8c2b9f",
+    "answer": 2,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2b8ba6fa",
+    "answer": 4,
+    "topic": "Vectors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3fccbc84",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "18e61325",
+    "answer": 1,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d7f4f267",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "89b638e9",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "46bfbb49",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c889de7e",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d20074d0",
+    "answer": 1,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6d8a17de",
+    "answer": 1,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2c90b49f",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b3826200",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e9e5000f",
+    "answer": 4,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9f679002",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "85d0f735",
+    "answer": 2,
+    "topic": "Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1daa10c0",
+    "answer": 0,
+    "topic": "Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cdab28f1",
+    "answer": 3,
+    "topic": "Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "bbd70bec",
+    "answer": 1,
+    "topic": "Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "be826f6c",
+    "answer": 3,
+    "topic": "Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a1292ada",
+    "answer": 2,
+    "topic": "Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "254cc54c",
+    "answer": 0,
+    "topic": "Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f4165d2e",
+    "answer": 2,
+    "topic": "Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0baef1e3",
+    "answer": 2,
+    "topic": "Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1cce2075",
+    "answer": 3,
+    "topic": "Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1da91014",
+    "answer": 0,
+    "topic": "Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a9c1fa7d",
+    "answer": 2,
+    "topic": "Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "728db0e3",
+    "answer": 2,
+    "topic": "Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "901aedc9",
+    "answer": 4,
+    "topic": "Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e03bdcfb",
+    "answer": 1,
+    "topic": "Force",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1f854701",
+    "answer": 3,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4a8bae19",
+    "answer": 3,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f9110f85",
+    "answer": 4,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2e01c26e",
+    "answer": 3,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e9374807",
+    "answer": 3,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "829534db",
+    "answer": 0,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1b52d7d2",
+    "answer": 4,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fe474275",
+    "answer": 3,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b531ecc4",
+    "answer": 2,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "47140c29",
+    "answer": 4,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c563564d",
+    "answer": 0,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4e5c2999",
+    "answer": 4,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fea506c6",
+    "answer": 3,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6cc24599",
+    "answer": 4,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8fc3b889",
+    "answer": 4,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7cb55194",
+    "answer": 0,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5ec25667",
+    "answer": 2,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5f3f4ae0",
+    "answer": 3,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ce411c5d",
+    "answer": 3,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "63c080a4",
+    "answer": 0,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c4241f7e",
+    "answer": 3,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "726c8a74",
+    "answer": 4,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c37bc514",
+    "answer": 4,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b238cc3a",
+    "answer": 0,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a44e7f59",
+    "answer": 2,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c581fb05",
+    "answer": 3,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "89016d77",
+    "answer": 0,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "770089b2",
+    "answer": 2,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "24aec2af",
+    "answer": 2,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f289c4d4",
+    "answer": 4,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5eaf211c",
+    "answer": 0,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c20bbb99",
+    "answer": 3,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "50ef457b",
+    "answer": 1,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "72435c73",
+    "answer": 0,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "aea5e501",
+    "answer": 1,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "db79e0bd",
+    "answer": 4,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3119df6c",
+    "answer": 4,
+    "topic": "Electric Potential",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e51d7e17",
+    "answer": 4,
+    "topic": "Atomic Physics and Radioactivity",
+    "subject": "Fizik"
+  },
+  {
+    "id": "abbed1f9",
+    "answer": 2,
+    "topic": "Atomic Physics and Radioactivity",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9e5b8d3c",
+    "answer": 3,
+    "topic": "Atomic Physics and Radioactivity",
+    "subject": "Fizik"
+  },
+  {
+    "id": "dfcc5c6d",
+    "answer": 3,
+    "topic": "Atomic Physics and Radioactivity",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ef0ab582",
+    "answer": 4,
+    "topic": "Atomic Physics and Radioactivity",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ef1486c3",
+    "answer": 4,
+    "topic": "Atomic Physics and Radioactivity",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2af0e9bf",
+    "answer": 0,
+    "topic": "Atomic Physics and Radioactivity",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0211c719",
+    "answer": 0,
+    "topic": "Atomic Physics and Radioactivity",
+    "subject": "Fizik"
+  },
+  {
+    "id": "091e3092",
+    "answer": 4,
+    "topic": "Atomic Physics and Radioactivity",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c399f155",
+    "answer": 0,
+    "topic": "Atomic Physics and Radioactivity",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3918ad2d",
+    "answer": 4,
+    "topic": "Atomic Physics and Radioactivity",
+    "subject": "Fizik"
+  },
+  {
+    "id": "55681ff9",
+    "answer": 4,
+    "topic": "Atomic Physics and Radioactivity",
+    "subject": "Fizik"
+  },
+  {
+    "id": "746594de",
+    "answer": 0,
+    "topic": "Atomic Physics and Radioactivity",
+    "subject": "Fizik"
+  },
+  {
+    "id": "12b289fc",
+    "answer": 4,
+    "topic": "Atomic Physics and Radioactivity",
+    "subject": "Fizik"
+  },
+  {
+    "id": "13809f76",
+    "answer": 0,
+    "topic": "Atomic Physics and Radioactivity",
+    "subject": "Fizik"
+  },
+  {
+    "id": "71451141",
+    "answer": 1,
+    "topic": "Atomic Physics and Radioactivity",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8ff59e31",
+    "answer": 3,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1d158486",
+    "answer": 0,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "38d30f36",
+    "answer": 2,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2ee0f2e0",
+    "answer": 4,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "740ab476",
+    "answer": 0,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "28f8b683",
+    "answer": 1,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8421ec4a",
+    "answer": 3,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1adb85e6",
+    "answer": 4,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3bbf397c",
+    "answer": 2,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "68745473",
+    "answer": 4,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a94b5dfd",
+    "answer": 3,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b015f387",
+    "answer": 1,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "458e03b4",
+    "answer": 0,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3551987f",
+    "answer": 3,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c53366be",
+    "answer": 0,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f97fbe90",
+    "answer": 1,
+    "topic": "Electromagnetic Induction",
+    "subject": "Fizik"
+  },
+  {
+    "id": "60174ed1",
+    "answer": 1,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5190d9f4",
+    "answer": 2,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0b5aa651",
+    "answer": 4,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4e253a80",
+    "answer": 0,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8b7f9226",
+    "answer": 4,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1b24fcdf",
+    "answer": 3,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b058a50a",
+    "answer": 3,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cc7d9fe3",
+    "answer": 3,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f6dc3cae",
+    "answer": 0,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9b109d8b",
+    "answer": 3,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9a57482d",
+    "answer": 2,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "84386c0a",
+    "answer": 3,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7dfe4c75",
+    "answer": 2,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1d186e2f",
+    "answer": 2,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a4bf5f20",
+    "answer": 3,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fb6828df",
+    "answer": 3,
+    "topic": "Wave Mechanics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0acd907b",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5d942c03",
+    "answer": 0,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b0408487",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fb054b79",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "79e7a344",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1716c990",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "591ca164",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c6c697fd",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0b56e012",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7b45ee3c",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ca1d0c21",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "64ae6126",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "dc6b4071",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a24f30e3",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "eb34b0ba",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5df1c57c",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5e4fa3f3",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "bf04c849",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6d541b80",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "430f990e",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "eec957a6",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "231c1c04",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2eeed945",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0614d08a",
+    "answer": 0,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "74bc1a64",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4eb69c08",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "88a24f85",
+    "answer": 2,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "db37882d",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8576d483",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b3dbf9c7",
+    "answer": 1,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0825df99",
+    "answer": 4,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "756188ec",
+    "answer": 3,
+    "topic": "Torque and Equilibrium",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4b3188e2",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5f5ba098",
+    "answer": 2,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "c1ca4a15",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "87cc82f5",
+    "answer": 3,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4f7cc610",
+    "answer": 4,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "60bca292",
+    "answer": 1,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d2d802bf",
+    "answer": 0,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6e985b56",
+    "answer": 1,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7ac993cb",
+    "answer": 1,
+    "topic": "Magnetism",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d6ee2f59",
+    "answer": 2,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1b681d50",
+    "answer": 0,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "837619a6",
+    "answer": 0,
+    "topic": "Illumination, Shadow, and Reflection",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2554673f",
+    "answer": 2,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "24f5d286",
+    "answer": 0,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4804b630",
+    "answer": 1,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e417e456",
+    "answer": 1,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a233abca",
+    "answer": 4,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "efe699c3",
+    "answer": 2,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f32d1d34",
+    "answer": 3,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "589af2a4",
+    "answer": 3,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e86c5925",
+    "answer": 3,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ac8f668c",
+    "answer": 2,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "dbf567ea",
+    "answer": 4,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e9027aac",
+    "answer": 3,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "adb6457e",
+    "answer": 2,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "080b8b6b",
+    "answer": 1,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f702205a",
+    "answer": 4,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "478a6fcb",
+    "answer": 3,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "5eb6993e",
+    "answer": 2,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1e291a43",
+    "answer": 4,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "eb47b70b",
+    "answer": 3,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "632d0c18",
+    "answer": 1,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0b14f169",
+    "answer": 3,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f70f8522",
+    "answer": 1,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2bc4a469",
+    "answer": 2,
+    "topic": "Relative Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6fd9582e",
+    "answer": 4,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f81915f0",
+    "answer": 1,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8293baf7",
+    "answer": 2,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "46d366fc",
+    "answer": 1,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e2b9e251",
+    "answer": 2,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7dded28d",
+    "answer": 0,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "abcc4b50",
+    "answer": 0,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9c318215",
+    "answer": 2,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a9be095d",
+    "answer": 4,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "269b2565",
+    "answer": 2,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9dd2c090",
+    "answer": 4,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "69f05306",
+    "answer": 3,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "bfabd7b5",
+    "answer": 1,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "22df7fef",
+    "answer": 3,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "dee10929",
+    "answer": 0,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a3dcda96",
+    "answer": 3,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f3c63f7a",
+    "answer": 4,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3c27c3f1",
+    "answer": 2,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fd54fdbf",
+    "answer": 4,
+    "topic": "Simple Machines",
+    "subject": "Fizik"
+  },
+  {
+    "id": "966b75ac",
+    "answer": 0,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "bfb6b2e4",
+    "answer": 4,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7d52bc52",
+    "answer": 2,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ba1ab5ab",
+    "answer": 0,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a31b0c84",
+    "answer": 3,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "06c7243d",
+    "answer": 2,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ceff42d4",
+    "answer": 1,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "984d2d51",
+    "answer": 3,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "786b98f6",
+    "answer": 3,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fa6c7ba6",
+    "answer": 1,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "96a2c51c",
+    "answer": 3,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "caa181bb",
+    "answer": 4,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "2a35e833",
+    "answer": 1,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0fd603d3",
+    "answer": 2,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d4b9fc63",
+    "answer": 4,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4400a481",
+    "answer": 4,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "cf028e86",
+    "answer": 4,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "32ea9b0a",
+    "answer": 3,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "40a2a803",
+    "answer": 3,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1b06424e",
+    "answer": 4,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a5565a68",
+    "answer": 0,
+    "topic": "Angular Momentum and Orbital Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "89789779",
+    "answer": 3,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3acd1782",
+    "answer": 3,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "f2ffe225",
+    "answer": 3,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "68e0be02",
+    "answer": 3,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e53c2b38",
+    "answer": 3,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "e43ab128",
+    "answer": 1,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "a41dba85",
+    "answer": 1,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0a721b51",
+    "answer": 0,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d0e9ea3c",
+    "answer": 2,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "38f13fa1",
+    "answer": 3,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "dcd43026",
+    "answer": 2,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6f0d5b80",
+    "answer": 3,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "61f246bb",
+    "answer": 4,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "3c467a84",
+    "answer": 4,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4f299887",
+    "answer": 0,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "dd2b6e84",
+    "answer": 1,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fdf6f62a",
+    "answer": 4,
+    "topic": "Spherical Mirrors",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0fbca1d0",
+    "answer": 2,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "8a50e333",
+    "answer": 1,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "7567d7f2",
+    "answer": 1,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "212d5233",
+    "answer": 3,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "32c31703",
+    "answer": 1,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "0d3277d4",
+    "answer": 2,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "075d45c7",
+    "answer": 1,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "99355c63",
+    "answer": 2,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "81686c31",
+    "answer": 3,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6389c6ee",
+    "answer": 4,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b1558b79",
+    "answer": 4,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "76b61ee8",
+    "answer": 1,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "ae22f504",
+    "answer": 2,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "d1087a58",
+    "answer": 4,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "eb02b002",
+    "answer": 1,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4650ba8f",
+    "answer": 1,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "1d292de5",
+    "answer": 2,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "00d9811a",
+    "answer": 3,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "fa6227bb",
+    "answer": 1,
+    "topic": "Modern Physics",
+    "subject": "Fizik"
+  },
+  {
+    "id": "484c7218",
+    "answer": 4,
+    "topic": "Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "9738d625",
+    "answer": 4,
+    "topic": "Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "b435d08e",
+    "answer": 2,
+    "topic": "Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "4982d38d",
+    "answer": 2,
+    "topic": "Motion",
+    "subject": "Fizik"
+  },
+  {
+    "id": "6ae28789",
+    "answer": 0,
+    "topic": "Motion",
+    "subject": "Fizik"
+  }
+]

@@ -1,0 +1,408 @@
+[
+  {
+    "text": "Aşağıdaki yargılardan hangisi, İslam düşüncesinde vahiy ile akıl arasındaki ilişkiyi en isabetli biçimde değerlendirir?",
+    "explanation": "İslam’da vahiy ve akıl birbirini dışlayan değil, tamamlayan iki kaynaktır. Vahiy, insanın tek başına aklıyla kesin olarak bilemeyeceği metafizik alanlarda (ör. ahiret, vahyin bildirdiği ibadetlerin mahiyeti) yol gösterir. Akıl ise vahyin anlaşılması (lafız-mana ilişkisi), yorumlanması (bağlam, amaç, hükmün hikmeti) ve uygulanması (yeni durumlara içtihat, maslahat değerlendirmesi) için vazgeçilmezdir. Diğer seçenekler ya vahyi gereksizleştirerek aklı mutlaklaştırmakta (B), ya aklı tümden dışlayarak dinî düşünceyi daraltmakta (C), ya da zorunlu çatışma varsayımıyla yanlış bir ikilik kurmaktadır (D).",
+    "options": [
+      {
+        "text": "Vahiy, aklın ulaşamadığı alanlarda rehberlik eder; akıl ise vahyin anlaşılması, yorumlanması ve hayata uygulanmasında temel bir araçtır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Akıl, vahyin yerine geçebileceği için vahyin bağlayıcılığı tarihsel dönemlerle sınırlıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Vahiy, aklı gereksiz kılar; dinî bilgi yalnızca nakille elde edilir ve aklî değerlendirme bidattir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Akıl ile vahiy zorunlu olarak çelişir; bu nedenle dinî konularda akıl tamamen devre dışı bırakılmalıdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Vahiy ve Akıl",
+    "difficulty": "Hard",
+    "subject": "DİN"
+  },
+  {
+    "text": "Bir öğrenci şu iddiayı ileri sürüyor: “Kur’an’ın adalet ilkesini esas alarak, günümüzde ortaya çıkan yeni bir dijital dolandırıcılık türünün haram olduğuna hükmedebiliriz; çünkü bu fiil haksız kazanç ve kul hakkı doğurur.” Bu yaklaşım aşağıdaki kavramlardan hangisine en uygun örnektir?",
+    "explanation": "Soruda öğrenci, vahyin ortaya koyduğu genel bir ilkeyi (adalet, haksız kazancın ve kul hakkının yasaklanması) aklî muhakeme ile yeni bir olaya (dijital dolandırıcılık) uygulayarak hüküm çıkarıyor. Bu, vahiy-akıl ilişkisinin pratik bir sonucu olan içtihattır: Metinlerde açıkça adı geçmeyen yeni meselelerde, Kur’an ve sünnetin amaçları (makasıd) ve genel ilkeleri dikkate alınarak akıl yürütme ile değerlendirme yapılır. Taklit, gerekçelendirme yapmadan bir otoriteyi izlemektir; hurafe, dinî temeli olmayan inanıştır; nesh ise vahiy içi hüküm değişimini ifade eder ve burada söz konusu değildir.",
+    "options": [
+      {
+        "text": "İçtihat (vahyin genel ilkelerini akıl yoluyla yeni durumlara uygulama)",
+        "isCorrect": true
+      },
+      {
+        "text": "Taklit (delil aramadan bir görüşü aynen benimseme)",
+        "isCorrect": false
+      },
+      {
+        "text": "Hurafe (dinî dayanağı olmayan inanış ve uygulama)",
+        "isCorrect": false
+      },
+      {
+        "text": "Nesh (önceki bir hükmün sonraki vahiy ile kaldırılması)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Vahiy ve Akıl",
+    "difficulty": "Hard",
+    "subject": "DİN"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi, yaşayan dinlerin temel kavram ve uygulamalarını doğru biçimde ilişkilendirerek diğerlerine göre daha tutarlı bir sınıflama sunar?",
+    "explanation": "Doğru seçenek A’dır çünkü her dinin ayırt edici temel kavram/uygulamalarını doğru eşleştirir: Hinduizm’de karma (eylemlerin ahlaki sonucu) ve samsara (yeniden doğuş döngüsü) merkezi kavramlardır. Budizm’de Dört Yüce Hakikat (dukkha, dukkhanın nedeni, sona ermesi, sona erdiren yol) ve Sekiz Aşamalı Yol (doğru görüşten doğru yoğunlaşmaya) öğretinin omurgasını oluşturur. Yahudilik’te Şabat (haftalık kutsal dinlenme günü) ve Tora (ilahî yasa/öğreti) temel belirleyicilerdir. Hristiyanlık’ta Teslis (Baba-Oğul-Kutsal Ruh) inancı ve İncil (Yeni Ahit metinleri) merkezi konumdadır. Diğer seçeneklerde kavramlar dinler arasında hatalı biçimde yer değiştirilmiş veya bir dine ait olmayan uygulamalar yüklenmiştir; bu da sınıflamayı tutarsız kılar.",
+    "options": [
+      {
+        "text": "Hinduizm: Karma ve samsara; Budizm: Dört Yüce Hakikat ve Sekiz Aşamalı Yol; Yahudilik: Şabat ve Tora; Hristiyanlık: Teslis ve İncil",
+        "isCorrect": true
+      },
+      {
+        "text": "Hinduizm: Teslis; Budizm: Şabat; Yahudilik: Nirvana; Hristiyanlık: Karma",
+        "isCorrect": false
+      },
+      {
+        "text": "Hinduizm: Tora; Budizm: İncil; Yahudilik: Sekiz Aşamalı Yol; Hristiyanlık: Samsara",
+        "isCorrect": false
+      },
+      {
+        "text": "Hinduizm: Vaftiz; Budizm: Kurban ibadeti; Yahudilik: Paskalya ayini; Hristiyanlık: Meditasyonla nirvanaya ulaşma",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Yaşayan Dinler",
+    "difficulty": "Hard",
+    "subject": "DİN"
+  },
+  {
+    "text": "Aşağıdaki çıkarımlardan hangisi, yaşayan dinlerde “kurtuluş/nihai amaç” anlayışlarını karşılaştırırken kavramsal olarak en isabetli değerlendirmeyi içerir?",
+    "explanation": "Doğru seçenek B’dir. Hinduizm’de mokşa, samsara (yeniden doğuş döngüsü) ve karmanın bağlayıcılığından kurtuluşu; yani varoluş döngüsünün aşılmasını ifade eder. Budizm’de nirvana ise arzu (tanha), cehalet (avidya) ve bunların doğurduğu ıstırabın (dukkha) sönümlenmesiyle özgürleşmeyi hedefler. Her iki gelenekte de döngüsel varoluştan kurtuluş fikri ortak bir tema gibi görünse de, Hinduizm’de çoğu yorumda atman-brahman ilişkisi gibi metafizik kabuller öne çıkarken Budizm’de “kalıcı benlik” (anatman öğretisi) reddedilir; dolayısıyla nihai amacın felsefi temeli aynı değildir. A seçeneği Budizm’i teistik ve kalıcı benlikçi bir çerçeveye indirger; C seçeneği Yahudilik ve Hristiyanlığı karma-samsara ile yanlış ilişkilendirir; D seçeneği hem Budizm’de nirvanayı teistik-cennetçi bir hedefe dönüştürür hem de Hinduizm’de mokşayı mekanik bir sonuç gibi sunarak öğretinin içeriğini çarpıtır.",
+    "options": [
+      {
+        "text": "Budizm’de nihai amaç, benliğin kalıcı bir öz olarak ebedileştirilmesi ve Tanrı ile kişisel birleşmedir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Hinduizm’de mokşa, samsara döngüsünden kurtuluşu ifade eder; Budizm’de nirvana, arzu ve cehaletin sönümlenmesiyle ıstırabın sona ermesini hedefler; bu iki hedef benzer biçimde döngüsel varoluştan özgürleşme fikrini paylaşsa da dayandıkları benlik ve metafizik kabulleri aynı değildir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Yahudilik ve Hristiyanlıkta kurtuluş anlayışı temelde karmaya bağlı yeniden doğuş döngüsünden çıkış olarak tanımlanır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Budizm’de nirvana, zorunlu olarak bir yaratıcı Tanrı’ya imanla elde edilen cennet hayatıdır; Hinduizm’de mokşa ise yalnızca ahlaki kurallara uymakla otomatik gerçekleşir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Yaşayan Dinler",
+    "difficulty": "Hard",
+    "subject": "DİN"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi, ibadetin yalnızca “şekilsel bir ritüel” olmadığını; niyet, ihlas ve kul hakkı bilinciyle birlikte anlam kazandığını en iyi gösteren bir değerlendirmedir?",
+    "explanation": "İbadet, İslam’da sadece dışsal hareketlerden ibaret değildir; niyet (Allah rızası), ihlas (samimiyet) ve ibadetin kişiyi ahlaken dönüştürmesi hedefiyle anlam kazanır. Namaz, oruç, zekât ve hac gibi ibadetlerin ortak amacı, kulun Allah’a yakınlaşması ve bunun davranışlara yansımasıdır. Özellikle oruç, kişinin nefsini terbiye etmesi, öfke ve dilini kontrol etmesi gibi ahlaki kazanımları hedefler. Bu nedenle ibadet ederken insanları kırmak, haksızlık yapmak veya kul hakkını önemsememek, ibadetin amaç boyutunu zedeler. Diğer seçenekler, ibadeti ahlaki sorumluluktan kopararak “şekilsel” bir düzeye indirger; bu yaklaşım dinî öğretinin bütüncül ibadet anlayışıyla uyumlu değildir.",
+    "options": [
+      {
+        "text": "Bir kişi namazlarını düzenli kıldığı için, iş hayatında haksız kazanç elde etmesi ibadetinin değerini etkilemez; çünkü ibadet bireysel bir alandır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir kişi oruç tutarken öfkesini kontrol edemiyor ve insanları kırıyorsa, ibadetin ahlaki boyutu zayıfladığı için ibadetin hedeflediği takvaya ulaşması zorlaşır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bir kişi zekâtını veriyorsa, komşusuna karşı kaba davranması ibadetle ilgisizdir; çünkü zekât yalnızca malî bir yükümlülüktür.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir kişi hac ibadetini yerine getirdiyse, bundan sonra yaptığı hatalar ibadetinin sevabını azaltmaz; çünkü hac tüm davranışları otomatik olarak düzeltir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İbadet",
+    "difficulty": "Hard",
+    "subject": "DİN"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi, İslam’da ibadetlerin bireysel ve toplumsal işlevlerini birlikte gözeten en tutarlı çıkarımdır?",
+    "explanation": "İslam’da ibadetler hem bireysel hem toplumsal boyuta sahiptir. Namaz, oruç, zekât, hac gibi ibadetler Allah’a yönelişi ve kulluk bilincini güçlendirirken; kişinin nefsini terbiye etmesi, sabır ve özdenetim kazanması, bencillikten uzaklaşması gibi sonuçlarla toplumsal hayata da yansır. Zekât doğrudan paylaşma ve sosyal dengeyi destekler; ancak namaz ve oruç da ahlaki dönüşüm hedefiyle kul hakkına duyarlılık, dürüstlük ve merhamet gibi değerleri besleyerek toplumsal ilişkileri etkiler. Bu nedenle ibadetleri yalnızca bireysel alana hapsetmek veya sadece şekle indirgemek, ibadetin hedeflediği bütüncül dönüşümü göz ardı eder. Doğru çıkarım, ibadetlerin hem Allah’a kulluk hem de toplumsal erdemleri güçlendirme yönünü birlikte değerlendirmektir.",
+    "options": [
+      {
+        "text": "İbadetler yalnızca Allah ile kul arasındadır; toplumsal sonuçları dikkate alınmadan değerlendirilmelidir.",
+        "isCorrect": false
+      },
+      {
+        "text": "İbadetlerin temel ölçütü, dış görünüşte kusursuz yapılmasıdır; niyet ve toplumsal sorumluluk ikincil önemdedir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Zekât ve sadaka gibi ibadetler sosyal adaleti desteklerken, namaz ve oruç gibi ibadetler sadece bireysel alanla sınırlıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "İbadetler, Allah’a kulluğu pekiştirirken aynı zamanda kişinin sorumluluk bilincini artırarak adalet, merhamet ve paylaşma gibi toplumsal değerleri güçlendirmeyi hedefler.",
+        "isCorrect": true
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İbadet",
+    "difficulty": "Hard",
+    "subject": "DİN"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi, İslam düşüncesinde “yorum (te’vil/ictihad) çeşitliliğinin” meşruiyet sınırlarını doğru biçimde gözeten bir yaklaşımı en iyi yansıtır?",
+    "explanation": "İslam düşüncesinde yorum çeşitliliği, özellikle zannî (kesinlik ifade etmeyen) delillerin bulunduğu alanlarda mümkündür. Fıkhî meselelerin önemli bir kısmında delillerin yoruma açık olması, dil/bağlam farklılıkları ve yöntem ayrılıkları (usûl) farklı ictihadlara yol açabilir. Ancak kat’î nass (anlamı ve delaleti kesin olan ayet/hadis) yorumla hükümsüz kılınamaz; bu, yorumun meşruiyet sınırını aşar. Doğru yaklaşım, Kur’an ve Sünnet’in genel ilkeleri, Arap dili, sebeb-i nüzul/siyak-sibak, amaç (makâsıd) ve usûl ilkeleriyle tutarlı biçimde zannî alanlarda ictihadı kabul ederken, kesin esaslarda keyfî değişime gitmemektir. Diğer seçenekler ya kat’î alanı relativize etmekte, ya çoğulculuğu reddetmekte, ya da nassı aşan bir maslahatçılığa savrulmaktadır.",
+    "options": [
+      {
+        "text": "Kesin (kat’î) delille sabit olan inanç ve ibadet esaslarında yeni bir hüküm üretmek; çünkü zaman değiştikçe tüm hükümler değişir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Zannî delile dayalı meselelerde, Kur’an ve Sünnet’in genel ilkeleri ile dil ve bağlamı dikkate alarak farklı sonuçlara ulaşılabileceğini kabul etmek; ancak kat’î nassı yorumla geçersiz kılmamak.",
+        "isCorrect": true
+      },
+      {
+        "text": "Mezhepler arası ihtilafları tamamen ortadan kaldırmak için bütün yorumları tek bir görüşte birleştirmek ve diğerlerini bid’at saymak.",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal fayda görüldüğünde, Kur’an ve Sünnet’e aykırı olsa bile yeni bir dinî hüküm koymak; çünkü maslahat her şeyin üstündedir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İslam Düşüncesi ve Yorumu",
+    "difficulty": "Hard",
+    "subject": "DİN"
+  },
+  {
+    "text": "Bir araştırmacı, “Kur’an’daki bir hükmün günümüzde nasıl uygulanacağı” konusunda çalışma yaparken şu adımları izliyor: (1) Ayetin indiği bağlamı ve dil özelliklerini inceliyor, (2) Konuyla ilgili diğer ayet ve sahih hadisleri birlikte değerlendiriyor, (3) Hükmün amaç ve hikmetini (makâsıd/illet) tespit etmeye çalışıyor, (4) Güncel şartlarda ortaya çıkan yeni durumu bu amaçla ilişkilendirerek hükmün uygulanış biçimini belirliyor. Bu yöntem aşağıdaki kavram çiftlerinden hangisiyle en doğru biçimde açıklanır?",
+    "explanation": "Verilen süreç, yeni bir durum karşısında dinî hükmün uygulanışını belirlemek için delilleri bütüncül okuma (Kur’an’ın Kur’an’la tefsiri, hadislerle açıklama), bağlam ve dil analizi, ardından hükmün amaç/illetini dikkate alarak güncele uyarlama çabasıdır. Bu, doğrudan “ictihad” faaliyetidir. Ayrıca 3. ve 4. adımlar, hükmün arkasındaki amaçları (makâsıd) ve gerekçeyi (illet/hikmet) merkeze alarak değerlendirme yapmayı gösterir. Taklid-taassup, mevcut görüşü sorgulamadan benimsemeyi; icma-kıraat farklılıkları, farklı bir alanı; nesh-rivayet tenkidi ise hükmün kaldırılması veya hadislerin sıhhat incelemesini ifade eder. Burada amaç, nassı iptal etmek değil; nassın anlamını doğru tespit edip maksadına uygun şekilde yeni şartlarda uygulanışını belirlemektir.",
+    "options": [
+      {
+        "text": "Taklid – Taassup",
+        "isCorrect": false
+      },
+      {
+        "text": "İctihad – Makâsıd (Şeriatın amaçları)",
+        "isCorrect": true
+      },
+      {
+        "text": "İcma – Kıraat farklılıkları",
+        "isCorrect": false
+      },
+      {
+        "text": "Nesh – Rivayet tenkidi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İslam Düşüncesi ve Yorumu",
+    "difficulty": "Hard",
+    "subject": "DİN"
+  },
+  {
+    "text": "Hudeybiye Antlaşması’nın (628) kısa vadede bazı Müslümanlarca ağır görülmesine rağmen uzun vadede İslam’ın yayılışına önemli katkı sağlamasının temel gerekçesi aşağıdakilerden hangisidir?",
+    "explanation": "Hudeybiye Antlaşması, görünüşte bazı maddeleri (ör. o yıl umre yapılamaması gibi) nedeniyle Müslümanlar açısından zor kabul edilse de, asıl etkisi çatışma ortamını geçici olarak durdurmasıdır. Barış dönemi; kabileler arası temasın artmasına, Müslümanların tebliği daha geniş çevrelere ulaştırmasına ve insanların İslam’ı savaş baskısı olmadan tanımasına imkân vermiştir. Nitekim bu süreçte İslam’a girişler artmış, diplomatik ilişkiler (mektuplar/elçiler) daha etkin yürütülmüş ve Mekke’nin fethine giden yol kolaylaşmıştır. Bu nedenle uzun vadeli katkının temel gerekçesi, barışın sağladığı tebliğ ve sosyal etkileşim alanının genişlemesidir.",
+    "options": [
+      {
+        "text": "Mekke’nin derhâl fethedilmesini garanti altına alması",
+        "isCorrect": false
+      },
+      {
+        "text": "Müslümanlara Kâbe’nin anahtarlarının teslim edilmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Savaş ortamını azaltarak güvenli iletişim ve tebliğ imkânını genişletmesi; kabilelerin taraf seçmeden İslam’ı tanımasına zemin hazırlaması",
+        "isCorrect": true
+      },
+      {
+        "text": "Mekkelilerin tamamının aynı yıl içinde topluca Müslüman olmasını sağlaması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "฀Hz. Muhammed’in Hayatı",
+    "difficulty": "Hard",
+    "subject": "DİN"
+  },
+  {
+    "text": "Aşağıdaki olay–sonuç eşleştirmelerinden hangisi Hz. Muhammed’in (s.a.v.) Medine’de kurduğu toplum düzeninin (siyasi, hukuki ve sosyal) inşası açısından en isabetli değerlendirmeyi içerir?",
+    "explanation": "Medine Sözleşmesi (Medine Vesikası), Medine’de Müslümanlar ile Yahudiler başta olmak üzere farklı grupların bir arada yaşamasını düzenleyen; güvenlik, adalet, sorumluluk paylaşımı ve anlaşmazlıkların çözümü gibi temel ilkeleri belirleyen bir metin olarak değerlendirilir. Bu yönüyle sadece dinî bir metin değil, aynı zamanda toplumsal-siyasal bir düzen kurma girişimidir. Diğer seçeneklerdeki eşleştirmeler tarihsel bağlamla uyumsuzdur: Muâhât, Muhacir–Ensar dayanışmasını ve ekonomik/sosyal entegrasyonu hedefler; Bedir, Müslümanların moral ve siyasi gücünü artırmış, hicreti anlamsız kılmamıştır; Veda Hutbesi ise Medine’nin ilk yıllarındaki pazar denetimiyle değil, insan hakları, emanet, faiz, can-mal dokunulmazlığı gibi evrensel ilkelerle ilişkilidir.",
+    "options": [
+      {
+        "text": "Kardeşlik (muâhât) uygulaması → Mekke müşrikleriyle ticari ittifakların güçlenmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Medine Sözleşmesi → Farklı dinî ve kabilevi grupların hak ve sorumluluklarını belirleyerek ortak bir şehir düzeni ve güvenlik zemini oluşturması",
+        "isCorrect": true
+      },
+      {
+        "text": "Bedir Savaşı → Hicretin gereksiz olduğunun anlaşılması ve Medine’ye dönüşün başlaması",
+        "isCorrect": false
+      },
+      {
+        "text": "Veda Hutbesi → Hicretin ilk yıllarında pazar denetiminin (hisbe) kurulması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "฀Hz. Muhammed’in Hayatı",
+    "difficulty": "Hard",
+    "subject": "DİN"
+  },
+  {
+    "text": "Aşağıdaki çıkarımlardan hangisi, “insanın inanç ihtiyacının” dinin bireysel ve toplumsal işlevleriyle ilişkisini en kapsamlı biçimde değerlendirir?",
+    "explanation": "Doğru seçenek C’dir. İnsan, varoluş, amaç, ölüm, adalet gibi temel sorulara anlam arayışıyla yaklaşır. Din/inanç bu arayışa bir çerçeve sunarken aynı zamanda değerler (doğruluk, adalet, merhamet vb.) ve sorumluluk bilinci (hesap verme, kul hakkı, emanet bilinci gibi) oluşturarak bireyin davranışlarında tutarlılık sağlayabilir. Bu değerler ortaklaştıkça toplumsal düzeyde güven, dayanışma ve düzeni destekleyen normlar güçlenir. A ve B seçenekleri dinin toplumsal ve ahlaki boyutunu daraltır; D ise genelleyici ve hatalı bir zorunluluk iddiası taşır.",
+    "options": [
+      {
+        "text": "İnanç, yalnızca bireyin psikolojik rahatlamasını sağlar; toplumsal düzenle doğrudan ilişkili değildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "İnanç, sadece geleneklerin devamını amaçlar; anlam arayışı ve ahlaki yönlendirme ikincildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "İnanç, insanın anlam arayışına cevap verirken değer ve sorumluluk bilinci oluşturarak hem bireysel tutarlılığı hem de toplumsal dayanışmayı güçlendirebilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "İnanç, bilimsel bilgiyle çeliştiği için toplumsal gelişmeyi zorunlu olarak engeller.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "฀İnsan ve Din (İnanç)",
+    "difficulty": "Hard",
+    "subject": "DİN"
+  },
+  {
+    "text": "Bir öğrenci, “İnanç, insanın özgür iradesini ortadan kaldırır; çünkü dinî sorumluluklar zorunlu olduğundan kişi seçme hakkına sahip değildir.” iddiasını ileri sürüyor. Aşağıdaki karşı argümanlardan hangisi bu iddiayı en güçlü biçimde çürütür?",
+    "explanation": "Doğru seçenek C’dir. “Sorumluluk” (mükellefiyet) kavramı, kişinin bilerek ve isteyerek eylemde bulunabilmesini (niyet ve irade) ön koşul kabul eder. Eğer insanın özgür iradesi yok sayılırsa, davranışların ahlaki değeri (iyi-kötü), övgü-kınama ve hesap verme gibi dinî-ahlaki kavramlar temelsiz kalır. Bu nedenle dinî sorumluluk, iradeyi iptal eden bir zorunluluk olarak değil; iradeyi doğru-yanlış tercihler bağlamında anlamlandıran bir çerçeve olarak değerlendirilir. A seçeneği niyeti dışlayarak dinî-ahlaki temeli zayıflatır; B akıl ve bilinç boyutunu yok sayar; D ise iddiayı destekleyen, çürütmeyen bir genellemedir.",
+    "options": [
+      {
+        "text": "Dinî sorumluluklar yalnızca toplum düzeni için konulmuştur; bireyin niyeti önemli değildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "İnanç, sadece duygusal bir tercihtir; akıl yürütme ve bilinçli karar süreçleriyle ilişkisi yoktur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sorumluluk kavramı, kişinin bilinçli tercih ve niyetini varsayar; irade yoksa övgü-kınama ve hesap verme anlamını yitirir. Bu nedenle dinî sorumluluk, özgür iradeyi ortadan kaldırmak yerine onu ahlaki bir zeminde anlamlandırır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Özgür irade sadece dünyevi konularda geçerlidir; inanç alanında tamamen geçersizdir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "฀İnsan ve Din (İnanç)",
+    "difficulty": "Hard",
+    "subject": "DİN"
+  },
+  {
+    "text": "Aşağıdaki değerlendirmelerden hangisi, İslam’da değerler (adalet, merhamet, kul hakkı), sanat anlayışı ve laiklik ilkesinin birlikte ele alındığı bir toplum düzeni için en tutarlı çıkarımı ifade eder?",
+    "explanation": "Doğru seçenek C’dir. İslam’da temel değerler (adalet, merhamet, kul hakkı, insan onuru) bireyin davranışlarını ve toplumsal ilişkileri ahlaki açıdan yönlendirir. Sanat ise estetik ifade alanı olmakla birlikte insan onurunu zedelememe, hak ihlali yapmama (ör. iftira, nefret söylemi, mahremiyet ihlali, emek hırsızlığı) gibi etik sınırlarla değerlendirilebilir. Laiklik ilkesi, devletin herhangi bir dinî yorumu resmîleştirip dayatmaması; tüm vatandaşların inanç ve vicdan özgürlüğünü eşit biçimde koruması anlamına gelir. Bu çerçevede devletin görevi, dinî veya din dışı bir görüşü zorla dayatmak değil; özgürlükleri ve kamu düzenini hukukla güvence altına almaktır. B ve D laikliği ‘dinin tamamen dışlanması’ gibi hatalı bir anlamla yorumlar; A ise devletin belirli bir dinî yorumu resmîleştirmesini savunarak laikliğe aykırı bir yaklaşım sergiler.",
+    "options": [
+      {
+        "text": "Devlet, dinî yorumlardan birini resmî mezhep olarak benimseyip sanatı bu yoruma göre denetlemelidir; böylece toplumsal birlik sağlanır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Laiklik, dinin toplumsal hayattan tamamen çıkarılmasıdır; bu nedenle dinî değerlerin sanat ve ahlak üzerinde hiçbir etkisi olmamalıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Devlet, tüm inançlara eşit mesafede durup temel hakları güvence altına alırken; bireyler de adalet ve kul hakkı gibi değerleri gözeterek sanatı insan onurunu zedelemeyecek biçimde üretip tüketmelidir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Sanatın özgür olabilmesi için dinî değerlerin kamusal alanda tamamen yasaklanması gerekir; aksi hâlde sanat gelişemez.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "฀İslamda Değerler, Sanat ve Laiklik",
+    "difficulty": "Hard",
+    "subject": "DİN"
+  },
+  {
+    "text": "Bir okulda öğrenciler, farklı inançlara sahip arkadaşlarını dışlamadan ortak bir sergi düzenlemek ister. Sergide bazı eserler dinî semboller içerirken bazıları içermez. Okul yönetimi, laiklik ilkesine uygun hareket etmek ve aynı zamanda İslam ahlakındaki değerlerle (saygı, adalet, kul hakkı) çelişmemek için aşağıdaki uygulamalardan hangisini benimsemelidir?",
+    "explanation": "Doğru seçenek C’dir. Laiklik, kurumların tüm inançlara eşit mesafede durmasını ve kimseye dinî/din dışı bir görüşü dayatmamasını gerektirir. Bu nedenle A’daki gibi dinî sembolleri toptan yasaklamak, inanç ve ifade özgürlüğünü gereksiz biçimde sınırlar; B ise çoğunluk lehine ayrımcılık yaparak eşitlik ilkesini ihlal eder. D, çoğulculuğu reddeder ve eğitim ortamının temel amaçlarıyla çelişir. İslam ahlakındaki saygı, adalet ve kul hakkı ilkeleri de kimseyi dışlamamayı, haksızlık yapmamayı ve başkasının onurunu/mahremiyetini zedelememeyi destekler. Bu yüzden en tutarlı yaklaşım; içerik özgürlüğünü korurken, hakaret/nefret/ayrımcılık gibi hak ihlallerine karşı herkese eşit uygulanan, şeffaf ve gerekçeli kurallar koymaktır.",
+    "options": [
+      {
+        "text": "Dinî sembol içeren eserleri tamamen yasaklayıp yalnızca din dışı temalı eserleri sergilemek.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece çoğunluğun benimsediği dinî sembollere izin verip diğerlerini sergiden çıkarmak.",
+        "isCorrect": false
+      },
+      {
+        "text": "Tüm eserleri serbest bırakmak; ancak herhangi bir grubu aşağılayan, nefret üreten veya hak ihlali içeren içeriklere karşı açık, eşit ve gerekçeli kurallar koymak.",
+        "isCorrect": true
+      },
+      {
+        "text": "Sergiyi iptal etmek; çünkü farklı inançların bir arada görünmesi toplumsal düzeni bozar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "฀İslamda Değerler, Sanat ve Laiklik",
+    "difficulty": "Hard",
+    "subject": "DİN"
+  },
+  {
+    "text": "İnsanın, varlığın anlamı ve amacı hakkında sorular sorması ve bu sorulara tatmin edici cevaplar araması",
+    "isCorrect": false
+  },
+  {
+    "text": "Bir kişi, sadece toplumsal baskı nedeniyle namaz kılıyor ve bu ibadet onun günlük hayatındaki davranışlarında hiçbir değişikliğe yol açmıyorsa.",
+    "isCorrect": false
+  },
+  {
+    "text": "İlk yıllarda tebliği gizli yürütmüş, güvenli bir topluluk oluştuktan sonra açık davete geçmiştir.",
+    "isCorrect": true
+  },
+  {
+    "text": "İslam düşüncesinde vahiy ve akıl ilişkisi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "İslam inancına göre vahiy ve akıl birbirini tamamlayan iki bilgi kaynağıdır. Vahiy, aklın tek başına ulaşamayacağı ilahî hakikatleri (örn. ahiret, melekler) bildirir. Akıl ise bu vahyi anlama, yorumlama, temel ilkelerini çıkarma (istinbat) ve günlük hayata uygulama (içtihat) yeteneğidir. Diğer seçenekler, ya aklı vahyin üzerine çıkararak (B), ya aklı tamamen devre dışı bırakarak (C), ya da ikisi arasında gereksiz ve yanlış bir çatışma olduğunu varsayarak (D) İslami anlayışla bağdaşmaz.",
+    "options": [
+      {
+        "text": "Vahiy, aklın sınırlarını aşan mutlak hakikatleri bildirirken, akıl bu hakikatleri kavrama ve hayata geçirme gücüne sahiptir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Akıl, vahyin kontrol edicisidir ve vahyin akla uygun olmayan kısımları reddedilebilir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Vahiy, aklın tüm sorularına cevap verdiğinden, dinî konularda aklı kullanmaya gerek yoktur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Akıl ve vahiy birbiriyle çatışan iki bilgi kaynağıdır; dindar bir kişi vahyi tercih etmek zorundadır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Vahiy ve Akıl",
+    "difficulty": "Zor",
+    "subject": "Din Kültürü"
+  },
+  {
+    "text": "Siyasi iktidar mücadeleleri ve liderlik tartışmaları, dini yorumları tamamen şekillendirmiştir.",
+    "isCorrect": false
+  }
+]

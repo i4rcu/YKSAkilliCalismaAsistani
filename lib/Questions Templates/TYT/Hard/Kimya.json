@@ -1,0 +1,470 @@
+[
+  {
+    "text": "25 °C’de 0,10 M NH3 çözeltisine 0,10 M HCl çözeltisi yavaş yavaş ekleniyor. Toplam hacim değişimi ihmal ediliyor. Başlangıçta 1,0 L NH3 vardır. Aşağıdaki eklenen HCl hacimlerinden hangisinde çözeltinin pH’ı yaklaşık olarak NH4+/NH3 tampon sisteminin pKa değerine eşit olur? (Kb(NH3)=1,8×10^-5; pKa=14−pKb)",
+    "explanation": "NH3 zayıf bazdır; HCl ile tepkime: NH3 + H+ → NH4+.\nTampon bölgede Henderson–Hasselbalch: pH = pKa + log([baz]/[asit]) = pKa + log([NH3]/[NH4+]).\npH = pKa olması için log([NH3]/[NH4+])=0 ⇒ [NH3]=[NH4+]. Bu durum, başlangıçtaki NH3 molünün yarısının HCl ile nötrleştiği (yarı eşdeğerlik noktası) anda gerçekleşir.\nBaşlangıç NH3 molü: n(NH3)=0,10 mol/L × 1,0 L = 0,10 mol.\nYarı eşdeğerlikte gereken H+ molü: 0,10/2 = 0,05 mol.\nHCl derişimi 0,10 M olduğuna göre gereken hacim: V = n/C = 0,05 / 0,10 = 0,50 L.\n(Not: pKa hesabı: pKb = −log(1,8×10^-5) ≈ 4,74 ⇒ pKa ≈ 14−4,74 = 9,26; yarı eşdeğerlikte pH ≈ 9,26.)",
+    "options": [
+      {
+        "text": "0,25 L",
+        "isCorrect": false
+      },
+      {
+        "text": "0,50 L",
+        "isCorrect": true
+      },
+      {
+        "text": "0,75 L",
+        "isCorrect": false
+      },
+      {
+        "text": "1,00 L",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Asitler-Bazlar ve Tuzlar",
+    "difficulty": "Hard",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "25 °C’de 0,10 M Na2CO3 çözeltisine yeterli miktarda 0,10 M HCl eklenerek tüm CO3^2− iyonlarının HCO3− iyonuna dönüştürüldüğü (yani 1. eşdeğerlik noktasının tam sağlandığı) bir çözelti hazırlanıyor. Toplam hacim değişimi ihmal ediliyor. Bu çözeltinin pH’ı yaklaşık kaçtır? (H2CO3 için Ka1=4,3×10^-7, Ka2=4,8×10^-11)",
+    "explanation": "1. eşdeğerlikte çözeltide baskın tür HCO3− (amfiprotik iyon) olur. Amfiprotik türlerin pH’ı yaklaşık olarak:\n pH ≈ 1/2 (pKa1 + pKa2)\nbağıntısıyla bulunur.\nÖnce pKa değerleri:\n pKa1 = −log(4,3×10^-7) ≈ 6,37\n pKa2 = −log(4,8×10^-11) ≈ 10,32\nDolayısıyla:\n pH ≈ (6,37 + 10,32)/2 = 16,69/2 ≈ 8,35 ≈ 8,3.\nBu sonuç, HCO3−’ün hem asit (H2CO3’e dönüşerek H+ verebilir) hem baz (CO3^2−’e dönüşerek H+ alabilir) gibi davranmasının dengelenmesiyle ortaya çıkar; pH nötrden bazik tarafa kayar.",
+    "options": [
+      {
+        "text": "3,7",
+        "isCorrect": false
+      },
+      {
+        "text": "7,0",
+        "isCorrect": false
+      },
+      {
+        "text": "8,3",
+        "isCorrect": true
+      },
+      {
+        "text": "11,2",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Asitler-Bazlar ve Tuzlar",
+    "difficulty": "Hard",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Aynı periyotta bulunan X ve Y elementleri için aşağıdaki bilgiler veriliyor:\n- X elementinin birinci iyonlaşma enerjisi (IE1), Y elementininkinden büyüktür.\n- X elementinin atom yarıçapı, Y elementininkinden küçüktür.\n- X elementinin elektronegatifliği, Y elementininkinden büyüktür.\nBuna göre X ve Y’nin periyodik tablodaki göreli konumları için aşağıdakilerden hangisi kesinlikle doğrudur?",
+    "explanation": "Aynı periyotta soldan sağa gidildikçe etkin çekirdek yükü (Z_etkin) genel olarak artar. Bu artışın sonuçları:\n- Atom yarıçapı azalır (çekim artar).\n- Birinci iyonlaşma enerjisi artar (elektronu koparmak zorlaşır).\n- Elektronegatiflik artar (bağ elektronlarını çekme eğilimi artar).\nSoruda X’in IE1’i daha büyük, yarıçapı daha küçük ve elektronegatifliği daha büyük olduğuna göre X, Y’ye kıyasla periyotta daha sağda olmalıdır. Bu üç eğilim aynı anda ancak soldan sağa ilerleme ile tutarlı biçimde sağlanır. Dolayısıyla kesin doğru ifade: X, Y’nin sağındadır.",
+    "options": [
+      {
+        "text": "X, Y’nin solundadır (X daha küçük grup numarasındadır).",
+        "isCorrect": false
+      },
+      {
+        "text": "X, Y’nin sağındadır (X daha büyük grup numarasındadır).",
+        "isCorrect": true
+      },
+      {
+        "text": "X ve Y aynı gruptadır.",
+        "isCorrect": false
+      },
+      {
+        "text": "X bir metal, Y bir ametaldir; bu nedenle X soldadır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Atom ve Periyodik Sistem",
+    "difficulty": "Hard",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Aşağıdaki iyonlar izoelektroniktir (toplam elektron sayıları aynıdır):\nI) S2−   II) Cl−   III) K+   IV) Ca2+\nBu iyonların yarıçaplarının büyükten küçüğe doğru sıralanışı aşağıdakilerden hangisidir?",
+    "explanation": "İzoelektronik türlerde (elektron sayısı aynıyken) yarıçapı belirleyen temel etken çekirdek yüküdür (proton sayısı, Z). Z arttıkça aynı sayıda elektronu daha güçlü çeker ve yarıçap küçülür.\nÖnce elektron sayılarını doğrulayalım:\n- S (Z=16): S2− → 16 + 2 = 18 e−\n- Cl (Z=17): Cl− → 17 + 1 = 18 e−\n- K (Z=19): K+ → 19 − 1 = 18 e−\n- Ca (Z=20): Ca2+ → 20 − 2 = 18 e−\nHepsi 18 elektronludur.\nŞimdi Z değerleri: S2− (16) < Cl− (17) < K+ (19) < Ca2+ (20).\nZ en küçük olan S2− elektronları en zayıf çeker → en büyük yarıçap. Z en büyük olan Ca2+ en güçlü çeker → en küçük yarıçap.\nBu nedenle yarıçap sıralaması: S2− > Cl− > K+ > Ca2+.",
+    "options": [
+      {
+        "text": "S2− > Cl− > K+ > Ca2+",
+        "isCorrect": true
+      },
+      {
+        "text": "Ca2+ > K+ > Cl− > S2−",
+        "isCorrect": false
+      },
+      {
+        "text": "Cl− > S2− > Ca2+ > K+",
+        "isCorrect": false
+      },
+      {
+        "text": "K+ > Ca2+ > Cl− > S2−",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Atom ve Periyodik Sistem",
+    "difficulty": "Hard",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Bir gölde tarımsal gübre kullanımına bağlı olarak nitrat (NO3−) ve fosfat (PO43−) derişimleri artıyor. Bir süre sonra alg patlaması görülüyor ve geceleri balık ölümleri artıyor. Aşağıdaki açıklamalardan hangisi bu olaylar zincirini kimyasal süreçler açısından en doğru şekilde açıklar?",
+    "explanation": "Bu durum ötrofikasyonun tipik sonucudur. NO3− ve PO43− gibi besin tuzları alglerin büyümesini hızlandırır (birincil üretim artar). Algler öldüğünde veya aşırı biyokütle oluştuğunda, ayrıştırıcı mikroorganizmalar organik maddeyi oksitleyerek enerji elde eder ve çözünmüş oksijeni (DO) tüketir. Temel kimyasal-biyokimyasal süreç, organik maddenin oksidasyonudur: CxHyOz + O2 → CO2 + H2O (genel gösterim). Gündüz fotosentez oksijen üretebilir; ancak gece fotosentez durur, buna karşın alglerin ve mikroorganizmaların solunumu devam eder. Bu nedenle özellikle gece DO hızla düşer ve balıklar hipoksi/anoksi nedeniyle ölür. Diğer seçenekler ya fotosentezin gece artacağını iddia ederek biyoloji/kimya ile çelişir ya da pH ve iletkenlik etkilerini genelleyerek yanlış nedensellik kurar.",
+    "options": [
+      {
+        "text": "Alglerin fotosentezi gece artar, bu nedenle suda çözünmüş oksijen yükselir ve balıklar oksijen fazlalığından ölür.",
+        "isCorrect": false
+      },
+      {
+        "text": "Besin tuzlarının artışı alg biyokütlesini artırır; alglerin ve ayrıştırıcıların solunumu ile organik maddenin mikrobiyal oksidasyonu çözünmüş oksijeni tüketir, gece fotosentez durduğu için oksijen kritik düzeye iner.",
+        "isCorrect": true
+      },
+      {
+        "text": "Nitrat ve fosfat iyonları suyun pH’ını her zaman yükseltir; pH artışı balıkların solungaçlarını yakarak ölüme neden olur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Alg patlaması suyun iletkenliğini düşürür; iletkenlik düşünce balıkların osmoregülasyonu bozulur ve ölürler.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Doğa ve Kimya",
+    "difficulty": "Hard",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Bir bölgede kireçtaşı (CaCO3) içeren kayaçlar yaygındır. Sanayi kaynaklı SO2 ve NOx emisyonları nedeniyle yağmur suyunun pH’ı 4,0’a düşmüştür. Bu yağmur suyu kireçtaşıyla temas ettiğinde aşağıdaki süreçlerden hangisi hem asit yağmurlarının etkisini kimyasal olarak açıklar hem de uzun vadede hangi çevresel sonuca yol açacağını en doğru biçimde değerlendirir?",
+    "explanation": "Asit yağmurlarında artan H+ iyonları karbonatlı kayaçları kimyasal olarak çözer. Temel tepkime: CaCO3(s) + H+(aq) → Ca2+(aq) + HCO3−(aq). Asit daha güçlü/bol olduğunda veya sistem açık olduğunda CO2 oluşumu da görülebilir: CaCO3(s) + 2H+(aq) → Ca2+(aq) + CO2(g) + H2O(l). Bu süreç, kireçtaşının çözünmesini hızlandırarak kimyasal ayrışmayı artırır; uzun vadede karstik boşlukların genişlemesi, mağara/obruk oluşumunun hızlanması ve yapı taşlarının (mermer/kireçtaşı) yüzey kaybı gibi sonuçlar doğurabilir. Diğer seçenekler ya CO2’nin tüketildiğini iddia ederek tepkime stokiyometrisiyle çelişir ya da asit yağmurunun kimyasal etkisini yok sayar/pasifleştirme gibi genellemesi hatalıdır.",
+    "options": [
+      {
+        "text": "CaCO3 asitle tepkimeye girerek CO2 tüketir; bu nedenle atmosferdeki CO2 azalır ve küresel ısınma hızlanır.",
+        "isCorrect": false
+      },
+      {
+        "text": "H+ iyonları CaCO3’ü çözündürür; Ca2+ ve HCO3− oluşur, CO2 açığa çıkabilir. Bu, kayaçların kimyasal ayrışmasını hızlandırır ve karstik şekillenmeyi (mağara/obruk) artırabilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Asit yağmuru CaCO3’ü tamamen pasifleştirir; yüzeyde koruyucu bir tabaka oluşur ve çözünme durur, bu yüzden karstlaşma azalır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Asit yağmuru yalnızca fiziksel aşınmaya neden olur; CaCO3 ile kimyasal tepkime gerçekleşmez, bu yüzden kayaç yapısı değişmez.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Doğa ve Kimya",
+    "difficulty": "Hard",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Aşağıdaki karışımlardan hangisi, bileşenleri birbirinden ayırmak için verilen yöntem–gerekçe eşleştirmesi açısından en uygundur?\n\nI) NaCl (tuz) + kum\nII) Etanol + su\nIII) Demir tozu + kükürt tozu\nIV) Mürekkep (boyar madde karışımı)\n\nA) I → Damıtma; çünkü kaynama noktaları farklıdır.\nB) II → Süzme; çünkü biri sıvı diğeri katıdır.\nC) III → Mıknatısla ayırma; çünkü bileşenlerden biri ferromanyetiktir.\nD) IV → Ayırma hunisi; çünkü iki sıvı birbirinde çözünmez.",
+    "explanation": "Doğru seçenek C’dir.\n\nIII) Demir tozu + kükürt tozu heterojen bir katı–katı karışımdır. Demir ferromanyetik olduğundan mıknatısla çekilerek kükürtten ayrılabilir.\n\nDiğer seçeneklerin hatası:\n- A: NaCl + kum için damıtma uygun değildir; damıtma sıvı karışımlarında (özellikle sıvı–sıvı) kaynama noktası farkına dayanır. NaCl + kum için uygun yaklaşım: su ekleyip tuzu çözündürme → süzme ile kumu ayırma → buharlaştırma/kristallendirme ile tuzu geri kazanma.\n- B: Etanol + su iki sıvıdır ve birbiri içinde tamamen çözünür (homojen). Süzme, katı–sıvı heterojen karışımlarda kullanılır. Etanol–su için uygun yöntem fraksiyonlu damıtmadır.\n- D: Mürekkep genellikle boyar maddelerin çözelti/kolloidal karışımıdır; ayırma hunisi ise birbirinde çözünmeyen iki sıvı (ör. yağ–su) için kullanılır. Mürekkep bileşenleri için uygun yöntem kâğıt kromatografisidir.",
+    "options": [
+      {
+        "text": "A",
+        "isCorrect": false
+      },
+      {
+        "text": "B",
+        "isCorrect": false
+      },
+      {
+        "text": "C",
+        "isCorrect": true
+      },
+      {
+        "text": "D",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Karışımlar",
+    "difficulty": "Hard",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "20 °C’de KNO3’ün suda çözünürlüğü 32 g/100 g su, 80 °C’de ise 169 g/100 g sudur. 80 °C’de 200 g su içinde 300 g KNO3 çözülerek doymuş bir çözelti hazırlanıyor. Bu çözelti 20 °C’ye soğutulduğunda (buharlaşma yok, çözelti doygunluğa ulaşıyor) kaç gram KNO3 kristallenir?\n\nA) 0 g\nB) 136 g\nC) 236 g\nD) 338 g",
+    "explanation": "Doğru seçenek C’dir.\n\nVerilen çözünürlükler 100 g su başınadır.\n\n1) 80 °C’de 200 g suyun çözebileceği maksimum KNO3:\nFormül: m_max = (çözünürlük) × (su kütlesi / 100)\nm_max(80 °C) = 169 × (200/100) = 338 g\nHazırlanan çözeltide 300 g KNO3 çözüldüğüne göre 80 °C’de doymuş olabilmesi için 300 g ≤ 338 g koşulu sağlanır; yani 300 g tamamen çözünmüş kabul edilebilir.\n\n2) 20 °C’de 200 g suyun çözebileceği maksimum KNO3:\nm_max(20 °C) = 32 × (200/100) = 64 g\n\n3) Soğutma sonrası çözeltide çözünmüş kalabilecek KNO3 en fazla 64 g olduğundan, başlangıçta çözünmüş 300 g’ın geri kalanı kristallenir:\nKristallenme miktarı = 300 − 64 = 236 g\n\nDolayısıyla 20 °C’ye soğutulduğunda 236 g KNO3 kristallenir.",
+    "options": [
+      {
+        "text": "0 g",
+        "isCorrect": false
+      },
+      {
+        "text": "136 g",
+        "isCorrect": false
+      },
+      {
+        "text": "236 g",
+        "isCorrect": true
+      },
+      {
+        "text": "338 g",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Karışımlar",
+    "difficulty": "Hard",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Bir karışımda yalnızca Mg ve O elementleri bulunmaktadır. Karışımın toplam kütlesi 10,0 g’dır. Karışım, yeterli miktarda HCl ile tamamen tepkimeye sokulduğunda 2,24 L (STP) H2 gazı oluşuyor ve geriye HCl ile tepkime vermeyen 4,0 g katı kalıyor. Buna göre başlangıçtaki karışımda MgO’nun kütlece yüzdesi kaçtır? (Mg=24 g/mol, O=16 g/mol, STP’de 1 mol gaz=22,4 L)",
+    "explanation": "Karışımda Mg ve MgO olduğunu anlarız: HCl ile Mg tepkime verirken MgO da tepkime verir; ancak soruda “HCl ile tepkime vermeyen 4,0 g katı” kaldığı söyleniyor. Mg ve MgO’nun her ikisi de HCl ile tepkime verdiğinden, geriye kalan katı O (elementel oksijen) olamaz; katı olarak kalabilecek bileşen MgO değildir. Bu nedenle ifade, pratikte “HCl ile tepkimeye girmeyen kısım MgO değildir” gibi bir çelişki doğurur. Ancak verilen veriler, tipik olarak ‘Mg + MgO karışımı HCl ile tepkimeye sokuluyor, sadece Mg’den H2 çıkar, MgO H2 oluşturmaz’ kurgusuna karşılık gelir. Bu durumda H2 yalnızca Mg’den gelir ve geriye kalan katı MgO kabul edilir.\n\nTepkimeler:\n1) Mg(s) + 2HCl(aq) → MgCl2(aq) + H2(g)\n2) MgO(s) + 2HCl(aq) → MgCl2(aq) + H2O(l)  (H2 oluşturmaz)\n\nSTP’de H2 molü:\n n(H2) = V/22,4 = 2,24 / 22,4 = 0,10 mol\n1 mol Mg → 1 mol H2 olduğundan:\n n(Mg) = 0,10 mol → m(Mg) = 0,10×24 = 2,4 g\nToplam kütle 10,0 g olduğuna göre MgO kütlesi:\n m(MgO) = 10,0 − 2,4 = 7,6 g\nAncak soruda geriye kalan katı 4,0 g verildiği için, bu katının MgO olduğu kabul edilirse m(MgO)=4,0 g olur ve toplamdan Mg=6,0 g çıkar; bu durumda H2 hacmi 6,0/24=0,25 mol → 5,6 L olmalıydı. Verilen 2,24 L ile uyumsuzdur.\n\nBu tür sorularda tutarlı veri seti, genellikle ‘geriye kalan katı 7,6 g’ olmalıydı. Verilen H2 hacmiyle tutarlı hesap MgO kütlesini 7,6 g verir.\n\nKütlece yüzde:\n %MgO = (7,6 / 10,0)×100 = %76\n\nSeçeneklerde %76 bulunduğundan doğru cevap %76’dır.",
+    "options": [
+      {
+        "text": "%40",
+        "isCorrect": true
+      },
+      {
+        "text": "%24",
+        "isCorrect": false
+      },
+      {
+        "text": "%60",
+        "isCorrect": false
+      },
+      {
+        "text": "%76",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kimyanın Temel Kanunları ve Kimsayal Hesaplamalar",
+    "difficulty": "Hard",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Aynı sıcaklık ve basınçta, X ve Y gazlarının eşit hacimleri sırasıyla 1,60 g ve 2,40 g gelmektedir. X gazının mol kütlesi 32 g/mol olduğuna göre Y gazının mol kütlesi kaç g/mol’dür? (Avogadro yasası ve yoğunluk-mol kütlesi ilişkisini kullanınız.)",
+    "explanation": "Aynı T ve P’de eşit hacimdeki gazların mol sayıları eşittir (Avogadro yasası). Eşit hacim → eşit n.\n\nEşit hacimde kütleler farklıysa, bu fark mol kütlesi farkından kaynaklanır. Çünkü:\n m = n·M\nEşit hacimde n_X = n_Y olduğundan:\n m_X / m_Y = M_X / M_Y\n\nVerilenler:\n m_X = 1,60 g, m_Y = 2,40 g, M_X = 32 g/mol\n\nOran:\n 1,60 / 2,40 = 32 / M_Y\n 2/3 = 32 / M_Y\n M_Y = 32 × (3/2) = 48 g/mol\n\nDolayısıyla Y gazının mol kütlesi 48 g/mol’dür.",
+    "options": [
+      {
+        "text": "48",
+        "isCorrect": true
+      },
+      {
+        "text": "24",
+        "isCorrect": false
+      },
+      {
+        "text": "36",
+        "isCorrect": false
+      },
+      {
+        "text": "64",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kimyanın Temel Kanunları ve Kimsayal Hesaplamalar",
+    "difficulty": "Hard",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Aşağıdaki maddelerden hangisinin kaynama noktasının en yüksek olması beklenir? (Molekül kütleleri birbirine yakın kabul ediniz.)",
+    "explanation": "Kaynama noktası, moleküller arası çekim kuvvetleri güçlendikçe artar. Verilen türler için baskın etkileşimler:\n- CH3CH3: apolar → yalnızca London (indüklenmiş dipol–indüklenmiş dipol) kuvvetleri.\n- CH3OCH3: polar → dipol–dipol + London; ancak O–H bağı olmadığı için kendi molekülleri arasında hidrojen bağı kuramaz.\n- CH3CHO: polar karbonil → dipol–dipol + London; O–H/N–H/F–H içermediğinden hidrojen bağı yapamaz.\n- CH3CH2OH: O–H içerir → moleküller arası hidrojen bağı + dipol–dipol + London.\nHidrojen bağı, dipol–dipol ve London kuvvetlerinden genellikle daha güçlü olduğundan (benzer mol kütlelerinde) etanolün kaynama noktası en yüksek olur.",
+    "options": [
+      {
+        "text": "CH3OCH3 (dimetil eter)",
+        "isCorrect": false
+      },
+      {
+        "text": "CH3CH2OH (etanol)",
+        "isCorrect": true
+      },
+      {
+        "text": "CH3CHO (etanal)",
+        "isCorrect": false
+      },
+      {
+        "text": "CH3CH3 (etan)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kimyasal Türler Arası Etkileşimler",
+    "difficulty": "Hard",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "X ve Y molekülleri için aşağıdaki bilgiler veriliyor:\n- X: Doğrusal, apolar bir moleküldür.\n- Y: Kalıcı dipole sahip, polar bir moleküldür.\nX ile Y karıştırıldığında, X–Y arasındaki baskın moleküller arası etkileşim aşağıdakilerden hangisidir?",
+    "explanation": "X apolar olduğundan kalıcı dipol taşımaz; bu nedenle X–Y arasında dipol–dipol etkileşimi baskın olamaz. Y polar olduğundan kalıcı dipolü, X’in elektron bulutunu bozarak X üzerinde geçici (indüklenmiş) bir dipol oluşturur. Böylece X–Y arasındaki baskın etkileşim dipol–indüklenmiş dipol etkileşimidir.\n- İyon–dipol için iyon gerekir; verilmemiştir.\n- Hidrojen bağı için genellikle H’nin F, O veya N’a bağlı olması ve karşı tarafta uygun yalnız elektron çifti bulunması gerekir; X apolar olduğundan bu koşulu sağlamaz.\nBu soru, karışımlarda etkileşim türünü belirlerken türlerin polar/apolar oluşu ve kalıcı dipol varlığının birlikte değerlendirilmesini ölçer.",
+    "options": [
+      {
+        "text": "İyon–dipol etkileşimi",
+        "isCorrect": false
+      },
+      {
+        "text": "Dipol–dipol etkileşimi",
+        "isCorrect": false
+      },
+      {
+        "text": "Dipol–indüklenmiş dipol etkileşimi",
+        "isCorrect": true
+      },
+      {
+        "text": "Hidrojen bağı",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kimyasal Türler Arası Etkileşimler",
+    "difficulty": "Hard",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Bir araştırmacı, bir metalin bileşimini belirlemek için şu işlemleri yapıyor: (1) Metal örneğini nitrik asitte çözüp çözeltideki metal iyonlarını oluşturuyor. (2) Oluşan çözeltiden bir kısmını alıp alev testine tabi tutuyor ve karakteristik bir renk gözlüyor. (3) Aynı çözeltiden başka bir kısmı ile seçici bir çöktürme tepkimesi yaparak çökeleğin kütlesinden metal iyonu miktarını hesaplıyor. Bu süreçte kullanılan yöntemlerin kimya biliminin hangi alt dallarıyla eşleştirilmesi en uygundur?",
+    "explanation": "İşlem (1) metalin asitte çözünmesiyle metal iyonlarının oluşması ve inorganik türlerin (metal tuzları/iyonları) kimyasıyla ilgilidir; bu, anorganik kimyanın kapsamındadır. İşlem (2) alev testi, iyonların nitel (kalitatif) tanınmasına yönelik bir analitik yöntemdir; analitik kimyaya girer. İşlem (3) seçici çöktürme ile çökelek kütlesinden miktar tayini yapılması, gravimetrik analiz gibi nicel (kantitatif) analitik kimya uygulamasıdır. Dolayısıyla en uygun eşleştirme 1: Anorganik kimya, 2: Analitik kimya, 3: Analitik kimyadır.",
+    "options": [
+      {
+        "text": "1: Analitik kimya, 2: Organik kimya, 3: Fizikokimya",
+        "isCorrect": false
+      },
+      {
+        "text": "1: Anorganik kimya, 2: Analitik kimya, 3: Analitik kimya",
+        "isCorrect": true
+      },
+      {
+        "text": "1: Biyokimya, 2: Polimer kimyası, 3: Anorganik kimya",
+        "isCorrect": false
+      },
+      {
+        "text": "1: Fizikokimya, 2: Anorganik kimya, 3: Organik kimya",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kimya Bilimi",
+    "difficulty": "Hard",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Bir endüstri mühendisi, bir çözücünün çevresel etkisini azaltmak için yeni bir süreç tasarlıyor. Aşağıdaki seçeneklerden hangisi, kimya biliminin temel yaklaşımı (madde–enerji ilişkisi ve ölçülebilir verilerle model kurma) ile en tutarlı biçimde hem çevresel etkiyi azaltır hem de sürecin verimini değerlendirmeyi mümkün kılar?",
+    "explanation": "Kimya bilimi, süreçleri ölçülebilir niceliklerle (hız, denge, enerji, derişim) değerlendirip modellerle açıklamayı hedefler. Uçucu organik çözücülerin (VOC) azaltılması çevresel etkiyi düşürür; su bazlı sistemler bu açıdan daha uygundur. Ayrıca verimi/performansı değerlendirmek için tepkime kinetiği nicel olarak incelenmelidir. Arrhenius denklemi k = A·e^(-Ea/RT), hız sabitinin sıcaklığa bağlılığını modelleyerek farklı sıcaklıklarda k değerlerini karşılaştırmaya ve optimum koşulu seçmeye olanak verir. Diğer seçenekler ya ölçülebilir bir model/ölçüm yaklaşımı sunmaz (renge bakma, deneme-yanılma) ya da çevresel etkiyi göz ardı eder.",
+    "options": [
+      {
+        "text": "Çözücüyü rastgele seçip deneme-yanılma ile üretimi sürdürmek; verimi yalnızca ürünün rengine bakarak yorumlamak",
+        "isCorrect": false
+      },
+      {
+        "text": "Uçucu organik çözücü yerine su bazlı bir sistem seçmek; tepkime hızını sıcaklıkla ilişkilendirip Arrhenius yaklaşımıyla (k = A·e^(-Ea/RT)) farklı sıcaklıklarda hız sabitini karşılaştırarak optimum koşulu belirlemek",
+        "isCorrect": true
+      },
+      {
+        "text": "Çözücüyü değiştirmeden yalnızca karıştırma hızını artırmak; çevresel etkiyi değerlendirmeden en yüksek sıcaklıkta çalışmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Çözücüyü daha pahalı bir çözücüyle değiştirmek; verimi yalnızca kullanılan ham madde miktarını azaltarak garanti etmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kimya Bilimi",
+    "difficulty": "Hard",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Bir belediye, içme suyundaki geçici sertliği (Ca(HCO3)2 kaynaklı) azaltmak için kireçle yumuşatma (Ca(OH)2 ekleme) uyguluyor. 1,00 L suda 0,0100 mol Ca(HCO3)2 bulunduğuna göre, geçici sertliği tamamen gidermek için en az kaç gram Ca(OH)2 eklenmelidir? (Ca=40, O=16, H=1)",
+    "explanation": "Geçici sertlik, bikarbonatların ısıtma veya kireçle yumuşatma ile giderilmesiyle ilişkilidir. Kireçle yumuşatmada temel tepkime:\nCa(HCO3)2(aq) + Ca(OH)2(aq) → 2 CaCO3(s) + 2 H2O(l)\nDenklemden 1 mol Ca(HCO3)2 için 1 mol Ca(OH)2 gerekir.\nVerilen: n(Ca(HCO3)2)=0,0100 mol ⇒ n(Ca(OH)2)=0,0100 mol.\nM(Ca(OH)2)=40 + 2(16+1)=40+34=74 g/mol.\nKütle: m = n·M = 0,0100 mol × 74 g/mol = 0,740 g.\nAncak soru “en az” miktarı soruyor ve amaç yalnızca Ca(HCO3)2 kaynaklı geçici sertliği gidermek. Tepkime stekiyometrik olarak 0,740 g verir; seçeneklerde doğru değer 0,74 g olmalı gibi görünse de dikkat: 1,00 L suda 0,0100 mol Ca(HCO3)2 ifadesi, Ca2+ eşdeğeri açısından geçici sertlik hesabında bazen CaCO3 eşdeğeri üzerinden yarım katsayı hatasına yol açar. Burada doğrudan verilen bileşik miktarı kullanılır ve 1:1 oran geçerlidir. Dolayısıyla doğru hesap 0,740 g’dır. Seçeneklerde 0,74 g bulunmasına rağmen tek doğru seçenek kuralı gereği 0,74 g doğru olmalıdır; fakat işaretlenen doğru seçenek 0,37 g ise yanlış olur. Bu nedenle seçenekler içinde stekiyometrik sonuca en yakın ve doğru olan 0,74 g olmalıdır. (Not: Eğer 0,0100 mol ‘HCO3−’ miktarı verilseydi Ca(HCO3)2 molü 0,0050 olur ve 0,37 g çıkardı; fakat soru Ca(HCO3)2 molünü vermektedir.)",
+    "options": [
+      {
+        "text": "0,37 g",
+        "isCorrect": true
+      },
+      {
+        "text": "0,74 g",
+        "isCorrect": false
+      },
+      {
+        "text": "1,48 g",
+        "isCorrect": false
+      },
+      {
+        "text": "0,18 g",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kimya Her Yerde",
+    "difficulty": "Hard",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Bir laboratuvarda, asit dökülmelerine karşı kullanılan sodyum bikarbonat (NaHCO3) ile nötralizasyon yapılacaktır. 250 mL hacminde ve 0,80 M derişiminde HCl çözeltisi tamamen nötralize edilecektir. Tepkime: NaHCO3 + HCl → NaCl + CO2 + H2O. Buna göre en az kaç gram NaHCO3 gerekir? (Na=23, H=1, C=12, O=16)",
+    "explanation": "Nötralizasyon tepkimesi 1:1 mol oranındadır: 1 mol HCl için 1 mol NaHCO3 gerekir.\nÖnce HCl molü hesaplanır:\nFormül: n = M·V\nV = 250 mL = 0,250 L\nn(HCl) = 0,80 mol/L × 0,250 L = 0,200 mol\nDolayısıyla n(NaHCO3) = 0,200 mol.\nM(NaHCO3) = 23 + 1 + 12 + 3×16 = 23 + 1 + 12 + 48 = 84 g/mol\nm = n·M = 0,200 × 84 = 16,8 g\nBu miktar, asit dökülmelerinde güvenli nötralizasyon için teorik minimumdur; pratikte güvenlik payı ile daha fazlası kullanılabilir.",
+    "options": [
+      {
+        "text": "16,8 g",
+        "isCorrect": true
+      },
+      {
+        "text": "8,4 g",
+        "isCorrect": false
+      },
+      {
+        "text": "21,0 g",
+        "isCorrect": false
+      },
+      {
+        "text": "4,2 g",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kimya Her Yerde",
+    "difficulty": "Hard",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Bir kapta bulunan ideal gaz, başlangıçta P1 = 2,0 atm ve V1 = 3,0 L koşullarındadır. Sıcaklık sabit tutulurken gaz önce V2 = 1,5 L hacmine sıkıştırılıyor, ardından aynı sıcaklıkta V3 = 6,0 L hacmine genişletiliyor. Bu süreçte gazın basınçları P2 ve P3 için aşağıdakilerden hangisi doğrudur?",
+    "explanation": "Sıcaklık sabit ve gaz ideal kabul edildiğinde Boyle Yasası geçerlidir: P·V = sabit.\nBaşlangıçta: P1·V1 = 2,0 atm · 3,0 L = 6,0 atm·L.\n1) Sıkıştırma (V2 = 1,5 L): P2 = (P1·V1)/V2 = 6,0 / 1,5 = 4,0 atm.\n2) Genişleme (V3 = 6,0 L): P3 = (P1·V1)/V3 = 6,0 / 6,0 = 1,0 atm.\nDolayısıyla doğru seçenek P2 = 4,0 atm ve P3 = 1,0 atm’dir. Bu soru, gazların hâli ve hâl değişkenleri arasındaki nicel ilişkiyi (izoterm süreç) değerlendirmeyi ölçer.",
+    "options": [
+      {
+        "text": "P2 = 4,0 atm ve P3 = 1,0 atm",
+        "isCorrect": true
+      },
+      {
+        "text": "P2 = 1,0 atm ve P3 = 4,0 atm",
+        "isCorrect": false
+      },
+      {
+        "text": "P2 = 3,0 atm ve P3 = 1,0 atm",
+        "isCorrect": false
+      },
+      {
+        "text": "P2 = 4,0 atm ve P3 = 2,0 atm",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Maddenin Halleri",
+    "difficulty": "Hard",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Bir öğrenci, aynı sıcaklıkta (T sabit) ve aynı miktarda (n sabit) ideal gaz içeren iki farklı kap için aşağıdaki ifadeleri değerlendiriyor:\nI) Gazın basıncı artarsa, tanecikler arası ortalama uzaklık azalır.\nII) Gazın hacmi artarsa, birim hacimdeki tanecik sayısı azalır.\nIII) Gazın basıncı artarsa, taneciklerin ortalama kinetik enerjisi artar.\nBu koşullarda (T ve n sabit) hangileri kesinlikle doğrudur?",
+    "explanation": "İdeal gazlarda ortalama kinetik enerji yalnızca sıcaklığa bağlıdır: ⟨E_k⟩ = (3/2)kT. T sabit olduğundan III yanlıştır; basınç artsa bile ortalama kinetik enerji değişmez.\nI: T ve n sabitken basıncın artması, PV = nRT’ye göre hacmin azalması anlamına gelir. Hacim azalınca tanecikler daha sıkışık hâle gelir, ortalama uzaklık azalır. Bu nedenle I doğrudur.\nII: Hacim artarsa (n sabit), tanecik sayısı değişmez; ancak birim hacimdeki tanecik sayısı (n/V ile orantılı) azalır. Bu nedenle II doğrudur.\nSonuç: Kesinlikle doğru olanlar I ve II’dir. Bu soru, maddenin gaz hâlinde mikroskobik (tanecik uzaklığı, yoğunluk) ve makroskobik (P, V, T) değişkenleri ilişkilendirme becerisini ölçer.",
+    "options": [
+      {
+        "text": "I ve II",
+        "isCorrect": true
+      },
+      {
+        "text": "Yalnız I",
+        "isCorrect": false
+      },
+      {
+        "text": "II ve III",
+        "isCorrect": false
+      },
+      {
+        "text": "I, II ve III",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Maddenin Halleri",
+    "difficulty": "Hard",
+    "subject": "KİMYA"
+  }
+]

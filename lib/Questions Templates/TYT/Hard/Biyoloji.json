@@ -1,0 +1,464 @@
+[
+  {
+    "text": "Aşağıdaki özelliklerden hangisi, bir organizmanın Bacteria (Bakteriler) domaininde sınıflandırılmasını en güçlü biçimde destekler?",
+    "explanation": "Bacteria domaininin ayırt edici özellikleri prokaryot hücre yapısı (zarla çevrili çekirdek ve zarlı organellerin bulunmaması) ve hücre duvarında peptidoglikan varlığıdır. Seçenek A bu iki temel ölçütü birlikte verdiği için en güçlü kanıttır. B seçeneği bitkilere (selüloz duvar, kloroplast), D seçeneği mantarlara (kitin duvar) işaret eder. C seçeneği ise ökaryotlara özgü çekirdek ve histonlarla DNA paketlenmesini vurgular; ayrıca histonlar özellikle Archaea ve ökaryotlarda belirgindir, bakterilerde tipik değildir.",
+    "options": [
+      {
+        "text": "Hücre duvarında peptidoglikan bulunması ve zarla çevrili çekirdeğin olmaması",
+        "isCorrect": true
+      },
+      {
+        "text": "Hücre duvarında selüloz bulunması ve kloroplast taşıması",
+        "isCorrect": false
+      },
+      {
+        "text": "Zarla çevrili çekirdeğe sahip olması ve histon proteinleriyle DNA paketlemesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Hücre duvarında kitin bulunması ve heterotrof beslenmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Canlılar Dünyası",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir araştırmacı, yeni keşfedilen tek hücreli bir ökaryotu sınıflandırmak için aşağıdaki gözlemleri yapıyor:\nI) Hücre duvarı yoktur.\nII) Heterotrof beslenir ve besinleri fagositozla alır.\nIII) Aktif hareket için kamçı (flagellum) kullanır.\nIV) Kloroplast içermez.\nBu canlı aşağıdaki âlemlerden hangisine en uygun şekilde yerleştirilir?",
+    "explanation": "Verilen özellikler tek hücreli, ökaryot, hücre duvarsız, fagositozla beslenen ve kamçıyla hareket eden bir organizmayı tanımlar; bu profil hayvansı protistlere (ör. bazı kamçılılar) uyar. Bitkilerde genellikle selülozdan hücre duvarı ve kloroplast bulunur; bu nedenle I ve IV ile çelişir. Mantarlar heterotroftur ancak tipik olarak kitinden hücre duvarına sahiptir ve besini dış sindirimle emerek alırlar; fagositoz mantarlarda beklenen bir özellik değildir. Hayvanlar hücre duvarsız ve heterotroftur; ancak hayvanlar çok hücreli organizmalardır. Bu nedenle en uygun âlem Protista’dır.",
+    "options": [
+      {
+        "text": "Protista",
+        "isCorrect": true
+      },
+      {
+        "text": "Plantae (Bitkiler)",
+        "isCorrect": false
+      },
+      {
+        "text": "Fungi (Mantarlar)",
+        "isCorrect": false
+      },
+      {
+        "text": "Animalia (Hayvanlar)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Canlılar Dünyası",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir gölde fitoplankton biyokütlesi artışı gözleniyor. Aynı dönemde ölçülen bazı değişkenler: (i) yüzey sularında çözünmüş oksijen gündüz artıyor, gece belirgin azalıyor, (ii) dipte çözünmüş oksijen hızla düşüyor, (iii) suyun ışık geçirgenliği azalıyor, (iv) amonyum (NH4+) ve fosfat (PO4^3-) konsantrasyonları yükseliyor. Bu bulgulara dayanarak aşağıdaki yönetim seçeneklerinden hangisi, ekosistemdeki temel geri besleme döngüsünü (pozitif geri besleme) kırmaya en doğrudan yöneliktir?",
+    "explanation": "Verilen bulgular tipik bir ötrofikasyon sürecini gösterir: Besin tuzları (özellikle fosfor, çoğu tatlı suda sınırlayıcıdır) arttıkça fitoplankton patlaması olur; gündüz fotosentezle yüzeyde O2 artarken gece solunumla düşer. Artan organik madde dibe çöker; ayrıştırıcıların solunumu dipte O2’yi tüketir ve anoksi gelişir. Anoksik koşullarda sedimandan fosfor salınımı (iç yükleme) artabilir; bu da fitoplanktonu daha da besleyerek pozitif geri besleme oluşturur. Bu döngüyü en doğrudan kıran yaklaşım, sisteme giren N ve özellikle P yükünü kaynağında azaltmaktır (havza yönetimi, atıksu arıtımı, gübre kullanımının düzenlenmesi). Aerasyon dip O2’sini geçici artırabilir ancak dış yükleme devam ederse sorun sürer; balık stoklama/trofik manipülasyon ekosistem yapısına bağlı olarak etkili olabilir ama temel sürücü olan besin girdisini doğrudan hedeflemez; gölgeleme ise pratikte sürdürülebilir bir çözüm değildir ve besin birikimini ortadan kaldırmaz.",
+    "options": [
+      {
+        "text": "Havalandırma (aerasyon) yaparak dipte çözünmüş oksijeni artırmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Balık stoklama ile zooplankton baskısını artırarak fitoplanktonu azaltmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Havza kaynaklı fosfor ve azot girişini (tarımsal gübre, atıksu) azaltmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Göl yüzeyini gölgelendirerek ışık şiddetini düşürmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir tarım ekosisteminde zararlı bir böcek türüne karşı biyolojik mücadele amacıyla bir yırtıcı tür salınmıştır. Başlangıçta zararlı popülasyonu azalırken birkaç ay sonra zararlı tekrar artmış ve yırtıcı popülasyonu dalgalanmaya başlamıştır. Araştırma, yırtıcının aynı zamanda zararlının doğal düşmanı olan yerli bir parazitoidi de avladığını (intraguild predasyon) ve ayrıca alternatif avlara yöneldiğini göstermiştir. Bu durumda aşağıdaki yorumlardan hangisi ekosistem ekolojisi açısından en tutarlıdır?",
+    "explanation": "Biyolojik mücadelede başarı yalnızca “yırtıcı sayısını artırma” ile açıklanamaz; besin ağı bağlamı kritiktir. Intraguild predasyon, aynı trofik düzeydeki doğal düşmanların birbirini tüketmesiyle, hedef zararlı üzerindeki toplam baskının azalmasına neden olabilir. Burada salınan yırtıcı, zararlıyı azaltırken aynı zamanda yerli parazitoidi de avlayarak (ve alternatif avlara kayarak) zararlı üzerindeki sürekli kontrolü zayıflatmıştır. Parazitoidin azalması, zararlının yeniden artmasına (resurgence) ve sistemde dalgalanmalara yol açabilir. Bu durum, ekosistem ekolojisinde “dolaylı etkileşimler” ve “besin ağı karmaşıklığı”nın yönetim sonuçlarını belirlediğini gösterir. Diğer seçenekler, besin ağlarının her zaman basitleştikçe kararlı olacağı veya alternatif avların mutlaka kontrolü artıracağı gibi genellemeler içerir; oysa alternatif avlar yırtıcının hedef zararlıya yönelmesini azaltarak kontrol etkinliğini düşürebilir.",
+    "options": [
+      {
+        "text": "Yırtıcı salımı, besin ağında türler arası etkileşimleri basitleştirerek her zaman kararlı bir dengeye götürür.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yırtıcı, parazitoidi de baskıladığı için zararlı üzerindeki toplam biyotik kontrol zayıflamış; bu da zararlının geri sıçramasına (resurgence) yol açmış olabilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Alternatif avların varlığı, yırtıcının zararlı üzerindeki baskısını mutlaka artırır ve zararlıyı kalıcı olarak yok eder.",
+        "isCorrect": false
+      },
+      {
+        "text": "Intraguild predasyon, besin ağlarında yalnızca tür çeşitliliğini artırır; zararlı kontrolü üzerinde olumsuz etkisi beklenmez.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir araştırmacı, ökaryot bir hücrede çekirdek zarı sağlamken (mitozun profazından önce) sitozolde sentezlenen bir proteinin çekirdeğe taşınmasını inceliyor. Protein 60 kDa büyüklüğünde ve üzerinde belirgin bir çekirdek lokalizasyon sinyali (NLS) bulunuyor. Bu proteinin çekirdeğe giriş mekanizmasıyla ilgili aşağıdaki ifadelerden hangisi en doğrudur?",
+    "explanation": "Çekirdek zarı sağlamken çekirdeğe protein taşınması, nükleer por kompleksi (NPC) üzerinden seçici taşınma ile gerçekleşir. Büyük proteinler (genellikle ~40–60 kDa ve üzeri) pasif difüzyonla verimli geçemez; bunun yerine proteindeki çekirdek lokalizasyon sinyali (NLS) importin (karyoferrin) proteinleri tarafından tanınır. Importin–kargo kompleksi NPC’den geçer. Çekirdek içinde Ran-GTP’nin yüksek olması (Ran-GEF etkisi) importinin kargoyu bırakmasını sağlar; sitozolde Ran-GAP ile Ran-GTP’nin Ran-GDP’ye dönüşmesi döngüyü tamamlar ve taşınmaya yönlülük kazandırır. Veziküler taşınma (ER/Golgi) çekirdeğe doğrudan protein sokma mekanizması değildir; mitozda çekirdek zarı parçalanması ise çekirdeğe girişin tek yolu değildir.",
+    "options": [
+      {
+        "text": "NLS, importinlere bağlanmayı sağlar; kompleks nükleer por kompleksinden geçer ve Ran-GTP/Ran-GDP döngüsü yönlülüğü belirler.",
+        "isCorrect": true
+      },
+      {
+        "text": "60 kDa proteinler nükleer porlardan pasif difüzyonla serbestçe geçebilir; NLS gerekli değildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Protein önce endoplazmik retikuluma kotranslasyonel olarak alınır, sonra veziküllerle çekirdeğe taşınır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Çekirdeğe giriş yalnızca mitoz sırasında çekirdek zarı parçalandığında mümkündür; NLS bu durumda işlevsizdir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Hücre",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir hücrede mitokondri iç zarındaki elektron taşıma zinciri (ETZ) kompleksleri sağlamdır; ancak ATP sentazın (Kompleks V) proton kanalı kısmı işlevsiz hale getirilmiştir. Bu durumda hücresel solunum ve enerji dönüşümüyle ilgili aşağıdaki sonuçlardan hangisi en olasıdır?",
+    "explanation": "Kemiozmotik kurama göre ETZ, elektron akışı sırasında protonları matriksten zarlar arası boşluğa pompalar ve böylece proton itici kuvvet (Δp) oluşturur. ATP sentazın proton kanalı çalışmazsa protonlar matrikse geri akamaz; bu nedenle Δp hızla yükselir. Çok yüksek proton gradyanı, ETZ’nin proton pompalamasını termodinamik olarak zorlaştırır ve elektron akışı yavaşlar/sonlanır. Elektron akışı yavaşlayınca NADH’ın NAD+’a oksitlenmesi azalır; NADH birikir, NAD+ azalır ve oksijenin son elektron alıcısı olarak indirgenmesi (dolayısıyla oksijen tüketimi) düşer. Bu durum, “sıkı bağlı” (coupled) solunumda ATP sentazın çalışmasının ETZ hızını dolaylı olarak belirlediğini gösterir. (Not: Ayırıcı/uncoupler varlığında ise protonlar sızar, gradyan düşer ve ETZ hızlanabilir; ancak burada ATP sentaz kanalı kapalıdır, uncoupling söz konusu değildir.)",
+    "options": [
+      {
+        "text": "Protonlar matrikse geri dönemediği için proton gradyanı aşırı artar; ETZ kısa sürede yavaşlar/durur, NADH birikir ve oksijen tüketimi azalır.",
+        "isCorrect": true
+      },
+      {
+        "text": "ATP sentaz çalışmadığı için ETZ hızlanır; NADH hızla oksitlenir ve oksijen tüketimi artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Protonlar iç zardan serbestçe sızacağı için proton gradyanı oluşamaz; ETZ tamamen durur ve oksijen tüketimi sıfırlanır.",
+        "isCorrect": false
+      },
+      {
+        "text": "ATP üretimi durur ancak ETZ ve oksijen tüketimi değişmeden devam eder; çünkü proton gradyanı ETZ’den bağımsızdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Hücre",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir memeli türünde 2n = 46’dır. Bu türde bir primer oosit (mayoz I’e girmiş dişi üreme ana hücresi) mayoz bölünmelerini tamamladığında oluşan hücrelerle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "2n = 46 olan bir türde primer oosit mayoz I’e girdiğinde kromozomlar replikasyon geçirmiştir; bu nedenle her kromozom iki kardeş kromatitten oluşur. Mayoz I indirgeme bölünmesidir: homolog kromozomlar ayrılır, kromozom sayısı yarıya iner. Bu yüzden mayoz I sonunda her hücre n = 23 kromozom taşır; ancak kardeş kromatitler ayrılmadığı için her kromozom hâlâ iki kromatitten oluşur. Dolayısıyla her hücrede 23 kromozom ve 46 kromatit bulunur. Mayoz II’de kardeş kromatitler ayrılır; mayoz II sonunda her hücre 23 kromozom ve 23 kromatit taşır. Ayrıca oogeneze özgü olarak sitoplazma eşit dağılmadığından mayoz II sonunda 1 ovum ve 3 kutup cisimciği oluşur; hepsi eşit büyüklükte ve işlevsel gamet değildir.",
+    "options": [
+      {
+        "text": "Mayoz I sonunda oluşan iki hücrenin her birinde 23 kromozom ve 46 kromatit bulunur.",
+        "isCorrect": true
+      },
+      {
+        "text": "Mayoz I sonunda oluşan iki hücrenin her birinde 46 kromozom ve 46 kromatit bulunur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Mayoz II sonunda oluşan dört hücrenin her birinde 23 kromozom ve 46 kromatit bulunur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Mayoz II sonunda oluşan hücrelerin tamamı eşit büyüklükte ve işlevsel gamettir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Hücre Bölünmeleri ve Üreme",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdaki olaylardan hangisi, mayoz bölünmenin mitozdan farklı olarak genetik çeşitliliği artırmasına DOĞRUDAN katkı sağlar?",
+    "explanation": "Genetik çeşitliliği artıran mayoz özgü iki temel mekanizma vardır: (1) Profaz I’de homolog kromozomlar arasında crossing-over ile yeni allel kombinasyonlarının oluşması ve (2) Metafaz I’de homolog çiftlerin bağımsız dizilimi (bağımsız dağılım) ile gametlerde farklı kromozom kombinasyonlarının ortaya çıkması. Seçenekler içinde doğrudan çeşitliliğe neden olan olay crossing-over’dır. Kardeş kromatitlerin ayrılması (mitozda da görülür), DNA’nın eşlenmesi ve sitokinez ise tek başına yeni gen kombinasyonları üretmez; sadece hücre bölünmesi ve kalıtım materyalinin kopyalanması/dağıtılması süreçleridir.",
+    "options": [
+      {
+        "text": "Profaz I’de homolog kromozomlar arasında crossing-over (parça değişimi) gerçekleşmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Anafazda kardeş kromatitlerin birbirinden ayrılması",
+        "isCorrect": false
+      },
+      {
+        "text": "İnterfazın S evresinde DNA’nın kendini eşlemesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Sitokinez ile sitoplazmanın iki hücre arasında bölünmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Hücre Bölünmeleri ve Üreme",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir türde iki bağımsız gen çifti (A/a ve B/b) için, A ve B alelleri tam baskın, genler farklı kromozomlarda ve bağlılık yoktur. AaBb × AaBb çaprazlamasında F2’de fenotip oranı 9:3:3:1 beklenir. Aşağıdaki gözlemlerden hangisi, bu 9:3:3:1 oranından anlamlı sapmanın en olası nedenini en iyi açıklar?",
+    "explanation": "AaBb × AaBb çaprazlamasında 9:3:3:1 fenotip oranı, Mendel’in bağımsız dağılım ilkesinin geçerli olduğu (genlerin farklı kromozomlarda ya da aynı kromozomda çok uzak olup bağımsız gibi davrandığı) durumda beklenir. Eğer A ve B genleri aynı kromozom üzerinde birbirine yakınsa, birlikte kalıtılma eğilimi artar ve rekombinant gametlerin (Ab ve aB) oluşma olasılığı crossing-over sıklığına bağlı olarak azalır. Bu durumda ebeveyn tipleri (AB ve ab) beklenenden fazla, rekombinant fenotipler beklenenden az görülür; dolayısıyla 9:3:3:1 oranından sapma ortaya çıkar. Diğer seçenekler Mendel oranının oluşmasını sağlayan/varsayan durumları ifade eder ve sapmayı açıklamaz.",
+    "options": [
+      {
+        "text": "A ve B genlerinin aynı kromozom üzerinde birbirine yakın konumlanması (bağlı genler) ve crossing-over oranının düşük olması",
+        "isCorrect": true
+      },
+      {
+        "text": "A alelinin a aleline karşı tam baskın olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Mayozda homolog kromozomların ayrılması (ayrılma ilkesi)",
+        "isCorrect": false
+      },
+      {
+        "text": "Gametlerin her birinin eşit olasılıkla oluşması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kaltman Genel İlkeleri",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir türde iki özellik iki gen tarafından belirlenmektedir: A/a ve B/b. A ve B alelleri tam baskındır. Test çaprazı (AaBb × aabb) sonucunda yavruların fenotip dağılımı şu şekildedir: AB fenotipi %42, ab fenotipi %40, Ab fenotipi %9, aB fenotipi %9. Buna göre aşağıdakilerden hangisi en doğru yorumdur?",
+    "explanation": "Test çaprazında (AaBb × aabb) yavru fenotipleri, heterozigot bireyin ürettiği gamet tiplerini doğrudan yansıtır. Bağımsız dağılım varsa dört fenotipin her biri %25 beklenir (1:1:1:1). Verilen sonuçlarda ebeveyn tipleri (AB ve ab) toplam %82 ile belirgin biçimde fazladır; rekombinant tipler (Ab ve aB) toplam %18’dir. Rekombinasyon frekansı formülü: r = (rekombinant yavru sayısı / toplam yavru sayısı) × 100. Yüzdelerle r = (9 + 9) = %18 bulunur. Harita uzaklığı yaklaşık olarak r yüzdesine eşit kabul edilir (düşük-orta r değerlerinde): ~18 cM. Bu dağılım, genlerin aynı kromozomda bağlı olduğunu ve crossing-over ile sınırlı sayıda rekombinant oluştuğunu gösterir.",
+    "options": [
+      {
+        "text": "Genler bağlıdır; rekombinasyon frekansı yaklaşık %18’dir ve genler arası uzaklık yaklaşık 18 cM olarak tahmin edilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Genler bağımsızdır; beklenen oran 1:1:1:1 olduğundan sonuçlar normal varyasyonla açıklanır.",
+        "isCorrect": false
+      },
+      {
+        "text": "A geni B genine epistatik etki yapmaktadır; bu nedenle rekombinasyon hesaplanamaz.",
+        "isCorrect": false
+      },
+      {
+        "text": "Tam baskınlık olmadığı için fenotipler genotipleri yansıtmaz; bu nedenle bağlılık yorumu yapılamaz.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kaltman Genel İlkeleri",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdaki araştırma sorularından hangisi biyolojinin “yaşam bilimi” olarak kapsamını en iyi yansıtır ve bilimsel yöntem açısından test edilebilir (ölçülebilir değişkenler içerir) niteliktedir?",
+    "explanation": "Biyoloji, canlıları ve yaşam olaylarını bilimsel yöntemle inceler; bu nedenle araştırma sorusunun ölçülebilir değişkenler içermesi ve deney/ gözlemle sınanabilir olması gerekir. A seçeneğinde bağımsız değişken (ışık şiddeti) ve bağımlı değişken (fotosentez hızı; CO₂ tüketimiyle ölçüm) açıkça tanımlanmıştır ve deneysel olarak test edilebilir. Diğer seçenekler değer yargısı, amaç/ anlam gibi öznel veya metafizik ifadeler içerdiğinden bilimsel olarak doğrudan test edilebilir değildir.",
+    "options": [
+      {
+        "text": "Belirli bir bitki türünde ışık şiddetinin fotosentez hızına etkisi, CO₂ tüketim miktarı ölçülerek nasıl belirlenir?",
+        "isCorrect": true
+      },
+      {
+        "text": "Canlıların var oluş amacı nedir ve bu amaç evrende nasıl bir anlam taşır?",
+        "isCorrect": false
+      },
+      {
+        "text": "Doğadaki tüm canlılar neden birbirine benzer ve bu benzerlik hangi değeri ifade eder?",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir canlının “güzel” olup olmadığı hangi ölçütlere göre kesin olarak belirlenebilir?",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Yaşam Bilimi Biyoloji",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir öğrenci, aynı tür iki bakteri popülasyonunu farklı koşullarda yetiştiriyor. Popülasyon A’da antibiyotik yok; Popülasyon B’de antibiyotik var. Başlangıçta her iki popülasyonda da nadir görülen antibiyotik dirençli bireyler bulunuyor. Bir süre sonra Popülasyon B’de dirençli bireylerin oranı belirgin biçimde artıyor. Bu gözlemi en iyi açıklayan değerlendirme hangisidir?",
+    "explanation": "Gözlem, doğal seçilimin popülasyon düzeyindeki etkisini gösterir: Başlangıçta popülasyonda zaten bulunan genetik varyasyon (nadir dirençli bireyler) antibiyotik baskısı altında farklı yaşama ve üreme başarısına yol açar. Antibiyotik duyarlı bakteriler elenirken dirençli olanlar hayatta kalır ve daha fazla çoğalır; böylece popülasyonda direnç allellerinin frekansı artar. Bu, bireylerin “ihtiyaç duyduğu için” özellik kazanması (Lamarckçı açıklama) değildir; seçilim, mevcut varyasyon üzerinde işler. Ayrıca antibiyotik tüm bireylerde aynı anda ve aynı yönde zorunlu bir değişim oluşturmaz; mutasyonlar rastgele olabilir, seçilim ise rastgele değildir.",
+    "options": [
+      {
+        "text": "Antibiyotik, bakterilerin ihtiyaç duyduğu için direnç genini sonradan üretmesini sağlar; bu kazanılmış özellik yavrulara aktarılır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Antibiyotik, dirençli bireyleri seçerek hayatta kalmalarını ve daha çok çoğalmalarını sağlar; popülasyonda direnç allellerinin frekansı artar.",
+        "isCorrect": true
+      },
+      {
+        "text": "Antibiyotik ortamında tüm bakteriler eşit yaşama şansına sahiptir; direnç oranındaki artış yalnızca rastlantısal gözlem hatasıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Antibiyotik, bakterilerin DNA’sını her zaman aynı yönde değiştirerek tüm bireylerde aynı anda direnç oluşturur; doğal seçilim rol oynamaz.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Yaşam Bilimi Biyoloji",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Biyoloji bilimi ile ilgili aşağıdaki ifadelerden hangisi, biyolojinin 'yaşam bilimi' olarak temel özelliklerini ve bilimsel süreç becerilerini en doğru şekilde vurgular?",
+    "options": [
+      {
+        "text": "Biyoloji, canlı sistemlerdeki sorunları çözmek için hipotez kurma, kontrollü deneyler yapma ve nicel verileri analiz etme gibi sistematik yöntemler kullanır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Biyoloji, doğadaki tüm canlıların estetik değerini ve insanlar için taşıdığı manevi anlamı araştıran bir disiplindir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Biyolojinin temel amacı, canlıların kökeni ve evrendeki nihai amaçları hakkında kesin ve değişmez felsefi sonuçlara ulaşmaktır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Biyoloji, yalnızca gözleme dayalı nitel betimlemeler yapar ve sayısal verilerin kullanımı bu bilim dalı için gereksizdir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Yaşam Bilimi Biyoloji",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir bitki hücresinde, hücre iskeleti elemanlarından olan mikrotübüllerin parçalanmasına neden olan bir inhibitör (kolşisin) uygulanıyor. Bu durumun hücrede aşağıdaki süreçlerden hangisi üzerinde doğrudan bir etkisi beklenmez?",
+    "options": [
+      {
+        "text": "Hücre bölünmesi sırasında kromozomların kutuplara taşınması",
+        "isCorrect": false
+      },
+      {
+        "text": "Golgi cisimciğinden köken alan veziküllerin hücre zarına doğru hareketi",
+        "isCorrect": false
+      },
+      {
+        "text": "Kloroplastların hücre içindeki konumlanması ve fotosentez için ışığa yönelimi",
+        "isCorrect": false
+      },
+      {
+        "text": "Ribozomlarda protein sentezi (translasyon) hızı",
+        "isCorrect": true
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Hücre",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdaki canlı gruplarından hangisinin üyeleri, hem hücre duvarına sahip olma hem de fotosentez yapabilme özelliklerini kesinlikle birlikte taşır?",
+    "options": [
+      {
+        "text": "Bitkiler",
+        "isCorrect": true
+      },
+      {
+        "text": "Arkeler",
+        "isCorrect": false
+      },
+      {
+        "text": "Hayvanlar",
+        "isCorrect": false
+      },
+      {
+        "text": "Mantarlar",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Canlılar Dünyası",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir hücrenin interfaz evresinde, DNA'sının tamamını sentezlediği ve ardından mayoz I bölünmesini tamamladığı biliniyor. Bu hücrenin kromozom sayısı 2n=46 ise, mayoz I sonunda oluşan her bir hücredeki kromatit sayısı ve DNA miktarı (başlangıçtaki tek bir kromozomun DNA miktarı 1 birim kabul edilirse) için aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      {
+        "text": "Kromatit sayısı 46, DNA miktarı 46 birimdir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kromatit sayısı 23, DNA miktarı 46 birimdir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kromatit sayısı 46, DNA miktarı 92 birimdir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kromatit sayısı 23, DNA miktarı 92 birimdir.",
+        "isCorrect": true
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Hücre Bölünmeleri ve Üreme",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir bitki türünde, çiçek rengi alellerinden A (kırmızı) B (beyaz) aleline, B (beyaz) C (sarı) aleline baskındır. Bu bitkide çiçek rengi üç alel (A, B, C) tarafından kontrol edilmekte ve bu aleller arasında eksik baskınlık yoktur. AABBCC genotipli bir birey ile aabbcc genotipli bir birey çaprazlandığında, F1 dölünün fenotipi ve F1 dölünün kendi arasında çaprazlanması sonucu oluşacak F2 dölündeki kırmızı çiçekli bireylerin oranı aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "text": "F1: Pembe; F2'de kırmızı oranı: 1/4",
+        "isCorrect": false
+      },
+      {
+        "text": "F1: Kırmızı; F2'de kırmızı oranı: 9/16",
+        "isCorrect": false
+      },
+      {
+        "text": "F1: Kırmızı; F2'de kırmızı oranı: 7/16",
+        "isCorrect": true
+      },
+      {
+        "text": "F1: Beyaz; F2'de kırmızı oranı: 3/16",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kalıtım Genel İlkeleri",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Küresel iklim değişikliği ile ilgili olarak aşağıdaki ifadelerden hangisi, 'karbon geri besleme döngüleri' bağlamında en ciddi ve kontrol edilmesi en zor olan pozitif geri beslemeyi tanımlar?",
+    "options": [
+      {
+        "text": "Okyanusların ısınması sonucu suyun çözünmüş CO2 tutma kapasitesinin azalması",
+        "isCorrect": false
+      },
+      {
+        "text": "Kutup bölgelerindeki buzulların erimesiyle albedo etkisinin azalması ve daha fazla ısı emilmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Sibirya gibi yüksek enlemlerdeki donmuş toprakların (permafrost) çözülerek bünyesindeki büyük miktarlarda metan (CH4) gazını atmosfere salması",
+        "isCorrect": true
+      },
+      {
+        "text": "Artan sıcaklıkların bitkilerin fotosentez hızını geçici olarak artırması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  }
+]

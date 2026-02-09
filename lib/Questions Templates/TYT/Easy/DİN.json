@@ -1,0 +1,366 @@
+[
+  {
+    "text": "Aşağıdakilerden hangisi İslam’da vahyin temel anlamını en doğru şekilde ifade eder?",
+    "explanation": "Vahiy, Allah’ın (c.c.) peygamberlerine (Hz. Muhammed dâhil) mesajını çeşitli yollarla bildirmesidir. Bu yönüyle vahiy, kaynağı ilahî olan bir rehberliktir. Diğer seçenekler ise vahyin kaynağını insan aklına, geleneğe veya bilimsel yönteme indirger; bunlar vahyin tanımı değildir. Akıl dinî konuları anlamada önemli bir araçtır; ancak vahyin yerine geçmez.",
+    "options": [
+      {
+        "text": "Allah’ın peygamberlerine mesajını bildirmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "İnsanın kendi düşünceleriyle dinî hükümler üretmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumun geleneklerinin dinî ölçü kabul edilmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Bilimsel deneylerle kesinleşen bilgilerin tamamı",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Vahiy ve Akıl",
+    "difficulty": "Easy",
+    "subject": "DİN"
+  },
+  {
+    "text": "Vahiy ve akıl ilişkisiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "İslam’da akıl, insanın doğruyu yanlıştan ayırmasına, delil ve hikmeti kavramasına yardımcı olan önemli bir yetidir. Vahiy ise Allah’ın (c.c.) insanlara yol gösteren ilahî bildirimidir. Bu nedenle akıl, vahyin mesajını anlamada, hayatla ilişkilendirmede ve doğru yorumlamada destekleyici bir rol üstlenir. Diğer seçenekler, akıl ile vahyi karşı karşıya getirerek ya birini gereksiz saymakta ya da tamamen dışlamaktadır; bu yaklaşım konuya uygun değildir.",
+    "options": [
+      {
+        "text": "Akıl, vahyi anlamaya ve yorumlamaya yardımcı olur.",
+        "isCorrect": true
+      },
+      {
+        "text": "Akıl, vahyin gereksiz olduğunu gösterir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Vahiy, aklı tamamen devre dışı bırakır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Vahiy ile akıl her zaman çelişir ve uzlaştırılamaz.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Vahiy ve Akıl",
+    "difficulty": "Easy",
+    "subject": "DİN"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi yaşayan dinlerden biri olan Hinduizmde yaygın olarak kabul edilen temel inançlardan biridir?",
+    "explanation": "Hinduizmde karma (kişinin eylemlerinin sonuçlarının geleceğini etkilemesi) ve samsara/reenkarnasyon (ruh göçü, yeniden doğuş döngüsü) temel inançlar arasında yer alır. Teslis Hristiyanlıkla, Hz. Muhammed’in son peygamber olduğuna iman İslam’la ilişkilidir. Tevrat’ın tek bağlayıcı kutsal kitap kabul edilmesi ise Yahudilikle bağlantılıdır.",
+    "options": [
+      {
+        "text": "Karma ve yeniden doğuş (reenkarnasyon) inancı",
+        "isCorrect": true
+      },
+      {
+        "text": "Teslis (Üçleme) inancı",
+        "isCorrect": false
+      },
+      {
+        "text": "Hz. Muhammed’in son peygamber olduğuna iman",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece tek bir kutsal kitabın (Tevrat) bağlayıcı kabul edilmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Yaşayan Dinler",
+    "difficulty": "Easy",
+    "subject": "DİN"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi Budizmle ilgili doğru bir bilgidir?",
+    "explanation": "Budizmde nirvana, kişinin cehalet, arzu ve bağlılıklardan kurtularak ıstırabın sona erdiği aydınlanma/kurtuluş hâlidir. Kâbe’ye yönelme İslam’a, Şabat Yahudiliğe, Teslis ise Hristiyanlığa ait bir inanç/uygulamadır. Bu nedenle doğru seçenek nirvana tanımıdır.",
+    "options": [
+      {
+        "text": "Nirvana, acı ve arzuların sona erdiği kurtuluş hâli olarak kabul edilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Budizmde ibadetin merkezinde Kâbe’ye yönelme vardır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Budizmde temel ibadet, Şabat gününü kutsal saymaktır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Budizmde Tanrı’nın üç kişilikten oluştuğu (Teslis) inancı esastır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Yaşayan Dinler",
+    "difficulty": "Easy",
+    "subject": "DİN"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi İslam’da ibadetin temel amaçlarından biridir?",
+    "explanation": "İbadet, Allah’ın rızasını kazanmak, O’na kulluğu göstermek ve manevi olarak yakınlaşmak amacıyla yapılır. İbadetin özünde niyet (ihlâs) bulunur. Gösteriş, çıkar veya sadece alışkanlık gibi amaçlar ibadetin ruhuna aykırıdır; ibadetin değerini düşürür.",
+    "options": [
+      {
+        "text": "Allah’a kulluğu ifade etmek ve O’na yakınlaşmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Sadece toplum içinde saygınlık kazanmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Dünyevi kazancı artırmak için bir araç edinmek",
+        "isCorrect": false
+      },
+      {
+        "text": "İbadeti yalnızca gelenek olduğu için sürdürmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İbadet",
+    "difficulty": "Easy",
+    "subject": "DİN"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi farz ibadetlere örnektir?",
+    "explanation": "Farz ibadetler, dinen kesin delillerle emredilen ve yapılması zorunlu olan ibadetlerdir. Beş vakit namaz farzdır. Teheccüd, kuşluk (duha) ve tesbih namazı ise nafile (sünnet/isteğe bağlı) ibadetler arasında değerlendirilir; yapılması sevap olmakla birlikte terk edilmesi günah sayılmaz.",
+    "options": [
+      {
+        "text": "Beş vakit namaz",
+        "isCorrect": true
+      },
+      {
+        "text": "Teheccüd namazı",
+        "isCorrect": false
+      },
+      {
+        "text": "Kuşluk (duha) namazı",
+        "isCorrect": false
+      },
+      {
+        "text": "Tesbih namazı",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İbadet",
+    "difficulty": "Easy",
+    "subject": "DİN"
+  },
+  {
+    "text": "İslam düşüncesinde Kur’an ve sünneti doğru anlamak için yapılan yorum ve açıklama faaliyetinin adı aşağıdakilerden hangisidir?",
+    "explanation": "Tefsir, Kur’an-ı Kerim’in ayetlerini anlamak ve açıklamak için yapılan ilmi yorum faaliyetidir. İslam düşüncesinde metni doğru anlamaya yönelik temel disiplinlerden biridir. Tevhid Allah’ın birliğini ifade eden inanç ilkesidir; hicret bir yerden başka bir yere göç etmeyi, sadaka ise gönüllü yardımı ifade eder. Bu nedenle doğru cevap “Tefsir”dir.",
+    "options": [
+      {
+        "text": "Tefsir",
+        "isCorrect": true
+      },
+      {
+        "text": "Tevhid",
+        "isCorrect": false
+      },
+      {
+        "text": "Hicret",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadaka",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İslam Düşüncesi ve Yorumu",
+    "difficulty": "Easy",
+    "subject": "DİN"
+  },
+  {
+    "text": "İslam düşüncesinde dinî hükümlerin Kur’an ve sünnetten çıkarılmasına yönelik yöntem ve ilkeleri inceleyen ilim dalı aşağıdakilerden hangisidir?",
+    "explanation": "Usûl-i fıkıh (fıkıh usulü), dinî hükümlerin Kur’an ve sünnet gibi temel kaynaklardan hangi yöntemlerle çıkarılacağını ve delillerin nasıl değerlendirileceğini ele alan ilim dalıdır. Hadis, Hz. Peygamber’in söz, fiil ve onaylarını; tasavvuf, manevi hayat ve ahlaki olgunlaşmayı; siyer ise Hz. Peygamber’in hayatını konu edinir. Bu nedenle doğru cevap “Fıkıh usulü”dür.",
+    "options": [
+      {
+        "text": "Fıkıh usulü (Usûl-i fıkıh)",
+        "isCorrect": true
+      },
+      {
+        "text": "Hadis",
+        "isCorrect": false
+      },
+      {
+        "text": "Tasavvuf",
+        "isCorrect": false
+      },
+      {
+        "text": "Siyer",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İslam Düşüncesi ve Yorumu",
+    "difficulty": "Easy",
+    "subject": "DİN"
+  },
+  {
+    "text": "Hz. Muhammed (s.a.v.) hangi şehirde doğmuştur?",
+    "explanation": "Hz. Muhammed (s.a.v.) 571 yılında (Fil Yılı) Mekke’de doğmuştur. Mekke, Kâbe’nin bulunduğu ve İslam’dan önce de Arap yarımadasında önemli bir dinî ve ticari merkez olan şehirdir. Medine ise hicretten sonra İslam toplumunun kurulduğu şehirdir; bu nedenle doğum yeri değildir.",
+    "options": [
+      {
+        "text": "Mekke",
+        "isCorrect": true
+      },
+      {
+        "text": "Medine",
+        "isCorrect": false
+      },
+      {
+        "text": "Taif",
+        "isCorrect": false
+      },
+      {
+        "text": "Kudüs",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "฀Hz. Muhammed’in Hayatı",
+    "difficulty": "Easy",
+    "subject": "DİN"
+  },
+  {
+    "text": "Hz. Muhammed’e (s.a.v.) ilk vahiy hangi melek aracılığıyla gelmiştir?",
+    "explanation": "İslam inancına göre ilk vahiy, Hira Mağarası’nda Hz. Muhammed’e (s.a.v.) Cebrâil (a.s.) aracılığıyla gelmiştir. Cebrâil, peygamberlere Allah’tan vahiy getirmekle görevli melektir. Diğer meleklerin görevleri farklıdır: Mikâil rızık ve tabiat olaylarıyla, İsrâfil sûra üflemekle, Azrâil ise can almakla ilişkilendirilir.",
+    "options": [
+      {
+        "text": "Cebrâil",
+        "isCorrect": true
+      },
+      {
+        "text": "Mikâil",
+        "isCorrect": false
+      },
+      {
+        "text": "İsrâfil",
+        "isCorrect": false
+      },
+      {
+        "text": "Azrâil",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "฀Hz. Muhammed’in Hayatı",
+    "difficulty": "Easy",
+    "subject": "DİN"
+  },
+  {
+    "text": "Dinî inanç açısından “iman” kavramı aşağıdakilerden hangisini ifade eder?",
+    "explanation": "İman, dinî inancın temelidir ve kalp ile tasdik etmeyi (gönülden inanmayı) ifade eder. İman; Allah’a, peygamberlere ve Allah’ın bildirdiği esaslara inanmayı kapsar. Sadece geleneklere uymak, bilgi edinmemek ya da ibadetleri yapıp inancı önemsememek iman kavramını doğru karşılamaz.",
+    "options": [
+      {
+        "text": "Allah’ın varlığına ve birliğine, peygamberlerine ve bildirdiklerine gönülden inanmayı",
+        "isCorrect": true
+      },
+      {
+        "text": "Sadece geleneklere uymayı ve toplumun yaptığı gibi davranmayı",
+        "isCorrect": false
+      },
+      {
+        "text": "Dinî konularda hiçbir bilgi edinmeden yaşamayı",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece ibadetleri yapmakla yetinip inancı önemsememeyi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "฀İnsan ve Din (İnanç)",
+    "difficulty": "Easy",
+    "subject": "DİN"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi dinin insan hayatındaki işlevlerinden biridir?",
+    "explanation": "Din, insanın hayatına anlam kazandırır ve ahlaki ölçütler sunarak doğru-yanlış ayrımında rehberlik eder. Bu rehberlik, bireyin davranışlarını düzenlemesine ve sorumluluk bilinci geliştirmesine katkı sağlar. Diğer seçenekler dinin işlevleriyle çelişir; din kuralsızlığı, toplumsal ilişkilerin gereksizliğini veya sorumluluğun kaldırılmasını amaçlamaz.",
+    "options": [
+      {
+        "text": "İnsana doğru-yanlış konusunda ölçütler sunarak davranışlarına yön vermek",
+        "isCorrect": true
+      },
+      {
+        "text": "İnsanın hiçbir kurala ihtiyaç duymadan yaşamasını sağlamak",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal ilişkileri tamamen gereksiz hâle getirmek",
+        "isCorrect": false
+      },
+      {
+        "text": "İnsanın sorumluluk duygusunu ortadan kaldırmak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "฀İnsan ve Din (İnanç)",
+    "difficulty": "Easy",
+    "subject": "DİN"
+  },
+  {
+    "text": "İslam’da temel değerlerden biri olan “adalet” aşağıdakilerden hangisiyle en iyi ifade edilir?",
+    "explanation": "Adalet, İslam’da temel bir değerdir ve “herkese aynı davranmak”tan ziyade, kişilerin durumunu ve hakkını gözeterek hak edene hakkını vermeyi ifade eder. Bu nedenle doğru seçenek, hak ve sorumluluk dengesini gözeten tanımdır. Güçlünün dediğini yapmak veya yardımı yalnızca yakın çevreyle sınırlamak adalet anlayışıyla bağdaşmaz.",
+    "options": [
+      {
+        "text": "Herkese aynı davranmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Hak ve sorumlulukları gözeterek herkese hakkını vermek",
+        "isCorrect": true
+      },
+      {
+        "text": "Güçlü olanın kararını uygulamak",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece yakın çevreye yardım etmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "฀İslamda Değerler, Sanat ve Laiklik",
+    "difficulty": "Easy",
+    "subject": "DİN"
+  },
+  {
+    "text": "Laiklik ilkesi aşağıdakilerden hangisini ifade eder?",
+    "explanation": "Laiklik, din karşıtlığı veya dinin yasaklanması değildir. Temel olarak devletin dinler karşısında tarafsız kalmasını, hiçbir dini diğerine üstün tutmamasını ve bireylerin din ve vicdan özgürlüğünü güvence altına almasını ifade eder. Bu nedenle doğru seçenek, tarafsızlık ve özgürlük vurgusu yapan ifadedir.",
+    "options": [
+      {
+        "text": "Devletin tüm dinleri yasaklamasını",
+        "isCorrect": false
+      },
+      {
+        "text": "Dinî kuralların devlet yönetiminde tek belirleyici olmasını",
+        "isCorrect": false
+      },
+      {
+        "text": "Devletin dinler karşısında tarafsız olmasını ve din-vicdan özgürlüğünü güvence altına almasını",
+        "isCorrect": true
+      },
+      {
+        "text": "Toplumda dinî inançların tamamen yok edilmesini",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "฀İslamda Değerler, Sanat ve Laiklik",
+    "difficulty": "Easy",
+    "subject": "DİN"
+  }
+]

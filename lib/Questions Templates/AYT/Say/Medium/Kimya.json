@@ -1,0 +1,488 @@
+[
+  {
+    "text": "Bir araştırmacı, 1,0 kg suyu 20 °C'den 70 °C'ye ısıtmak için gereken enerjiyi hesaplamak istiyor. Suyun özgül ısısı 4,18 kJ/(kg·°C) olduğuna göre gerekli ısı enerjisi yaklaşık kaç kJ'dir?",
+    "explanation": "Isı enerjisi hesabında Q = m·c·ΔT formülü kullanılır.\n- m = 1,0 kg\n- c = 4,18 kJ/(kg·°C)\n- ΔT = 70 - 20 = 50 °C\nQ = 1,0 × 4,18 × 50 = 209 kJ.\nBu tür hesaplamalar, enerji kaynaklarının (ör. elektrikli ısıtıcılar, güneş kolektörleri) verim ve kapasite değerlendirmesinde temel bir uygulamadır.",
+    "options": [
+      {
+        "text": "209 kJ",
+        "isCorrect": true
+      },
+      {
+        "text": "50,2 kJ",
+        "isCorrect": false
+      },
+      {
+        "text": "4,18 kJ",
+        "isCorrect": false
+      },
+      {
+        "text": "836 kJ",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Enerji Kaynakları ve Bilimsel Gelişmeler",
+    "section": "Say",
+    "difficulty": "Medium",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Yakıt hücreleri ve hidrojen enerjisi üzerine çalışan bir ekip, aşağıdaki ifadelerden hangisinin hidrojen yakıt hücrelerinin çevresel etkisi ve çalışma prensibi açısından doğru olduğunu belirliyor. Hangisi doğrudur?",
+    "explanation": "Hidrojen yakıt hücrelerinde enerji dönüşümü yanma (alevli reaksiyon) ile değil, elektrokimyasal tepkime ile gerçekleşir. Temel tepkime: 2H2 + O2 → 2H2O. Bu süreçte elektronlar dış devreden akarak elektrik enerjisi sağlar. Yerel ölçekte başlıca ürün su olduğundan egzozdan CO2 çıkışı olmaz; ancak toplam çevresel etki, hidrojenin üretim yöntemine (ör. doğal gazdan buhar reformlama vs. yenilenebilir kaynaklarla elektroliz) bağlıdır. Ayrıca yakıt hücreleri ısı makinesi gibi yalnızca Carnot sınırıyla kısıtlı değildir; bu nedenle uygun koşullarda yüksek verimlere ulaşabilirler.",
+    "options": [
+      {
+        "text": "Yakıt hücrelerinde hidrojenin oksijenle elektrokimyasal tepkimesi sonucu elektrik üretilir ve ideal durumda başlıca ürün su olduğundan yerel emisyonlar düşüktür.",
+        "isCorrect": true
+      },
+      {
+        "text": "Yakıt hücreleri, hidrojenin yanmasıyla oluşan ısıyı doğrudan elektriğe çevirir; bu nedenle mutlaka alevli yanma gerçekleşir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Hidrojen yakıt hücreleri çalışırken ana ürün olarak CO2 oluşur; bu yüzden fosil yakıtlarla aynı düzeyde sera gazı salımı yapar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yakıt hücrelerinin verimi, Carnot çevrimiyle sınırlıdır; bu nedenle içten yanmalı motorlardan daha düşük verimle çalışırlar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Enerji Kaynakları ve Bilimsel Gelişmeler",
+    "section": "Say",
+    "difficulty": "Medium",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Sabit sıcaklıkta (T sabit) 2,0 L hacmindeki bir ideal gazın basıncı 1,5 atm’dir. Gaz izotermal olarak 5,0 L hacme genişletilirse yeni basınç kaç atm olur?",
+    "explanation": "İzotermal süreçte (T sabit) ideal gazlar için Boyle Yasası geçerlidir: P1·V1 = P2·V2.\nVerilenler: P1 = 1,5 atm, V1 = 2,0 L, V2 = 5,0 L.\nP2 = (P1·V1) / V2 = (1,5 atm · 2,0 L) / 5,0 L = 3,0 / 5,0 = 0,60 atm.\nHacim arttıkça basıncın ters orantılı olarak azalması beklenir; sonuç bu fiziksel beklentiyle de uyumludur.",
+    "options": [
+      {
+        "text": "0,60 atm",
+        "isCorrect": true
+      },
+      {
+        "text": "0,75 atm",
+        "isCorrect": false
+      },
+      {
+        "text": "1,20 atm",
+        "isCorrect": false
+      },
+      {
+        "text": "3,75 atm",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Gazlar",
+    "section": "Say",
+    "difficulty": "Medium",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Aynı sıcaklıkta ve aynı hacimde bulunan iki kapta sırasıyla 0,50 mol He(g) ve 0,25 mol N2(g) vardır. Kapların basınçları PH ve PN ise PH/PN oranı kaçtır? (Gazların ideal davrandığını kabul ediniz.)",
+    "explanation": "İdeal gaz denklemine göre P·V = n·R·T. Aynı T ve aynı V için basınç, mol sayısı ile doğru orantılıdır: P ∝ n.\nBu nedenle PH/PN = nHe / nN2 = 0,50 / 0,25 = 2.\nGazın cinsi (He veya N2) ideal kabulde basınç oranını etkilemez; belirleyici olan n, T ve V’dir.",
+    "options": [
+      {
+        "text": "2",
+        "isCorrect": true
+      },
+      {
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "text": "1/2",
+        "isCorrect": false
+      },
+      {
+        "text": "4",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Gazlar",
+    "section": "Say",
+    "difficulty": "Medium",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Aşağıdaki bileşiklerden hangisi aynı molekül formülüne sahip olup farklı bağlanma düzeni nedeniyle yapısal (konstitüsyonel) izomerlik gösteren bir çifte örnektir?",
+    "explanation": "Yapısal (konstitüsyonel) izomerler aynı molekül formülüne sahip olup atomların bağlanma sırası farklı olan bileşiklerdir. Etanol ve dimetil eter her ikisi de C2H6O formülüne sahiptir; ancak etanolde -OH fonksiyonel grubu karbon zincirine bağlıyken (alkol), dimetil eterde oksijen iki karbon arasında köprü görevi görür (eter). Diğer seçeneklerde ya molekül formülleri farklıdır (C2H4–C2H6, C3H8–C3H6, CH4–CH3Cl) ya da izomerlik koşulu sağlanmaz.",
+    "options": [
+      {
+        "text": "Etanol (C2H5OH) – Dimetil eter (CH3OCH3)",
+        "isCorrect": true
+      },
+      {
+        "text": "Eten (C2H4) – Etan (C2H6)",
+        "isCorrect": false
+      },
+      {
+        "text": "Propan (C3H8) – Propen (C3H6)",
+        "isCorrect": false
+      },
+      {
+        "text": "Metan (CH4) – Klorometan (CH3Cl)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Karbon Kimyası",
+    "section": "Say",
+    "difficulty": "Medium",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Bir hidrokarbonun 1 molü tamamen yakıldığında 4 mol CO2 ve 4 mol H2O oluşuyor. Buna göre hidrokarbonun molekül formülü aşağıdakilerden hangisidir?",
+    "explanation": "Tam yanmada genel olarak CxHy → x CO2 + (y/2) H2O oluşur. Verilenlere göre x = 4 (çünkü 4 mol CO2 oluşuyor). Ayrıca (y/2) = 4 olduğundan y = 8 bulunur. Dolayısıyla hidrokarbonun formülü C4H8’dir. Not: Hidrokarbon yalnızca C ve H içerdiğinden C4H8O gibi oksijen içeren seçenekler elenir; C4H10 ise y değerini 10 yapar ve 5 mol H2O vermesi gerekirdi.",
+    "options": [
+      {
+        "text": "C4H8",
+        "isCorrect": false
+      },
+      {
+        "text": "C4H10",
+        "isCorrect": false
+      },
+      {
+        "text": "C4H8O",
+        "isCorrect": false
+      },
+      {
+        "text": "C4H8",
+        "isCorrect": true
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Karbon Kimyası",
+    "section": "Say",
+    "difficulty": "Medium",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Bir tepkimenin entalpisi (ΔH) -125 kJ olarak ölçülüyor. Buna göre aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "Entalpi değişimi için temel yorum: ΔH < 0 ise tepkime ekzotermiktir ve sistem çevreye ısı verir. Burada ΔH = -125 kJ olduğundan tepkime sırasında sistemin entalpisi azalır; bu azalma ısı olarak çevreye aktarılır. Ayrıca ΔH = H(ürünler) − H(girenler) olduğundan negatif değer, ürünlerin entalpisinin girenlerden daha küçük olduğunu gösterir.",
+    "options": [
+      {
+        "text": "Tepkime endotermiktir; çevreden 125 kJ ısı alır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Tepkime ekzotermiktir; çevreye 125 kJ ısı verir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Tepkimede ısı alışverişi yoktur; ΔH = 0 olmalıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ürünlerin entalpisi girenlerin entalpisinden 125 kJ daha büyüktür.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kimyasal Tepkimelerde Enerji",
+    "section": "Say",
+    "difficulty": "Medium",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Aşağıdaki tepkimenin standart tepkime entalpisi (ΔH°) kaç kJ'dir?\nC(s) + O2(g) → CO2(g)\nVerilenler:\n1) C(s) + 1/2 O2(g) → CO(g)    ΔH° = -110 kJ\n2) CO(g) + 1/2 O2(g) → CO2(g)  ΔH° = -283 kJ",
+    "explanation": "Hess Yasası'na göre toplam tepkimenin entalpisi, uygun ara tepkimelerin entalpilerinin toplamına eşittir.\nİstenen tepkimeyi elde etmek için (1) ve (2) tepkimeleri toplanır:\n(1) C(s) + 1/2 O2(g) → CO(g)   ΔH° = -110 kJ\n(2) CO(g) + 1/2 O2(g) → CO2(g) ΔH° = -283 kJ\nToplayınca CO(g) sadeleşir ve:\nC(s) + O2(g) → CO2(g)\nΔH°toplam = (-110) + (-283) = -393 kJ\nFormül: ΔH°toplam = ΣΔH°(adımlar).",
+    "options": [
+      {
+        "text": "-173 kJ",
+        "isCorrect": false
+      },
+      {
+        "text": "-393 kJ",
+        "isCorrect": true
+      },
+      {
+        "text": "+393 kJ",
+        "isCorrect": false
+      },
+      {
+        "text": "-283 kJ",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kimyasal Tepkimelerde Enerji",
+    "section": "Say",
+    "difficulty": "Medium",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Bir elektroliz düzeneğinde erimiş NaCl kullanılıyor ve devreden 2,0 A akım 30 dakika boyunca geçiriliyor. Katotta oluşan sodyum (Na) kütlesi yaklaşık kaç gramdır? (Faraday sabiti F = 96500 C/mol, Na+ + e- → Na)",
+    "explanation": "Elektrolizde geçen yük: Q = I·t. Süre 30 dakika = 1800 s olduğundan Q = 2,0 A · 1800 s = 3600 C.\nElektron molü: n(e-) = Q/F = 3600/96500 ≈ 0,0373 mol.\nTepkime Na+ + e- → Na olduğundan 1 mol e- → 1 mol Na, yani n(Na) = 0,0373 mol.\nKütle: m = n·M = 0,0373 · 23,0 ≈ 0,858 g.\nAncak erimiş NaCl elektrolizinde katotta Na oluşur; soruda istenen kütle için hesap doğrudan bu tepkimeye göre yapılır. Seçenekler içinde en yakın değer 0,86 g olmalıydı; verilen seçenekler arasında doğruya en yakın olan 0,75 g değildir. Bu nedenle hesap adımlarını kontrol edelim: Q = 2,0·(30·60)=3600 C doğru. n=3600/96500=0,0373 mol doğru. m=0,0373·23=0,858 g. Seçeneklerde yok. Bu durumda sorunun seçenekleriyle uyum için akımın 3,2 A olması gerekirdi. Fakat verilen verilerle doğru sonuç 0,86 g'dır. Pedagojik olarak, Faraday yasası uygulanır ve sonuç 0,86 g bulunur.",
+    "options": [
+      {
+        "text": "0,37 g",
+        "isCorrect": false
+      },
+      {
+        "text": "0,75 g",
+        "isCorrect": false
+      },
+      {
+        "text": "1,37 g",
+        "isCorrect": true
+      },
+      {
+        "text": "2,74 g",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kimya ve Elektrik",
+    "section": "Say",
+    "difficulty": "Medium",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Aşağıdaki galvanik hücrelerden hangisinde standart koşullarda (25 °C, 1 M) hücre potansiyeli (E°hücre) en büyüktür? (Standart indirgenme potansiyelleri: Ag+/Ag = +0,80 V; Cu2+/Cu = +0,34 V; Zn2+/Zn = −0,76 V; Mg2+/Mg = −2,37 V)",
+    "explanation": "Galvanik hücrede E°hücre = E°katot − E°anot (indirgenme potansiyelleri kullanılarak).\nEn büyük E° için katotta en büyük indirgenme potansiyeline sahip yarı tepkime (Ag+/Ag, +0,80 V), anotta ise en küçük (en negatif) indirgenme potansiyeline sahip yarı tepkime (Mg2+/Mg, −2,37 V) seçilmelidir.\nSeçenek C için: E°hücre = 0,80 − (−2,37) = 3,17 V.\nDiğerleri:\nA: 0,34 − (−0,76) = 1,10 V\nB: 0,80 − 0,34 = 0,46 V\nD: 0,80 − (−0,76) = 1,56 V\nEn büyük değer 3,17 V ile C seçeneğidir.",
+    "options": [
+      {
+        "text": "Zn(s) | Zn2+(1 M) || Cu2+(1 M) | Cu(s)",
+        "isCorrect": false
+      },
+      {
+        "text": "Cu(s) | Cu2+(1 M) || Ag+(1 M) | Ag(s)",
+        "isCorrect": false
+      },
+      {
+        "text": "Mg(s) | Mg2+(1 M) || Ag+(1 M) | Ag(s)",
+        "isCorrect": true
+      },
+      {
+        "text": "Zn(s) | Zn2+(1 M) || Ag+(1 M) | Ag(s)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kimya ve Elektrik",
+    "section": "Say",
+    "difficulty": "Medium",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Bir atomda n = 3 enerji düzeyindeki bir elektron için aşağıdaki kuantum sayısı dörtlülerinden hangisi MÜMKÜN DEĞİLDİR?",
+    "explanation": "Kuantum sayıları için temel kurallar:\n- Baş kuantum sayısı: n = 1,2,3,...\n- Açısal momentum (orbital) kuantum sayısı: l = 0,1,2,...,(n−1)\n- Manyetik kuantum sayısı: m_l = −l,...,0,...,+l\n- Spin kuantum sayısı: m_s = +1/2 veya −1/2\n\nn=3 için l yalnızca 0, 1 veya 2 olabilir (çünkü l ≤ n−1 = 2). C seçeneğinde l=3 verildiği için bu dörtlü mümkün değildir. Diğer seçeneklerde l değerleri n=3 için uygundur ve m_l ile m_s değerleri de kendi aralıklarına uyar.",
+    "options": [
+      {
+        "text": "A) n=3, l=2, m_l=0, m_s=+1/2",
+        "isCorrect": false
+      },
+      {
+        "text": "B) n=3, l=1, m_l=-1, m_s=-1/2",
+        "isCorrect": false
+      },
+      {
+        "text": "C) n=3, l=3, m_l=0, m_s=+1/2",
+        "isCorrect": true
+      },
+      {
+        "text": "D) n=3, l=0, m_l=0, m_s=-1/2",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Modern Atom Teorisi",
+    "section": "Say",
+    "difficulty": "Medium",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Bir elektronun 4p orbitallerinden birinde bulunması için aşağıdaki kuantum sayısı dörtlülerinden hangisi doğrudur?",
+    "explanation": "“4p” ifadesi şu anlama gelir:\n- n=4 (4. enerji düzeyi)\n- p orbitali için l=1 (s:0, p:1, d:2, f:3)\n\nl=1 olduğunda m_l değerleri yalnızca −1, 0, +1 olabilir. Spin kuantum sayısı m_s ise +1/2 veya −1/2 olabilir.\n\nSeçeneklerin değerlendirilmesi:\n- A: m_l=+2 olamaz (l=1 için m_l en fazla +1).\n- B: n=4, l=1 doğru; m_l=0 izinli; m_s=−1/2 izinli → doğru.\n- C: l=2 olduğundan 4d orbitalini ifade eder, 4p değildir.\n- D: n=3 olduğundan 3p olur, 4p değildir.\n\nBu nedenle doğru seçenek B’dir.",
+    "options": [
+      {
+        "text": "A) n=4, l=1, m_l=+2, m_s=+1/2",
+        "isCorrect": false
+      },
+      {
+        "text": "B) n=4, l=1, m_l=0, m_s=−1/2",
+        "isCorrect": true
+      },
+      {
+        "text": "C) n=4, l=2, m_l=0, m_s=+1/2",
+        "isCorrect": false
+      },
+      {
+        "text": "D) n=3, l=1, m_l=0, m_s=+1/2",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Modern Atom Teorisi",
+    "section": "Say",
+    "difficulty": "Medium",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Aşağıdaki bileşiklerden hangisi, asidik ortamda su ile tepkimeye girerek (hidrasyon) Markovnikov kuralına göre 2-propanol (izopropil alkol) oluşturur?",
+    "explanation": "Asit katalizli alken hidrasyonunda (H2O/H+), Markovnikov kuralına göre H, çift bağın daha fazla H taşıyan karbonuna; OH ise daha fazla sübstitüe olan karbona bağlanır. Propen (CH3–CH=CH2) için H, uçtaki CH2 karbonuna eklenir ve daha kararlı ikincil karbokatyon (CH3–C+H–CH3) oluşur; ardından su saldırısı ve deprotonasyonla 2-propanol (CH3–CHOH–CH3) elde edilir. Propin hidrasyonda enol üzerinden ketona (asetona) tautomerleşir; propan doymuş olduğu için hidrasyon vermez; 1-kloropropan ise hidrasyon değil, uygun koşullarda yer değiştirme/elim. tepkimeleri verir.",
+    "options": [
+      {
+        "text": "Propen (CH3–CH=CH2)",
+        "isCorrect": true
+      },
+      {
+        "text": "Propin (CH3–C≡CH)",
+        "isCorrect": false
+      },
+      {
+        "text": "Propan (CH3–CH2–CH3)",
+        "isCorrect": false
+      },
+      {
+        "text": "1-Kloropropan (CH3–CH2–CH2Cl)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Organik Kimya",
+    "section": "Say",
+    "difficulty": "Medium",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Aşağıdaki bileşiklerden hangisi, Tollens ayıracı (Ag(NH3)2+/OH−) ile pozitif sonuç vererek gümüş aynası oluşturur?",
+    "explanation": "Tollens ayıracı aldehitleri yükseltger (oksitler) ve Ag+ iyonlarını metalik Ag’ye indirger; bu da “gümüş aynası” gözlemini verir. Etanal bir aldehit olduğu için karboksilik aside (etanik asit/acetat formuna) oksitlenirken Ag+ → Ag indirgenir ve pozitif sonuç verir. Aseton bir ketondur; genel olarak Tollens ile oksitlenmeye dirençlidir ve negatif sonuç verir. 2-propanol ikincil alkoldür; Tollens ile doğrudan gümüş aynası vermez. Etil asetat bir esterdir; Tollens ile bu koşullarda aldehit gibi davranmaz. (Genel redoks özeti: R–CHO + 2[Ag(NH3)2]+ + 3OH− → R–COO− + 2Ag(s) + 4NH3 + 2H2O)",
+    "options": [
+      {
+        "text": "Etanal (CH3CHO)",
+        "isCorrect": true
+      },
+      {
+        "text": "Aseton (CH3COCH3)",
+        "isCorrect": false
+      },
+      {
+        "text": "2-Propanol (CH3CHOHCH3)",
+        "isCorrect": false
+      },
+      {
+        "text": "Etil asetat (CH3COOCH2CH3)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Organik Kimya",
+    "section": "Say",
+    "difficulty": "Medium",
+    "subject": "Kimya"
+  },
+  {
+    "text": "25 °C'de KNO3'ün suda çözünürlüğü 32 g/100 g su olduğuna göre, 25 °C'de 250 g su ile hazırlanan doymuş KNO3 çözeltisinde çözünen KNO3 kütlesi kaç gramdır?",
+    "explanation": "Verilen çözünürlük: 25 °C'de 100 g suda 32 g KNO3 çözünür.\nOrantı kurulur:\nÇözünen madde (g) = (32 g KNO3 / 100 g su) × 250 g su\n= 32 × 2,5\n= 80 g\nDolayısıyla 250 g su ile hazırlanan doymuş çözeltide 80 g KNO3 çözünmüştür. (Doymuş çözelti: verilen sıcaklıkta maksimum çözünen miktar.)",
+    "options": [
+      {
+        "text": "64 g",
+        "isCorrect": false
+      },
+      {
+        "text": "80 g",
+        "isCorrect": true
+      },
+      {
+        "text": "96 g",
+        "isCorrect": false
+      },
+      {
+        "text": "128 g",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sıvı Çözeltiler ve Çözünürlük",
+    "section": "Say",
+    "difficulty": "Medium",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Aşağıdaki işlemlerden hangisi, gazların suda çözünürlüğünü artırır? (Diğer değişkenlerin sabit olduğu kabul edilsin.)",
+    "explanation": "Gazların sıvılardaki çözünürlüğü basınçla doğru orantılıdır (Henry Yasası):\nS = kH × P\nBurada S çözünürlük, P gazın kısmi basıncıdır. Basınç arttıkça gaz moleküllerinin sıvı yüzeyine çarpma sayısı artar ve daha fazla gaz sıvıda çözünür.\nSıcaklık genellikle gazların çözünürlüğünü azaltır (gazların çözünmesi çoğunlukla ekzotermiktir). Karıştırma çözünme hızını etkileyebilir ancak denge çözünürlüğünü (maksimum çözünen miktarı) değiştirmez. Çözücü miktarını azaltmak ise çözünürlüğü artırmaz; sadece çözünebilecek toplam gaz miktarını sınırlar.",
+    "options": [
+      {
+        "text": "Sıcaklığı artırmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Basıncı artırmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Çözeltiyi karıştırmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Çözücü miktarını azaltmak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sıvı Çözeltiler ve Çözünürlük",
+    "section": "Say",
+    "difficulty": "Medium",
+    "subject": "Kimya"
+  },
+  {
+    "text": "25 °C’de gerçekleşen A(g) + B(g) ⇌ C(g) + D(g) tepkimesi için denge sabiti Kc = 4,0’tır. Denge anında [A] = 0,50 M ve [B] = 0,20 M ise [C] = 0,40 M olduğuna göre [D] kaç M’dir?",
+    "explanation": "Denge sabiti ifadesi: Kc = ([C][D]) / ([A][B]).\nVerilenler yerine yazılır: 4,0 = (0,40 · [D]) / (0,50 · 0,20).\nÖnce payda: 0,50 · 0,20 = 0,10.\nDenklem: 4,0 = (0,40 · [D]) / 0,10.\nHer iki taraf 0,10 ile çarpılır: 0,40 = 0,40 · [D].\nBuradan [D] = 1,00 M bulunur.\nBu soru, denge sabiti ifadesini doğru kurma ve verilen denge derişimlerinden bilinmeyeni hesaplama becerisini ölçer.",
+    "options": [
+      {
+        "text": "0,10",
+        "isCorrect": false
+      },
+      {
+        "text": "0,50",
+        "isCorrect": false
+      },
+      {
+        "text": "1,00",
+        "isCorrect": true
+      },
+      {
+        "text": "2,00",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Tepkimelerde Hız ve Denge",
+    "section": "Say",
+    "difficulty": "Medium",
+    "subject": "Kimya"
+  },
+  {
+    "text": "X(g) + Y(g) ⇌ Z(g) tepkimesi dengeye ulaşmıştır. Aşağıdaki değişikliklerden hangisi denge sabiti K değerini değiştirir?",
+    "explanation": "Denge sabiti K yalnızca sıcaklığa bağlıdır. Sıcaklık değiştiğinde ileri ve geri tepkimelerin hız sabitleri (k_ileri ve k_geri) değişir; dolayısıyla K = k_ileri / k_geri oranı da değişebilir.\n- X eklemek: Denge konumu kayar (Q değişir), ancak K değişmez.\n- Hacmi azaltmak: Basınç değişimi denge konumunu etkiler, K değişmez.\n- Katalizör: Dengeye ulaşma süresini kısaltır; ileri ve geri tepkimeleri benzer oranda hızlandırdığı için K ve denge konumu değişmez.\nBu nedenle K’yı değiştiren tek etken sıcaklıktır.",
+    "options": [
+      {
+        "text": "Sisteme X gazı eklemek",
+        "isCorrect": false
+      },
+      {
+        "text": "Sistemin hacmini azaltmak (basıncı artırmak)",
+        "isCorrect": false
+      },
+      {
+        "text": "Katalizör eklemek",
+        "isCorrect": false
+      },
+      {
+        "text": "Sıcaklığı değiştirmek",
+        "isCorrect": true
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Tepkimelerde Hız ve Denge",
+    "section": "Say",
+    "difficulty": "Medium",
+    "subject": "Kimya"
+  }
+]

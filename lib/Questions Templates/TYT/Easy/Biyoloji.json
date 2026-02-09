@@ -1,0 +1,314 @@
+[
+  {
+    "text": "Aşağıdakilerden hangisi canlıların ortak özelliklerinden biridir?",
+    "explanation": "Canlıların en temel ortak özelliklerinden biri hücresel yapıya sahip olmalarıdır; tüm canlılar en az bir hücreden oluşur (tek hücreli veya çok hücreli). Eşeyli üreme tüm canlılarda zorunlu değildir (eşeysiz üreyenler vardır). Klorofil yalnızca fotosentez yapan bazı canlılarda bulunur. Solunum ise oksijenli ya da oksijensiz olabilir; bu nedenle yalnızca oksijenli solunum tüm canlılar için geçerli değildir.",
+    "options": [
+      {
+        "text": "Hücrelerden oluşma",
+        "isCorrect": true
+      },
+      {
+        "text": "Her zaman eşeyli üreme yapma",
+        "isCorrect": false
+      },
+      {
+        "text": "Mutlaka klorofil bulundurma",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece oksijenli solunum yapma",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Canlılar Dünyası",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdaki canlı gruplarından hangisi prokaryot hücre yapısına sahiptir?",
+    "explanation": "Prokaryot hücrelerde zarla çevrili çekirdek ve zarlı organeller bulunmaz. Bakteriler (ve arkeler) prokaryottur. Mantarlar, bitkiler ve hayvanlar ise çekirdek ve zarlı organellere sahip oldukları için ökaryot canlılardır. Bu nedenle doğru seçenek bakterilerdir.",
+    "options": [
+      {
+        "text": "Bakteriler",
+        "isCorrect": true
+      },
+      {
+        "text": "Mantarlar",
+        "isCorrect": false
+      },
+      {
+        "text": "Bitkiler",
+        "isCorrect": false
+      },
+      {
+        "text": "Hayvanlar",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Canlılar Dünyası",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir ekosistemde enerji akışıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "Ekosistemlerde enerji akışı tek yönlüdür: Güneş enerjisi üreticiler (ototroflar) tarafından kimyasal enerjiye dönüştürülür, ardından tüketicilere aktarılır. Her trofik düzeyde canlılar solunum ve metabolik faaliyetler sonucu enerjinin önemli bir kısmını ısı olarak çevreye verir; bu nedenle üst trofik düzeylere aktarılan enerji azalır. Buna karşılık madde (ör. karbon, azot) döngülerle tekrar kullanılabilir. Ayrıştırıcılar organik maddeleri inorganik maddelere çevirerek madde döngüsüne katkı sağlar; ancak enerjiyi üreticilere geri döndürmezler.",
+    "options": [
+      {
+        "text": "Enerji, üreticilerden tüketicilere doğru tek yönlü akar ve her trofik düzeyde bir kısmı ısı olarak kaybedilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Enerji, madde gibi ekosistemde sürekli döngü yapar ve kaybolmaz.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ayrıştırıcılar enerjiyi üreticilere geri kazandırarak enerji döngüsünü tamamlar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Trofik düzey sayısı arttıkça üst düzeylerdeki kullanılabilir enerji artar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi küresel ısınmayı artıran sera gazlarına insan etkinlikleriyle en doğrudan katkı sağlayan durumlardan biridir?",
+    "explanation": "Küresel ısınmanın temel nedenlerinden biri, atmosferde sera gazlarının (özellikle CO2, CH4 ve N2O) artmasıdır. Fosil yakıtların yakılması, büyük miktarda CO2 salınmasına yol açarak sera etkisini güçlendirir ve ortalama sıcaklıkların yükselmesine katkı sağlar. Fotosentez ise CO2 tüketip O2 üretir; bu nedenle sera gazı artışına doğrudan katkı sağlamaz. Gelgitler doğal bir olaydır. Ayrıştırıcılar karbon döngüsünde rol oynasa da seçenekler içinde insan kaynaklı sera gazı artışına en doğrudan örnek fosil yakıt yakımıdır.",
+    "options": [
+      {
+        "text": "Fosil yakıtların (kömür, petrol, doğal gaz) yakılmasıyla atmosfere CO2 salınması",
+        "isCorrect": true
+      },
+      {
+        "text": "Fotosentez yapan bitkilerin gündüz saatlerinde oksijen üretmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Okyanuslarda gelgit olaylarının gerçekleşmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Toprakta ayrıştırıcıların organik maddeleri mineral maddelere dönüştürmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdaki organellerden hangisi protein sentezinde doğrudan görev alır?",
+    "explanation": "Protein sentezi (çeviri/translasyon) ribozomlarda gerçekleşir. Ribozom, mRNA üzerindeki kodonları okuyarak uygun amino asitleri bir araya getirir ve polipeptit (protein) zincirini oluşturur. Lizozom hücre içi sindirimde, koful depolama ve osmotik dengede, sentrozom ise hücre bölünmesinde iğ ipliklerinin oluşumunda görev alır.",
+    "options": [
+      {
+        "text": "Ribozom",
+        "isCorrect": true
+      },
+      {
+        "text": "Lizozom",
+        "isCorrect": false
+      },
+      {
+        "text": "Koful",
+        "isCorrect": false
+      },
+      {
+        "text": "Sentrozom",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Hücre",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi hücre zarının temel görevlerinden biridir?",
+    "explanation": "Hücre zarı seçici geçirgendir; hangi maddelerin hücreye gireceğini ve hücreden çıkacağını kontrol ederek hücrenin iç dengesinin (homeostazi) korunmasına yardımcı olur. ATP üretiminin büyük kısmı ökaryot hücrelerde mitokondride gerçekleşir. Kalıtsal bilgi DNA üzerinde bulunur (ökaryotlarda çekirdekte). Sindirim enzimleri ise ribozomlarda sentezlenir ve lizozom gibi organellerde görev yapabilir; hücre zarının temel görevi enzim üretmek değildir.",
+    "options": [
+      {
+        "text": "Hücreye madde giriş-çıkışını seçici geçirgenlikle düzenlemek",
+        "isCorrect": true
+      },
+      {
+        "text": "Hücrede ATP üretiminin büyük kısmını gerçekleştirmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Kalıtsal bilgiyi depolamak ve aktarmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Hücre içi sindirim enzimlerini üretmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Hücre",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Mitoz bölünmenin temel sonucu aşağıdakilerden hangisidir?",
+    "explanation": "Mitoz bölünme, büyüme, gelişme, yenilenme ve tek hücreli canlılarda eşeysiz üreme için gerçekleşir. Mitozda DNA eşlenmesinden sonra çekirdek ve sitoplazma bölünmesiyle iki yavru hücre oluşur. Bu yavru hücrelerin kromozom sayısı ana hücreyle aynıdır ve genetik olarak (mutasyon gibi istisnalar dışında) ana hücreyle aynı bilgiyi taşırlar. Kromozom sayısının yarıya inmesi ve genetik çeşitliliğin artması mayozun özelliğidir.",
+    "options": [
+      {
+        "text": "Kromozom sayısı yarıya iner ve genetik çeşitlilik artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "İki yavru hücre oluşur ve yavru hücreler ana hücreyle genetik olarak aynıdır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Dört yavru hücre oluşur ve her biri farklı genetik yapıya sahiptir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece eşey ana hücrelerinde gerçekleşir ve gamet oluşumunu sağlar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Hücre Bölünmeleri ve Üreme",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Mayoz bölünmenin üreme açısından en önemli katkısı aşağıdakilerden hangisidir?",
+    "explanation": "Mayoz bölünme, eşeyli üreyen canlılarda üreme ana hücrelerinden gametlerin (sperm ve yumurta) oluşmasını sağlar. Mayozda kromozom sayısı yarıya iner (n) ve böylece döllenme sırasında iki gametin birleşmesiyle türün kromozom sayısı (2n) korunur. Ayrıca parça değişimi (crossing-over) ve homolog kromozomların bağımsız dağılımı gibi mekanizmalar genetik çeşitliliği artırır. Vücut hücrelerinin onarımı ve büyüme mitozla ilişkilidir; tek hücrelilerde klon birey oluşumu ise genellikle mitoz temellidir.",
+    "options": [
+      {
+        "text": "Vücut hücrelerinin onarılmasını sağlar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kromozom sayısını iki katına çıkararak büyümeyi sağlar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Gametleri oluşturarak eşeyli üremeyi mümkün kılar ve genetik çeşitliliğe katkı sağlar.",
+        "isCorrect": true
+      },
+      {
+        "text": "Tek hücreli canlılarda bölünerek yeni bireyler oluşturur ve her zaman klon bireyler meydana getirir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Hücre Bölünmeleri ve Üreme",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Kalıtımın genel ilkelerine göre aşağıdakilerden hangisi “genotip” kavramını en doğru şekilde tanımlar?",
+    "explanation": "Genotip, bir canlının belirli bir karaktere (ör. göz rengi) ait genetik yapısını, yani o karakteri belirleyen alel kombinasyonunu ifade eder (ör. AA, Aa, aa). Fenotip ise genotipin çevre ile etkileşimi sonucu ortaya çıkan gözlenebilir özelliktir (ör. kahverengi göz). Popülasyonda görülme sıklığı genotip/fenotip frekansı ile ilgilidir; sonradan kazanılan özellikler ise kalıtımın temel tanımı içinde genotip olarak değerlendirilmez.",
+    "options": [
+      {
+        "text": "Bir canlının belirli bir karaktere ait alel (gen) dizilimi",
+        "isCorrect": true
+      },
+      {
+        "text": "Bir canlının dış görünüşte gözlenen özelliklerinin tamamı",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir popülasyonda bir karakterin görülme sıklığı",
+        "isCorrect": false
+      },
+      {
+        "text": "Çevrenin etkisiyle sonradan kazanılan özelliklerin bütünü",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kaltman Genel İlkeleri",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Mendel’in ayrılma (segregasyon) ilkesine göre aşağıdakilerden hangisi doğrudur?",
+    "explanation": "Ayrılma (segregasyon) ilkesine göre diploit bir bireyde bir karakter için bulunan iki alel, mayoz bölünme sırasında birbirinden ayrılır; her gamet bu alellerden yalnızca birini taşır. Böylece döllenme ile yavruda aleller yeniden çift hâle gelir. Baskınlık, alelin popülasyondaki sıklığıyla ilgili değildir. Bağlı genler (aynı kromozomda yakın genler) çoğu zaman birlikte aktarılabilse de crossing-over nedeniyle her zaman birlikte kalıtılmaz. Ayrıca fenotip çoğu özellikte çevre etkisiyle şekillenebilir.",
+    "options": [
+      {
+        "text": "Bir karaktere ait aleller mayoz sırasında birbirinden ayrılır ve gametlere ayrı ayrı gider.",
+        "isCorrect": true
+      },
+      {
+        "text": "Baskın alel her zaman popülasyonda en fazla bulunan aleldir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Aynı kromozom üzerindeki tüm genler her zaman birlikte kalıtılır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Fenotip, çevreden bağımsız olarak yalnızca genotip tarafından belirlenir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kaltman Genel İlkeleri",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi biyolojinin temel inceleme alanlarından biri değildir?",
+    "explanation": "Biyoloji; canlıların yapısını (hücre, doku, organ), işleyişini (metabolizma, homeostazi), kalıtımını (DNA, genler) ve çevreyle ilişkilerini (ekoloji) inceler. Gezegenlerin yörünge hareketleri ise astronominin/fiziğin konusudur ve biyolojinin temel inceleme alanına girmez.",
+    "options": [
+      {
+        "text": "Canlıların yapısı ve işleyişi",
+        "isCorrect": false
+      },
+      {
+        "text": "Canlıların çevreleriyle ilişkileri",
+        "isCorrect": false
+      },
+      {
+        "text": "Canlıların kalıtım ve çeşitliliği",
+        "isCorrect": false
+      },
+      {
+        "text": "Gezegenlerin yörünge hareketleri",
+        "isCorrect": true
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Yaşam Bilimi Biyoloji",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi canlıların ortak özelliklerinden biridir?",
+    "explanation": "Üreme, canlıların nesillerini devam ettirmesini sağlayan ortak bir özelliktir (türün devamı için gereklidir). Fotosentez ve kloroplast bulundurma yalnızca bazı canlılarda (bitkiler, bazı protistler ve bakteriler) görülür. Hareket etme ise tüm canlılarda aynı şekilde gözlenmez; bitkiler yer değiştirme hareketi yapmaz ancak büyüme ve yönelim gibi hareketler gösterebilir. Bu nedenle tüm canlılar için kesin ortak özellik olarak en uygun seçenek üremedir.",
+    "options": [
+      {
+        "text": "Fotosentez yapma",
+        "isCorrect": false
+      },
+      {
+        "text": "Hareket etme",
+        "isCorrect": false
+      },
+      {
+        "text": "Üreme",
+        "isCorrect": true
+      },
+      {
+        "text": "Kloroplast bulundurma",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Yaşam Bilimi Biyoloji",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  }
+]

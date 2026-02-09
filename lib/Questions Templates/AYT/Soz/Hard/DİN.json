@@ -1,0 +1,29 @@
+[
+  {
+    "text": "İslam düşünce tarihinde, insanın fiillerinin yaratıcısının Allah olduğunu, insanın ise bu fiilleri 'kesb' (kazanma) yoluyla elde ettiğini savunan görüş aşağıdaki mezheplerden hangisine aittir?",
+    "explanation": "Bu görüş, Eş'arî mezhebinin temel prensiplerinden biridir. Eş'arîlere göre, mutlak yaratıcı Allah'tır; insan irade ve güç (istitaat) sahibi olsa da fiilin yaratılması Allah'a aittir. İnsan, kendi iradesiyle bir tercihte bulunur ve bu tercih sonucu Allah'ın yarattığı fiili 'kesb' eder, yani kazanmış olur. Bu, Cebriye ve Mutezile mezheplerinin görüşlerinden ayrılır.",
+    "options": [
+      {
+        "text": "Eş'arîlik",
+        "isCorrect": true
+      },
+      {
+        "text": "Mâtürîdîlik",
+        "isCorrect": false
+      },
+      {
+        "text": "Mutezile",
+        "isCorrect": false
+      },
+      {
+        "text": "Cebriye",
+        "isCorrect": false
+      }
+    ],
+    "topic": "İnançla İlgili Meseleler",
+    "exam": "AYT",
+    "section": "Soz",
+    "difficulty": "Zor",
+    "subject": "Din Kültürü"
+  }
+]

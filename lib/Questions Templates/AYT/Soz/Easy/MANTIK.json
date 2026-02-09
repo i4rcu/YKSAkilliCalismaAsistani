@@ -1,0 +1,218 @@
+[
+  {
+    "text": "Klasik mantıkta aşağıdakilerden hangisi \"kıyas\"ın (sillojizmin) temel unsurlarından biri değildir?",
+    "explanation": "Klasik mantıkta kıyas (sillojizm) üç terimle kurulur: büyük terim (sonuç önermesinin yüklemi), küçük terim (sonuç önermesinin öznesi) ve orta terim (öncüllerde yer alıp sonucu bağlayan terim). \"Önerme değeri/doğruluk değeri\" ise daha çok modern (sembolik) mantıkta önermelerin doğru/yanlış oluşunu ifade eden bir kavramdır; kıyasın temel unsurları arasında sayılmaz.",
+    "options": [
+      {
+        "text": "Büyük terim",
+        "isCorrect": false
+      },
+      {
+        "text": "Küçük terim",
+        "isCorrect": false
+      },
+      {
+        "text": "Orta terim",
+        "isCorrect": false
+      },
+      {
+        "text": "Önerme değeri (doğruluk değeri)",
+        "isCorrect": true
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Klasik Mantık",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Aşağıdaki önermelerden hangisi klasik mantıkta \"tümel olumlu\" (A tipi) önermeye örnektir?",
+    "explanation": "Klasik mantıkta kategorik önermeler nicelik ve nitelik bakımından sınıflanır. A tipi (tümel olumlu) önerme biçimi \"Bütün S'ler P'dir\" şeklindedir. Seçeneklerde \"Bütün insanlar ölümlüdür.\" ifadesi bu kalıba uyar. Diğerleri sırasıyla: \"Bazı S'ler P'dir\" (tikel olumlu, I), \"Hiçbir S P değildir\" (tümel olumsuz, E) ve \"Bazı S'ler P değildir\" (tikel olumsuz, O) örnekleridir.",
+    "options": [
+      {
+        "text": "Bazı öğrenciler çalışkandır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Hiçbir kuş memeli değildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bütün insanlar ölümlüdür.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bazı kitaplar ilginç değildir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Klasik Mantık",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Mantık ve dil bağlamında aşağıdakilerden hangisi “önerme”dir?",
+    "explanation": "Önerme, doğru ya da yanlış olabilen (doğruluk değeri taşıyan) cümledir. “Ankara Türkiye’nin başkentidir.” cümlesi doğrulanabilir/yanlışlanabilir olduğu için önermedir. Emir cümleleri (“Kapıyı kapat!”), dilek/temenni cümleleri (“Keşke…”), ünlem/duygu bildiren ifadeler (“Ne kadar güzel!”) doğruluk değeri taşımadığından önerme değildir.",
+    "options": [
+      {
+        "text": "Ankara Türkiye’nin başkentidir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Kapıyı kapat!",
+        "isCorrect": false
+      },
+      {
+        "text": "Keşke yarın tatil olsa.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bu kitap ne kadar güzel!",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Mantık ve Dil",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi “çok anlamlılık (çok anlamlı sözcük)” durumuna örnektir?",
+    "explanation": "Çok anlamlılık, aynı sözcüğün bağlama göre birden fazla anlama gelebilmesidir. “Yüz” sözcüğü bağlama göre “insanın yüzü”, “100 sayısı” veya “yüzmek” eylemiyle ilgili anlamlarda kullanılabildiği için çok anlamlılığa örnektir. Diğer seçeneklerdeki sözcükler temel kullanımda tek bir anlama işaret eder ve çok anlamlılık örneği oluşturmaz.",
+    "options": [
+      {
+        "text": "“Yüz” kelimesi: insanın yüzü / sayı olarak yüz / yüzmek fiiliyle ilişkili kullanım",
+        "isCorrect": true
+      },
+      {
+        "text": "“Bekâr” kelimesi: evli olmayan",
+        "isCorrect": false
+      },
+      {
+        "text": "“Üçgen” kelimesi: üç kenarlı geometrik şekil",
+        "isCorrect": false
+      },
+      {
+        "text": "“Kırmızı” kelimesi: bir renk adı",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Mantık ve Dil",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Mantık (lojik) disiplininin temel amacı aşağıdakilerden hangisidir?",
+    "explanation": "Mantık, akıl yürütmelerin (çıkarımların) geçerli olup olmadığını inceleyen ve doğru düşünmenin kurallarını ortaya koyan bir disiplindir. Bu nedenle amacı; düşünme süreçlerini düzenlemek, argümanları analiz etmek ve çıkarımların geçerliliğini değerlendirmektir. Deneyle doğa olaylarını açıklamak bilimlerin (özellikle doğa bilimlerinin), toplumsal kurumları betimlemek sosyolojinin, estetik değer ölçmek ise estetiğin alanına girer.",
+    "options": [
+      {
+        "text": "Doğru düşünmenin kurallarını belirleyerek akıl yürütmeleri değerlendirmek",
+        "isCorrect": true
+      },
+      {
+        "text": "Doğa olaylarının nedenlerini deneyle açıklamak",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal kurumların işleyişini betimlemek",
+        "isCorrect": false
+      },
+      {
+        "text": "Sanatsal eserlerin estetik değerini ölçmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Mantığa Giriş",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi bir \"önerme\"dir?",
+    "explanation": "Önerme, doğru ya da yanlış olabilen bildirici cümledir. \"Ankara Türkiye'nin başkentidir.\" ifadesi doğruluk değeri taşıdığı için önermedir (doğrudur). \"Kapıyı kapat!\" bir emir cümlesidir; \"Bugün hava nasıl?\" soru cümlesidir; \"Keşke yarın tatil olsa.\" ise dilek/temenni bildirir. Bu tür cümleler doğru-yanlış değeri taşımadığından önerme sayılmaz.",
+    "options": [
+      {
+        "text": "Kapıyı kapat!",
+        "isCorrect": false
+      },
+      {
+        "text": "Bugün hava nasıl?",
+        "isCorrect": false
+      },
+      {
+        "text": "Ankara Türkiye'nin başkentidir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Keşke yarın tatil olsa.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Mantığa Giriş",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi “Eğer yağmur yağıyorsa, yerler ıslaktır.” önermesinin sembolik mantık gösterimidir? (Y: Yağmur yağıyor, I: Yerler ıslak)",
+    "explanation": "“Eğer ..., o hâlde ...” yapısı koşullu (implikasyon) önermeyi ifade eder ve sembolik mantıkta “→” ile gösterilir. Burada öncül (koşul) Y: “Yağmur yağıyor”, sonuç I: “Yerler ıslak” olduğundan doğru gösterim Y → I’dir. Diğer seçenekler farklı bağlaçları temsil eder: ∧ (ve), ∨ (veya), ¬ (değil).",
+    "options": [
+      {
+        "text": "Y → I",
+        "isCorrect": true
+      },
+      {
+        "text": "Y ∧ I",
+        "isCorrect": false
+      },
+      {
+        "text": "Y ∨ I",
+        "isCorrect": false
+      },
+      {
+        "text": "¬Y → I",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sembolik Mantık",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "p önermesi “Bugün ders var.” olsun. Aşağıdakilerden hangisi ¬p ifadesinin doğru Türkçe karşılığıdır?",
+    "explanation": "¬ (değilleme) bağlacı, bir önermenin doğruluk değerini tersine çevirir. p: “Bugün ders var.” ise ¬p: “Bugün ders yok.” anlamına gelir. “Var ve yok” (çelişki) p ∧ ¬p olur; “varsa yoktur” p → ¬p olur; “var ya da yok” p ∨ ¬p (tautoloji) olur. Bu nedenle doğru seçenek “Bugün ders yok.”tur.",
+    "options": [
+      {
+        "text": "Bugün ders yok.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bugün ders var ve yok.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bugün ders varsa, yoktur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bugün ders var ya da yok.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sembolik Mantık",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "MANTIK"
+  }
+]

@@ -1,0 +1,886 @@
+[
+  {
+    "text": "Aşağıdakilerden hangisi atmosferin Dünya üzerindeki sıcaklık dağılışına etkilerinden biridir?",
+    "explanation": "Atmosfer, Güneş’ten gelen kısa dalga ışınların bir kısmını geçirirken, yerden yayılan uzun dalga (ısı) ışınlarının bir bölümünü tutar ve geri yansıtır (sera etkisi). Bu durum gece soğumasını sınırlandırır, gündüz aşırı ısınmayı da azaltır. Sonuç olarak gündüz-gece sıcaklık farkı atmosferin varlığıyla genellikle daha küçük olur. Diğer seçenekler atmosferin sıcaklıkla ilgili gerçek etkileri değildir.",
+    "options": [
+      {
+        "text": "Gündüz ve gece arasındaki sıcaklık farkını azaltması",
+        "isCorrect": true
+      },
+      {
+        "text": "Yerçekimini ortadan kaldırması",
+        "isCorrect": false
+      },
+      {
+        "text": "Dünya’nın eksen eğikliğini değiştirmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Güneş’in Dünya’ya olan uzaklığını artırması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Atmosfer ve Sıcaklık",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aynı enlemde bulunan iki merkezden deniz seviyesine yakın olanın, yüksek bir platoya göre genellikle daha sıcak olmasının temel nedeni aşağıdakilerden hangisidir?",
+    "explanation": "Sıcaklık, yükselti arttıkça genellikle azalır. Bunun temel nedeni, yükseldikçe hava basıncının ve yoğunluğunun düşmesi; havanın daha az ısı tutması ve yerden ısınmanın zayıflamasıdır. Bu yüzden deniz seviyesine yakın alanlar, aynı enlemdeki yüksek platolara göre çoğu zaman daha sıcaktır. Güneş’e uzaklık farkı yükseltiyle ihmal edilecek kadar küçüktür; dönüş hızı ve deniz etkisi ise bu genel kuralın temel açıklaması değildir.",
+    "options": [
+      {
+        "text": "Yükseldikçe hava basıncının ve yoğunluğunun azalması nedeniyle ısınmanın azalması",
+        "isCorrect": true
+      },
+      {
+        "text": "Yükseldikçe Güneş’e olan uzaklığın çok artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Yüksek yerlerde Dünya’nın kendi ekseni etrafındaki dönüş hızının artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Yüksek yerlerde deniz etkisinin her zaman daha güçlü olması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Atmosfer ve Sıcaklık",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi rüzgârın oluşumunu en doğru şekilde açıklar?",
+    "explanation": "Rüzgâr, basınç farkı nedeniyle oluşur. Yeryüzünde hava, yüksek basınç merkezlerinden (hava daha yoğun ve genellikle alçalıcıdır) alçak basınç merkezlerine (hava daha az yoğun ve genellikle yükselici) doğru yatay olarak hareket eder. Bu yatay hava akımı rüzgâr olarak adlandırılır. Seçenek B yönü ters verdiği için yanlıştır. C ve D ise rüzgârın temel nedeni olan basınç farkını doğru ifade etmez.",
+    "options": [
+      {
+        "text": "Havanın yüksek basınç alanından alçak basınç alanına doğru yatay hareket etmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Havanın alçak basınç alanından yüksek basınç alanına doğru yatay hareket etmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Havanın denizden karaya doğru her zaman dikey yükselmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Havanın sıcaklık farkı olmadan kendiliğinden dönerek hareket etmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Basınç ve Rüzgarlar",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi alçak basınç alanlarının temel özelliklerinden biridir?",
+    "explanation": "Alçak basınç alanlarında hava genellikle ısınır, genleşir ve yoğunluğu azalır; bu nedenle yükselici hava hareketleri görülür. Yükselen hava soğuyarak yoğuşmaya elverişli hâle geldiği için bulutlanma ve yağış olasılığı artar. Yüksek basınçta ise hava alçalıcıdır ve genellikle açık hava koşulları görülür (B yanlıştır). C, yüksek basınç koşullarını çağrıştırır. D ise yüksek basınçta rüzgârların merkezden çevreye dağılmasıyla ilişkilidir; alçak basınçta rüzgârlar çevreden merkeze doğru yönelme eğilimindedir.",
+    "options": [
+      {
+        "text": "Havanın yükselici hareket göstermesi ve bulutlanma/yağış ihtimalinin artması",
+        "isCorrect": true
+      },
+      {
+        "text": "Havanın alçalıcı hareket göstermesi ve havanın genellikle açık olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Havanın yoğunluğunun artması ve sıcaklığın düşmesiyle basıncın yükselmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Rüzgârların her zaman merkezden çevreye doğru dağılması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Basınç ve Rüzgarlar",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi Türkiye'nin komşusu olan bir ülkedir?",
+    "explanation": "Türkiye'nin kara sınırı bulunan komşuları arasında Bulgaristan ve Yunanistan (batı), Gürcistan, Ermenistan, Azerbaycan (Nahçıvan), İran (doğu) ile Irak ve Suriye (güney) yer alır. İspanya, İtalya ve Portekiz ise Türkiye ile kara sınırı olmayan, Avrupa'nın batı ve güneyinde bulunan ülkelerdir.",
+    "options": [
+      {
+        "text": "Bulgaristan",
+        "isCorrect": true
+      },
+      {
+        "text": "İspanya",
+        "isCorrect": false
+      },
+      {
+        "text": "İtalya",
+        "isCorrect": false
+      },
+      {
+        "text": "Portekiz",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bölgeler ve Ülkeler",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki ülkelerden hangisi Afrika kıtasında yer alır?",
+    "explanation": "Mısır, Afrika kıtasının kuzeydoğusunda yer alan bir ülkedir ve Akdeniz ile Kızıldeniz'e kıyısı bulunur. Japonya Asya'da, Arjantin Güney Amerika'da, Norveç ise Avrupa'da yer alır. Bu soru, ülkeleri kıtalara göre sınıflandırma becerisini ölçer.",
+    "options": [
+      {
+        "text": "Mısır",
+        "isCorrect": true
+      },
+      {
+        "text": "Japonya",
+        "isCorrect": false
+      },
+      {
+        "text": "Arjantin",
+        "isCorrect": false
+      },
+      {
+        "text": "Norveç",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bölgeler ve Ülkeler",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi Türkiye’nin mutlak (matematik) konumunun bir sonucudur?",
+    "explanation": "Mutlak (matematik) konum; bir yerin enlem ve boylam değerleriyle belirlenmesidir. Türkiye 36°–42° Kuzey enlemleri arasında yer aldığı için orta kuşakta bulunur ve bu durum dört mevsimin belirgin yaşanmasına neden olur. Üç tarafının denizlerle çevrili olması, boğazlara sahip olması ve yer şekillerinin engebeli olması ise göreceli (özel) konumla ilgilidir.",
+    "options": [
+      {
+        "text": "Dört mevsimin belirgin olarak yaşanması",
+        "isCorrect": true
+      },
+      {
+        "text": "Üç tarafının denizlerle çevrili olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Boğazlara sahip olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Yer şekillerinin engebeli olması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Coğrafi Konum",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi bir yerin göreceli (özel) konumunu belirlemede kullanılan bir özelliktir?",
+    "explanation": "Göreceli (özel) konum; bir yerin çevresindeki unsurlara (denizler, komşu ülkeler, ulaşım yolları, boğazlar, yer şekilleri vb.) göre konumunu ifade eder. Ekvator’a uzaklık, başlangıç meridyenine uzaklık ve enlem derecesi ise mutlak (matematik) konumun belirlenmesinde kullanılır.",
+    "options": [
+      {
+        "text": "Ekvator’a olan uzaklığı",
+        "isCorrect": false
+      },
+      {
+        "text": "Başlangıç meridyenine olan uzaklığı",
+        "isCorrect": false
+      },
+      {
+        "text": "Komşu ülkelere ve denizlere göre konumu",
+        "isCorrect": true
+      },
+      {
+        "text": "Bulunduğu enlem derecesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Coğrafi Konum",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi deprem sırasında yapılması gereken doğru davranıştır?",
+    "explanation": "Deprem sırasında en güvenli temel davranış “Çök–Kapan–Tutun”dur. Bu yöntem, düşen cisimlerden korunmayı ve sarsıntı bitene kadar güvenli bir pozisyonda kalmayı amaçlar. Merdivenlere koşmak, asansör kullanmak veya balkona çıkmak; düşme, sıkışma ve cam/enkaz yaralanmaları riskini artırır. Sarsıntı geçtikten sonra kontrollü şekilde tahliye edilmelidir.",
+    "options": [
+      {
+        "text": "Sağlam bir eşyanın yanında/altında “Çök–Kapan–Tutun” uygulamak",
+        "isCorrect": true
+      },
+      {
+        "text": "Panikle merdivenlere koşup binayı hızla terk etmeye çalışmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Asansörü kullanarak en kısa yoldan aşağı inmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Balkona çıkıp dışarıyı izlemek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Doğal Afetler",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi heyelan (toprak kayması) riskini artıran temel bir etkendir?",
+    "explanation": "Heyelan, özellikle eğimli arazilerde toprağın suya doymasıyla (aşırı yağış, kar erimesi) zeminin dayanımının azalması sonucu meydana gelir. Su, toprağın ağırlığını artırır ve sürtünmeyi azaltarak kütlenin yamaç aşağı hareket etmesini kolaylaştırır. Deniz seviyesinin yükselmesi daha çok kıyı taşkınlarıyla ilişkilidir; düz arazilerde ise heyelan olasılığı genellikle daha düşüktür.",
+    "options": [
+      {
+        "text": "Eğimli yamaçlarda aşırı yağışla toprağın suya doyması",
+        "isCorrect": true
+      },
+      {
+        "text": "Deniz seviyesinin yükselmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Günlük sıcaklık farkının az olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Yer şekillerinin tamamen düz olması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Doğal Afetler",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Dünya’nın kendi ekseni etrafında dönmesinin (günlük hareket) doğrudan sonucu aşağıdakilerden hangisidir?",
+    "explanation": "Dünya, kendi ekseni etrafında yaklaşık 24 saatte bir döner. Bu dönüş sırasında Güneş ışınları Dünya’nın yalnızca bir yarımküresini aydınlatır; aydınlık olan kısımda gündüz, karanlıkta kalan kısımda gece yaşanır. Mevsimler ve ekinokslar Dünya’nın Güneş etrafındaki dolanımı ve eksen eğikliği ile ilgilidir; yılın 365 gün sürmesi de dolanım hareketinin sonucudur.",
+    "options": [
+      {
+        "text": "Gece ve gündüzün oluşması",
+        "isCorrect": true
+      },
+      {
+        "text": "Mevsimlerin oluşması",
+        "isCorrect": false
+      },
+      {
+        "text": "Yılın 365 gün sürmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Ekinoks tarihlerinin ortaya çıkması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Dünya’nın Şekli ve Hareketleri",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Dünya’nın kutuplardan basık, Ekvator’dan şişkin olmasının temel nedeni aşağıdakilerden hangisidir?",
+    "explanation": "Dünya kendi ekseni etrafında döndüğü için merkezkaç etkisi oluşur. Bu etki Ekvator’da en fazla, kutuplarda en azdır. Ekvator’da merkezkaç etkisinin daha büyük olması, Dünya’nın bu bölgede dışa doğru şişkinleşmesine; kutuplarda ise daha az olması, kutupların basık kalmasına yol açar. Eksen eğikliği ve Güneş etrafındaki dolanım ise daha çok mevsimler ve yıl içindeki değişimler ile ilişkilidir.",
+    "options": [
+      {
+        "text": "Dünya’nın kendi ekseni etrafında dönmesi sonucu merkezkaç etkisinin Ekvator’da daha fazla olması",
+        "isCorrect": true
+      },
+      {
+        "text": "Dünya’nın Güneş’e olan uzaklığının yıl içinde değişmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Dünya’nın eksen eğikliğinin 23°27′ olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Dünya’nın Güneş etrafında elips yörüngede dolanması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Dünya’nın Şekli ve Hareketleri",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi birincil (primer) ekonomik faaliyetlere örnektir?",
+    "explanation": "Birincil (primer) ekonomik faaliyetler, doğrudan doğal çevreden hammadde elde etmeye dayalı faaliyetlerdir. Tarım, hayvancılık, ormancılık, balıkçılık ve madencilik bu gruba girer. Buğday tarımı doğal koşullardan yararlanarak üretim yaptığı için birincil faaliyettir. Otomobil montajı sanayi (ikincil), bankacılık ve turizm ise hizmet (üçüncül) sektörüne örnektir.",
+    "options": [
+      {
+        "text": "Buğday tarımı",
+        "isCorrect": true
+      },
+      {
+        "text": "Otomobil montajı",
+        "isCorrect": false
+      },
+      {
+        "text": "Bankacılık hizmetleri",
+        "isCorrect": false
+      },
+      {
+        "text": "Turizm işletmeciliği",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ekonomik Faaliyetler",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi ikincil (sekonder) ekonomik faaliyetlere örnek olarak gösterilebilir?",
+    "explanation": "İkincil (sekonder) ekonomik faaliyetler, birincil faaliyetlerle elde edilen hammaddelerin işlenerek ürüne dönüştürüldüğü sanayi ve inşaat gibi alanları kapsar. Süt ürünleri fabrikasında peynir üretilmesi, hammaddenin (süt) işlenmesiyle yeni bir ürün elde edildiği için ikincil faaliyettir. Demir cevheri çıkarılması madencilik olduğundan birincil; sigortacılık ve tur düzenleme ise hizmet sektörü olduğundan üçüncül faaliyetlerdir.",
+    "options": [
+      {
+        "text": "Demir cevheri çıkarılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Süt ürünleri fabrikasında peynir üretilmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Sigortacılık hizmeti verilmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Rehberlik hizmetiyle tur düzenlenmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ekonomik Faaliyetler",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir haritanın ölçeği 1/200.000 ise haritada 1 cm ile gerçekte kaç km gösterilir?",
+    "explanation": "Kesir ölçek 1/200.000 demek, haritada 1 birim uzunluğun gerçekte 200.000 birim olduğu anlamına gelir. \nFormül: Gerçek uzunluk = Harita uzunluğu × Payda.\nHesap: 1 cm × 200.000 = 200.000 cm.\nBirim dönüşümü: 100.000 cm = 1 km olduğundan 200.000 cm = 2 km.\nBu nedenle doğru cevap 2 km’dir.",
+    "options": [
+      {
+        "text": "2 km",
+        "isCorrect": true
+      },
+      {
+        "text": "20 km",
+        "isCorrect": false
+      },
+      {
+        "text": "200 km",
+        "isCorrect": false
+      },
+      {
+        "text": "0,2 km",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Harita Bilgisi",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi izohips (eş yükselti eğrisi) haritalarının temel özelliklerinden biridir?",
+    "explanation": "İzohips (eş yükselti eğrileri), yeryüzünde deniz seviyesine göre yükseltisi (rakımı) aynı olan noktaları birleştiren kapalı veya açık eğrilerdir. Bu sayede yer şekillerinin (tepe, vadi, sırt vb.) harita üzerinde gösterilmesi sağlanır. Diğer seçenekler farklı izoçizgilere aittir: sıcaklık için izoterm, nüfus yoğunluğu için izodem, rüzgâr için izotak/izovel gibi.",
+    "options": [
+      {
+        "text": "Aynı yükseltideki noktaları birleştiren eğrilerdir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Sıcaklık değerleri aynı olan noktaları birleştirir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Nüfus yoğunluğu aynı olan alanları gösterir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Rüzgâr hızının aynı olduğu yerleri gösterir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Harita Bilgisi",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi “mutlak nem” kavramını doğru tanımlar?",
+    "explanation": "Mutlak nem, havanın içerdiği su buharı miktarının hacme oranıdır ve genellikle 1 m³ hava içindeki su buharının gram cinsinden miktarı olarak ifade edilir (g/m³). A seçeneği “maksimum nem”i, C seçeneği “bağıl (nispi) nem”i, D seçeneği ise “çiğ noktası”nı tanımlar. Bu nedenle doğru cevap B’dir.",
+    "options": [
+      {
+        "text": "Havanın belirli bir sıcaklıkta taşıyabileceği en fazla su buharı miktarıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "1 m³ hava içinde bulunan su buharının gram (g) cinsinden miktarıdır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Havadaki mevcut su buharı miktarının, aynı sıcaklıktaki maksimum su buharı miktarına oranının yüzde değeridir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Havanın doygunluğa ulaşması için soğutulması gereken sıcaklıktır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Nem, Yağış ve Buharlaşma",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi buharlaşmayı artıran bir koşuldur?",
+    "explanation": "Buharlaşma; sıcaklık, rüzgâr, güneşlenme ve havanın nem durumu gibi etkenlere bağlıdır. Rüzgâr hızının artması, su yüzeyi üzerindeki nemli havayı uzaklaştırarak daha kuru havanın gelmesini sağlar; bu da buharlaşmayı artırır. Bağıl nemin yüksek olması buharlaşmayı azaltır (hava zaten neme yakındır). Sıcaklığın düşmesi ve güneşlenmenin azalması da buharlaşmayı azaltır. Bu nedenle doğru cevap B’dir.",
+    "options": [
+      {
+        "text": "Havanın bağıl neminin yüksek olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Rüzgârın hızının artması",
+        "isCorrect": true
+      },
+      {
+        "text": "Hava sıcaklığının düşmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Güneşlenme süresinin azalması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Nem, Yağış ve Buharlaşma",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi nüfus yoğunluğunun (aritmetik nüfus yoğunluğu) tanımıdır?",
+    "explanation": "Aritmetik nüfus yoğunluğu, nüfusun alana dağılışını en temel düzeyde gösteren ölçüttür. Formül: Aritmetik nüfus yoğunluğu = Toplam nüfus / Yüzölçümü (km²). Bu değer, km² başına düşen kişi sayısını verir. B seçeneği tarımsal nüfus yoğunluğunu, C seçeneği işgücüne katılım/çalışan oranı gibi bir kavramı, D seçeneği ise nüfus artışıyla ilgili hatalı bir ilişkiyi ifade eder.",
+    "options": [
+      {
+        "text": "Bir ülkenin toplam nüfusunun, yüzölçümüne bölünmesiyle elde edilen km² başına düşen kişi sayısıdır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Tarım alanlarında çalışan nüfusun, tarım alanlarına bölünmesiyle elde edilen yoğunluktur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir yerleşmede çalışan nüfusun, toplam nüfusa oranıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir ülkenin nüfus artış hızının, doğum oranına bölünmesiyle bulunan değerdir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Nüfus-Göç-Yerleşme",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi göçün sonuçlarından biri olarak doğrudan değerlendirilebilir?",
+    "explanation": "Göç alan yerlerde nüfus artışı; konut, altyapı (su, kanalizasyon, ulaşım), eğitim ve sağlık hizmetlerine olan talebi artırır. Bu durum, özellikle hızlı ve kontrolsüz göçte gecekondulaşma ve plansız kentleşme gibi sorunlara yol açabilir. B seçeneği genellikle tersidir: Göç veren yerlerde iş gücü azalabilir ve bazı sektörlerde iş gücü açığı oluşabilir. C seçeneği yanlıştır; göç alan yerlerde nüfus genellikle artar. D seçeneği kesinlik içerdiği için yanlıştır; göç veren yerlerde tarımsal iş gücü azalabileceğinden üretim artışı garanti değildir.",
+    "options": [
+      {
+        "text": "Göç alan şehirlerde konut ihtiyacının artması ve plansız yapılaşma riskinin yükselmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Göç veren yerlerde iş gücü ihtiyacının artması ve işsizliğin yükselmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Göç alan yerlerde nüfusun azalması ve yaş ortalamasının düşmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Göç veren yerlerde tarım arazilerinin kullanımının artması ve üretimin kesin olarak yükselmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Nüfus-Göç-Yerleşme",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi su döngüsünde (hidrolojik döngü) yer alan bir süreçtir?",
+    "explanation": "Su döngüsü; suyun yeryüzü, atmosfer ve yer altı arasında sürekli dolaşımını ifade eder. Bu döngünün temel süreçleri buharlaşma (suyun gaz hâline geçmesi), yoğunlaşma (bulut oluşumu), yağış ve yüzey/yer altı akışıdır. Erozyon toprak aşınmasıyla, metamorfizma kayaçların değişimiyle, volkanizma ise iç kuvvetlerle ilgilidir; su döngüsünün doğrudan bir aşaması değildir.",
+    "options": [
+      {
+        "text": "Buharlaşma",
+        "isCorrect": true
+      },
+      {
+        "text": "Erozyon",
+        "isCorrect": false
+      },
+      {
+        "text": "Metamorfizma",
+        "isCorrect": false
+      },
+      {
+        "text": "Volkanizma",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Su – Toprak ve Bitkiler",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki toprak türlerinden hangisi, organik madde (humus) bakımından zengin olduğu için genellikle koyu renkli olur ve tarımsal verimliliği yüksektir?",
+    "explanation": "Humus, bitki ve hayvan kalıntılarının ayrışmasıyla oluşan organik maddedir. Humusça zengin topraklar genellikle koyu renklidir, su tutma kapasitesi ve besin maddesi miktarı daha yüksektir; bu da tarımsal verimliliği artırır. Tuzlu topraklarda bitkiler suyu almakta zorlanır, kumlu topraklar suyu hızlı geçirir ve besin tutma kapasitesi düşüktür, taşlı-çakıllı topraklarda ise ince toprak miktarı az olduğundan verim genellikle düşer.",
+    "options": [
+      {
+        "text": "Humusça zengin toprak",
+        "isCorrect": true
+      },
+      {
+        "text": "Tuzlu toprak",
+        "isCorrect": false
+      },
+      {
+        "text": "Kumlu toprak",
+        "isCorrect": false
+      },
+      {
+        "text": "Taşlı-çakıllı toprak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Su – Toprak ve Bitkiler",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi Türkiye’de dağların genel uzanış yönü ile kıyıların girinti-çıkıntı durumunu doğru eşleştirir?",
+    "explanation": "Türkiye’de Karadeniz ve Akdeniz kıyılarında Kuzey Anadolu Dağları ve Toroslar genel olarak kıyıya paralel uzanır. Bu durum kıyı ile iç kesimler arasında geçişi zorlaştırır ve kıyı çizgisinin genellikle daha az girintili-çıkıntılı olmasına katkı sağlar. Ege kıyılarında ise dağlar çoğunlukla kıyıya dik uzandığı için kıyı çizgisi daha girintili-çıkıntılıdır ve koy-körfezler daha belirgindir.",
+    "options": [
+      {
+        "text": "Karadeniz ve Akdeniz kıyılarında dağlar kıyıya paralel uzanır; bu nedenle kıyılar daha az girintili-çıkıntılıdır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Karadeniz ve Akdeniz kıyılarında dağlar kıyıya dik uzanır; bu nedenle kıyılar daha az girintili-çıkıntılıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ege kıyılarında dağlar kıyıya paralel uzanır; bu nedenle kıyılar çok az girintili-çıkıntılıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ege kıyılarında dağlar kıyıya paralel uzanır; bu nedenle kıyılar çok girintili-çıkıntılıdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Türkiye’nin Yer Şekilleri",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi Türkiye’deki başlıca yer şekillerinden biri olan \"ova\" için doğru bir tanımdır?",
+    "explanation": "Ova; yükseltisi az, eğimi düşük, geniş ve düz ya da düze yakın alanlardır. Bu özellikleri nedeniyle yerleşme ve tarım faaliyetleri için elverişlidir. Diğer seçeneklerdeki tanımlar sırasıyla dağlık alanları, çentik (yarma) vadileri ve deniz seviyesinin altındaki çukurlukları (Türkiye için genelleme olarak uygun olmayan bir ifade) anlatır.",
+    "options": [
+      {
+        "text": "Çevresine göre yükseltisi fazla olan, eğimi genellikle fazla alanlardır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Akarsuların yatağını derine aşındırmasıyla oluşan, yamaçları dik vadilerdir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yükseltisi az, eğimi düşük ve genellikle tarıma elverişli düz veya düze yakın alanlardır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Deniz seviyesinin altında kalan, tuzlu suyla dolu çukurluklardır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Türkiye’nin Yer Şekilleri",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi, uluslararası deniz ulaşımında Akdeniz’i Kızıldeniz üzerinden Hint Okyanusu’na bağlayarak Avrupa–Asya arasındaki deniz yolunu kısaltan yapay su yoludur?",
+    "explanation": "Süveyş Kanalı, Mısır’da Akdeniz’i (Port Said) Kızıldeniz’e (Süveyş) bağlayan yapay bir kanaldır. Bu sayede Avrupa’dan Güney ve Doğu Asya’ya giden gemiler Afrika’nın güneyini (Ümit Burnu) dolaşmadan daha kısa sürede ulaşır. Panama Kanalı Atlas Okyanusu ile Büyük Okyanus’u bağlar; İstanbul ve Cebelitarık ise doğal boğazlardır ve Süveyş’in bağladığı denizleri bağlamaz.",
+    "options": [
+      {
+        "text": "Süveyş Kanalı",
+        "isCorrect": true
+      },
+      {
+        "text": "Panama Kanalı",
+        "isCorrect": false
+      },
+      {
+        "text": "İstanbul Boğazı",
+        "isCorrect": false
+      },
+      {
+        "text": "Cebelitarık Boğazı",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Uluslararası Ulaşım Hatları",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki boğazlardan hangisi, Karadeniz’i Akdeniz’e bağlayan su yolu sisteminin (Türk Boğazları) bir parçasıdır?",
+    "explanation": "Türk Boğazları, İstanbul Boğazı ve Çanakkale Boğazı’ndan oluşur ve Karadeniz’den çıkan gemilerin Marmara Denizi üzerinden Ege Denizi’ne, oradan da Akdeniz’e ulaşmasını sağlar. Hürmüz Boğazı Basra Körfezi’ni Umman Denizi’ne; Bering Boğazı Asya ile Kuzey Amerika arasını; Malakka Boğazı ise Hint Okyanusu ile Pasifik’e geçişte Güneydoğu Asya’da önemli bir hattı ifade eder.",
+    "options": [
+      {
+        "text": "İstanbul Boğazı",
+        "isCorrect": true
+      },
+      {
+        "text": "Hürmüz Boğazı",
+        "isCorrect": false
+      },
+      {
+        "text": "Bering Boğazı",
+        "isCorrect": false
+      },
+      {
+        "text": "Malakka Boğazı",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Uluslararası Ulaşım Hatları",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi çevre kirliliğini azaltmaya yönelik bireysel bir davranışa örnektir?",
+    "explanation": "Tek kullanımlık plastiklerin azaltılması, atık miktarını ve doğaya karışan plastik kirliliğini düşürür. Bu davranış, bireyin tüketim alışkanlığını değiştirerek çevre üzerindeki olumsuz etkiyi azaltmasına örnektir. Diğer seçenekler ise enerji israfına, atık yönetiminin bozulmasına ve hava kirliliği/karbon salımının artmasına yol açarak çevre kirliliğini artırır.",
+    "options": [
+      {
+        "text": "Tek kullanımlık plastik ürünleri mümkün olduğunca azaltmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Evde tüm ışıkları gün boyu açık bırakmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Atıkları ayrıştırmadan tek bir çöp poşetine atmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Kısa mesafelerde bile özel araç kullanmayı tercih etmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Çevre ve Toplum",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi sürdürülebilir kalkınma anlayışıyla en uyumlu uygulamadır?",
+    "explanation": "Sürdürülebilir kalkınma, bugünün ihtiyaçlarını karşılarken gelecek kuşakların ihtiyaçlarını karşılama imkânını azaltmamayı hedefler. Yenilenebilir enerji kaynaklarının kullanımını artırmak, fosil yakıtlara bağımlılığı ve sera gazı salımlarını azaltarak çevreyi korur ve kaynakların uzun vadeli kullanımını destekler. Ormanların azaltılması, atıkların arıtılmadan suya verilmesi ve kaynakların yenilenme hızından hızlı tüketilmesi ise ekosistemleri bozar ve sürdürülebilirlik ilkesine aykırıdır.",
+    "options": [
+      {
+        "text": "Yenilenebilir enerji kaynaklarının (güneş, rüzgâr) kullanımını artırmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Orman alanlarını tarım ve yerleşim için hızla azaltmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Sanayi atıklarını arıtmadan akarsulara boşaltmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Doğal kaynakları yenilenme hızından daha hızlı tüketmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Çevre ve Toplum",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi Akdeniz ikliminin temel özelliklerinden biridir?",
+    "explanation": "Akdeniz ikliminde yaz mevsimi genellikle sıcak ve kuraktır; yağışlar daha çok kış mevsiminde görülür. Bu nedenle kışlar ılık ve yağışlı, yazlar ise kurak geçer. Diğer seçenekler sırasıyla okyanusal iklim (yağışın yıl içine düzenli dağılması), sert karasal iklim (çok soğuk ve uzun kışlar) ve çöl iklimi (çok az yağış, büyük günlük sıcaklık farkı) özelliklerini anlatır.",
+    "options": [
+      {
+        "text": "Yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Yıl boyunca yağış düzenli dağılır, sıcaklık farkı azdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kışlar çok soğuk ve uzun, yazlar kısa ve serindir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yıllık yağış çok azdır ve gece-gündüz sıcaklık farkı çok fazladır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İklimler",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki iklim tiplerinden hangisinde yıllık sıcaklık farkı genellikle en azdır?",
+    "explanation": "Okyanusal iklimde denizellik etkisi güçlüdür. Denizler geç ısınıp geç soğuduğu için yazlar serin, kışlar ılık geçer ve yıllık sıcaklık farkı genellikle az olur. Karasal iklimde deniz etkisi zayıf olduğundan yaz-kış sıcaklık farkı büyür. Çöl ikliminde hem yıllık hem de günlük sıcaklık farkları yüksek olabilir. Muson ikliminde yağış mevsimselliği belirgindir; sıcaklık farkı okyanusal iklime göre genellikle daha fazladır.",
+    "options": [
+      {
+        "text": "Okyanusal iklim",
+        "isCorrect": true
+      },
+      {
+        "text": "Karasal iklim",
+        "isCorrect": false
+      },
+      {
+        "text": "Çöl iklimi",
+        "isCorrect": false
+      },
+      {
+        "text": "Muson iklimi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İklimler",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi insanın doğal çevreyi değiştirmesine (beşerî etki) örnek olarak gösterilebilir?",
+    "explanation": "Beşerî (insan kaynaklı) etki, insanların ihtiyaçları doğrultusunda doğal çevreyi değiştirmesidir. Ormanların tarım alanı açmak için kesilmesi doğrudan insan faaliyetidir ve doğal bitki örtüsünü, toprağı ve ekosistemi etkiler. Diğer seçenekler (akarsu aşındırması, deprem, rüzgâr biriktirmesi) doğal süreçlerdir ve insan etkisi olmadan da gerçekleşebilir.",
+    "options": [
+      {
+        "text": "Bir akarsuyun yatağını zamanla aşındırarak vadi oluşturması",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir bölgede deprem sonucu yer şekillerinin değişmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Tarım alanı açmak için ormanların kesilmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Rüzgârın kumulları biriktirerek şekillendirmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İnsan ve Doğa",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi doğal afetlerin etkisini azaltmaya yönelik bir önlemdir?",
+    "explanation": "Doğal afetlerin zararını azaltmak için risk azaltma çalışmaları yapılır. Deprem riski yüksek alanlarda yapı denetimi uygulamak ve depreme dayanıklı binalar inşa etmek, can ve mal kaybını azaltan temel bir önlemdir. Dere yataklarına yerleşmek sel riskini artırır; eğimli yamaçlarda bitki örtüsünü kaldırmak erozyon ve heyelan riskini yükseltir; ormanları plansız yerleşime açmak ise hem ekosistemi bozar hem de afet risklerini artırabilir.",
+    "options": [
+      {
+        "text": "Dere yataklarına yerleşim alanları kurmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Deprem riski yüksek alanlarda yapı denetimi ve depreme dayanıklı bina yapmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Eğimli yamaçlarda bitki örtüsünü tamamen kaldırmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Ormanlık alanları plansız şekilde yerleşime açmak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İnsan ve Doğa",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi yer şekillerinin oluşumunda etkili olan İÇ kuvvetlerden biridir?",
+    "explanation": "İç kuvvetler, Dünya’nın iç enerjisiyle (jeotermal enerji) çalışan ve yeryüzünü daha çok yükseltici-kırıcı/katlayıcı şekilde etkileyen süreçlerdir. Volkanizma, magma ve lavların yeryüzüne çıkmasıyla yeni yer şekilleri (volkan konileri, lav platoları vb.) oluşturduğu için iç kuvvettir. Akarsu, rüzgâr ve buzullar ise dış kuvvetlerdir; Güneş enerjisi ve yerçekimi etkisiyle aşındırma-biriktirme yaparak yeryüzünü şekillendirir.",
+    "options": [
+      {
+        "text": "Akarsuların aşındırması",
+        "isCorrect": false
+      },
+      {
+        "text": "Rüzgârın biriktirmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Volkanizma",
+        "isCorrect": true
+      },
+      {
+        "text": "Buzulların aşındırması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İç Kuvvetler / Dış Kuvvetler",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki yer şekillerinden hangisi daha çok DIŞ kuvvetlerin biriktirme faaliyeti sonucu oluşur?",
+    "explanation": "Dış kuvvetler (akarsu, rüzgâr, buzullar, dalga ve akıntılar, yeraltı suları) aşındırma ve biriktirme yoluyla yer şekillerini oluşturur. Delta ovası, akarsuların taşıdığı alüvyonları deniz veya göl kıyısında biriktirmesiyle oluşan tipik bir birikim şeklidir. Kıvrım dağları ve horst-graben yapıları tektonik hareketlerle (iç kuvvetler) oluşur; volkan konisi ise volkanizma (iç kuvvet) ürünüdür.",
+    "options": [
+      {
+        "text": "Kıvrım dağları",
+        "isCorrect": false
+      },
+      {
+        "text": "Delta ovası",
+        "isCorrect": true
+      },
+      {
+        "text": "Horst-graben sistemi",
+        "isCorrect": false
+      },
+      {
+        "text": "Volkan konisi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İç Kuvvetler / Dış Kuvvetler",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  }
+]

@@ -1,0 +1,418 @@
+[
+  {
+    "text": "Bir kişi, yalan söylemenin bazı durumlarda iyi sonuçlar doğurabileceğini bilse de “Yalan söylemek her koşulda ahlaken yanlıştır; çünkü evrensel bir ilke olarak kabul edilemez.” diyerek yalan söylemeyi reddediyor. Bu yaklaşım aşağıdaki ahlak kuramlarından hangisiyle en iyi açıklanır?",
+    "explanation": "Senaryoda kişi, eylemin sonucuna (iyi sonuç doğurup doğurmadığına) göre değil, eylemin ilkesinin evrenselleştirilebilir olup olmadığına göre karar veriyor. “Her koşulda” ve “evrensel ilke” vurgusu, Kant’ın deontolojik yaklaşımındaki ödev ve kategorik buyruk anlayışına işaret eder. Faydacılık sonuçlara göre değerlendirme yapar; erdem etiği karakter ve erdemlere odaklanır; görecilik ise evrensel ilke iddiasını reddeder.",
+    "options": [
+      {
+        "text": "Faydacılık (sonuççuluk)",
+        "isCorrect": false
+      },
+      {
+        "text": "Kant’ın ödev ahlakı (deontoloji)",
+        "isCorrect": true
+      },
+      {
+        "text": "Erdem etiği",
+        "isCorrect": false
+      },
+      {
+        "text": "Ahlaki görecilik",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ahlak Felsefesi",
+    "difficulty": "Medium",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Bir okulda kopya çekmeyi önlemek için iki farklı gerekçe tartışılıyor:\nI) “Kopya çekmek yanlıştır; çünkü güveni zedeler ve uzun vadede öğrenmeyi düşürerek topluma zarar verir.”\nII) “Kopya çekmek yanlıştır; çünkü adil değildir ve başkalarının emeğine saygısızlıktır; sonuç ne olursa olsun yapılmamalıdır.”\nBu iki gerekçe sırasıyla hangi ahlak yaklaşımlarına daha yakındır?",
+    "explanation": "I numaralı gerekçe, kopyanın “topluma zarar”, “uzun vadede öğrenmeyi düşürme” gibi sonuçlarına odaklanır; bu, eylemin doğruluğunu sonuçların fayda/zarar dengesine göre değerlendiren faydacılığa (sonuççuluğa) uygundur. II numaralı gerekçe ise “adil değildir”, “sonuç ne olursa olsun yapılmamalıdır” diyerek eylemi ilke/ödev temelinde değerlendirir; bu deontolojik (ödev temelli) yaklaşıma karşılık gelir. Erdem etiği daha çok kişinin karakteri ve erdemleri (dürüstlük gibi) üzerinden temellendirir; görecilik ise evrensel bir ‘yanlış’ iddiasını kültüre/kişiye göre değişken görme eğilimindedir.",
+    "options": [
+      {
+        "text": "I: Faydacılık — II: Deontoloji",
+        "isCorrect": true
+      },
+      {
+        "text": "I: Deontoloji — II: Faydacılık",
+        "isCorrect": false
+      },
+      {
+        "text": "I: Erdem etiği — II: Ahlaki görecilik",
+        "isCorrect": false
+      },
+      {
+        "text": "I: Ahlaki görecilik — II: Erdem etiği",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ahlak Felsefesi",
+    "difficulty": "Medium",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Bir öğrenci, \"Suyun 100°C’de kaynadığını biliyorum; çünkü laboratuvarda termometreyle ölçtüm ve aynı koşullarda tekrar ettiğimde sonuç değişmedi\" diyor. Bu gerekçelendirme, bilgi felsefesinde hangi yaklaşımın ölçütüne en çok dayanır?",
+    "explanation": "Öğrencinin iddiası, gözlem ve deneyle (laboratuvarda ölçüm yapma) desteklenmekte ve tekrarlanabilirlik (aynı koşullarda aynı sonucun elde edilmesi) vurgulanmaktadır. Bu, bilginin kaynağını duyusal deneyime dayandıran empirizmin tipik gerekçelendirme biçimidir. Rasyonalizm daha çok aklın zorunlu ilkelerine ve tümdengelimsel çıkarıma ağırlık verir; septisizm kesin bilgi iddiasını problemli görür; entüisyonizm ise deneyden ziyade doğrudan sezgiyi öne çıkarır.",
+    "options": [
+      {
+        "text": "Rasyonalizm (akılcılık): Bilginin temel kaynağı doğuştan gelen akıl ilkeleridir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Empirizm (deneycilik): Bilginin temel kaynağı duyum, gözlem ve deneydir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Septisizm (kuşkuculuk): Kesin bilgi mümkün değildir; her iddia askıya alınmalıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Entüisyonizm (sezgicilik): Bilgiye doğrudan sezgiyle ulaşılır; deney ikincildir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bilgi Felsefesi",
+    "difficulty": "Medium",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Bir kişi, \"Dış dünyaya ilişkin tüm bilgilerim rüya olabileceği için, duyulara dayalı hiçbir bilgiden emin olamam\" sonucuna varıyor. Bu akıl yürütme aşağıdaki kavramlardan hangisine örnektir?",
+    "explanation": "Verilen düşünce, duyuların aldatıcı olabileceği (rüya olasılığı) gerekçesiyle dış dünyaya ilişkin kesin bilgiye ulaşılamayacağını ileri sürmektedir. Bu, bilgi felsefesinde kuşkuculuğun (septisizmin) klasik bir biçimidir: Bilgi iddialarının kesinliğini problemli görür ve çoğu zaman yargıyı askıya almayı (epokhe) önerir. Doğruluk, bir önermenin gerçeklikle uygunluğu ölçütüdür; temellendirme, bir inancı destekleyen gerekçeler sunma sürecidir; dogmatizm ise kuşkuculuğun tersine, kesin bilgiye sahip olunduğunu iddia eder.",
+    "options": [
+      {
+        "text": "Doğruluk: Bir önermenin nesnel gerçeklikle uygun olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Temellendirme: Bir inancı destekleyen gerekçeler sunma",
+        "isCorrect": false
+      },
+      {
+        "text": "Septisizm (kuşkuculuk): Bilginin kesinliğini sorgulayıp yargıyı askıya alma eğilimi",
+        "isCorrect": true
+      },
+      {
+        "text": "Dogmatizm: Bilginin kesin ve tartışmasız olduğunu savunma",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bilgi Felsefesi",
+    "difficulty": "Medium",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Bir araştırmacı, “Tüm metaller ısıtılınca genleşir” hipotezini test etmek için farklı türde metaller seçip ısıtma deneyleri yapıyor. Deneylerden biri, belirli bir metal alaşımının belirli sıcaklık aralığında genleşmediğini gösteriyor. Karl Popper’ın bilim anlayışına göre bu durum aşağıdakilerden hangisini en iyi ifade eder?",
+    "explanation": "Popper’a göre bilimsel teoriler/hipotezler doğrulanarak kesinleştirilemez; ancak yanlışlanmaya (falsifikasyona) açık olmalıdır. “Tüm metaller ısıtılınca genleşir” ifadesi evrensel bir önermedir ve mantıksal olarak tek bir karşı-örnek (ısıtılınca genleşmeyen bir metal/alaşım gözlemi) bu evrensel iddiayı çürütmeye yeter. Çok sayıda doğrulayıcı örnek, hipotezi kesin doğru yapmaz; sadece henüz yanlışlanmadığını gösterir. Bu nedenle doğru yorum, hipotezin karşı-örnekle yanlışlanmış olmasıdır.",
+    "options": [
+      {
+        "text": "Hipotez doğrulanmıştır; çünkü birçok metalde genleşme gözlenmiştir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Hipotez yanlışlanmıştır; çünkü tek bir karşı-örnek evrensel önermeyi çürütmeye yeterlidir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Hipotez bilimsel değildir; çünkü deneysel olarak test edilmiştir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Hipotez kesin olarak doğrudur; çünkü deneyler tekrarlanabilir niteliktedir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bilim Felsefesi",
+    "difficulty": "Medium",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Thomas Kuhn’a göre “normal bilim” döneminde bilim insanlarının temel etkinliği aşağıdakilerden hangisidir?",
+    "explanation": "Kuhn, bilimin gelişimini “paradigma” kavramı üzerinden açıklar. Normal bilim, kabul görmüş bir paradigmanın rehberliğinde yürütülen araştırma dönemidir. Bu dönemde bilim insanları, paradigmayı sürekli sorgulamak yerine onun belirlediği yöntem, problem ve standartlar çerçevesinde “bulmaca çözme” faaliyeti yürütür; ölçümleri hassaslaştırır, kuramsal ayrıntıları geliştirir ve paradigmanın uygulama alanını genişletir. Paradigma değişimi ise anomali birikimi ve kriz sonrasında gerçekleşen “bilimsel devrim” dönemine aittir; normal bilimin temel etkinliği değildir.",
+    "options": [
+      {
+        "text": "Mevcut paradigmayı terk edip tamamen yeni bir kuramsal çerçeve geliştirmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Paradigmanın öngördüğü bulmacaları çözmek ve kuramı ayrıntılandırmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Bilimsel teorileri yalnızca tümevarım yoluyla kesin olarak doğrulamak",
+        "isCorrect": false
+      },
+      {
+        "text": "Bilimsel açıklamalarda metafizik varsayımları tamamen dışlamak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bilim Felsefesi",
+    "difficulty": "Medium",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Din felsefesinde “kötülük problemi” bağlamında aşağıdaki çıkarımlardan hangisi, “mantıksal kötülük problemi”nin temel iddiasını en iyi ifade eder?",
+    "explanation": "Mantıksal kötülük problemi, klasik teizmin Tanrı’ya atfettiği üç temel nitelik (her şeye gücü yetme, her şeyi bilme, mutlak iyi olma) ile dünyadaki kötülüklerin varlığının birlikte düşünüldüğünde bir çelişki doğurduğunu ileri sürer. Bu yaklaşım, “kötülük var” olgusunu, “bu niteliklere sahip Tanrı varsa kötülük olmamalı” öncülüyle birleştirerek Tanrı’nın varlığının mantıksal tutarlılığını sorgular. Diğer seçenekler ya problemi psikolojik/duygusal düzeye indirger (A), ya teodise türü bir savunmayı zorunlu kanıt gibi sunar (B), ya da hatalı biçimde kötülükten Tanrı’nın varlığına kanıt çıkarır (D).",
+    "options": [
+      {
+        "text": "Tanrı’nın varlığı ile dünyadaki kötülüklerin varlığı arasında mantıksal bir çelişki yoktur; sorun yalnızca duygusal tepkilerden kaynaklanır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Her kötülük, daha büyük bir iyiliğe hizmet ettiği için Tanrı’nın varlığıyla tamamen uyumludur ve bu zorunlu olarak kanıtlanabilir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Tanrı her şeye gücü yeten, her şeyi bilen ve mutlak iyi ise, dünyada kötülüğün varlığı bu niteliklerle bağdaşmaz; bu nedenle böyle bir Tanrı’nın varlığı mantıksal olarak sorunludur.",
+        "isCorrect": true
+      },
+      {
+        "text": "Kötülüklerin varlığı Tanrı’nın varlığını kesin olarak kanıtlar; çünkü kötülük olmasaydı iyilik kavranamazdı.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Din Felsefesi",
+    "difficulty": "Medium",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdaki argümanlardan hangisi “kozmolojik argüman”ın (ilk neden/ilk hareket ettirici çizgisi) temel akıl yürütmesine en uygundur?",
+    "explanation": "Kozmolojik argüman, evrende var olan şeylerin “nedensellik” veya “başlangıç” bakımından açıklama gerektirdiğini savunur. Temel çizgi şudur: (1) Evren içindeki varlıklar/olaylar nedene bağlıdır ya da var olmak için bir açıklama gerektirir. (2) Bu açıklama/neden zinciri sonsuza dek geriye gidemez (ya da en azından bir “ilk açıklayıcı ilke” gerektirir). (3) O hâlde ilk neden/ilk hareket ettirici/zorunlu varlık gibi bir temel açıklayıcı olmalıdır. A seçeneği teleolojik (tasarım) argümana, B ahlak argümanına, D ise pragmatik/psikolojik gerekçelendirmeye örnektir ve kozmolojik akıl yürütmenin çekirdeğini vermez.",
+    "options": [
+      {
+        "text": "Evrende düzen ve amaçlılık gözlendiğine göre, bu düzeni tasarlayan bilinçli bir varlık vardır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ahlaki değerler nesnel ise, bu değerlerin kaynağı olarak Tanrı vardır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Her şeyin bir nedeni olduğuna göre, nedenler zinciri sonsuza kadar gidemez; bu yüzden nedensiz/ilk bir nedenin var olması gerekir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Tanrı’ya inanmak insanı psikolojik olarak rahatlattığı için Tanrı vardır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Din Felsefesi",
+    "difficulty": "Medium",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdaki sorulardan hangisi felsefenin alanına giren bir problem örneğidir?",
+    "explanation": "Felsefe; varlık, bilgi, değer ve anlam gibi alanlarda kavramsal çözümleme ve temellendirme yapar. “Bir eylemin ahlaki açıdan doğru sayılabilmesi için hangi ölçütler gereklidir?” sorusu etik (ahlak felsefesi) kapsamında normatif bir değerlendirme problemidir ve felsefenin alanına girer. Diğer seçenekler ise ağırlıklı olarak fizik, tıp ve istatistik gibi deneysel/uygulamalı bilimlerin yöntemleriyle yanıtlanan sorulardır.",
+    "options": [
+      {
+        "text": "Bir metal çubuğun ısıtıldığında ne kadar uzayacağını hangi fizik yasası açıklar?",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir ilacın belirli bir hastalık üzerindeki etkisi klinik deneyle nasıl ölçülür?",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir eylemin ahlaki açıdan doğru sayılabilmesi için hangi ölçütler gereklidir?",
+        "isCorrect": true
+      },
+      {
+        "text": "Bir ülkenin nüfus artış hızını belirlemek için hangi istatistiksel yöntem kullanılır?",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Felsefe’nin Alanı",
+    "difficulty": "Medium",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Bir öğrenci şu iddiayı savunuyor: “Bilim, gözlem ve deneyle olguları açıklar; felsefe ise kavramları ve varsayımları sorgulayarak bilimin sınırlarını ve anlamını tartışır.” Bu iddia aşağıdaki durumların hangisiyle en iyi örneklendirilir?",
+    "explanation": "İddia, felsefenin özellikle bilim felsefesi bağlamında bilimin kavramlarını (teori, yasa, doğrulama/yanlışlama, yöntem) ve varsayımlarını sorgulamasına işaret eder. “Bilimsel bir teoriyi ‘bilimsel’ yapan ölçüt nedir?” sorusu; bilimin sınırlarını, yöntemini ve ölçütlerini tartıştığı için felsefi bir sorudur. Diğer seçenekler bilimsel/teknik uygulama ve araştırma örnekleridir; kavramsal temellendirme ve sınır sorgulaması içermez.",
+    "options": [
+      {
+        "text": "Bir kimyagerin, bir tepkimenin hızını artırmak için katalizör kullanması",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir biyoloğun, bir türün sınıflandırmasını DNA analizine göre yeniden yapması",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir filozofun, “Bilimsel bir teoriyi ‘bilimsel’ yapan ölçüt nedir?” sorusunu tartışması",
+        "isCorrect": true
+      },
+      {
+        "text": "Bir mühendisin, köprü dayanıklılığını artırmak için yeni bir alaşım tasarlaması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Felsefe’nin Alanı",
+    "difficulty": "Medium",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Bir sanat eleştirmeni, bir tablonun değerini belirlerken \"Bu eser, izleyicide güçlü bir estetik haz uyandırıyor; bu nedenle başarılıdır\" ölçütünü temel alıyor. Bu yaklaşım aşağıdaki sanat kuramlarından hangisiyle en çok örtüşür?",
+    "explanation": "Soruda eleştirmenin ölçütü, eserin \"izleyicide estetik haz uyandırması\"dır. Bu, sanatın değerini ve başarısını temelde haz/zevk (estetik haz) üzerinden değerlendiren yaklaşımla uyumludur. Taklit kuramı sanatı gerçekliğin yansıtılması olarak görür; dışavurumculuk sanatçının duygu ve iç dünyasının ifade edilmesini merkeze alır; biçimcilik ise eserin biçimsel düzeni (kompozisyon, ritim, denge, form ilişkileri) üzerinden değerlendirme yapar. Burada belirleyici kriter izleyicide oluşan haz olduğundan doğru seçenek hazcı/estetik haz merkezli yaklaşımdır.",
+    "options": [
+      {
+        "text": "Taklit (mimesis) kuramı",
+        "isCorrect": false
+      },
+      {
+        "text": "Dışavurumculuk (ifade) kuramı",
+        "isCorrect": false
+      },
+      {
+        "text": "Biçimcilik (formalist) kuram",
+        "isCorrect": false
+      },
+      {
+        "text": "Hazcı/estetik haz merkezli yaklaşım",
+        "isCorrect": true
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Sanat Felsefesi",
+    "difficulty": "Medium",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Bir öğrenci, \"Bir nesnenin sanat eseri sayılması, yalnızca güzel olmasına değil; sanat dünyası (sanatçılar, eleştirmenler, küratörler, müzeler) tarafından belirli bir bağlamda 'sanat' olarak kabul edilmesine de bağlıdır\" diyor. Bu görüş aşağıdaki yaklaşımlardan hangisine daha yakındır?",
+    "explanation": "Kurumsal sanat kuramı, bir şeyin sanat eseri statüsü kazanmasında \"sanat dünyası\"nın (kurumlar, uzmanlar, sergileme pratikleri ve bağlam) belirleyici rol oynadığını savunur. Sorudaki ifade, güzellik gibi tek bir nitelikten ziyade, eserin belirli bir bağlamda sanat olarak tanınmasını vurguladığı için kurumsal kuramla örtüşür. Doğalcı yaklaşım sanatı taklide indirger; ahlakçı yaklaşım sanatı ahlaki fayda üzerinden değerlendirir; öznelci yaklaşım ise sanat statüsünü tamamen bireysel beğeniye bağlar. Soruda ise toplumsal/kurumsal tanınma ve bağlam belirleyicidir.",
+    "options": [
+      {
+        "text": "Kurumsal (institutional) sanat kuramı",
+        "isCorrect": true
+      },
+      {
+        "text": "Doğalcı (natüralist) yaklaşım: Sanat, doğanın birebir kopyasıdır",
+        "isCorrect": false
+      },
+      {
+        "text": "Ahlakçı yaklaşım: Sanatın değeri ahlaki yararına bağlıdır",
+        "isCorrect": false
+      },
+      {
+        "text": "Öznelci yaklaşım: Sanat eseri tamamen bireysel beğeniye indirgenir",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Sanat Felsefesi",
+    "difficulty": "Medium",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Hobbes’un siyaset felsefesinde “doğa durumu”ndan “sivil toplum/devlet”e geçişi en iyi açıklayan gerekçe aşağıdakilerden hangisidir?",
+    "explanation": "Hobbes’a göre doğa durumunda merkezi bir otorite bulunmadığı için insanlar güvensizlik içinde yaşar; bu durum “herkesin herkesle savaşı” (bellum omnium contra omnes) olarak betimlenir. Bu ortamda yaşam “yalnız, yoksul, iğrenç, vahşi ve kısa”dır. Bu nedenle insanlar akıl yoluyla barışı ve güvenliği sağlayacak bir çözüm arar: Toplumsal sözleşme yaparak bazı doğal haklarını (özellikle güç kullanma yetkisini) egemen bir otoriteye devrederler. Böylece düzen ve güvenlik sağlanır. Diğer seçenekler Aristotelesçi doğal toplumsallık, Marxçı sınıfsız toplum hedefi ve teokratik meşruiyet anlayışını çağrıştırır; Hobbes’un temel gerekçesi güvenlik ve düzen ihtiyacıdır.",
+    "options": [
+      {
+        "text": "İnsanların doğal olarak erdemli ve işbirliğine yatkın olması nedeniyle ortak iyiyi gerçekleştirmek istemeleri",
+        "isCorrect": false
+      },
+      {
+        "text": "Sınıfsız bir toplum kurmak için üretim araçlarının ortak mülkiyete geçirilmesi gereği",
+        "isCorrect": false
+      },
+      {
+        "text": "Güvenlik ihtiyacı nedeniyle herkesin herkesle savaşını sona erdirmek için egemen bir otoriteye yetki devretmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Tanrısal buyrukların siyasal düzenin tek meşru kaynağı olması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Siyaset Felsefesi",
+    "difficulty": "Medium",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Locke’un siyaset felsefesinde hükümetin meşruiyetini kaybettiği ve halkın direnme hakkının doğduğu durum aşağıdakilerden hangisidir?",
+    "explanation": "Locke’a göre insanlar doğa durumunda bazı doğal haklara sahiptir: yaşam, özgürlük ve mülkiyet. Devletin/hükümetin temel görevi bu hakları güvence altına almaktır; meşruiyetini de yönetilenlerin rızasından alır. Hükümet bu amacı terk edip keyfi davranır, hakları ihlal eder ve “güveni kötüye kullanırsa” toplumsal sözleşmenin amacına aykırı hareket etmiş olur. Bu durumda halkın direnme (hatta hükümeti değiştirme) hakkı doğar. Diğer seçenekler Locke’un temel ölçütü olan doğal hakların korunması ve rıza ilkesini doğrudan ifade etmez; merkezi planlama daha çok farklı bir siyasal-ekonomik yaklaşımı, soyluluk ayrıcalığı ise rıza temelli meşruiyetle çelişen bir dayanağı temsil eder.",
+    "options": [
+      {
+        "text": "Hükümetin, bireylerin yaşam, özgürlük ve mülkiyet gibi doğal haklarını korumayı bırakıp keyfi biçimde ihlal etmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Hükümetin, yurttaşların tüm ekonomik faaliyetlerini merkezi planlamayla yönetmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Hükümetin, siyasal otoritesini yalnızca gelenek ve soyluluk ayrıcalıklarına dayandırması",
+        "isCorrect": false
+      },
+      {
+        "text": "Hükümetin, yurttaşların ahlaki erdemini artırmak için zorunlu bir eğitim programı uygulaması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Siyaset Felsefesi",
+    "difficulty": "Medium",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi, varlık felsefesinde (ontolojide) \"töz (substance)\" kavramını en doğru biçimde açıklar?",
+    "explanation": "Ontolojide \"töz\", bir varlığı o varlık yapan, niteliklerin dayandığı ve değişim içinde süreklilik gösteren temel varlık/taşıyıcı olarak düşünülür. Örneğin bir elmanın rengi veya tadı değişebilir; ancak bu niteliklerin \"ait olduğu\" bir şeyin (elmanın kendisinin) var olduğu varsayılır. A seçeneği idealizme yakın bir iddiadır; C epistemoloji (bilgi felsefesi), D ise etik alanına girer. Bu nedenle doğru açıklama B seçeneğidir.",
+    "options": [
+      {
+        "text": "Varlığın yalnızca zihinde kurulan, dış dünyada karşılığı olmayan bir tasarım olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Değişen niteliklerin (renk, şekil vb.) taşıyıcısı olan ve değişim boyunca varlığını sürdüren temel gerçeklik",
+        "isCorrect": true
+      },
+      {
+        "text": "Bilginin doğruluğunu belirleyen ölçütlerin bütünü",
+        "isCorrect": false
+      },
+      {
+        "text": "Ahlaki eylemlerin iyi-kötü bakımından değerlendirilmesini sağlayan ilke",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Varlık Felsefesi",
+    "difficulty": "Medium",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Bir filozof şu görüşü savunuyor: \"Gerçeklik, birbirinden bağımsız iki temel varlık türünden oluşur: zihin (düşünce) ve madde (uzam).\" Bu görüş, varlık felsefesinde hangi yaklaşımın örneğidir?",
+    "explanation": "Düalizm, varlığın iki ayrı ve indirgenemez temel ilkeye/öze dayandığını savunur. Sorudaki \"zihin (düşünce)\" ve \"madde (uzam)\" ayrımı, özellikle Descartes’ın zihin-beden (res cogitans–res extensa) ayrımıyla ilişkilendirilen klasik düalist yaklaşıma örnektir. Monizm tek bir temel ilke kabul eder; nihilizm varlık/değer anlamında radikal bir reddiyeyi ifade eder; fenomenalizm ise daha çok deneyim/fenomenler üzerinden gerçekliği açıklamaya yönelen bir görüştür. Bu nedenle doğru seçenek B’dir.",
+    "options": [
+      {
+        "text": "Monizm (tekçilik)",
+        "isCorrect": false
+      },
+      {
+        "text": "Düalizm (ikicilik)",
+        "isCorrect": true
+      },
+      {
+        "text": "Nihilizm (hiççilik)",
+        "isCorrect": false
+      },
+      {
+        "text": "Fenomenalizm",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Varlık Felsefesi",
+    "difficulty": "Medium",
+    "subject": "FELSEFE"
+  }
+]

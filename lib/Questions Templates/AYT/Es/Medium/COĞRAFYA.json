@@ -1,0 +1,380 @@
+[
+  {
+    "text": "Aşağıdaki durumlardan hangisi Türkiye’de iç göçün (kırdan kente göç) temel itici (push) nedenlerinden birine en doğrudan örnektir?",
+    "explanation": "İç göçte itici (push) nedenler, insanların bulundukları yerden ayrılmasına yol açan olumsuz koşullardır. Kırsal alanda tarımda makineleşme, tarımsal üretimde iş gücü ihtiyacını azaltır; bu durum işsizlik ve gelir yetersizliği gibi sorunları artırarak göçü tetikler. Diğer seçenekler ise kente yönelten çekici (pull) nedenlerdir (hizmet çeşitliliği, iş olanakları, sosyal-kültürel imkânlar).",
+    "options": [
+      {
+        "text": "Kırsal alanda tarımda makineleşmenin artmasıyla iş gücüne olan ihtiyacın azalması",
+        "isCorrect": true
+      },
+      {
+        "text": "Kentlerde eğitim ve sağlık hizmetlerinin çeşitliliğinin fazla olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Sanayi ve hizmet sektöründe iş olanaklarının artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Kentlerde sosyal ve kültürel etkinliklerin daha yaygın olması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Beşeri Sistemler",
+    "section": "Es",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir şehirde son 10 yılda nüfus 200 binden 320 bine çıkmıştır. Bu süreçte şehir çevresindeki tarım arazilerinin konut alanına dönüşmesi, günlük işe gidiş-gelişlerin artması ve şehir merkezinde hizmet sektörünün büyümesi gözlenmektedir. Bu değişimlerin en uygun beşeri coğrafya kavramı aşağıdakilerden hangisidir?",
+    "explanation": "Kentleşme; nüfusun kentlerde yoğunlaşmasıyla birlikte kentsel alanların genişlemesi, arazi kullanımının tarım/boş alanlardan konut ve hizmet alanlarına dönüşmesi, ulaşım ve günlük hareketliliğin artması, ekonomik faaliyetlerin (özellikle hizmet ve sanayi) kent merkezlerinde büyümesi gibi süreçleri kapsar. Soruda verilen nüfus artışı ve tarım arazilerinin konuta dönüşmesi, işe gidiş-gelişlerin artması ve hizmet sektörünün büyümesi kentleşmenin tipik göstergeleridir. Diğer seçenekler fiziki coğrafya süreçleridir ve verilen beşeri değişimleri açıklamaz.",
+    "options": [
+      {
+        "text": "Kentleşme",
+        "isCorrect": true
+      },
+      {
+        "text": "Erozyon",
+        "isCorrect": false
+      },
+      {
+        "text": "İklimlenme",
+        "isCorrect": false
+      },
+      {
+        "text": "Volkanizma",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Beşeri Sistemler",
+    "section": "Es",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi, bir yerleşim alanında sel (taşkın) riskini artıran beşerî (insan kaynaklı) bir etkendir?",
+    "explanation": "Sel riskini artıran etkenler doğal ve beşerî olarak sınıflandırılabilir. Şiddetli yağış, eğimin fazla olması ve toprağın suya doygun olması doğal koşullardır ve akışa geçen su miktarını artırabilir. Buna karşılık akarsu yatağı/taşkın ovası gibi doğal olarak suyun yayılabileceği alanlara yerleşim kurulması beşerî bir tercihtir; taşkın sırasında suyun yayılma alanı daralır, su seviyesi ve zarar görebilecek unsur sayısı artar. Bu nedenle doğru seçenek, taşkın ovasına yapılaşmadır.",
+    "options": [
+      {
+        "text": "Akarsu yatağı ve taşkın ovasına yapılaşma yapılması",
+        "isCorrect": true
+      },
+      {
+        "text": "Havzada yağışın kısa sürede ve şiddetli gerçekleşmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Havzanın eğiminin fazla olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Toprağın suya doygun (doygunluk) durumunda olması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Doğal Afetler",
+    "section": "Es",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir bölgede heyelan (toprak kayması) tehlikesini azaltmak için aşağıdaki uygulamalardan hangisi en doğrudur?",
+    "explanation": "Heyelanlar; eğim, kayaç/toprak yapısı, suya doygunluk ve bitki örtüsü gibi etkenlerle ilişkilidir. Bitki kökleri zemini tutarak kohezyonu artırır, yüzey akışını azaltır ve infiltrasyonu daha dengeli hâle getirir; bu da yamaç stabilitesini güçlendirir. Buna karşılık şevin dikleştirilmesi (tabandan kazı), kontrolsüz sulama ve drenajın engellenmesi zeminin suya doygunluğunu artırarak kayma düzlemi boyunca sürtünmeyi azaltır ve heyelan olasılığını yükseltir. Bu nedenle en doğru risk azaltma uygulaması bitki örtüsünü korumak ve ağaçlandırmadır.",
+    "options": [
+      {
+        "text": "Eğimli yamaçlarda bitki örtüsünü korumak ve ağaçlandırma yapmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Yamaç tabanında kazı yaparak şevin daha da dikleşmesini sağlamak",
+        "isCorrect": false
+      },
+      {
+        "text": "Yamaç üzerinde kontrolsüz sulama yaparak toprağın su içeriğini artırmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Yamaç boyunca drenajı engelleyecek şekilde yüzey sularını biriktirmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Doğal Afetler",
+    "section": "Es",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir göl ekosisteminde tarım alanlarından gelen gübreli yüzey akışı nedeniyle suya fazla miktarda azot ve fosfor karıştığı gözleniyor. Aşağıdaki sonuçlardan hangisi bu durumun ekosistemde oluşturacağı en olası zincirleme etkiyi doğru açıklar?",
+    "explanation": "Tarım gübreleriyle suya taşınan azot (N) ve fosfor (P) sucul ekosistemlerde besin tuzu zenginleşmesine (ötrofikasyon) yol açar. Bu durum fitoplankton/alglerin hızla çoğalmasına (alg patlaması) neden olur. Algler öldüğünde ve organik madde arttığında ayrıştırıcılar bu organik maddeyi parçalamak için daha fazla oksijen tüketir. Sonuçta sudaki çözünmüş oksijen azalır (hipoksi/anoksi) ve özellikle balıklar gibi oksijene duyarlı canlılarda kitlesel ölümler görülebilir. Bu, madde döngülerinin (özellikle azot ve fosfor döngüsü) insan etkisiyle bozulmasının tipik bir örneğidir.",
+    "options": [
+      {
+        "text": "Alg patlaması artar, sudaki çözünmüş oksijen azalır ve balık ölümleri görülebilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Üreticiler azalır, besin zinciri kısalır ve biyolojik çeşitlilik artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ayrıştırıcıların faaliyeti durur, organik madde birikimi azalır ve su berraklaşır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Azot ve fosfor artışı yalnızca karasal ekosistemleri etkiler, sucul ekosistemde belirgin değişim olmaz.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Ekosistem ve Madde Döngüleri",
+    "section": "Es",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir orman ekosisteminde karbon döngüsüyle ilgili aşağıdaki uygulamalardan hangisi atmosferdeki CO2 miktarını azaltma yönünde en doğrudan ve etkili katkıyı sağlar?",
+    "explanation": "Karbon döngüsünde atmosferdeki CO2, fotosentezle üreticiler tarafından alınır ve bitki biyokütlesinde (odun, yaprak, kök) depolanır; bu süreç karbon yutağı oluşturur. Ormanların korunması ve ağaçlandırma, fotosentez kapasitesini ve uzun süreli karbon depolanmasını artırarak atmosferdeki CO2’yi azaltmaya doğrudan katkı sağlar. Diğer seçenekler ya ekosistemin işleyişini bozar (ayrıştırıcıların azaltılması, ayrışmanın durdurulması) ya da CO2 salımını artırır (yangınlar). Ayrıştırma süreçleri kısa vadede CO2 salımıyla ilişkili olsa da, ekosistemin madde döngülerinin sürdürülebilirliği için gereklidir; ayrıştırıcıları azaltmak karbonu kalıcı olarak güvenli biçimde depolamak yerine ekosistem dengesini bozar.",
+    "options": [
+      {
+        "text": "Orman alanlarını korumak ve ağaçlandırma yaparak biyokütlede karbon depolanmasını artırmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Orman tabanındaki yaprak döküntülerini tamamen toplayıp ayrışmayı durdurmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Orman yangınlarını kontrollü şekilde artırarak kül oluşumunu hızlandırmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Ayrıştırıcı canlıların sayısını azaltarak besin maddelerinin toprağa karışmasını engellemek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Ekosistem ve Madde Döngüleri",
+    "section": "Es",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi Türkiye’de tarım ürünlerinin yetişme koşulları ve bölgesel dağılışı açısından en doğrudur?",
+    "explanation": "Çay tarımı, yüksek nem ve yıl içine dağılmış bol yağış isteyen bir faaliyettir. Doğu Karadeniz kıyıları (özellikle Rize ve çevresi) Türkiye’de bu koşulları en iyi sağlayan alandır; bu nedenle çay üretimi burada yoğunlaşır. Pamuk sıcak ve uzun yaz isteyen bir üründür; Erzurum-Kars’ta yazlar serin ve vejetasyon süresi kısadır. Zeytin donlara hassastır; İç Anadolu’da kış donları sık görüldüğünden zeytin için elverişli değildir. Şeker pancarı ise daha çok İç Anadolu gibi yazları sıcak, geceleri serin olabilen ve sulama/yağış koşulları uygun alanlarda yaygındır; Akdeniz kıyılarında temel belirleyici “çok ılık kış” değil, pancarın istediği serinleme ve uygun toprak-nem dengesidir.",
+    "options": [
+      {
+        "text": "Çay — Doğu Karadeniz kıyıları (Rize ve çevresi): yıl boyu bol yağış, ılıman sıcaklık",
+        "isCorrect": true
+      },
+      {
+        "text": "Pamuk — Erzurum-Kars Platosu: yazların serin geçmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Zeytin — İç Anadolu: karasal iklim ve kış donlarının sık görülmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Şeker pancarı — Akdeniz kıyıları: kışların çok ılık olması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Türkiye’de Tarım ve Hayvancılık",
+    "section": "Es",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir bölgede yaz kuraklığının belirginleşmesi, doğal ot veriminin düşmesi ve mera alanlarının daralması nedeniyle hayvancılıkta yem maliyetleri artmaktadır. Bu koşullarda aşağıdaki hayvancılık türlerinden hangisinin yaygınlaşması daha olasıdır?",
+    "explanation": "Yaz kuraklığının arttığı ve meraların zayıfladığı alanlarda büyükbaş hayvancılık (özellikle mera sığırcılığı) dezavantajlıdır; çünkü sığır daha fazla ve kaliteli kaba yem ister. Buna karşılık küçükbaş hayvancılık (koyun ve özellikle keçi), kuraklığa ve zayıf ot verimine daha dayanıklıdır; engebeli ve bitki örtüsü seyrek alanlarda da otlanabilir. Bu nedenle mera veriminin düştüğü, yem maliyetlerinin arttığı koşullarda küçükbaş hayvancılığın yaygınlaşması beklenir. Arıcılık ve ipekböcekçiliği ise mera verimiyle doğrudan aynı mekanizma üzerinden belirlenmez; arıcılık daha çok flora çeşitliliği ve nektar kaynaklarına, ipekböcekçiliği ise dut yetiştiriciliğine bağlıdır.",
+    "options": [
+      {
+        "text": "Büyükbaş mera hayvancılığı (sığır) — yıl boyu geniş ve verimli çayır-mera gereksinimi",
+        "isCorrect": false
+      },
+      {
+        "text": "Küçükbaş hayvancılık (koyun-keçi) — kuraklığa ve zayıf meralara daha dayanıklı",
+        "isCorrect": true
+      },
+      {
+        "text": "Arıcılık — yalnızca yüksek dağ çayırlarına bağımlı",
+        "isCorrect": false
+      },
+      {
+        "text": "İpekböcekçiliği — mera verimine doğrudan bağlı",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Türkiye’de Tarım ve Hayvancılık",
+    "section": "Es",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi Türkiye’deki bölgesel kalkınma projelerinin uygulandığı alan ile temel hedefi açısından doğru verilmiştir?",
+    "explanation": "GAP (Güneydoğu Anadolu Projesi), Fırat ve Dicle nehirleri havzasında barajlar ve sulama şebekeleriyle hidroelektrik üretimini ve sulanabilir tarım alanlarını artırmayı; buna bağlı olarak tarıma dayalı sanayi, istihdam ve gelir düzeyini yükseltmeyi hedefler. Diğer seçeneklerde proje adları ile bölge/amaç uyumsuzdur: DAP Doğu Anadolu’da, KOP Konya Ovası ve çevresinde (İç Anadolu) su yönetimi ve tarımsal verimlilikte, DOKAP ise Doğu Karadeniz’de kalkınma ve altyapı/üretim çeşitliliğinde öne çıkar.",
+    "options": [
+      {
+        "text": "GAP – Fırat ve Dicle havzalarında sulama ve hidroelektrik üretimini artırarak tarım ve sanayiyi geliştirmek",
+        "isCorrect": true
+      },
+      {
+        "text": "DAP – Ege Bölgesi’nde turizmi çeşitlendirerek kıyı yerleşmelerini geliştirmek",
+        "isCorrect": false
+      },
+      {
+        "text": "KOP – Doğu Karadeniz’de heyelan riskini azaltmak için kıyı dolgusu yapmak",
+        "isCorrect": false
+      },
+      {
+        "text": "DOKAP – İç Anadolu’da nadas alanlarını artırarak tahıl üretimini yükseltmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Türkiye’nin Bölgeleri ve Bölgesel Kalkınma Projeleri",
+    "section": "Es",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir bölgede sulama yatırımlarının artmasıyla birlikte tarımsal üretimde çeşitlenme ve tarıma dayalı sanayinin gelişmesi beklenmektedir. Bu durumun Türkiye’de aşağıdaki kalkınma projelerinden hangisinin hedefleriyle en doğrudan ilişkili olduğu söylenebilir?",
+    "explanation": "Sulama yatırımlarının artması; ürün deseninin çeşitlenmesi (ör. pamuk, mısır, sebze-meyve gibi sulama isteyen ürünlerin yaygınlaşması), verim artışı ve tarıma dayalı sanayinin (tekstil, gıda, yem, paketleme vb.) gelişmesiyle güçlü biçimde ilişkilidir. Bu ilişki Türkiye’de en belirgin şekilde GAP’ta görülür: Fırat-Dicle havzasında barajlar ve sulama kanallarıyla hem tarımsal üretim artırılır hem de tarıma dayalı sanayi ve istihdam desteklenir. Diğer projeler de kalkınma hedefleri taşısa da soruda vurgulanan sulama-temelli dönüşüm GAP’ın temel bileşenidir.",
+    "options": [
+      {
+        "text": "GAP",
+        "isCorrect": true
+      },
+      {
+        "text": "DOKAP",
+        "isCorrect": false
+      },
+      {
+        "text": "ZBK (Zonguldak-Bartın-Karabük) Projesi",
+        "isCorrect": false
+      },
+      {
+        "text": "YHGP (Yeşilırmak Havza Gelişim Projesi)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Türkiye’nin Bölgeleri ve Bölgesel Kalkınma Projeleri",
+    "section": "Es",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir akarsu havzasında son 10 yılda orman alanlarının tarım arazisine dönüştürüldüğü ve eğimin fazla olduğu yamaçlarda sürüm yapıldığı gözleniyor. Bu değişimin aşağıdaki sonuçlardan hangisini artırması en olasıdır?",
+    "explanation": "Ormanlar yağışı yaprak ve gövdeyle tutarak (intersepsiyon), kökleriyle toprağı bağlayarak ve toprağın gözenekliliğini artırarak sızmayı (infiltrasyon) destekler. Ormanların tarıma açılması ve özellikle eğimli arazide yanlış sürüm, bitki örtüsünü zayıflatır ve toprağın yapısını bozar. Bu durum sızmayı azaltıp yüzey akışını artırır. Artan yüzey akışı kısa sürede akarsuya daha fazla su taşır; bu da sel/taşkın riskini yükseltir. Ayrıca erozyon ve akarsuda sediment yükü artma eğilimindedir; bu nedenle “birikmenin azalması” gibi seçenekler beklenenin tersidir.",
+    "options": [
+      {
+        "text": "Yüzey akışının artması ve sel/taşkın riskinin yükselmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Toprağın su tutma kapasitesinin artması ve kuraklığın azalması",
+        "isCorrect": false
+      },
+      {
+        "text": "Akarsu yatağında birikmenin azalması ve suyun daha berrak akması",
+        "isCorrect": false
+      },
+      {
+        "text": "Biyoçeşitliliğin artması ve habitatların genişlemesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Çevre ve İnsan",
+    "section": "Es",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir şehirde kış aylarında kömür kullanımının arttığı, rüzgâr hızının düşük olduğu ve sıcaklık terselmesinin (inversiyon) sık görüldüğü günlerde hava kirliliği belirgin şekilde artmaktadır. Bu durumda kirliliğin artmasının temel nedeni aşağıdakilerden hangisidir?",
+    "explanation": "Sıcaklık terselmesi (inversiyon), normalde yükseldikçe azalması beklenen sıcaklığın belirli bir tabakada artmasıdır. Bu durum atmosferin alt katmanlarında dikey hava hareketlerini zayıflatır; kirleticiler yükselip karışamadığı için yer seviyesinde birikir. Rüzgâr hızının düşük olması da yatay taşınımı azaltarak birikimi artırır. Kömür kullanımının artması ise SO2 ve partikül madde gibi kirletici emisyonlarını yükseltir. Dolayısıyla kirliliğin artmasının temel mekanizması, inversiyon ve durgun hava koşullarının kirleticilerin dağılmasını engellemesidir.",
+    "options": [
+      {
+        "text": "İnversiyonun kirleticilerin yükselip dağılmasını engelleyerek yer seviyesinde birikime yol açması",
+        "isCorrect": true
+      },
+      {
+        "text": "Rüzgârın kirleticileri daha hızlı taşıyarak şehir dışına çıkarması",
+        "isCorrect": false
+      },
+      {
+        "text": "Kışın güneşlenme süresinin artmasıyla fotokimyasal tepkimelerin azalması",
+        "isCorrect": false
+      },
+      {
+        "text": "Yağışların artmasıyla kirleticilerin atmosferde daha uzun süre asılı kalması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Çevre ve İnsan",
+    "section": "Es",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki ülke–özellik eşleştirmelerinden hangisi yanlıştır?",
+    "explanation": "Mısır’da nüfus ülke geneline dengeli dağılmaz. Sahra Çölü’nün geniş yer kaplaması nedeniyle nüfusun çok büyük kısmı Nil Nehri ve Nil Deltası çevresinde yoğunlaşır. Buna karşılık Norveç’te fiyortlar, Hollanda’da set–polder uygulamaları ve Japonya’da kıyı ovalarında yoğun nüfuslanma doğru eşleştirmelerdir.",
+    "options": [
+      {
+        "text": "Norveç — Kıyılarında fiyortların yaygın olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Hollanda — Deniz seviyesinin altında kalan alanların set ve polderlerle korunması",
+        "isCorrect": false
+      },
+      {
+        "text": "Japonya — Nüfusun büyük bölümünün kıyı ovalarında toplanması",
+        "isCorrect": false
+      },
+      {
+        "text": "Mısır — Nüfusun büyük bölümünün ülkenin tamamına dengeli dağılması",
+        "isCorrect": true
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Ülkeler Coğrafyası",
+    "section": "Es",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki ülkelerden hangisinde muson ikliminin etkisiyle yaz yağışlarının belirgin şekilde artması, tarımda özellikle çeltik üretiminin yaygınlaşmasına en fazla zemin hazırlar?",
+    "explanation": "Hindistan’da muson iklimi nedeniyle yaz mevsiminde denizden karaya esen rüzgârlar bol yağış getirir. Bu durum suya bağımlı tarım ürünleri (özellikle çeltik/pirinç) için elverişli koşullar oluşturur. Suudi Arabistan’da kurak çöl iklimi, İspanya’da Akdeniz iklimi (yaz kuraklığı), Kanada’da ise daha çok soğuk/ılıman kuşak iklimleri etkilidir; muson yağış rejimi belirleyici değildir.",
+    "options": [
+      {
+        "text": "Hindistan",
+        "isCorrect": true
+      },
+      {
+        "text": "Suudi Arabistan",
+        "isCorrect": false
+      },
+      {
+        "text": "İspanya",
+        "isCorrect": false
+      },
+      {
+        "text": "Kanada",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Ülkeler Coğrafyası",
+    "section": "Es",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  }
+]

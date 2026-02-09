@@ -1,0 +1,522 @@
+[
+  {
+    "text": "Bir öğrenci, ağırlığı 200 N olan bir kutuyu yere koyuyor. Kutunun yere temas eden taban alanı 0,50 m² olduğuna göre kutunun zemine uyguladığı basınç kaç Pa’dır?",
+    "explanation": "Basınç, birim yüzeye etki eden dik kuvvettir. Kullanılan formül: P = F / A. Burada F = 200 N ve A = 0,50 m². P = 200 / 0,50 = 400 Pa bulunur. Alan küçüldükçe basıncın arttığı da bu formülden görülür.",
+    "options": [
+      {
+        "text": "400 Pa",
+        "isCorrect": true
+      },
+      {
+        "text": "100 Pa",
+        "isCorrect": false
+      },
+      {
+        "text": "250 Pa",
+        "isCorrect": false
+      },
+      {
+        "text": "0,0025 Pa",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Basınç",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Aynı ağırlığa sahip iki özdeş tuğladan biri geniş yüzeyi, diğeri dar yüzeyi üzerine yere konuluyor. Buna göre yere uygulanan basınçlar için hangisi doğrudur?",
+    "explanation": "Katı basıncı P = F / A bağıntısıyla verilir. İki tuğlanın ağırlığı (F) aynı olduğundan basıncı belirleyen fark temas alanıdır (A). Dar yüzeyde temas alanı daha küçük olduğundan P = F/A daha büyük çıkar. Bu nedenle dar yüzeyi üzerine konulan tuğla zemine daha büyük basınç uygular.",
+    "options": [
+      {
+        "text": "Dar yüzeyi üzerine konulan tuğlanın basıncı daha büyüktür.",
+        "isCorrect": true
+      },
+      {
+        "text": "Geniş yüzeyi üzerine konulan tuğlanın basıncı daha büyüktür.",
+        "isCorrect": false
+      },
+      {
+        "text": "İkisinin de basıncı eşittir çünkü ağırlıkları aynıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Basınç, yüzey alanına bağlı değildir; sadece ağırlığa bağlıdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Basınç",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Bir dalganın frekansı 5 Hz ve dalga boyu 2 m’dir. Bu dalganın yayılma hızı kaç m/s olur?",
+    "explanation": "Dalga hızı, frekans ile dalga boyunun çarpımına eşittir.\nFormül: v = f · λ\nVerilenler: f = 5 Hz, λ = 2 m\nHesap: v = 5 · 2 = 10 m/s\nBu nedenle dalganın yayılma hızı 10 m/s’tir.",
+    "options": [
+      {
+        "text": "10 m/s",
+        "isCorrect": true
+      },
+      {
+        "text": "2,5 m/s",
+        "isCorrect": false
+      },
+      {
+        "text": "7 m/s",
+        "isCorrect": false
+      },
+      {
+        "text": "0,4 m/s",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Dalgalar",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Aynı ortamda yayılan bir dalganın frekansı artırılırsa dalga boyu nasıl değişir?",
+    "explanation": "Aynı ortamda dalga hızı (v) sabittir. Dalga hızı ile frekans ve dalga boyu arasındaki ilişki v = f · λ şeklindedir. v sabit olduğuna göre frekans (f) artırılırsa, çarpımın sabit kalması için dalga boyu (λ) azalmak zorundadır. Yani frekans ile dalga boyu ters orantılıdır (aynı ortamda).",
+    "options": [
+      {
+        "text": "Azalır",
+        "isCorrect": true
+      },
+      {
+        "text": "Artar",
+        "isCorrect": false
+      },
+      {
+        "text": "Değişmez",
+        "isCorrect": false
+      },
+      {
+        "text": "Önce artar sonra azalır",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Dalgalar",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Bir iletkenden geçen akım şiddeti 2 A, iletkenin uçları arasındaki gerilim 6 V’tur. Bu iletkenin direnci kaç ohm’dur?",
+    "explanation": "Ohm Kanunu: V = I·R. Buradan R = V / I olur. Verilenler: V = 6 V, I = 2 A. R = 6 / 2 = 3 Ω. Diğer seçenekler, gerilim-akım oranını yanlış yorumlamaya (çarpma yapmak gibi) veya tersini almaya dayalı hatalardır.",
+    "options": [
+      {
+        "text": "3 Ω",
+        "isCorrect": true
+      },
+      {
+        "text": "8 Ω",
+        "isCorrect": false
+      },
+      {
+        "text": "12 Ω",
+        "isCorrect": false
+      },
+      {
+        "text": "0,33 Ω",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Elektrik ve Manyetizma",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Sağ el kuralına göre, düz bir iletkenden akım yukarı yönde geçiyorsa iletkenin etrafındaki manyetik alan çizgilerinin yönü (iletken yukarıdan bakıldığında) nasıldır?",
+    "explanation": "Düz iletkende akımın oluşturduğu manyetik alan çizgileri iletkeni çevreleyen eşmerkezli çemberlerdir. Sağ el kuralı: Başparmak akım yönünü (yukarı) gösterirken, diğer parmakların kıvrılma yönü manyetik alanın yönünü verir. İletkene yukarıdan bakıldığında parmaklar saat yönünün tersine kıvrılır. Bu nedenle doğru cevap saat yönünün tersinedir.",
+    "options": [
+      {
+        "text": "Saat yönünün tersine",
+        "isCorrect": true
+      },
+      {
+        "text": "Saat yönünde",
+        "isCorrect": false
+      },
+      {
+        "text": "Manyetik alan oluşmaz",
+        "isCorrect": false
+      },
+      {
+        "text": "Manyetik alan çizgileri iletken boyunca doğrusal olur",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Elektrik ve Manyetizma",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi fizik biliminin inceleme alanına örnek olarak verilebilir?",
+    "explanation": "Fizik; maddeyi, enerjiyi ve bunların etkileşimlerini inceler. Hareket (kinematik) ve kuvvet (dinamik) fizik biliminin temel konularındandır. Hücre yapısı biyolojinin, uygarlıkların kültürel etkileşimleri tarihin/sosyolojinin, dilin kökeni ve kuralları ise dil biliminin alanına girer.",
+    "options": [
+      {
+        "text": "Cisimlerin hareketi ve bu hareketi etkileyen kuvvetler",
+        "isCorrect": true
+      },
+      {
+        "text": "Canlıların hücre yapısı ve bölünmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Tarihteki uygarlıkların kültürel etkileşimleri",
+        "isCorrect": false
+      },
+      {
+        "text": "Dillerin kökeni ve dil bilgisi kuralları",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Fizik Bilimine Giriş",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Bilimsel yöntemde bir hipotezin güvenilirliğini artırmak için aşağıdakilerden hangisi en uygundur?",
+    "explanation": "Bilimsel yöntemde hipotezler gözlem ve kontrollü deneylerle test edilir. Deneylerin tekrarlanabilir olması ve benzer koşullarda aynı sonucun elde edilmesi, hipotezin güvenilirliğini artırır. Tek bir örnekle kesin yargıya varmak, kişisel görüşlere dayanmak veya uyumsuz verileri yok saymak bilimsel değildir; çünkü nesnellik ve doğrulanabilirlik ilkelerine aykırıdır.",
+    "options": [
+      {
+        "text": "Kontrollü deneyler yapıp sonuçları tekrarlanabilir şekilde doğrulamak",
+        "isCorrect": true
+      },
+      {
+        "text": "Hipotezi destekleyen tek bir örnek bulunca kesin doğru kabul etmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Deney yapmadan yalnızca kişisel görüşlere dayanmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Sonuçlar farklı çıkarsa verileri göz ardı etmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Fizik Bilimine Giriş",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi ısı (Q) ile sıcaklık (T) arasındaki farkı doğru ifade eder?",
+    "explanation": "Isı (Q), sıcaklık farkı nedeniyle bir cisimden diğerine aktarılan enerjidir ve birimi joule (J) veya kalori (cal) olabilir. Sıcaklık (T) ise bir cismin taneciklerinin ortalama kinetik enerjisiyle ilişkilidir; termometre ile ölçülür ve birimi genellikle °C veya K’dir. Bu nedenle ısı bir enerji aktarımıyken, sıcaklık cismin termal durumunu belirten bir büyüklüktür.",
+    "options": [
+      {
+        "text": "Isı, birimidir °C olan bir büyüklüktür; sıcaklık ise joule (J) ile ölçülür.",
+        "isCorrect": false
+      },
+      {
+        "text": "Isı, maddelerin sahip olduğu toplam enerji miktarıdır; sıcaklık ise maddenin kütlesine bağlıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Isı, sıcaklık farkından dolayı aktarılan enerjidir; sıcaklık ise taneciklerin ortalama kinetik enerjisinin bir göstergesidir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Isı ve sıcaklık aynı fiziksel büyüklüktür, sadece birimleri farklıdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Isı, Sıcaklık ve Genleşme",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Uzunluğu 2,0 m olan bir metal çubuk 50 °C ısıtıldığında 1,0 mm uzuyor. Bu çubuğun doğrusal genleşme katsayısı (α) yaklaşık kaçtır? (Formül: ΔL = α·L0·ΔT)",
+    "explanation": "Verilenler: L0 = 2,0 m, ΔT = 50 °C, ΔL = 1,0 mm = 0,001 m.\nFormül: ΔL = α·L0·ΔT\nBuradan: α = ΔL / (L0·ΔT) = 0,001 / (2,0×50) = 0,001 / 100 = 1,0×10^-5 1/°C.\nBu değer, metaller için tipik doğrusal genleşme katsayıları mertebesiyle de uyumludur.",
+    "options": [
+      {
+        "text": "1,0×10^-5 1/°C",
+        "isCorrect": true
+      },
+      {
+        "text": "1,0×10^-4 1/°C",
+        "isCorrect": false
+      },
+      {
+        "text": "2,5×10^-5 1/°C",
+        "isCorrect": false
+      },
+      {
+        "text": "4,0×10^-6 1/°C",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Isı, Sıcaklık ve Genleşme",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Kaldırma kuvveti ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "Arşimet ilkesine göre bir cisme etki eden kaldırma kuvveti, cismin bulunduğu akışkanda (sıvı veya gaz) yer değiştirdiği akışkanın ağırlığına eşittir. Bu nedenle doğru ifade: \"Kaldırma kuvveti, cismin yer değiştirdiği sıvının ağırlığına eşittir.\" şeklindedir. Kaldırma kuvveti her zaman cismin ağırlığına eşit olmak zorunda değildir; cisim batabilir, askıda kalabilir veya yüzebilir. Ayrıca kaldırma kuvveti, yer değiştiren akışkan hacmine bağlıdır.",
+    "options": [
+      {
+        "text": "Kaldırma kuvveti, cismin ağırlığına her zaman eşittir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kaldırma kuvveti, cismin hacmine bağlı değildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kaldırma kuvveti, cismin yer değiştirdiği sıvının ağırlığına eşittir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Kaldırma kuvveti yalnızca gazlarda oluşur, sıvılarda oluşmaz.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kaldırma Kuvveti",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Bir cisim tamamen suya batırıldığında 0,002 m³ su yer değiştiriyor. Suyun yoğunluğu 1000 kg/m³ ve yerçekimi ivmesi g = 10 m/s² olduğuna göre cisme etki eden kaldırma kuvveti kaç N’dur?",
+    "explanation": "Kaldırma kuvveti formülü: F_k = ρ · g · V. Burada ρ = 1000 kg/m³, g = 10 m/s², V = 0,002 m³.\nF_k = 1000 · 10 · 0,002 = 20 N.\nDolayısıyla cisme etki eden kaldırma kuvveti 20 N’dur.",
+    "options": [
+      {
+        "text": "2 N",
+        "isCorrect": false
+      },
+      {
+        "text": "20 N",
+        "isCorrect": true
+      },
+      {
+        "text": "200 N",
+        "isCorrect": false
+      },
+      {
+        "text": "2000 N",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kaldırma Kuvveti",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Sürtünmenin ihmal edildiği yatay bir düzlemde duran 2 kg kütleli bir cisme 6 N büyüklüğünde yatay bir kuvvet uygulanıyor. Cismin ivmesi kaç m/s² olur?",
+    "explanation": "Newton’un 2. yasasına göre net kuvvet ile ivme arasındaki ilişki: F_net = m·a. Burada F_net = 6 N ve m = 2 kg olduğundan a = F_net / m = 6 / 2 = 3 m/s² bulunur. Sürtünme ihmal edildiği için net kuvvet uygulanan kuvvete eşittir.",
+    "options": [
+      {
+        "text": "3 m/s²",
+        "isCorrect": true
+      },
+      {
+        "text": "2 m/s²",
+        "isCorrect": false
+      },
+      {
+        "text": "6 m/s²",
+        "isCorrect": false
+      },
+      {
+        "text": "12 m/s²",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kuvvet ve Hareket",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi bir cismin üzerine etki eden net kuvvetin sıfır olduğu durumu doğru açıklar?",
+    "explanation": "Net kuvvetin sıfır olması, cismin ivmesinin sıfır olduğu anlamına gelir (Newton’un 2. yasası: F_net = m·a; F_net=0 ise a=0). İvme sıfırsa cisim ya durur ya da sabit hızla doğrusal hareket eder. Bu nedenle doğru ifade, cismin durabileceği gibi sabit hızla da hareket edebileceğidir.",
+    "options": [
+      {
+        "text": "Cisim kesinlikle duruyordur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Cisim sabit hızla doğrusal hareket edebilir veya durabilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Cisim mutlaka hızlanıyordur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Cismin hızı artıyorsa net kuvvet sıfırdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kuvvet ve Hareket",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi maddenin ayırt edici (madde miktarına bağlı olmayan) bir özelliğidir?",
+    "explanation": "Ayırt edici özellikler, maddenin miktarına bağlı olmayan ve maddeyi tanımada kullanılan özelliklerdir. Özkütle (yoğunluk) bu tür bir özelliktir ve aynı madde için (aynı sıcaklık ve basınçta) miktar değişse bile değişmez. Kütle ve hacim madde miktarına bağlıdır; ağırlık ise hem madde miktarına hem de yerçekimi ivmesine bağlıdır.",
+    "options": [
+      {
+        "text": "Kütle",
+        "isCorrect": false
+      },
+      {
+        "text": "Hacim",
+        "isCorrect": false
+      },
+      {
+        "text": "Özkütle (yoğunluk)",
+        "isCorrect": true
+      },
+      {
+        "text": "Ağırlık",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Madde ve Özellikleri",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Kütlesi 200 g ve hacmi 50 cm³ olan bir cismin özkütlesi (yoğunluğu) kaç g/cm³'tür?",
+    "explanation": "Özkütle (yoğunluk) formülü: d = m / V. Burada m = 200 g ve V = 50 cm³. d = 200 / 50 = 4 g/cm³ bulunur. Bu değer, cismin birim hacimdeki kütlesini ifade eder.",
+    "options": [
+      {
+        "text": "0,25",
+        "isCorrect": false
+      },
+      {
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "text": "4",
+        "isCorrect": true
+      },
+      {
+        "text": "250",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Madde ve Özellikleri",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Işık, havadan cama geçerken aşağıdaki niceliklerden hangisi değişmez?",
+    "explanation": "Işık bir ortamdan başka bir ortama geçerken (ör. havadan cama) ışığın hızı ortamın kırılma indisine bağlı olarak değişir. Hız değiştiği için dalga boyu da değişir. Ancak ışığın frekansı kaynağa bağlıdır ve ortam değişiminde sabit kalır. İlişki: v = f·λ. Ortam değişince v değişir, f sabit kaldığından λ değişir. Kırılma açısı ise Snell yasasına göre değişebilir.",
+    "options": [
+      {
+        "text": "Frekans",
+        "isCorrect": true
+      },
+      {
+        "text": "Hız",
+        "isCorrect": false
+      },
+      {
+        "text": "Dalga boyu",
+        "isCorrect": false
+      },
+      {
+        "text": "Kırılma açısı",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Optik",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Düzlem aynada oluşan görüntü ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "Düzlem aynada görüntü sanaldır; yani ışınlar gerçekte aynanın arkasında birleşmez, uzantıları birleşiyormuş gibi görünür. Bu nedenle görüntü perde üzerine düşürülemez. Düzlem aynada görüntü uzaklığı, cismin aynaya olan uzaklığına eşittir (d = d'). Ayrıca görüntü boyu cismin boyuna eşittir ve sağ-sol tersliği (yansıma simetrisi) oluşur.",
+    "options": [
+      {
+        "text": "Görüntü sanaldır ve cisim aynaya ne kadar uzaktaysa görüntü de aynanın arkasında o kadar uzaktadır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Görüntü gerçektir ve perde üzerine düşürülebilir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Görüntü cismin boyundan her zaman daha büyüktür.",
+        "isCorrect": false
+      },
+      {
+        "text": "Görüntü aynanın önünde oluşur.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Optik",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Yatay ve sürtünmesiz bir zeminde duran bir cisme, hareket yönünde 10 N büyüklüğünde sabit bir kuvvet uygulanarak cisim 5 m yer değiştiriyor. Bu kuvvetin yaptığı iş kaç joule (J) olur?",
+    "explanation": "İş, kuvvet ile yer değiştirmenin skaler çarpımıdır: W = F · d · cos(θ).\nBu soruda kuvvet hareket yönüyle aynı doğrultuda olduğundan θ = 0° ve cos(0) = 1.\nW = 10 N × 5 m × 1 = 50 J.\nNot: Yer değiştirme olmasaydı (d = 0) yapılan iş de 0 olurdu.",
+    "options": [
+      {
+        "text": "50 J",
+        "isCorrect": true
+      },
+      {
+        "text": "15 J",
+        "isCorrect": false
+      },
+      {
+        "text": "2 J",
+        "isCorrect": false
+      },
+      {
+        "text": "0 J",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İş, Güç ve Enerji",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Bir motor 200 J’lük işi 4 saniyede yapıyor. Motorun ortalama gücü kaç watt (W) olur?",
+    "explanation": "Güç, birim zamanda yapılan iştir: P = W / t.\nVerilenler: W = 200 J, t = 4 s.\nP = 200 / 4 = 50 W.\nBirim kontrolü: J/s = W (watt).",
+    "options": [
+      {
+        "text": "50 W",
+        "isCorrect": true
+      },
+      {
+        "text": "800 W",
+        "isCorrect": false
+      },
+      {
+        "text": "0,02 W",
+        "isCorrect": false
+      },
+      {
+        "text": "196 W",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İş, Güç ve Enerji",
+    "difficulty": "Easy",
+    "subject": "FİZİK"
+  }
+]

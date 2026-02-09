@@ -1,0 +1,314 @@
+[
+  {
+    "text": "Aşağıdaki özelliklerden hangisi, bir canlının Bakteriler (Bacteria) âlemine ait olduğunu en güçlü şekilde destekler?",
+    "explanation": "Bakteriler prokaryot canlılardır; zarla çevrili çekirdek ve zarlı organeller (mitokondri, kloroplast vb.) bulundurmazlar. Bakterileri diğer prokaryot gruplardan (özellikle Arkelerden) ayırmada en ayırt edici özelliklerden biri hücre duvarlarında peptidoglikan (murein) bulunmasıdır. Arkelerde peptidoglikan bulunmaz; ökaryotlarda ise çekirdek ve zarlı organeller vardır. Çok hücrelilik ve doku-organ düzeyi organizasyon bakteriler için tipik değildir.",
+    "options": [
+      {
+        "text": "Zarla çevrili çekirdeğe sahip olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Hücre duvarında peptidoglikan bulunması",
+        "isCorrect": true
+      },
+      {
+        "text": "Mitokondri ve kloroplast gibi zarlı organeller taşıması",
+        "isCorrect": false
+      },
+      {
+        "text": "Çok hücreli olup doku ve organ düzeyinde organizasyona sahip olması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Canlılar Dünyası",
+    "difficulty": "Medium",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir öğrenci mikroskopta incelediği tek hücreli bir canlının; zarla çevrili çekirdeğe sahip olduğunu, kloroplast taşıdığını ve uygun koşullarda kamçı ile hareket edebildiğini gözlemliyor. Bu canlı aşağıdaki âlemlerden hangisinde sınıflandırılmaya en uygundur?",
+    "explanation": "Gözlenen canlı tek hücreli ve ökaryottur (zarla çevrili çekirdek). Kloroplast bulundurması fotosentez yapabildiğini gösterir; kamçı ile hareket edebilmesi de bazı tek hücreli ökaryotlarda görülen bir özelliktir. Bu özelliklerin birlikte görülmesi, özellikle öglena gibi protistleri düşündürür. Mantarlar kloroplast taşımaz ve heterotroftur; bakteriler prokaryottur (çekirdek ve kloroplast yoktur); hayvanlar ise kloroplast taşımaz ve genellikle çok hücrelidir.",
+    "options": [
+      {
+        "text": "Protista",
+        "isCorrect": true
+      },
+      {
+        "text": "Mantarlar (Fungi)",
+        "isCorrect": false
+      },
+      {
+        "text": "Bakteriler (Bacteria)",
+        "isCorrect": false
+      },
+      {
+        "text": "Hayvanlar (Animalia)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Canlılar Dünyası",
+    "difficulty": "Medium",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir gölde tarımsal gübrelerin (nitrat ve fosfat) artması sonucu alg patlaması görülüyor. Bir süre sonra çözünmüş oksijen azalıyor ve balık ölümleri artıyor. Bu olaylar zincirinin en doğru ekolojik açıklaması aşağıdakilerden hangisidir?",
+    "explanation": "Bu durum ötrofikasyonun tipik sonucudur. Nitrat ve fosfat gibi besin tuzları arttığında algler hızla çoğalır (birincil üretim artar). Alglerin bir kısmı kısa sürede ölür ve çöker. Bu organik maddeyi ayrıştıran bakteriler/ayrıştırıcılar aerobik solunum yaparak çözünmüş oksijeni tüketir. Oksijen azalınca (hipoksi/anoksi) balıklar ve diğer aerobik canlılar stres yaşar ve ölümler artar. Seçenek A bu nedensel zinciri doğru kurar; diğer seçenekler ya ters ilişki kurar ya da olayı yanlış mekanizmaya (tam fotosentez durması veya asitleşme) bağlar.",
+    "options": [
+      {
+        "text": "Besin tuzlarının artışı üreticileri artırır; alglerin ölümüyle ayrıştırıcıların solunumu artar ve oksijen tüketimi yükselerek hipoksi oluşur.",
+        "isCorrect": true
+      },
+      {
+        "text": "Besin tuzlarının artışı tüketicileri azaltır; bu nedenle algler azalır ve oksijen seviyesi yükselir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Alg patlaması fotosentezi tamamen durdurur; bu yüzden oksijen üretimi sıfırlanır ve balıklar hemen ölür.",
+        "isCorrect": false
+      },
+      {
+        "text": "Nitrat ve fosfat artışı yalnızca suyun pH’ını düşürür; balık ölümlerinin temel nedeni asitleşmedir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları",
+    "difficulty": "Medium",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir ekosistemde enerji akışıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "Ekosistemlerde enerji akışı tek yönlüdür: Güneş enerjisi üreticiler tarafından kimyasal enerjiye çevrilir, ardından tüketicilere ve ayrıştırıcılara aktarılır. Her trofik düzeyde canlılar solunum ve metabolik faaliyetler sonucu enerjinin önemli bir kısmını ısı olarak kaybeder (termodinamiğin ikinci yasası). Bu nedenle üst trofik düzeylere aktarılan enerji azalır ve genellikle biyokütle/enerji piramitlerinde taban (üreticiler) daha geniş olur. Enerji madde gibi döngü yapmaz (B yanlış). Üst düzeylerin biyokütlesi genellikle daha azdır (C yanlış). Ayrıştırıcılar hem ölü organizmaları hem de dışkı gibi organik atıkları parçalayarak enerji akışında ve madde döngülerinde kritik rol oynar (D yanlış).",
+    "options": [
+      {
+        "text": "Enerji, her trofik düzeyde ısı olarak kaybedildiği için üst trofik düzeylere aktarılan enerji miktarı azalır; bu durum besin piramidinin tabanının geniş olmasını açıklar.",
+        "isCorrect": true
+      },
+      {
+        "text": "Madde döngüleri gibi enerji de ekosistemde kapalı bir döngü yapar ve sürekli aynı miktarda yeniden kullanılır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Üst trofik düzeylerdeki canlıların toplam biyokütlesi her zaman üreticilerden fazladır çünkü enerji daha verimli kullanılır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ayrıştırıcılar yalnızca ölü üreticileri parçalar; tüketicilerin atıkları ve ölüleri enerji akışına dahil değildir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları",
+    "difficulty": "Medium",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir bitki hücresi hipertonik bir çözeltiye konulduğunda aşağıdaki olaylardan hangisi en olasıdır?",
+    "explanation": "Hipertonik çözeltide dış ortamın derişimi hücre içinden daha yüksektir. Bu nedenle su, osmozla (yarı geçirgen zar üzerinden suyun çok olduğu yerden az olduğu yere hareketi) hücreden dışarı çıkar. Bitki hücresinde su kaybı sonucu koful küçülür, hücre zarı hücre duvarından ayrılabilir; bu olaya plazmoliz denir. Turgor basıncı azalır, hücre gevşek/flasid hale gelir.",
+    "options": [
+      {
+        "text": "Su osmozla hücreye girer, turgor basıncı artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Su osmozla hücreden çıkar, plazmoliz gerçekleşebilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Hücre zarı seçici geçirgenliğini kaybeder ve difüzyon durur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Koful hacmi artar ve hücre duvarı yırtılır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Hücre",
+    "difficulty": "Medium",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdaki organel–görev eşleştirmelerinden hangisi yanlıştır?",
+    "explanation": "Golgi aygıtı; protein ve lipitlerin işlenmesi (modifikasyon), paketlenmesi ve salgılanması gibi görevlerde rol alır; ayrıca lizozom oluşumuna katkı sağlar. DNA’nın eşlenmesi ise ökaryot hücrelerde çekirdekte (prokaryotlarda sitoplazmada) gerçekleşir. Ribozom protein sentezler, lizozom hücre içi sindirim yapar, mitokondri ATP üretiminde temel organeldir. Bu nedenle yanlış eşleştirme Golgi aygıtı—DNA’nın eşlenmesidir.",
+    "options": [
+      {
+        "text": "Ribozom — Protein sentezi",
+        "isCorrect": false
+      },
+      {
+        "text": "Lizozom — Hücre içi sindirim",
+        "isCorrect": false
+      },
+      {
+        "text": "Mitokondri — ATP üretimi (oksijenli solunumun ana basamakları)",
+        "isCorrect": false
+      },
+      {
+        "text": "Golgi aygıtı — DNA’nın eşlenmesi",
+        "isCorrect": true
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Hücre",
+    "difficulty": "Medium",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir türde 2n = 16 kromozomlu bir vücut hücresi mayoz bölünmeye giriyor. Mayoz I sonunda oluşan her bir hücredeki kromozom sayısı ve DNA miktarı (başlangıçtaki G1 evresindeki hücreye göre) aşağıdakilerden hangisidir?",
+    "explanation": "Mayozdan önce interfazın S evresinde DNA eşlenir. Başlangıçtaki G1 evresinde hücre 2n kromozom taşır ve DNA miktarı 2C kabul edilir. S evresinden sonra kromozom sayısı değişmez (hala 2n), ancak her kromozom iki kardeş kromatitten oluştuğu için DNA miktarı 4C olur. Mayoz I (indirgeme bölünmesi) sonunda homolog kromozomlar ayrılır; her bir hücre n kromozom taşır. Ancak kardeş kromatitler ayrılmadığı için her kromozom hâlâ iki kromatitten oluşur. Bu nedenle DNA miktarı 2C olur. 2n=16 olduğuna göre n=8’dir. Sonuç: Mayoz I sonunda her hücrede 8 kromozom bulunur ve DNA miktarı G1’e göre 2 kat (2C) olur.",
+    "options": [
+      {
+        "text": "8 kromozom, DNA miktarı 2 kat",
+        "isCorrect": true
+      },
+      {
+        "text": "16 kromozom, DNA miktarı 2 kat",
+        "isCorrect": false
+      },
+      {
+        "text": "8 kromozom, DNA miktarı 1 kat",
+        "isCorrect": false
+      },
+      {
+        "text": "16 kromozom, DNA miktarı 1 kat",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Hücre Bölünmeleri ve Üreme",
+    "difficulty": "Medium",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdaki olaylardan hangisi genetik çeşitliliği artırır ve gerçekleştiği evre ile birlikte doğru verilmiştir?",
+    "explanation": "Genetik çeşitliliği artıran temel mekanizmalardan biri krossing-over’dır. Krossing-over, homolog kromozomların kardeş olmayan kromatitleri arasında gen alışverişi gerçekleşmesidir ve mayozun Profaz I evresinde (özellikle pakiten evresinde) olur. Bu olay yeni alel kombinasyonları oluşturur. Kardeş kromatitlerin ayrılması (Anafaz II) kromozomların dağılımını sağlar ancak tek başına yeni gen kombinasyonu üretmez; sinapsis (eşleşme) krossing-over için zemin hazırlar fakat çeşitliliği doğrudan artıran olay parça değişimidir. Sitokinez ise yalnızca sitoplazmanın bölünmesidir ve genetik çeşitlilik oluşturmaz.",
+    "options": [
+      {
+        "text": "Homolog kromozomların sinapsis yapması — Profaz I",
+        "isCorrect": false
+      },
+      {
+        "text": "Kardeş kromatitlerin ayrılması — Anafaz II",
+        "isCorrect": false
+      },
+      {
+        "text": "Krossing-over (parça değişimi) — Profaz I",
+        "isCorrect": true
+      },
+      {
+        "text": "Sitokinez — Telofaz I",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Hücre Bölünmeleri ve Üreme",
+    "difficulty": "Medium",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir bezelye bitkisinde mor çiçek rengi (P) beyaz çiçek rengine (p) baskındır. Genotipi Pp olan bir birey ile genotipi pp olan bir birey çaprazlanırsa, oluşacak yavruların fenotip oranı aşağıdakilerden hangisidir?",
+    "explanation": "Bu çaprazlama bir test çaprazlamasıdır: Pp × pp. Gametler: Pp bireyi P ve p gametlerini eşit olasılıkla (%50-%50) oluşturur; pp bireyi yalnızca p gameti oluşturur. Oluşan yavrular: %50 Pp (mor) ve %50 pp (beyaz). Baskınlık ilkesine göre P aleli bulunduğunda fenotip mor olur. Bu nedenle fenotip oranı %50 mor : %50 beyazdır.",
+    "options": [
+      {
+        "text": "%100 mor",
+        "isCorrect": false
+      },
+      {
+        "text": "%50 mor : %50 beyaz",
+        "isCorrect": true
+      },
+      {
+        "text": "%75 mor : %25 beyaz",
+        "isCorrect": false
+      },
+      {
+        "text": "%25 mor : %75 beyaz",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kaltman Genel İlkeleri",
+    "difficulty": "Medium",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Mendel’in ayrılma (segregasyon) ilkesine göre, Aa genotipli bir bireyin gametlerinde A ve a alellerinin bulunma olasılığı neden eşittir?",
+    "explanation": "Ayrılma ilkesine göre bir karakteri belirleyen iki alel (Aa) gamet oluşumu sırasında birbirinden ayrılır. Bunun hücresel temeli mayoz I’de homolog kromozomların ayrılmasıdır: A alelini taşıyan homolog kromozom bir gamete, a alelini taşıyan homolog kromozom diğer gamete gider. Bu ayrılma rastgele gerçekleştiği için Aa bireyinin gametlerinde A ve a alellerinin bulunma olasılığı eşittir (yaklaşık 1:1). Mayoz II kardeş kromatitleri ayırır; alellerin ayrılmasının temel nedeni homologların ayrılmasıdır.",
+    "options": [
+      {
+        "text": "Mayoz I’de homolog kromozomların ayrılmasıyla aleller farklı gametlere rastgele dağılır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Mayoz II’de kardeş kromatitlerin ayrılması alel çeşitliliğini oluşturur ve bu nedenle olasılıklar eşitlenir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Döllenme sırasında zigotta alellerin birleşmesi gametlerdeki alel oranını belirler.",
+        "isCorrect": false
+      },
+      {
+        "text": "Mitotik bölünmede kromozom sayısının korunması gametlerde A ve a oranını 1:1 yapar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kaltman Genel İlkeleri",
+    "difficulty": "Medium",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir öğrenci, mikroskop altında incelediği bir hücrenin çekirdeğe sahip olduğunu, zarla çevrili organeller (ör. mitokondri) içerdiğini ve DNA’sının sitoplazmada serbest halde bulunmadığını gözlemliyor. Bu gözlemlere dayanarak hücrenin hangi gruba ait olduğu en doğru şekilde nasıl ifade edilir?",
+    "explanation": "Ökaryot hücrelerin ayırt edici özellikleri arasında zarla çevrili çekirdeğin bulunması ve mitokondri, endoplazmik retikulum, Golgi aygıtı gibi zarla çevrili organellerin varlığı yer alır. Prokaryotlarda ise çekirdek zarı yoktur; DNA sitoplazmada nükleoit bölgede bulunur ve zarla çevrili organeller bulunmaz. Virüsler ise hücre değildir; sitoplazma ve organel içermez, metabolik faaliyetlerini bağımsız sürdüremez. Bu nedenle verilen gözlemler hücrenin ökaryot olduğunu gösterir.",
+    "options": [
+      {
+        "text": "Prokaryot hücre; çünkü DNA her zaman çekirdek içinde bulunur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ökaryot hücre; çünkü çekirdek ve zarla çevrili organeller içerir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Virüs; çünkü organelleri vardır ve hücre zarı bulunur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Prokaryot hücre; çünkü mitokondri enerji üretiminden sorumludur.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Yaşam Bilimi Biyoloji",
+    "difficulty": "Medium",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir araştırmacı, bir canlı örneğinin aşağıdaki özelliklerini kaydediyor:\nI) Hücrelerden oluşur.\nII) Enerji dönüşümlerini (metabolizma) gerçekleştirir.\nIII) Uyarılara tepki verir.\nIV) Kalıtsal bilgiyi DNA ile taşır.\nBu özelliklerden hangisi, örneğin canlı olduğunu göstermede diğerlerine göre daha az ayırt edicidir (tek başına canlılık için yeterli değildir)?",
+    "explanation": "Canlıların ortak özellikleri arasında metabolizma (enerji dönüşümleri), uyarılara tepki ve kalıtsal bilginin taşınması gibi süreçler yer alır. Ancak “hücrelerden oluşma” özelliği canlılık için her zaman ayırt edici değildir; çünkü virüsler canlılık özelliklerinin bir kısmını gösterse de hücresel yapıya sahip değildir ve hücrelerden oluşmaz. Bu nedenle I numaralı özellik, canlılığı tanımlamada tek başına yeterli olmayan ve diğerlerine göre daha az ayırt edici bir ölçüttür. Metabolizma (II) ve uyarılara tepki (III) canlı sistemlerin işlevsel özellikleridir; kalıtsal bilginin DNA ile taşınması (IV) da canlılarda temel bir biyolojik özelliktir (virüslerde de genetik materyal bulunabilir, ancak hücresel ve metabolik bağımsızlık yoktur).",
+    "options": [
+      {
+        "text": "I",
+        "isCorrect": true
+      },
+      {
+        "text": "II",
+        "isCorrect": false
+      },
+      {
+        "text": "III",
+        "isCorrect": false
+      },
+      {
+        "text": "IV",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Yaşam Bilimi Biyoloji",
+    "difficulty": "Medium",
+    "subject": "Biyoloji"
+  }
+]

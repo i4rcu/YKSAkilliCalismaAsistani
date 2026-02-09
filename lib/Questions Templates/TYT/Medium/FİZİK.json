@@ -1,0 +1,522 @@
+[
+  {
+    "text": "Bir öğrenci, ağırlığı 600 N olan bir kutuyu yere koyuyor. Kutunun yere temas eden taban alanı 0,20 m² iken kutu yan yüzeyi üzerine çevrilince yere temas eden alan 0,05 m² oluyor. Buna göre kutunun yere uyguladığı basınç kaç kat artar?",
+    "explanation": "Katı basıncı: P = F / A\nİlk durumda: P1 = 600 / 0,20 = 3000 Pa\nİkinci durumda: P2 = 600 / 0,05 = 12000 Pa\nBasınç artış katsayısı: P2 / P1 = 12000 / 3000 = 4\nAğırlık (kuvvet) değişmediği için basınç, temas alanı azaldıkça artar.",
+    "options": [
+      {
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "text": "4",
+        "isCorrect": true
+      },
+      {
+        "text": "5",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Basınç",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Bir kapta yoğunluğu 1000 kg/m³ olan su bulunmaktadır. Suyun içinde aynı düşey doğrultuda A noktası yüzeyden 0,20 m derinlikte, B noktası ise 0,80 m derinliktedir. g = 10 m/s² alındığına göre B noktasındaki sıvı basıncı A noktasındakinden kaç Pa daha fazladır? (Açık hava basıncını ihmal ediniz.)",
+    "explanation": "Sıvı basıncı (hidrostatik basınç): P = ρ g h\nİstenen fark: ΔP = ρ g (hB − hA)\nΔP = 1000 × 10 × (0,80 − 0,20) = 1000 × 10 × 0,60 = 6000 Pa\nSıvı basıncı derinlikle doğru orantılıdır; derinlik arttıkça basınç artar.",
+    "options": [
+      {
+        "text": "2000",
+        "isCorrect": false
+      },
+      {
+        "text": "4000",
+        "isCorrect": false
+      },
+      {
+        "text": "6000",
+        "isCorrect": true
+      },
+      {
+        "text": "8000",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Basınç",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Bir ipte ilerleyen enine dalganın frekansı 5 Hz, dalga boyu 0,8 m’dir. Dalganın hızı kaç m/s olur?",
+    "explanation": "Dalga hızı, frekans ile dalga boyunun çarpımına eşittir: v = f · λ.\nVerilenler: f = 5 Hz, λ = 0,8 m.\nHesap: v = 5 · 0,8 = 4 m/s.\nDiğer seçenekler genellikle yanlış işlem (bölme yapmak, tersini almak veya sayısal hatalar) sonucu oluşur.",
+    "options": [
+      {
+        "text": "4 m/s",
+        "isCorrect": true
+      },
+      {
+        "text": "0,16 m/s",
+        "isCorrect": false
+      },
+      {
+        "text": "6,25 m/s",
+        "isCorrect": false
+      },
+      {
+        "text": "8 m/s",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Dalgalar",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Bir ipte ilerleyen dalga bir engelden yansıyarak geri dönüyor. Engel sabit uç (ip ucu duvara bağlı) ise yansıyan dalga ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "explanation": "Sabit uçtan yansıyan enine dalga ters dönerek yansır; bu, 180° faz değişimi (faz çevirme) demektir. Bu nedenle gelen dalgadaki tepe, yansıyan dalgada çukur olarak geri döner.\nAyrıca aynı ortamda (aynı ip ve gerilme koşulları) dalga hızı ortamın özelliklerine bağlıdır ve yansıma ile değişmez. Frekans kaynağa bağlıdır; yansıma frekansı değiştirmez. Hız ve frekans değişmediğine göre dalga boyu da değişmez (v = f·λ).",
+    "options": [
+      {
+        "text": "Yansıyan dalga faz çevirerek (180°) döner; tepe çukur olarak geri gelir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Yansıyan dalga faz çevirmeden döner; tepe yine tepe olarak geri gelir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yansıma sırasında dalganın frekansı değişir, dalga boyu aynı kalır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yansıma sırasında dalganın hızı artar çünkü yön değiştirir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Dalgalar",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Bir iletkenden geçen akım I = 3 A’dir. İletken, büyüklüğü B = 0,20 T olan düzgün bir manyetik alan içinde, alan çizgilerine dik olacak şekilde L = 0,50 m uzunluk boyunca bulunuyor. İletkene etki eden manyetik kuvvetin büyüklüğü kaç N’dur?",
+    "explanation": "Akım taşıyan iletkene manyetik alanda etki eden kuvvetin büyüklüğü F = B·I·L·sin(θ) bağıntısıyla bulunur. İletken alan çizgilerine dik olduğundan θ = 90° ve sin(90°) = 1’dir.\nF = 0,20 T × 3 A × 0,50 m × 1 = 0,30 N.\nBu nedenle doğru cevap 0,30 N’dir.",
+    "options": [
+      {
+        "text": "0,30 N",
+        "isCorrect": true
+      },
+      {
+        "text": "0,10 N",
+        "isCorrect": false
+      },
+      {
+        "text": "3,0 N",
+        "isCorrect": false
+      },
+      {
+        "text": "0,03 N",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Elektrik ve Manyetizma",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Bir devrede 12 V’luk ideal bir üreteç, seri bağlı R1 = 2 Ω ve R2 = 4 Ω dirençlerine bağlanmıştır. R2 direnci üzerindeki gerilim düşümü kaç V olur?",
+    "explanation": "Seri bağlı dirençlerde akım her elemandan aynı geçer. Önce eşdeğer direnç bulunur: R_toplam = R1 + R2 = 2 + 4 = 6 Ω.\nOhm yasası: I = V / R_toplam = 12 / 6 = 2 A.\nR2 üzerindeki gerilim düşümü: V2 = I·R2 = 2 A × 4 Ω = 8 V.\nDolayısıyla doğru cevap 8 V’tur.",
+    "options": [
+      {
+        "text": "8 V",
+        "isCorrect": true
+      },
+      {
+        "text": "4 V",
+        "isCorrect": false
+      },
+      {
+        "text": "6 V",
+        "isCorrect": false
+      },
+      {
+        "text": "12 V",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Elektrik ve Manyetizma",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Bir öğrenci, bir cismin yoğunluğunu belirlemek için şu adımları uyguluyor: (1) Cismin kütlesini hassas terazi ile ölçüyor. (2) Cismin hacmini dereceli silindirde su taşırma yöntemiyle buluyor. (3) Yoğunluğu hesaplıyor. Bu süreçte aşağıdakilerden hangisi fiziksel bir büyüklüğün ölçülmesinden ziyade türetilmiş bir büyüklüğün hesaplanmasına örnektir?",
+    "explanation": "Kütle (m) ve hacim (V) doğrudan ölçülebilen büyüklüklerdir; uygun ölçüm araçlarıyla elde edilirler. Yoğunluk ise bu iki büyüklükten türetilen bir büyüklüktür ve ölçüm sonucu doğrudan okunmaz, hesaplanır. Kullanılan formül: ρ = m / V. SI birimlerinde kütle kg, hacim m³ olduğundan yoğunluğun birimi kg/m³ olur. Bu nedenle türetilmiş büyüklüğün hesaplanmasına örnek olan adım yoğunluğun hesaplanmasıdır.",
+    "options": [
+      {
+        "text": "Kütlenin hassas terazi ile ölçülmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Hacmin dereceli silindirle belirlenmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Yoğunluğun ρ = m / V bağıntısıyla hesaplanması",
+        "isCorrect": true
+      },
+      {
+        "text": "Ölçümlerin SI birim sistemine göre yazılması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Fizik Bilimine Giriş",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Bir deneyde bir öğrenci, 2,0 m uzunluğundaki bir ray üzerinde hareket eden bir aracın 5,0 s sonunda 10,0 m yol aldığını ölçüyor. Öğrenci bu verilerle aracın ortalama hızını hesaplamak istiyor. Aşağıdaki seçeneklerden hangisi doğru hesaplama ve doğru SI birimiyle verilmiştir?",
+    "explanation": "Ortalama hız, alınan yolun geçen zamana oranıdır. Kullanılan formül: v_ort = Δx / Δt. Verilenlere göre Δx = 10,0 m ve Δt = 5,0 s olduğundan v_ort = 10,0 / 5,0 = 2,0 m/s bulunur. SI biriminde hızın birimi metre/saniye (m/s) olmalıdır. Diğer seçeneklerde ya oran ters alınmış, ya birim hatalı yazılmış, ya da ray uzunluğu (2,0 m) gereksiz bir bilgi olarak yanlış kullanılmıştır.",
+    "options": [
+      {
+        "text": "v = 5,0 / 10,0 = 0,50 m/s",
+        "isCorrect": false
+      },
+      {
+        "text": "v = 10,0 / 5,0 = 2,0 m/s",
+        "isCorrect": true
+      },
+      {
+        "text": "v = 10,0 / 5,0 = 2,0 m",
+        "isCorrect": false
+      },
+      {
+        "text": "v = 2,0 / 5,0 = 0,40 m/s",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Fizik Bilimine Giriş",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Kütlesi 0,50 kg olan bir metal parça 20 °C'den 80 °C'ye ısıtılıyor. Metalin öz ısısı 400 J/(kg·°C) olduğuna göre metalin aldığı ısı kaç joule'dür?",
+    "explanation": "Isı alışverişi (hal değişimi yoksa) Q = m·c·ΔT formülüyle bulunur.\nVerilenler: m = 0,50 kg, c = 400 J/(kg·°C), ΔT = 80 - 20 = 60 °C.\nQ = 0,50 · 400 · 60 = 200 · 60 = 12 000 J.\nBu değer, metalin sıcaklığını 20 °C'den 80 °C'ye çıkarmak için aldığı ısıdır.",
+    "options": [
+      {
+        "text": "12 000 J",
+        "isCorrect": true
+      },
+      {
+        "text": "6 000 J",
+        "isCorrect": false
+      },
+      {
+        "text": "1 200 J",
+        "isCorrect": false
+      },
+      {
+        "text": "24 000 J",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Isı, Sıcaklık ve Genleşme",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "20 °C'de uzunluğu 2,0 m olan bir metal çubuk 120 °C'ye ısıtılıyor. Metalin doğrusal genleşme katsayısı α = 2,0×10^-5 1/°C olduğuna göre çubuğun uzama miktarı kaç mm olur?",
+    "explanation": "Doğrusal genleşme: ΔL = L0·α·ΔT.\nVerilenler: L0 = 2,0 m, α = 2,0×10^-5 1/°C, ΔT = 120 - 20 = 100 °C.\nΔL = 2,0 · (2,0×10^-5) · 100 = 2,0 · 2,0×10^-3 = 4,0×10^-3 m.\n1 m = 1000 mm olduğundan 4,0×10^-3 m = 4,0 mm.\nDolayısıyla çubuk 4,0 mm uzar.",
+    "options": [
+      {
+        "text": "4,0 mm",
+        "isCorrect": true
+      },
+      {
+        "text": "0,4 mm",
+        "isCorrect": false
+      },
+      {
+        "text": "8,0 mm",
+        "isCorrect": false
+      },
+      {
+        "text": "40 mm",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Isı, Sıcaklık ve Genleşme",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Hacmi 2,0×10^-3 m^3 olan bir cisim, yoğunluğu 1000 kg/m^3 olan suda tamamen batırılıyor. g=10 m/s^2 alındığına göre cisme etki eden kaldırma kuvveti kaç N’dur?",
+    "explanation": "Tamamen batırılan cisim için kaldırma kuvveti, yer değiştiren sıvının ağırlığına eşittir.\nFormül: F_k = ρ_sıvı · g · V_batan\nVerilenler: ρ=1000 kg/m^3, g=10 m/s^2, V=2,0×10^-3 m^3\nHesap: F_k = 1000 · 10 · 2,0×10^-3 = 20 N\nDolayısıyla kaldırma kuvveti 20 N’dur.",
+    "options": [
+      {
+        "text": "10 N",
+        "isCorrect": false
+      },
+      {
+        "text": "20 N",
+        "isCorrect": true
+      },
+      {
+        "text": "200 N",
+        "isCorrect": false
+      },
+      {
+        "text": "2000 N",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kaldırma Kuvveti",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Aynı sıvıda (su) yüzen K ve L cisimlerinin kütleleri sırasıyla 2 kg ve 3 kg’dır. Her iki cisim de dengede yüzdüğüne göre, cisimlere etki eden kaldırma kuvvetleri (F_K ve F_L) arasındaki ilişki hangisidir? (g sabit)",
+    "explanation": "Bir cisim sıvıda dengede yüzüyorsa net kuvvet sıfırdır ve kaldırma kuvveti cismin ağırlığına eşittir.\nDenge koşulu: F_k = G = m·g\nK için: F_K = 2g\nL için: F_L = 3g\nKarşılaştırma: 2g < 3g olduğundan F_K < F_L.\nBu sonuç, yüzen cisimlerde kaldırma kuvvetinin cismin kütlesine (ağırlığına) bağlı olduğunu; sıvının yoğunluğu aynıyken daha ağır cismin daha büyük kaldırma kuvveti gerektirdiğini gösterir.",
+    "options": [
+      {
+        "text": "F_K = F_L",
+        "isCorrect": false
+      },
+      {
+        "text": "F_K > F_L",
+        "isCorrect": false
+      },
+      {
+        "text": "F_K < F_L",
+        "isCorrect": true
+      },
+      {
+        "text": "F_K / F_L = 3/2",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kaldırma Kuvveti",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Sürtünmesiz yatay düzlemde duran 2 kg kütleli bir cisme yatay doğrultuda 6 N büyüklüğünde sabit bir kuvvet uygulanıyor. 4 saniye sonra cismin hızı kaç m/s olur?",
+    "explanation": "Sürtünme olmadığından net kuvvet F = 6 N’dir. Newton’un 2. yasası: F = m·a ⇒ a = F/m = 6/2 = 3 m/s². Cisim başlangıçta duruyor (v0 = 0). Sabit ivmeli harekette hız: v = v0 + a·t ⇒ v = 0 + 3·4 = 12 m/s. Doğru seçenek: C.",
+    "options": [
+      {
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "text": "6",
+        "isCorrect": false
+      },
+      {
+        "text": "12",
+        "isCorrect": true
+      },
+      {
+        "text": "24",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kuvvet ve Hareket",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Yatay düzlemde hareket eden 5 kg kütleli bir cisme sağa doğru 20 N, sola doğru 8 N büyüklüğünde iki kuvvet etki ediyor. Sürtünme ihmal edilirse cismin ivmesinin büyüklüğü ve yönü aşağıdakilerden hangisidir?",
+    "explanation": "Net kuvvet yönlü olarak hesaplanır: sağa 20 N, sola 8 N olduğundan F_net = 20 − 8 = 12 N (sağa). Newton’un 2. yasası: a = F_net/m = 12/5 = 2,4 m/s². İvmenin yönü net kuvvet yönüyle aynıdır, yani sağa. Doğru seçenek: B.",
+    "options": [
+      {
+        "text": "2,4 m/s² sola",
+        "isCorrect": false
+      },
+      {
+        "text": "2,4 m/s² sağa",
+        "isCorrect": true
+      },
+      {
+        "text": "5,6 m/s² sağa",
+        "isCorrect": false
+      },
+      {
+        "text": "28 m/s² sağa",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kuvvet ve Hareket",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Özdeş iki metal küre vardır. K küresinin kütlesi 200 g ve hacmi 25 cm³, L küresinin kütlesi 240 g ve hacmi 30 cm³’tür. Buna göre aşağıdakilerden hangisi doğrudur?",
+    "explanation": "Özkütle (yoğunluk) formülü: ρ = m / V.\nK için: ρK = 200 g / 25 cm³ = 8 g/cm³.\nL için: ρL = 240 g / 30 cm³ = 8 g/cm³.\nÖzkütleleri eşit olduğundan (aynı sıcaklık ve koşullarda) aynı maddeden yapılmış olmaları beklenir. Diğer seçenekler ya özkütleleri farklı gösterir ya da K’nin özkütlesini yanlış verir (6 değil 8 g/cm³).",
+    "options": [
+      {
+        "text": "K ve L aynı maddeden yapılmıştır.",
+        "isCorrect": true
+      },
+      {
+        "text": "K’nin özkütlesi L’ninkinden büyüktür.",
+        "isCorrect": false
+      },
+      {
+        "text": "L’nin özkütlesi K’ninkinden büyüktür.",
+        "isCorrect": false
+      },
+      {
+        "text": "K’nin özkütlesi 6 g/cm³’tür.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Madde ve Özellikleri",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Bir öğrenci, 50 mL su bulunan dereceli silindire düzensiz şekilli bir taşı yavaşça bırakıyor. Su seviyesi 68 mL’ye yükseliyor. Taşın kütlesi 45 g olduğuna göre taşın özkütlesi yaklaşık kaç g/cm³’tür? (1 mL = 1 cm³)",
+    "explanation": "Taşın hacmi, suyun yer değiştirme miktarına eşittir: V = 68 mL − 50 mL = 18 mL = 18 cm³.\nÖzkütle formülü: ρ = m / V.\nρ = 45 g / 18 cm³ = 2,5 g/cm³.\nBu nedenle doğru seçenek 2,5 g/cm³’tür.",
+    "options": [
+      {
+        "text": "1,5",
+        "isCorrect": false
+      },
+      {
+        "text": "2,5",
+        "isCorrect": true
+      },
+      {
+        "text": "3,8",
+        "isCorrect": false
+      },
+      {
+        "text": "6,8",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Madde ve Özellikleri",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Havadan (n1=1,00) cama (n2=1,50) geçen bir ışın, yüzeye 30° gelme açısıyla geliyor. Snell yasasına göre kırılma açısı yaklaşık kaç derecedir? (sin30°=0,50; sin20°≈0,34; sin19°≈0,33; sin22°≈0,37)",
+    "explanation": "Kırılmada Snell yasası kullanılır: n1·sin(θ1)=n2·sin(θ2).\nVerilenler: n1=1,00, θ1=30°, n2=1,50.\n1,00·sin30° = 1,50·sinθ2\n0,50 = 1,50·sinθ2\nsinθ2 = 0,50/1,50 = 0,333...\nTablodan sin19°≈0,33 olduğundan θ2 ≈ 19° bulunur. Işık daha büyük kırılma indisli ortama (cama) geçtiği için normale yaklaşır; 19° değerinin 30°'den küçük olması bu fiziksel beklentiyle de uyumludur.",
+    "options": [
+      {
+        "text": "Yaklaşık 19°",
+        "isCorrect": true
+      },
+      {
+        "text": "Yaklaşık 30°",
+        "isCorrect": false
+      },
+      {
+        "text": "Yaklaşık 41°",
+        "isCorrect": false
+      },
+      {
+        "text": "Yaklaşık 49°",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Optik",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Odak uzaklığı f=10 cm olan ince kenarlı (yakınsak) bir merceğin önüne, mercekten 15 cm uzağa bir cisim yerleştiriliyor. İnce mercek bağıntısına göre görüntünün merceğe uzaklığı ve görüntünün türü aşağıdakilerden hangisidir? (1/f = 1/do + 1/di)",
+    "explanation": "İnce mercek bağıntısı: 1/f = 1/do + 1/di.\nVerilenler: f=10 cm, do=15 cm.\n1/10 = 1/15 + 1/di\n1/di = 1/10 - 1/15 = (3-2)/30 = 1/30\nBuradan di = 30 cm bulunur.\nYakınsak mercekte cisim odak uzaklığından daha uzakta (do>f) ise görüntü gerçek olur ve gerçek görüntü ters oluşur. Ayrıca büyütme m = -di/do = -30/15 = -2 olduğundan görüntü ters (eksi işaret) ve 2 kat büyüktür; bu da sonucu destekler.",
+    "options": [
+      {
+        "text": "di=30 cm, görüntü gerçek ve ters",
+        "isCorrect": true
+      },
+      {
+        "text": "di=30 cm, görüntü sanal ve düz",
+        "isCorrect": false
+      },
+      {
+        "text": "di=6 cm, görüntü gerçek ve ters",
+        "isCorrect": false
+      },
+      {
+        "text": "di=6 cm, görüntü sanal ve düz",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Optik",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Yatay ve sürtünmesiz bir düzlemde duran 4 kg kütleli bir cisim, yatay doğrultuda sabit 10 N kuvvetle çekilerek 6 m yer değiştiriyor. Bu kuvvetin yaptığı iş kaç joule’dür?",
+    "explanation": "İş, kuvvet ile yer değiştirmenin skaler çarpımıdır: W = F · d · cos(θ). Kuvvet ve yer değiştirme aynı yönde olduğundan θ = 0° ve cos(0)=1.\nW = 10 N × 6 m × 1 = 60 J.\nKütle bu soruda iş hesabını doğrudan etkilemez; sürtünme olmadığı için yapılan iş, cismin kinetik enerjisindeki artışa eşittir.",
+    "options": [
+      {
+        "text": "60 J",
+        "isCorrect": true
+      },
+      {
+        "text": "24 J",
+        "isCorrect": false
+      },
+      {
+        "text": "240 J",
+        "isCorrect": false
+      },
+      {
+        "text": "0 J",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İş, Güç ve Enerji",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  },
+  {
+    "text": "Bir motor, 200 kg kütleli bir yükü 5 m yüksekliğe 10 s’de sabit hızla çıkarıyor. (g = 10 m/s²) Motorun ortalama gücü kaç watt’tır?",
+    "explanation": "Sabit hızla çıkarıldığı için kinetik enerji değişimi yoktur; motorun yaptığı iş, yerçekimine karşı kazanılan potansiyel enerjiye eşittir.\nİş (enerji): W = m·g·h = 200 kg × 10 m/s² × 5 m = 10 000 J.\nOrtalama güç: P = W / t = 10 000 J / 10 s = 1000 W.\nBu sonuç, birim zamanda aktarılan enerji miktarını ifade eder.",
+    "options": [
+      {
+        "text": "1000 W",
+        "isCorrect": true
+      },
+      {
+        "text": "100 W",
+        "isCorrect": false
+      },
+      {
+        "text": "10 000 W",
+        "isCorrect": false
+      },
+      {
+        "text": "2000 W",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İş, Güç ve Enerji",
+    "difficulty": "Medium",
+    "subject": "FİZİK"
+  }
+]

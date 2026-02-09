@@ -1,0 +1,366 @@
+[
+  {
+    "text": "Aşağıdaki durumlardan hangisi, İslam düşüncesinde vahiy ile aklın ilişkisini doğru yansıtır?",
+    "explanation": "İslam’da vahiy (Kur’an ve peygamberin tebliği) insanı doğruya yönelten ilahî rehberliktir. Akıl ise bu rehberliği anlamak, yorumlamak, delilleri değerlendirmek ve vahyin amaçlarını (hikmetini) kavrayarak günlük hayata uygulamak için kullanılır. Bu nedenle doğru yaklaşım, vahyin temel kaynak; aklın ise vahyi anlama ve hayata taşıma sürecinde etkin bir araç olduğudur. Diğer seçenekler ya aklı tamamen devre dışı bırakır ya da vahyi gereksiz görür ya da ikisini zorunlu çatışma içinde sunar; bunlar İslam düşüncesindeki genel denge anlayışıyla uyuşmaz.",
+    "options": [
+      {
+        "text": "Vahiy, aklın tamamen yerine geçer; aklın dinî konularda hiçbir işlevi yoktur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Akıl, vahyin bildirdiği ilkeleri anlamada ve hayata uygulamada rehberlik eder; vahiy ise akla yol gösteren temel kaynaktır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Akıl, vahyi gereksiz kılar; insan yalnız aklıyla tüm dinî hükümleri kesin olarak belirleyebilir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Vahiy ile akıl her zaman çatışır; bu nedenle biri seçilmek zorundadır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Vahiy ve Akıl",
+    "difficulty": "Medium",
+    "subject": "DİN"
+  },
+  {
+    "text": "Bir öğrenci, \"Kur’an’da adalet emredildiğine göre, okulda grup çalışmasında görev dağılımını herkesin emeğine göre yapmak gerekir\" sonucuna varıyor. Bu çıkarım, vahiy ve akıl ilişkisi açısından aşağıdakilerden hangisine örnektir?",
+    "explanation": "Örnekte öğrenci, vahyin ortaya koyduğu genel bir ahlaki ilkeyi (adalet) akıl yürütme ile günlük hayattaki bir probleme (grup çalışmasında görev paylaşımı) uyarlamaktadır. Bu, vahyin ilke koyması; aklın ise bu ilkeyi şartlara göre doğru biçimde yorumlayıp uygulaması anlamına gelir. B seçeneğinde akıl vahyi devre dışı bırakıp bağımsız bir dinî hüküm koymaktadır; örnekte böyle bir durum yoktur. C seçeneği vahyi sadece ibadet alanına indirger; oysa adalet gibi ilkeler sosyal hayata da yön verir. D seçeneği ise çatışma iddiasıdır; örnekte çatışma değil, tamamlayıcılık vardır.",
+    "options": [
+      {
+        "text": "Vahyin bildirdiği ilkeyi akıl yoluyla somut bir duruma uygulama",
+        "isCorrect": true
+      },
+      {
+        "text": "Aklın vahyi geçersiz sayması ve yeni bir hüküm koyması",
+        "isCorrect": false
+      },
+      {
+        "text": "Vahyin yalnızca ibadetlerle sınırlı olduğunu savunma",
+        "isCorrect": false
+      },
+      {
+        "text": "Vahiy ile aklın zorunlu olarak çeliştiğini gösterme",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Vahiy ve Akıl",
+    "difficulty": "Medium",
+    "subject": "DİN"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi yaşayan dinler ve temel ibadet/uygulama örnekleri açısından doğrudur?",
+    "explanation": "Budizm’de temel amaç, cehalet ve arzuların aşılmasıyla aydınlanma ve nihai kurtuluş olarak görülen Nirvana’ya ulaşmaktır. Bu süreçte meditasyon, farkındalık ve ahlaki disiplin önemli uygulamalardır. Diğer seçeneklerdeki eşleştirmeler yanlıştır: Paskalya Hristiyanlıkla ilişkilidir; Teslis Hristiyan inancıdır, Yahudilikte yoktur; Şabat Yahudilikte haftalık kutsal gün uygulamasıdır, Hristiyanlığın temel ibadeti olarak kabul edilmez.",
+    "options": [
+      {
+        "text": "Hinduizm — Paskalya (Easter) kutlaması",
+        "isCorrect": false
+      },
+      {
+        "text": "Budizm — Nirvana’ya ulaşma hedefi ve meditasyon uygulamaları",
+        "isCorrect": true
+      },
+      {
+        "text": "Yahudilik — Teslis (Üçleme) inancı",
+        "isCorrect": false
+      },
+      {
+        "text": "Hristiyanlık — Şabat (Cumartesi yasağı) uygulaması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Yaşayan Dinler",
+    "difficulty": "Medium",
+    "subject": "DİN"
+  },
+  {
+    "text": "Bir öğrenci, yaşayan dinleri sınıflandırırken şu ölçütleri kullanıyor: (1) Tek tanrılı/çok tanrılı/tektanrıcı olmayan, (2) Kutsal metin geleneği, (3) İbadet mekânı ve ritüeller. Buna göre aşağıdaki çıkarımlardan hangisi bu ölçütlere uygun ve doğrudur?",
+    "explanation": "Verilen ölçütler (inanç yapısı, kutsal metin geleneği, ibadet mekânı/ritüeller) açısından doğru çıkarım B seçeneğidir: Hristiyanlıkta ibadet mekânı kilisedir; kutsal metin geleneğinde İncil (Yeni Ahit) merkezi önemdedir (Hristiyanlık ayrıca Eski Ahit’i de kutsal kabul eder). A yanlıştır çünkü İslam tektanrılıdır (tevhid). C yanlıştır: Hinduizm genel olarak çok tanrılı/henoteist eğilimler barındırır ve tek bir kutsal metne indirgenemez; ayrıca ibadet mekânı cami değildir (tapınaklar ve ev içi ibadet yaygındır). D yanlıştır: Yahudilikte Tanah/Tora gibi güçlü bir kutsal metin geleneği vardır; pagoda ise Budizmle ilişkilidir, Yahudilikte ibadet mekânı sinagogdur.",
+    "options": [
+      {
+        "text": "İslam, çok tanrılı bir dindir; bu nedenle ibadet ritüelleri farklı tanrılara adanır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Hristiyanlıkta temel ibadet mekânı kilisedir ve kutsal metin geleneğinde İncil merkezi bir yere sahiptir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Hinduizm tek tanrılıdır ve tek bir kutsal metne dayanır; ibadet yalnızca camide yapılır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yahudilikte kutsal metin geleneği yoktur; ibadet mekânı olarak pagoda kullanılır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Yaşayan Dinler",
+    "difficulty": "Medium",
+    "subject": "DİN"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi ibadetin yalnızca “şekil” (dış görünüş) olarak yapılıp “niyet ve ihlâs” boyutunun ihmal edildiğine en iyi örnektir?",
+    "explanation": "İbadetin kabulünde niyet ve ihlâs temel unsurlardandır. İbadet, sadece dış hareketlerden ibaret değildir; Allah rızası için yapılması gerekir. Gösteriş (riyâ) amacıyla sadaka vermek, ibadetin özünü oluşturan ihlâsı zedeler ve ibadeti “şekle indirgeme” örneğidir. Diğer seçeneklerde ise ibadetin iç boyutu (niyet, ahlâkî tutum, bilinç) korunmaktadır.",
+    "options": [
+      {
+        "text": "Namazı, Allah rızası için kılmaya niyet edip huşû ile eda etmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Oruç tutarken kötü söz ve davranışlardan da uzak durmaya çalışmak",
+        "isCorrect": false
+      },
+      {
+        "text": "İnsanların takdirini kazanmak için gösteriş amacıyla sadaka vermek",
+        "isCorrect": true
+      },
+      {
+        "text": "Zekâtı, ihtiyaç sahiplerinin hakkı olduğu bilinciyle vermek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İbadet",
+    "difficulty": "Medium",
+    "subject": "DİN"
+  },
+  {
+    "text": "Bir öğrenci, “Namaz kılıyorum ama arkadaşlarıma karşı kırıcı davranmaya devam ediyorum; bu durum ibadetle ilgili bir sorun oluşturur mu?” diye soruyor. Aşağıdaki değerlendirmelerden hangisi bu soruya en uygun cevaptır?",
+    "explanation": "İbadet, kişinin hayatına yön veren ve ahlâkını güzelleştirmeyi amaçlayan bir bilinç oluşturur. Namaz başta olmak üzere ibadetlerin hedeflerinden biri, kişiyi kötü söz ve davranışlardan uzaklaştırmaktır. Bu nedenle ibadet ile ahlâk arasında güçlü bir ilişki vardır; ibadet, davranışlara olumlu yansımalı ve kırıcı tutumlar terk edilmelidir. Diğer seçenekler ibadeti yalnızca şekil veya nicelik olarak görerek ibadetin ahlâkî boyutunu ihmal etmektedir.",
+    "options": [
+      {
+        "text": "İbadet sadece bireysel bir görevdir; kişinin ahlâkı ibadetten bağımsızdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "İbadet, davranışlara yansımalı; namaz gibi ibadetler kişiyi kötülüklerden alıkoymayı hedefler, bu yüzden kırıcı davranışları düzeltmek gerekir.",
+        "isCorrect": true
+      },
+      {
+        "text": "İbadetlerin amacı sadece sevap kazanmaktır; günlük davranışların ibadetle ilgisi yoktur.",
+        "isCorrect": false
+      },
+      {
+        "text": "İbadetlerin kabulü yalnızca çok sayıda yapılmasına bağlıdır; davranışların önemi yoktur.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İbadet",
+    "difficulty": "Medium",
+    "subject": "DİN"
+  },
+  {
+    "text": "İslam düşüncesinde Kur’an ve sünnetin anlaşılmasında yorum (tefsir/te’vil) yapılırken aşağıdakilerden hangisi, yorumun isabetini artıran temel bir ilke olarak kabul edilir?",
+    "explanation": "İslam düşüncesinde doğru yorumun temel şartlarından biri, nasları (Kur’an ve sünneti) bağlamıyla birlikte ele almaktır. Bunun içinde Arapça dil kuralları, kelimelerin kullanım alanı, ayetin iniş sebebi (sebeb-i nüzul), hadisin söyleniş şartları, metnin öncesi-sonrası ve Kur’an’ın bütünlüğü (aynı konudaki diğer ayet ve hadislerle birlikte değerlendirme) yer alır. Bu yaklaşım, keyfî yorumun önüne geçer ve metnin maksadına daha uygun sonuçlara ulaşmayı sağlar. Diğer seçenekler ise bağlamı, dili ve bütüncül değerlendirmeyi dışladığı için yorum hatasına yol açabilir.",
+    "options": [
+      {
+        "text": "Ayet ve hadisleri bağlamından koparmadan; dil, sebeb-i nüzul/varid oluş şartları ve bütüncül anlamı dikkate almak",
+        "isCorrect": true
+      },
+      {
+        "text": "Yalnızca kişisel kanaate dayanarak, metnin dil özelliklerini göz ardı etmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Her dönemde aynı yorumun zorunlu olduğunu savunup yeni durumları dikkate almamak",
+        "isCorrect": false
+      },
+      {
+        "text": "Metinleri sadece literal (lafzî) anlamla sınırlayıp amaç (makâsıd) ve bağlamı dışlamak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İslam Düşüncesi ve Yorumu",
+    "difficulty": "Medium",
+    "subject": "DİN"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi, İslam düşüncesinde içtihadın (hüküm çıkarma çabasının) ortaya çıkma gerekçesine en uygun örnektir?",
+    "explanation": "İçtihat, Kur’an ve sünnette hakkında açık, kesin ve doğrudan bir hüküm bulunmayan (zannî alan veya yeni ortaya çıkan meseleler) konularda, İslam’ın genel amaçları (makâsıd), temel ilkeleri ve usul yöntemleri (kıyas, istihsan, maslahat gibi) kullanılarak hüküm ve çözüm üretme çabasıdır. Bu, dinin evrensel ilkelerinin değişen şartlara uygulanmasını sağlar. Açık ve kesin hükmü olan konularda içtihatla hükmü değiştirmek doğru değildir; delilsiz gelenekçilik veya tek yorumu dayatmak da İslam düşüncesindeki çoğul yorum geleneği ve usul ilkeleriyle bağdaşmaz.",
+    "options": [
+      {
+        "text": "Kur’an ve sünnette açık ve kesin hükmü bulunan bir konuda, mevcut hükmü değiştirmek için yeni bir görüş ileri sürmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Hakkında açık bir nas bulunmayan yeni bir meselede, Kur’an ve sünnetin genel ilkeleri ile kıyas/ictihad yöntemlerini kullanarak çözüm üretmek",
+        "isCorrect": true
+      },
+      {
+        "text": "Dini konularda sadece geleneksel uygulamayı esas alıp delil aramadan hüküm vermek",
+        "isCorrect": false
+      },
+      {
+        "text": "Farklı mezheplerin görüşlerini tamamen geçersiz sayıp tek bir yorumu zorunlu görmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İslam Düşüncesi ve Yorumu",
+    "difficulty": "Medium",
+    "subject": "DİN"
+  },
+  {
+    "text": "Hz. Muhammed’in (s.a.v.) Mekke döneminde tebliğini açıkça yapmaya başlamasıyla müşriklerin baskıları artmıştır. Aşağıdakilerden hangisi bu baskılara karşı Müslümanların başvurduğu bir çözüm yolu olarak değerlendirilebilir?",
+    "explanation": "Mekke döneminde Müslümanlar ağır baskı, işkence ve boykotla karşılaşmıştır. Bu şartlarda Hz. Muhammed (s.a.v.), bazı Müslümanların Habeşistan’a hicret etmesine izin vererek onların can güvenliğini sağlamayı amaçlamıştır. Habeşistan’da adaletiyle bilinen Necaşi’nin yönetimi altında Müslümanlar daha güvenli bir ortam bulmuştur. Diğer seçenekler Medine dönemine (Medine Sözleşmesi), hicretten sonraki askeri sürece (Bedir) veya Hz. Peygamber’in hayatının son dönemine (Veda Hutbesi) aittir.",
+    "options": [
+      {
+        "text": "Habeşistan’a hicret ederek güvenli bir ortam aramak",
+        "isCorrect": true
+      },
+      {
+        "text": "Medine Sözleşmesi’ni imzalayarak şehirde siyasi birlik kurmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Bedir Savaşı’nı yaparak Mekke ordusunu tamamen ortadan kaldırmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Veda Hutbesi’ni okuyarak İslam’ın temel ilkelerini ilan etmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "฀Hz. Muhammed’in Hayatı",
+    "difficulty": "Medium",
+    "subject": "DİN"
+  },
+  {
+    "text": "Hicretten sonra Medine’de farklı din ve kabilelere mensup gruplar birlikte yaşamaktaydı. Hz. Muhammed’in (s.a.v.) bu toplumsal yapıda barış ve düzeni sağlamak için attığı adım aşağıdakilerden hangisidir?",
+    "explanation": "Medine’de Müslümanlar, Yahudiler ve farklı kabileler bir arada yaşıyordu. Hz. Muhammed (s.a.v.), şehirde hak ve sorumlulukları belirleyen, güvenliği ve adaleti hedefleyen Medine Sözleşmesi’ni hazırlayarak toplumsal düzeni kurumsallaştırmıştır. Bu metin; tarafların birbirine karşı sorumluluklarını, şehir savunmasını ve anlaşmazlıkların çözüm yollarını belirleyerek birlikte yaşam kültürünü güçlendirmiştir. Hudeybiye Antlaşması Mekkelilerle yapılan bir anlaşmadır; ilk vahiy ve Hira’daki inziva ise hicret öncesi Mekke dönemine aittir.",
+    "options": [
+      {
+        "text": "Medine Sözleşmesi’ni (Vesîkatü’l-Medîne) hazırlamak",
+        "isCorrect": true
+      },
+      {
+        "text": "Hudeybiye Antlaşması’nı imzalayarak Mekkelilerle savaşları tamamen bitirmek",
+        "isCorrect": false
+      },
+      {
+        "text": "İlk vahyi alarak tebliğe başlamak",
+        "isCorrect": false
+      },
+      {
+        "text": "Hira Mağarası’nda inzivaya çekilerek toplumsal ilişkileri azaltmak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "฀Hz. Muhammed’in Hayatı",
+    "difficulty": "Medium",
+    "subject": "DİN"
+  },
+  {
+    "text": "Bir öğrenci, “İnsan zor zamanlarda dua etmeye yöneliyor; bu, insanın sadece alışkanlıkla değil, anlam arayışıyla da inanca ihtiyaç duyduğunu gösterir.” diyor. Bu ifadeden hareketle aşağıdakilerden hangisi insanın dine yönelmesinin temel gerekçelerinden biri olarak en doğru şekilde çıkarılabilir?",
+    "explanation": "Sorudaki örnekte insanın zor zamanlarda dua etmesi, yalnızca bir alışkanlık değil; güven, sığınma, umut ve anlam bulma gibi varoluşsal ihtiyaçlarla ilişkilidir. Din/inanç, insanın hayatı anlamlandırma, belirsizlik ve kaygıyla baş etme, değer ve amaç oluşturma gibi yönlerine cevap verir. Bu nedenle en doğru çıkarım, inancın insanın anlam arayışı ve varoluşsal ihtiyaçlarıyla bağlantılı olduğudur. Diğer seçenekler inancı tek bir nedene indirger (toplum baskısı, bilimin yetersizliği, sonradan edinilen tercih) ve insanın çok boyutlu yapısını göz ardı eder.",
+    "options": [
+      {
+        "text": "İnanç, insanın anlam arayışı ve varoluşsal ihtiyaçlarına cevap verme eğiliminden doğar.",
+        "isCorrect": true
+      },
+      {
+        "text": "İnanç, yalnızca toplum baskısı nedeniyle ortaya çıkar ve bireysel bir yönü yoktur.",
+        "isCorrect": false
+      },
+      {
+        "text": "İnanç, sadece bilimsel açıklamaların yetersiz kaldığı durumlarda geçici bir çözümdür.",
+        "isCorrect": false
+      },
+      {
+        "text": "İnanç, insanın temel ihtiyaçları karşılandıktan sonra sonradan edinilen bir tercihtir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "฀İnsan ve Din (İnanç)",
+    "difficulty": "Medium",
+    "subject": "DİN"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi, “inanç” kavramının insan davranışlarını yönlendiren bir değer ve anlam çerçevesi oluşturmasına en iyi örnektir?",
+    "explanation": "İnanç, insanın doğru-yanlış, iyi-kötü gibi değer yargılarını şekillendirerek davranışlarına yön verir ve kişiye tutarlı bir anlam çerçevesi sunar. “Kimse görmediği hâlde dürüst davranmak” örneği, dış denetimden bağımsız olarak içsel bir ilke ve sorumluluk bilinciyle hareket etmeyi gösterir; bu da inancın ahlaki davranışları yönlendirme işlevine doğrudan örnektir. Diğer seçenekler (ezber, antrenman, moda) amaçlı davranışlardır; ancak doğrudan inanç temelli değer ve anlam çerçevesiyle açıklanmak zorunda değildir.",
+    "options": [
+      {
+        "text": "Bir kişinin, kimse görmediği hâlde dürüst davranmayı ilke edinmesi ve bunu inancının gereği olarak sürdürmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Bir öğrencinin, sınavdan yüksek not almak için yalnızca ezber yapması",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir sporcunun, daha hızlı koşmak için düzenli antrenman yapması",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir kişinin, modaya uyduğu için belirli bir kıyafeti tercih etmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "฀İnsan ve Din (İnanç)",
+    "difficulty": "Medium",
+    "subject": "DİN"
+  },
+  {
+    "text": "İslam’da sanat anlayışıyla ilgili aşağıdaki ifadelerden hangisi, temel ilkeyi en doğru biçimde yansıtır?",
+    "explanation": "İslam’da sanat, genel olarak “güzeli arama” ve insanın estetik duygusunu geliştirme yönüyle değerli görülür. Bununla birlikte sanatın içeriği ve amacı, insan onurunu zedeleyen, ahlaki yozlaşmayı teşvik eden veya dinî-etik ilkelere açıkça aykırı olan unsurlar taşıdığında eleştirilir. Bu nedenle doğru yaklaşım, sanatı tamamen reddetmek değil; niyet, içerik ve toplumsal etkisini dikkate alarak değerlendirmektir. Hat, tezhip, ebru, mimari gibi alanlarda tarih boyunca güçlü bir İslam sanat geleneğinin oluşması da bu yaklaşımı destekler.",
+    "options": [
+      {
+        "text": "Sanat, insanı iyiliğe yönelten ve Allah’ın yarattığı güzellik duygusunu geliştiren bir araç olabilir; ancak içerik ve amaç bakımından ahlaki ilkelere aykırı olmamalıdır.",
+        "isCorrect": true
+      },
+      {
+        "text": "İslam’da sanat bütünüyle yasaktır; hiçbir sanat dalına izin verilmez.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sanat yalnızca ibadet mekânlarında yapılabilir; günlük hayatta sanata yer yoktur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sanatın değeri sadece maddi kazançla ölçülür; niyet ve içerik önemli değildir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "฀İslamda Değerler, Sanat ve Laiklik",
+    "difficulty": "Medium",
+    "subject": "DİN"
+  },
+  {
+    "text": "Laiklik ilkesinin eğitim ve kamu yönetimindeki uygulamalarına ilişkin aşağıdaki örneklerden hangisi laiklik anlayışıyla en uyumludur?",
+    "explanation": "Laiklik, devletin dinler karşısında tarafsız olması ve hukuk düzeninin dinî otoriteye göre değil, ortak akıl ve toplumsal uzlaşıyla belirlenen kurallara dayanmasıdır. Bu ilke, din ve vicdan özgürlüğünü güvence altına almayı hedefler: Devlet bir dini dayatmaz (B ve C yanlış), aynı zamanda dinî inançları bütünüyle yasaklayarak özgürlükleri ortadan kaldırmaz (D yanlış). Laiklikle en uyumlu yaklaşım, kamu hizmetlerinde eşitlik ve tarafsızlık ilkesidir; böylece farklı inançlara sahip bireyler ayrımcılığa uğramadan hak ve özgürlüklerini kullanabilir.",
+    "options": [
+      {
+        "text": "Devletin, farklı din ve inanç gruplarına eşit mesafede durarak kamu hizmetlerini tarafsız biçimde sunması.",
+        "isCorrect": true
+      },
+      {
+        "text": "Devletin yalnızca çoğunluğun benimsediği dinin kurallarını hukuk kuralı hâline getirmesi.",
+        "isCorrect": false
+      },
+      {
+        "text": "Devletin, belirli bir dinin ibadetlerini zorunlu tutarak vatandaşları buna göre denetlemesi.",
+        "isCorrect": false
+      },
+      {
+        "text": "Devletin, dinî inançların tamamını kamusal alanda yasaklayarak bireylerin din özgürlüğünü sınırlandırması.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "฀İslamda Değerler, Sanat ve Laiklik",
+    "difficulty": "Medium",
+    "subject": "DİN"
+  }
+]

@@ -1,0 +1,488 @@
+[
+  {
+    "text": "Aşağıdakilerden hangisi yenilenebilir bir enerji kaynağıdır?",
+    "explanation": "Yenilenebilir enerji kaynakları, insan ömrü ölçeğinde kendini doğal süreçlerle sürekli yenileyebilen kaynaklardır. Güneş enerjisi, Güneş’ten gelen ışınımın (radyasyonun) elektrik veya ısı enerjisine dönüştürülmesiyle elde edilir ve tükenmez kabul edilir. Taş kömürü, petrol ve doğal gaz ise fosil yakıtlardır; milyonlarca yılda oluşurlar ve sınırlı rezervlere sahip oldukları için yenilenebilir değildir.",
+    "options": [
+      {
+        "text": "Güneş enerjisi",
+        "isCorrect": true
+      },
+      {
+        "text": "Taş kömürü",
+        "isCorrect": false
+      },
+      {
+        "text": "Petrol",
+        "isCorrect": false
+      },
+      {
+        "text": "Doğal gaz",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Enerji Kaynakları ve Bilimsel Gelişmeler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Hidrojenin yakıt hücresinde oksijenle tepkimesi sonucu elektrik enerjisi üretilirken temel ürün aşağıdakilerden hangisidir?",
+    "explanation": "Yakıt hücreleri, kimyasal enerjiyi doğrudan elektrik enerjisine dönüştüren elektrokimyasal sistemlerdir. Hidrojen yakıt hücresinde hidrojen (H2) oksijen (O2) ile tepkimeye girer ve temel ürün su olur. Tepkime denklemi: 2H2 + O2 → 2H2O. Bu süreçte karbon içeren bir yakıt kullanılmadığı için CO2 oluşumu beklenmez; bu, yakıt hücrelerinin çevresel avantajlarından biridir.",
+    "options": [
+      {
+        "text": "Su (H2O)",
+        "isCorrect": true
+      },
+      {
+        "text": "Karbondioksit (CO2)",
+        "isCorrect": false
+      },
+      {
+        "text": "Kükürt dioksit (SO2)",
+        "isCorrect": false
+      },
+      {
+        "text": "Metan (CH4)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Enerji Kaynakları ve Bilimsel Gelişmeler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Sabit sıcaklıkta (T sabit) bir gazın basıncı 2 atm’den 4 atm’ye çıkarılırsa, gazın hacmi nasıl değişir? (Boyle Yasası)",
+    "explanation": "Boyle Yasası’na göre sıcaklık sabitken basınç ile hacim ters orantılıdır: P1·V1 = P2·V2. P1=2 atm ve P2=4 atm olduğunda V2 = (P1/P2)·V1 = (2/4)·V1 = 1/2·V1. Yani basınç iki katına çıkınca hacim yarıya iner.",
+    "options": [
+      {
+        "text": "Hacim yarıya düşer.",
+        "isCorrect": true
+      },
+      {
+        "text": "Hacim iki katına çıkar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Hacim değişmez.",
+        "isCorrect": false
+      },
+      {
+        "text": "Hacim dört katına çıkar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Gazlar",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi ideal gazların varsayımlarından biridir?",
+    "explanation": "İdeal gaz modelinde tanecikler noktasal kabul edilir ve kendi hacimleri kap hacmine göre ihmal edilir. Ayrıca tanecikler arasında çekim/itme kuvvetleri yok sayılır ve çarpışmalar tamamen esnektir (enerji kaybı olmaz). Bu nedenle doğru ifade, tanecik hacminin ihmal edilebilmesidir.",
+    "options": [
+      {
+        "text": "Gaz taneciklerinin kendi hacimleri ihmal edilebilir (tanecikler noktasal kabul edilir).",
+        "isCorrect": true
+      },
+      {
+        "text": "Gaz tanecikleri arasında güçlü çekim kuvvetleri vardır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Tanecikler çarpışmalarında kinetik enerjilerinin bir kısmını kalıcı olarak kaybeder.",
+        "isCorrect": false
+      },
+      {
+        "text": "Gaz tanecikleri yalnızca belirli yönlerde hareket edebilir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Gazlar",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi karbonun organik bileşiklerde çok sayıda farklı yapı oluşturabilmesinin temel nedenlerinden biridir?",
+    "explanation": "Karbon atomu 4 değerlik elektronuna sahip olduğu için genellikle 4 kovalent bağ yapabilir (dört değerlik). Ayrıca karbon-karbon (C–C) bağları kurarak uzun zincirler, dallanmış yapılar ve halkalı (siklik) yapılar oluşturabilir. Bu özellik (katenasyon) organik bileşik çeşitliliğinin temel nedenlerindendir. Diğer seçenekler yanlıştır: Karbon yalnızca iyonik bağ yapmaz; tek atomlu halde bulunması tipik değildir; iki değerlikli olması organik çeşitliliği açıklamaz.",
+    "options": [
+      {
+        "text": "Karbonun dört değerlikli olması ve kendi atomlarıyla kovalent bağ yaparak zincir oluşturabilmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Karbonun yalnızca iyonik bağ yapabilmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Karbonun her zaman tek atomlu (monoatomik) halde bulunması",
+        "isCorrect": false
+      },
+      {
+        "text": "Karbonun yalnızca iki değerlikli olması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Karbon Kimyası",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Aşağıdaki bileşiklerden hangisi doymuş bir hidrokarbondur?",
+    "explanation": "Doymuş hidrokarbonlar yalnızca tekli C–C bağları içerir ve alkanlar olarak adlandırılır. Etan (C2H6) bir alkandır ve yapısında yalnızca tekli bağlar bulunur, bu nedenle doymuştur. Eten (C2H4) bir alken olup çift bağ içerdiği için doymamıştır. Etin (C2H2) bir alkindir ve üçlü bağ içerir. Benzen (C6H6) aromatik bir bileşiktir ve yapısında delokalize π bağları bulunduğundan doymuş kabul edilmez.",
+    "options": [
+      {
+        "text": "Etan (C2H6)",
+        "isCorrect": true
+      },
+      {
+        "text": "Eten (C2H4)",
+        "isCorrect": false
+      },
+      {
+        "text": "Etin (C2H2)",
+        "isCorrect": false
+      },
+      {
+        "text": "Benzen (C6H6)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Karbon Kimyası",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi ekzotermik tepkimeyi doğru tanımlar?",
+    "explanation": "Ekzotermik tepkimelerde sistem (tepkime karışımı) çevreye ısı verir. Bu nedenle sistemin entalpisi azalır ve entalpi değişimi negatiftir: ΔH = H(ürünler) − H(girenler) < 0. Endotermik tepkimelerde ise çevreden ısı alınır ve ΔH > 0 olur. Isı alışverişi olmaması (adiyabatik koşul) her zaman ΔH = 0 anlamına gelmez; ΔH, başlangıç ve son hâllerin entalpi farkına bağlıdır.",
+    "options": [
+      {
+        "text": "Tepkime sırasında çevreye ısı enerjisi verilir ve ürünlerin entalpisi girenlerden daha düşüktür (ΔH < 0).",
+        "isCorrect": true
+      },
+      {
+        "text": "Tepkime sırasında çevreden ısı enerjisi alınır ve ürünlerin entalpisi girenlerden daha düşüktür (ΔH < 0).",
+        "isCorrect": false
+      },
+      {
+        "text": "Tepkime sırasında çevreye ısı enerjisi verilir ve ürünlerin entalpisi girenlerden daha yüksektir (ΔH > 0).",
+        "isCorrect": false
+      },
+      {
+        "text": "Tepkime sırasında ısı alışverişi olmaz ve ΔH her zaman 0’dır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kimyasal Tepkimelerde Enerji",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Bir tepkimenin entalpi değişimi ΔH = H(ürünler) − H(girenler) bağıntısıyla hesaplanıyor. H(girenler) = 250 kJ ve H(ürünler) = 180 kJ ise ΔH kaç kJ’dür ve tepkime türü nedir?",
+    "explanation": "Formül: ΔH = H(ürünler) − H(girenler). Verilen değerlere göre ΔH = 180 kJ − 250 kJ = −70 kJ bulunur. ΔH negatif olduğunda sistem entalpi kaybeder ve çevreye ısı verir; bu da tepkimenin ekzotermik olduğunu gösterir.",
+    "options": [
+      {
+        "text": "ΔH = −70 kJ, ekzotermik",
+        "isCorrect": true
+      },
+      {
+        "text": "ΔH = +70 kJ, endotermik",
+        "isCorrect": false
+      },
+      {
+        "text": "ΔH = −430 kJ, ekzotermik",
+        "isCorrect": false
+      },
+      {
+        "text": "ΔH = +430 kJ, endotermik",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kimyasal Tepkimelerde Enerji",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Bir galvanik (voltaik) pilde aşağıdakilerden hangisi doğrudur?",
+    "explanation": "Galvanik (voltaik) pillerde kendiliğinden gerçekleşen redoks tepkimesi elektrik enerjisi üretir. Oksidasyon (elektron verme) her zaman anotta, indirgenme (elektron alma) her zaman katotta olur. Bu nedenle elektronlar, oksidasyonun olduğu anottan çıkar ve dış devre üzerinden katoda doğru akar. (İpucu: \"Anot = oksidasyon\", \"Katot = indirgenme\" kuralı hem galvanik hem elektrolitik hücreler için geçerlidir; fark, elektrotların işaretleridir.)",
+    "options": [
+      {
+        "text": "Oksidasyon anotta gerçekleşir ve elektronlar anottan katoda doğru akar.",
+        "isCorrect": true
+      },
+      {
+        "text": "İndirgenme anotta gerçekleşir ve elektronlar katottan anoda doğru akar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Oksidasyon katotta gerçekleşir ve elektronlar katottan anoda doğru akar.",
+        "isCorrect": false
+      },
+      {
+        "text": "İndirgenme anotta gerçekleşir ve elektronlar anottan katoda doğru akar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kimya ve Elektrik",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Elektrolizde Faraday yasasına göre bir elektrottaki biriken madde miktarı hangi büyüklükle doğru orantılıdır?",
+    "explanation": "Faraday yasasına göre elektrolizde elektrotlarda oluşan (biriken/çöken) madde miktarı, devreden geçen toplam elektrik yükü ile doğru orantılıdır. Temel ilişki: Q = I·t (yük = akım × zaman). Bu nedenle akım arttıkça veya süre uzadıkça geçen yük artar ve elektrotlarda biriken madde miktarı da artar. Gerilim, hacim veya elektrot yüzey alanı tek başına birikim miktarını doğrudan belirleyen temel büyüklük değildir; asıl belirleyici geçen yüktür.",
+    "options": [
+      {
+        "text": "Elektrolitten geçen toplam elektrik yükü (Q)",
+        "isCorrect": true
+      },
+      {
+        "text": "Sadece uygulanan gerilim (V)",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece elektrolitin hacmi",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece elektrotların yüzey alanı",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kimya ve Elektrik",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Modern atom teorisine göre elektronların atom içindeki konumu ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "Modern atom teorisi (kuantum mekaniği temelli model) elektronları, çekirdek etrafında kesin çizilmiş yörüngelerde dolaşan tanecikler olarak değil; belirli bir bölgede bulunma olasılığı ile tanımlar. Bu olasılığın yüksek olduğu uzay bölgelerine \"orbital\" denir. Heisenberg belirsizlik ilkesi nedeniyle elektronun konumu ve hızı (momentumu) aynı anda kesin olarak bilinemeyeceğinden, A ve B seçenekleri yanlıştır. Elektronlar çekirdek içinde değil, çekirdek çevresindeki elektron bulutunda bulunur; bu nedenle D de yanlıştır.",
+    "options": [
+      {
+        "text": "Elektronlar çekirdek etrafında belirli dairesel yörüngelerde kesin konumlarla bulunur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Elektronların aynı anda hem konumu hem de hızı kesin olarak bilinebilir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Elektronların bulunma olasılığının yüksek olduğu bölgeler orbitallerle ifade edilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Elektronlar yalnızca çekirdeğin içinde bulunur ve çekirdek dışında bulunamaz.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Modern Atom Teorisi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi modern atom teorisinin temel kabullerinden biri olan Pauli dışarlama ilkesine uygun bir ifadedir?",
+    "explanation": "Pauli dışarlama ilkesine göre bir atomda iki elektronun dört kuantum sayısı (n, l, m_l, m_s) tamamen aynı olamaz. Bunun sonucu olarak bir orbitalde en fazla iki elektron bulunabilir ve bu iki elektronun spin kuantum sayıları zıt olmalıdır (biri +1/2, diğeri -1/2). A seçeneği her zaman doğru değildir; aynı ana enerji düzeyinde (n aynı) farklı alt kabuklar (s, p, d, f) farklı enerjiye sahip olabilir. C yanlıştır; elektron enerji aldığında daha yüksek enerji düzeyine (genellikle çekirdekten daha uzak) geçer. D ise Pauli ilkesine aykırıdır.",
+    "options": [
+      {
+        "text": "Bir atomda aynı enerji düzeyindeki tüm elektronlar aynı enerjiye sahiptir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir orbitalde en fazla iki elektron bulunabilir ve bu iki elektronun spinleri zıt olmalıdır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Elektronlar enerji aldığında her zaman çekirdeğe daha yakın bir orbitale geçer.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir atomun tüm elektronları aynı orbitalde bulunabilir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Modern Atom Teorisi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi doymuş bir hidrokarbondur?",
+    "explanation": "Doymuş hidrokarbonlar (alkanlar) yalnızca C–C tek bağları içerir ve genel formülleri CnH2n+2’dir. Etan için n=2 olduğunda H sayısı 2n+2 = 2·2+2 = 6 olur; yani C2H6 alkan (doymuş) bir hidrokarbondur. Eten (C2H4) çift bağ içerdiği için alken, etin (C2H2) üçlü bağ içerdiği için alkin, benzen (C6H6) ise aromatik bir bileşiktir ve doymuş değildir.",
+    "options": [
+      {
+        "text": "Eten (C2H4)",
+        "isCorrect": false
+      },
+      {
+        "text": "Etin (C2H2)",
+        "isCorrect": false
+      },
+      {
+        "text": "Etan (C2H6)",
+        "isCorrect": true
+      },
+      {
+        "text": "Benzen (C6H6)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Organik Kimya",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Aşağıdaki fonksiyonel gruplardan hangisi alkollerin ayırt edici fonksiyonel grubudur?",
+    "explanation": "Alkoller, yapılarında hidroksil (–OH) fonksiyonel grubunu bulunduran organik bileşiklerdir. –COOH karboksilik asitlerin, –CHO aldehitlerin, –NH2 ise aminlerin karakteristik fonksiyonel grubudur. Bu nedenle alkolleri tanımlayan ve ayırt ettiren grup –OH’tur.",
+    "options": [
+      {
+        "text": "–COOH (karboksil grubu)",
+        "isCorrect": false
+      },
+      {
+        "text": "–CHO (aldehit grubu)",
+        "isCorrect": false
+      },
+      {
+        "text": "–OH (hidroksil grubu)",
+        "isCorrect": true
+      },
+      {
+        "text": "–NH2 (amino grubu)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Organik Kimya",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi sıvı çözeltilerle ilgili doğru bir ifadedir?",
+    "explanation": "Sıvı çözeltilerde çözücü, çözeltinin miktarca fazla olan bileşenidir; çözünen ise miktarca az olan bileşendir. Örneğin tuzlu suda su çözücü, tuz çözünen olarak kabul edilir. Çözeltiler yalnızca katı-katı karışımlar olmak zorunda değildir; katı-sıvı (tuzlu su), sıvı-sıvı (alkol-su) gibi farklı türleri vardır.",
+    "options": [
+      {
+        "text": "Çözücü, çözeltide miktarı daha az olan bileşendir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Çözünen, çözeltide miktarı daha fazla olan bileşendir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Çözücü, çözeltide miktarı daha fazla olan bileşendir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Çözelti, her zaman iki katı maddenin karışımıdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sıvı Çözeltiler ve Çözünürlük",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Kimya"
+  },
+  {
+    "text": "20°C'de 100 g suda en fazla 36 g NaCl çözünebilmektedir. Buna göre 20°C'de 100 g suya 40 g NaCl eklenirse aşağıdakilerden hangisi doğru olur?",
+    "explanation": "Verilen bilgiye göre 20°C'de çözünürlük: 100 g suda en fazla 36 g NaCl'dir. 40 g NaCl eklendiğinde, çözünürlük sınırı aşıldığı için en fazla 36 g'ı çözünür. Artan miktar: 40 − 36 = 4 g NaCl çözünmeden katı halde kalır. Bu durumda çözelti doymuştur (çözünürlük sınırına ulaşmıştır) ve kapta fazla çözünen bulunur. Kullanılan işlem: çözünen fazlalığı = eklenen kütle − maksimum çözünebilen kütle.",
+    "options": [
+      {
+        "text": "Tüm NaCl çözünür ve doymamış çözelti oluşur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Tüm NaCl çözünür ve doymuş çözelti oluşur.",
+        "isCorrect": false
+      },
+      {
+        "text": "36 g NaCl çözünür, 4 g NaCl çözünmeden kalır ve doymuş çözelti oluşur.",
+        "isCorrect": true
+      },
+      {
+        "text": "40 g NaCl çözünür, 4 g su buharlaşır ve doymuş çözelti oluşur.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sıvı Çözeltiler ve Çözünürlük",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Aşağıdaki değişikliklerden hangisi genel olarak bir kimyasal tepkimenin hızını artırır?",
+    "explanation": "Tepkime hızı, birim zamanda gerçekleşen etkili çarpışma sayısına bağlıdır. Sıcaklık artırıldığında taneciklerin ortalama kinetik enerjisi artar; daha sık ve daha enerjik çarpışmalar olur. Böylece aktivasyon enerjisini aşabilen çarpışma sayısı artar ve tepkime hızı yükselir. Diğer seçenekler ise etkili çarpışma sayısını azaltma eğilimindedir: sıcaklığı düşürmek hızı azaltır; gazlarda basıncı azaltmak tanecikleri seyrekleştirir; katının yüzey alanını azaltmak temas eden tanecik sayısını düşürür.",
+    "options": [
+      {
+        "text": "Sıcaklığın artırılması",
+        "isCorrect": true
+      },
+      {
+        "text": "Sıcaklığın düşürülmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Gaz tepkimelerinde basıncın azaltılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Katı bir maddenin yüzey alanının azaltılması (parçaları büyütmek)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Tepkimelerde Hız ve Denge",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Kimya"
+  },
+  {
+    "text": "Aşağıdaki tepkime dengededir: N2(g) + 3H2(g) ⇌ 2NH3(g). Sıcaklık sabitken kaba H2(g) eklenirse denge hangi yöne kayar?",
+    "explanation": "Le Châtelier ilkesine göre dengedeki bir sisteme bir madde eklenirse sistem bu değişimi azaltacak yönde tepki verir. H2(g) eklemek, girenlerin derişimini artırır; sistem H2’yi tüketmek için ürünler yönüne (sağa) kayar ve daha fazla NH3 oluşur. Sıcaklık sabit olduğundan denge sabiti K değişmez; K yalnızca sıcaklıkla değişir. Katalizör ise denge konumunu değiştirmez, sadece dengeye ulaşma süresini kısaltır; burada yapılan işlem katalizör eklemek değil, H2 eklemektir.",
+    "options": [
+      {
+        "text": "Ürünler yönüne (sağa), NH3 oluşumu artar",
+        "isCorrect": true
+      },
+      {
+        "text": "Girenler yönüne (sola), NH3 oluşumu azalır",
+        "isCorrect": false
+      },
+      {
+        "text": "Denge konumu değişmez, sadece K değeri artar",
+        "isCorrect": false
+      },
+      {
+        "text": "Denge konumu değişmez, çünkü katalizör gibi etki eder",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Tepkimelerde Hız ve Denge",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Kimya"
+  }
+]

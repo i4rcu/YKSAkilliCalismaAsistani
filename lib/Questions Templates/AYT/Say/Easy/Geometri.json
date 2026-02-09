@@ -1,0 +1,1730 @@
+[
+  {
+    "text": "Yarıçapı 7 cm olan bir dairenin çevresi kaç cm’dir? (π = 22/7 alınız.)",
+    "explanation": "Dairenin çevre formülü C = 2πr’dir. r = 7 cm ve π = 22/7 alınırsa: C = 2 × (22/7) × 7 = 2 × 22 = 44 cm. Diğer seçenekler; 22 (πr gibi eksik formül), 154 (alanla karıştırma), 49 (r^2 gibi hatalı işlem) sonucudur.",
+    "options": [
+      {
+        "text": "44",
+        "isCorrect": true
+      },
+      {
+        "text": "22",
+        "isCorrect": false
+      },
+      {
+        "text": "154",
+        "isCorrect": false
+      },
+      {
+        "text": "49",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dairenin Çevresi ve Alanı",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Çapı 10 cm olan bir dairenin alanı kaç cm²’dir? (π = 3 alınız.)",
+    "explanation": "Dairenin alan formülü A = πr²’dir. Çap 10 cm olduğuna göre yarıçap r = 10/2 = 5 cm. π = 3 alınırsa: A = 3 × 5² = 3 × 25 = 75 cm². 30 sonucu çevreyi (2πr) yanlış hesaplamadan, 150 sonucu yarıçapı 10 alıp (3×10²) yapmaktan, 100 sonucu ise π’yi dikkate almadan r²’yi yanlış yorumlamaktan kaynaklanabilir.",
+    "options": [
+      {
+        "text": "75",
+        "isCorrect": true
+      },
+      {
+        "text": "30",
+        "isCorrect": false
+      },
+      {
+        "text": "150",
+        "isCorrect": false
+      },
+      {
+        "text": "100",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dairenin Çevresi ve Alanı",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir deltoidde (uçurtmada) aşağıdaki ifadelerden hangisi her zaman doğrudur?",
+    "explanation": "Deltoid (uçurtma), iki farklı komşu kenar çiftinin eşit olduğu dörtgendir. Deltoidde köşegenlerden biri (simetri ekseni olan köşegen) diğer köşegeni dik keser; yani köşegenler birbirine diktir. \n- “Köşegenler birbirini ortalar” özelliği paralelkenarda her zaman doğrudur, deltoidde zorunlu değildir.\n- “Karşılıklı kenarlar paraleldir” paralelkenar özelliğidir.\n- “Tüm kenarlar eşittir” eşkenar dörtgen özelliğidir.\nBu nedenle doğru ifade: Köşegenler birbirine diktir.",
+    "options": [
+      {
+        "text": "Köşegenler birbirini ortalar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Köşegenler birbirine diktir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Karşılıklı kenarlar paraleldir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Tüm kenarlar eşittir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Deltoid",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "ABCD bir deltoid olsun. AB = AD = 6 cm ve BC = CD = 4 cm olduğuna göre deltoidin çevresi kaç cm’dir?",
+    "explanation": "Deltoidde iki komşu kenar çifti eşittir: AB = AD ve BC = CD. \nÇevre formülü: Çevre = AB + BC + CD + DA.\nVerilenlere göre:\nÇevre = 6 + 4 + 4 + 6 = 20 cm.\nBu nedenle doğru cevap 20’dir.",
+    "options": [
+      {
+        "text": "16",
+        "isCorrect": false
+      },
+      {
+        "text": "18",
+        "isCorrect": false
+      },
+      {
+        "text": "20",
+        "isCorrect": true
+      },
+      {
+        "text": "24",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Deltoid",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Kısa kenarı 6 cm, uzun kenarı 10 cm olan bir dikdörtgenin çevresi kaç cm’dir?",
+    "explanation": "Dikdörtgenin çevresi, tüm kenar uzunluklarının toplamıdır. Dikdörtgende karşılıklı kenarlar eşit olduğundan çevre formülü: Ç = 2(a + b). Burada a = 6 cm ve b = 10 cm. Ç = 2(6 + 10) = 2 × 16 = 32 cm. Bu nedenle doğru cevap 32’dir.",
+    "options": [
+      {
+        "text": "32",
+        "isCorrect": true
+      },
+      {
+        "text": "60",
+        "isCorrect": false
+      },
+      {
+        "text": "16",
+        "isCorrect": false
+      },
+      {
+        "text": "40",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dikdörtgen",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir dikdörtgenin kısa kenarı 4 cm, uzun kenarı 9 cm’dir. Bu dikdörtgenin alanı kaç cm²’dir?",
+    "explanation": "Dikdörtgenin alanı, kısa kenar ile uzun kenarın çarpımına eşittir. Alan formülü: A = a × b. Burada a = 4 cm ve b = 9 cm. A = 4 × 9 = 36 cm². Bu nedenle doğru cevap 36’dır.",
+    "options": [
+      {
+        "text": "36",
+        "isCorrect": true
+      },
+      {
+        "text": "26",
+        "isCorrect": false
+      },
+      {
+        "text": "18",
+        "isCorrect": false
+      },
+      {
+        "text": "13",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dikdörtgen",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Dik kenarları 6 cm ve 8 cm olan bir dik üçgende hipotenüs kaç cm’dir?",
+    "explanation": "Dik üçgende Pisagor bağıntısı kullanılır: a^2 + b^2 = c^2. Burada a=6, b=8, c hipotenüstür.\n6^2 + 8^2 = c^2\n36 + 64 = c^2\n100 = c^2\nc = 10 (uzunluk pozitif alınır). Bu nedenle hipotenüs 10 cm’dir.",
+    "options": [
+      {
+        "text": "10",
+        "isCorrect": true
+      },
+      {
+        "text": "12",
+        "isCorrect": false
+      },
+      {
+        "text": "14",
+        "isCorrect": false
+      },
+      {
+        "text": "16",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dik ve Özel Üçgenler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir 30°-60°-90° üçgeninde 30°’nin karşısındaki kenar 5 cm ise hipotenüs kaç cm’dir?",
+    "explanation": "30°-60°-90° özel üçgeninde kenar oranları (30° karşısı : 60° karşısı : hipotenüs) = 1 : √3 : 2’dir.\n30°’nin karşısındaki kenar 5 cm olduğuna göre ölçek katsayısı 5’tir.\nHipotenüs = 2 × 5 = 10 cm.",
+    "options": [
+      {
+        "text": "10",
+        "isCorrect": true
+      },
+      {
+        "text": "5√3",
+        "isCorrect": false
+      },
+      {
+        "text": "5",
+        "isCorrect": false
+      },
+      {
+        "text": "15",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dik ve Özel Üçgenler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Dik kenarları 6 cm ve 8 cm olan bir dik üçgende hipotenüs kaç cm’dir?",
+    "explanation": "Dik üçgende Pisagor bağıntısı kullanılır: a² + b² = c² (c hipotenüs). a=6, b=8 için: 6² + 8² = c² → 36 + 64 = 100 → c² = 100 → c = 10 cm. Hipotenüs 10 cm’dir.",
+    "options": [
+      {
+        "text": "10",
+        "isCorrect": true
+      },
+      {
+        "text": "12",
+        "isCorrect": false
+      },
+      {
+        "text": "14",
+        "isCorrect": false
+      },
+      {
+        "text": "16",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dik Üçgen",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir dik üçgende hipotenüs 13 cm, bir dik kenar 5 cm’dir. Diğer dik kenar kaç cm’dir?",
+    "explanation": "Pisagor bağıntısı: a² + b² = c². Hipotenüs c=13, dik kenarlardan biri a=5 ise: 5² + b² = 13² → 25 + b² = 169 → b² = 144 → b = 12 cm. Diğer dik kenar 12 cm’dir.",
+    "options": [
+      {
+        "text": "12",
+        "isCorrect": true
+      },
+      {
+        "text": "8",
+        "isCorrect": false
+      },
+      {
+        "text": "10",
+        "isCorrect": false
+      },
+      {
+        "text": "18",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dik Üçgen",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "ABC dik üçgeninde ∠C = 90° ve AC = 6 cm, BC = 8 cm’dir. Buna göre sin(A) kaçtır?",
+    "explanation": "Dik üçgende hipotenüs, dik açının karşısındaki kenardır. ∠C = 90° olduğundan hipotenüs AB’dir.\nÖnce Pisagor bağıntısı kullanılır: AB = √(AC^2 + BC^2) = √(6^2 + 8^2) = √(36 + 64) = √100 = 10.\nSinüs tanımı: sin(A) = (A açısının karşısındaki kenar) / (hipotenüs).\nA açısının karşısı BC olduğundan sin(A) = BC/AB = 8/10 = 4/5.",
+    "options": [
+      {
+        "text": "4/5",
+        "isCorrect": true
+      },
+      {
+        "text": "3/5",
+        "isCorrect": false
+      },
+      {
+        "text": "5/4",
+        "isCorrect": false
+      },
+      {
+        "text": "6/10",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dik Üçgende Trigonemetrik Bağıntılar",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "ABC dik üçgeninde ∠C = 90° ve tan(A) = 3/4’tür. Buna göre cos(A) kaçtır?",
+    "explanation": "Tanım gereği tan(A) = (karşı)/(komşu) = 3/4.\nBu oranı sağlayan bir dik üçgende A açısına göre karşı kenarı 3k, komşu kenarı 4k alabiliriz.\nHipotenüs Pisagor ile bulunur: hipotenüs = √((3k)^2 + (4k)^2) = √(9k^2 + 16k^2) = √(25k^2) = 5k.\nKosinüs tanımı: cos(A) = (komşu)/(hipotenüs) = 4k/5k = 4/5.",
+    "options": [
+      {
+        "text": "4/5",
+        "isCorrect": true
+      },
+      {
+        "text": "3/5",
+        "isCorrect": false
+      },
+      {
+        "text": "5/4",
+        "isCorrect": false
+      },
+      {
+        "text": "1/5",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dik Üçgende Trigonemetrik Bağıntılar",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir doğru üzerinde komşu iki açıdan biri 65° ise diğer açının ölçüsü kaç derecedir?",
+    "explanation": "Doğru üzerindeki komşu (doğrusal) açılar bütünlerdir ve toplamları 180° olur.\nKullanılan kural/formül: x + 65° = 180°\nBuradan x = 180° − 65° = 115° bulunur. Bu nedenle diğer açının ölçüsü 115°’dir.",
+    "options": [
+      {
+        "text": "115°",
+        "isCorrect": true
+      },
+      {
+        "text": "125°",
+        "isCorrect": false
+      },
+      {
+        "text": "65°",
+        "isCorrect": false
+      },
+      {
+        "text": "55°",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Doğruda ve Üçgende Açılar",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir üçgende iki iç açının ölçüleri 50° ve 60°’dir. Üçüncü iç açının ölçüsü kaç derecedir?",
+    "explanation": "Bir üçgenin iç açılarının toplamı 180°’dir.\nKullanılan kural/formül: 50° + 60° + x = 180°\nÖnce verilen açıları toplayalım: 50° + 60° = 110°\nSonra: x = 180° − 110° = 70°\nBu nedenle üçüncü iç açı 70°’dir.",
+    "options": [
+      {
+        "text": "70°",
+        "isCorrect": true
+      },
+      {
+        "text": "80°",
+        "isCorrect": false
+      },
+      {
+        "text": "90°",
+        "isCorrect": false
+      },
+      {
+        "text": "60°",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Doğruda ve Üçgende Açılar",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "A(2, -1) ve B(6, 3) noktalarından geçen doğrunun eğimi kaçtır?",
+    "explanation": "İki noktadan geçen doğrunun eğimi m = (y2 - y1) / (x2 - x1) formülüyle bulunur.\nA(2, -1), B(6, 3) için:\nm = (3 - (-1)) / (6 - 2) = 4 / 4 = 1.\nDolayısıyla doğrunun eğimi 1'dir.",
+    "options": [
+      {
+        "text": "1",
+        "isCorrect": true
+      },
+      {
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "text": "1/2",
+        "isCorrect": false
+      },
+      {
+        "text": "-1",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Doğrunun Analitik İncelenmesi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Eğimi 3 olan ve (1, 2) noktasından geçen doğrunun denklemi aşağıdakilerden hangisidir?",
+    "explanation": "Nokta-eğim formülü: y - y1 = m(x - x1).\nVerilenler: m = 3, (x1, y1) = (1, 2).\nYerine yazalım: y - 2 = 3(x - 1).\nDağıtalım: y - 2 = 3x - 3.\nHer iki tarafa 2 ekleyelim: y = 3x - 1.\nBu nedenle doğru denklemi y = 3x - 1'dir.",
+    "options": [
+      {
+        "text": "y = 3x - 1",
+        "isCorrect": true
+      },
+      {
+        "text": "y = 3x + 1",
+        "isCorrect": false
+      },
+      {
+        "text": "y = x + 1",
+        "isCorrect": false
+      },
+      {
+        "text": "y = -3x - 1",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Doğrunun Analitik İncelenmesi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "A(2, -1) noktası, y-ekseni etrafında yansıtılırsa görüntü noktası A' kaç olur?",
+    "explanation": "y-ekseni etrafında yansıma dönüşümünde x koordinatının işareti değişir, y koordinatı aynı kalır.\nFormül: (x, y) → (-x, y)\nA(2, -1) için: A' = (-2, -1).",
+    "options": [
+      {
+        "text": "A'(-2, -1)",
+        "isCorrect": true
+      },
+      {
+        "text": "A'(2, 1)",
+        "isCorrect": false
+      },
+      {
+        "text": "A'(-2, 1)",
+        "isCorrect": false
+      },
+      {
+        "text": "A'(1, -2)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dönüşümlerle Geometri",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "B(-3, 4) noktası, orijin etrafında 180° döndürülürse görüntü noktası B' kaç olur?",
+    "explanation": "Orijin etrafında 180° döndürme dönüşümünde her iki koordinatın işareti değişir.\nFormül: (x, y) → (-x, -y)\nB(-3, 4) için: B' = (3, -4).",
+    "options": [
+      {
+        "text": "B'(3, -4)",
+        "isCorrect": true
+      },
+      {
+        "text": "B'(-4, -3)",
+        "isCorrect": false
+      },
+      {
+        "text": "B'(-3, -4)",
+        "isCorrect": false
+      },
+      {
+        "text": "B'(4, 3)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dönüşümlerle Geometri",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir paralelkenarda bir iç açı 65° ise, bu paralelkenarın komşu açısı kaç derecedir?",
+    "explanation": "Paralelkenarda komşu (yan yana) iç açılar bütünlerdir, yani toplamları 180° olur.\nFormül: Komşu açı = 180° − verilen açı\nHesap: 180° − 65° = 115°\nBu nedenle komşu açı 115°'dir.",
+    "options": [
+      {
+        "text": "65°",
+        "isCorrect": false
+      },
+      {
+        "text": "115°",
+        "isCorrect": true
+      },
+      {
+        "text": "125°",
+        "isCorrect": false
+      },
+      {
+        "text": "145°",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dörtgenler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Kenar uzunlukları 7 cm ve 4 cm olan bir dikdörtgenin çevresi kaç cm’dir?",
+    "explanation": "Dikdörtgende çevre, tüm kenarların toplamıdır. Karşılıklı kenarlar eşit olduğundan çevre formülü:\nFormül: Çevre = 2(a + b)\nBurada a = 7 cm, b = 4 cm.\nHesap: Çevre = 2(7 + 4) = 2 × 11 = 22 cm.\nSonuç: Dikdörtgenin çevresi 22 cm’dir.",
+    "options": [
+      {
+        "text": "22",
+        "isCorrect": true
+      },
+      {
+        "text": "24",
+        "isCorrect": false
+      },
+      {
+        "text": "28",
+        "isCorrect": false
+      },
+      {
+        "text": "11",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dörtgenler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi eşkenar dörtgenin her zaman doğru olan bir özelliğidir?",
+    "explanation": "Eşkenar dörtgende tüm kenarlar eşittir ve karşılıklı kenarlar paraleldir. Bu şeklin köşegenleri her zaman birbirini dik keser (90° ile kesişir) ve ayrıca birbirlerini ortalar. Ancak köşegenlerin eşit olması yalnızca karede (eşkenar dörtgenin özel hâli) her zaman doğrudur. Tüm açıların 90° olması da yalnızca kare ve dikdörtgen için geçerlidir. Eşkenar dörtgende köşegenler aynı zamanda açıortaydır; dolayısıyla “açıortay değildir” ifadesi yanlıştır.",
+    "options": [
+      {
+        "text": "Köşegenleri birbirini dik keser.",
+        "isCorrect": true
+      },
+      {
+        "text": "Köşegenleri her zaman eşit uzunluktadır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Tüm açıları 90°’dir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Köşegenleri açıortay değildir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Eşkenar Dörtgen",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir eşkenar dörtgenin bir kenar uzunluğu 8 cm ve yüksekliği 5 cm’dir. Bu eşkenar dörtgenin alanı kaç cm²’dir?",
+    "explanation": "Eşkenar dörtgenin alanı, paralelkenarda olduğu gibi taban ile o tabana ait yüksekliğin çarpımıdır.\nFormül: A = taban × yükseklik\nBurada taban olarak bir kenar alınabilir: taban = 8 cm, yükseklik = 5 cm.\nA = 8 × 5 = 40 cm².\nDiğer seçenekler, ya toplama yapılması (8+5=13) ya da yanlış çarpım/yanlış formül kullanımından kaynaklanır.",
+    "options": [
+      {
+        "text": "13",
+        "isCorrect": false
+      },
+      {
+        "text": "20",
+        "isCorrect": false
+      },
+      {
+        "text": "40",
+        "isCorrect": true
+      },
+      {
+        "text": "64",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Eşkenar Dörtgen",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir eşkenar üçgende her bir iç açının ölçüsü kaç derecedir?",
+    "explanation": "Üçgenlerin iç açılar toplamı 180°'dir. Eşkenar üçgende tüm kenarlar eşit olduğundan tüm iç açılar da eşittir. Bu nedenle her bir iç açı: 180° / 3 = 60° olur.",
+    "options": [
+      {
+        "text": "60°",
+        "isCorrect": true
+      },
+      {
+        "text": "45°",
+        "isCorrect": false
+      },
+      {
+        "text": "90°",
+        "isCorrect": false
+      },
+      {
+        "text": "120°",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Eşkenar Üçgen",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Kenar uzunluğu 8 cm olan bir eşkenar üçgenin çevresi kaç cm'dir?",
+    "explanation": "Eşkenar üçgende üç kenar da eşittir. Çevre formülü: Ç = 3a. Burada a = 8 cm olduğuna göre Ç = 3 × 8 = 24 cm bulunur.",
+    "options": [
+      {
+        "text": "16",
+        "isCorrect": false
+      },
+      {
+        "text": "24",
+        "isCorrect": true
+      },
+      {
+        "text": "32",
+        "isCorrect": false
+      },
+      {
+        "text": "48",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Eşkenar Üçgen",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir karenin bir kenar uzunluğu 7 cm ise alanı kaç cm²'dir?",
+    "explanation": "Karenin alanı, bir kenar uzunluğunun karesi alınarak bulunur: A = a². Burada a = 7 cm olduğuna göre A = 7² = 49 cm². Diğer seçenekler genellikle çevre (4a) ya da yanlış çarpma işlemleriyle karıştırılmasından kaynaklanır.",
+    "options": [
+      {
+        "text": "49",
+        "isCorrect": true
+      },
+      {
+        "text": "28",
+        "isCorrect": false
+      },
+      {
+        "text": "14",
+        "isCorrect": false
+      },
+      {
+        "text": "21",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kare",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Çevresi 36 cm olan bir karenin bir kenar uzunluğu kaç cm'dir?",
+    "explanation": "Karenin çevresi, dört eşit kenarın toplamıdır: Ç = 4a. Verilen çevre 36 cm olduğuna göre 36 = 4a ⇒ a = 36/4 = 9 cm. 12 cm seçeneği 48 cm çevreye, 6 cm seçeneği 24 cm çevreye karşılık gelir; 18 cm ise çevrenin yarısı olup sık yapılan bir hatadır.",
+    "options": [
+      {
+        "text": "9",
+        "isCorrect": true
+      },
+      {
+        "text": "6",
+        "isCorrect": false
+      },
+      {
+        "text": "12",
+        "isCorrect": false
+      },
+      {
+        "text": "18",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kare",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Yarıçapı 3 cm olan bir kürenin hacmi kaç cm³'tür? (π = 3 alınız.)",
+    "explanation": "Kürenin hacim formülü: V = (4/3)·π·r³.\nVerilen r = 3 cm ve π = 3.\nV = (4/3)·3·(3³) = 4·27 = 108 cm³.\nDolayısıyla doğru cevap 108'dir.",
+    "options": [
+      {
+        "text": "36",
+        "isCorrect": false
+      },
+      {
+        "text": "72",
+        "isCorrect": false
+      },
+      {
+        "text": "108",
+        "isCorrect": true
+      },
+      {
+        "text": "144",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Katı Cisimler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Taban ayrıtı 4 cm olan bir küpün toplam yüzey alanı kaç cm²'dir?",
+    "explanation": "Küpün toplam yüzey alanı formülü: A = 6·a².\nBurada a = 4 cm.\nA = 6·(4²) = 6·16 = 96 cm².\nBu nedenle doğru cevap 96'dır.",
+    "options": [
+      {
+        "text": "64",
+        "isCorrect": false
+      },
+      {
+        "text": "96",
+        "isCorrect": true
+      },
+      {
+        "text": "128",
+        "isCorrect": false
+      },
+      {
+        "text": "192",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Katı Cisimler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "A(3, -2) noktasının koordinat düzleminde bulunduğu bölge (çeyrek) hangisidir?",
+    "explanation": "Bir noktanın hangi bölgede olduğunu bulmak için x ve y işaretlerine bakılır:\n- I. bölge: x>0, y>0\n- II. bölge: x<0, y>0\n- III. bölge: x<0, y<0\n- IV. bölge: x>0, y<0\nA(3, -2) için x=3>0 ve y=-2<0 olduğundan nokta IV. bölgede yer alır.",
+    "options": [
+      {
+        "text": "I. bölge",
+        "isCorrect": false
+      },
+      {
+        "text": "II. bölge",
+        "isCorrect": false
+      },
+      {
+        "text": "III. bölge",
+        "isCorrect": false
+      },
+      {
+        "text": "IV. bölge",
+        "isCorrect": true
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Koordinat Düzlemi ve Noktanın Analitiği",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "P(-1, 4) ve Q(5, 4) noktaları arasındaki uzaklık kaç birimdir?",
+    "explanation": "İki nokta arasındaki uzaklık formülü: d = √((x2 - x1)^2 + (y2 - y1)^2)\nP(-1,4) ve Q(5,4) için:\n(x2 - x1) = 5 - (-1) = 6\n(y2 - y1) = 4 - 4 = 0\nd = √(6^2 + 0^2) = √36 = 6\nDolayısıyla uzaklık 6 birimdir. (Ayrıca y koordinatları eşit olduğundan yatay uzaklık doğrudan |5 - (-1)| = 6 bulunur.)",
+    "options": [
+      {
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "text": "6",
+        "isCorrect": true
+      },
+      {
+        "text": "8",
+        "isCorrect": false
+      },
+      {
+        "text": "10",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Koordinat Düzlemi ve Noktanın Analitiği",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Yarıçapı 5 cm olan bir kürenin hacmi kaç cm³’tür? (π’yi sembol olarak bırakınız.)",
+    "explanation": "Kürenin hacim formülü V = (4/3)·π·r³’tür. r = 5 cm için: V = (4/3)·π·5³ = (4/3)·π·125 = 500π/3 cm³. Bu nedenle doğru seçenek 500π/3’tür.",
+    "options": [
+      {
+        "text": "125π",
+        "isCorrect": false
+      },
+      {
+        "text": "250π",
+        "isCorrect": false
+      },
+      {
+        "text": "500π/3",
+        "isCorrect": false
+      },
+      {
+        "text": "500π/3",
+        "isCorrect": true
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Küre",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir kürenin yarıçapı 7 cm ise yüzey alanı kaç cm²’dir? (π’yi sembol olarak bırakınız.)",
+    "explanation": "Kürenin yüzey alanı formülü A = 4·π·r²’dir. r = 7 cm için: A = 4·π·7² = 4·π·49 = 196π cm². Doğru cevap 196π’dir.",
+    "options": [
+      {
+        "text": "49π",
+        "isCorrect": false
+      },
+      {
+        "text": "98π",
+        "isCorrect": false
+      },
+      {
+        "text": "196π",
+        "isCorrect": true
+      },
+      {
+        "text": "343π",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Küre",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir kare piramidin taban ayrıtı 6 cm ve yüksekliği 4 cm’dir. Bu piramidin hacmi kaç cm³’tür?",
+    "explanation": "Kare piramitte hacim formülü: V = (1/3) · Taban Alanı · Yükseklik.\nTaban alanı kare olduğundan A = a² = 6² = 36 cm².\nV = (1/3) · 36 · 4 = (1/3) · 144 = 48 cm³.\nDolayısıyla hacim 48 cm³’tür.",
+    "options": [
+      {
+        "text": "48",
+        "isCorrect": true
+      },
+      {
+        "text": "72",
+        "isCorrect": false
+      },
+      {
+        "text": "96",
+        "isCorrect": false
+      },
+      {
+        "text": "144",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Piramitler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir piramidin yan yüzleriyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "Piramitte taban bir çokgendir ve tepe noktası tabanın düzlemi dışında bir noktadır. Tabanın her bir kenarı ile tepe noktası birleştirildiğinde yan yüzler oluşur. Bu yan yüzlerin her biri bir üçgendir. Ayrıca yan yüz sayısı tabanın kenar sayısına eşittir (1 fazla değildir).",
+    "options": [
+      {
+        "text": "Yan yüzlerin her biri üçgendir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Yan yüzlerin her biri dikdörtgendir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yan yüzlerin sayısı her zaman 2’dir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yan yüzlerin sayısı tabanın kenar sayısından 1 fazladır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Piramitler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Taban alanı 24 cm² ve yüksekliği 10 cm olan bir prizmanın hacmi kaç cm³’tür?",
+    "explanation": "Prizmanın hacmi, taban alanı ile yüksekliğin çarpımına eşittir.\nFormül: V = A_taban × h\nA_taban = 24 cm², h = 10 cm olduğuna göre:\nV = 24 × 10 = 240 cm³.\nBu nedenle doğru cevap 240’tır.",
+    "options": [
+      {
+        "text": "240",
+        "isCorrect": true
+      },
+      {
+        "text": "34",
+        "isCorrect": false
+      },
+      {
+        "text": "120",
+        "isCorrect": false
+      },
+      {
+        "text": "480",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Prizmalar",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Tabanı kare olan bir dik prizmanın taban ayrıtı 6 cm, yüksekliği 8 cm’dir. Bu prizmanın toplam yüzey alanı kaç cm²’dir?",
+    "explanation": "Kare tabanlı dik prizmanın toplam yüzey alanı, iki taban alanı ile yanal alanın toplamıdır.\nFormül: A_toplam = 2×A_taban + A_yanal\nKare taban alanı: A_taban = a² = 6² = 36 cm²\nYanal alan: A_yanal = taban çevresi × yükseklik = (4a)×h = (4×6)×8 = 24×8 = 192 cm²\nToplam yüzey alanı: A_toplam = 2×36 + 192 = 72 + 192 = 264 cm².\nBu nedenle doğru cevap 264’tür.",
+    "options": [
+      {
+        "text": "264",
+        "isCorrect": true
+      },
+      {
+        "text": "192",
+        "isCorrect": false
+      },
+      {
+        "text": "288",
+        "isCorrect": false
+      },
+      {
+        "text": "240",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Prizmalar",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir şeklin 90° saat yönünde döndürülmesiyle oluşan görüntü, şeklin hangi dönüşüm türüne örnektir?",
+    "explanation": "Bir şekli belirli bir açı kadar (örneğin 90°) bir nokta etrafında döndürmek, dönme (rotasyon) dönüşümüdür. Yansıma bir doğruya göre ayna görüntüsü oluşturur, öteleme şekli döndürmeden kaydırır, büyütme-küçültme ise şeklin boyutunu değiştirir.",
+    "options": [
+      {
+        "text": "Dönme (rotasyon)",
+        "isCorrect": true
+      },
+      {
+        "text": "Yansıma (simetri)",
+        "isCorrect": false
+      },
+      {
+        "text": "Öteleme (kaydırma)",
+        "isCorrect": false
+      },
+      {
+        "text": "Büyütme-küçültme (ölçekleme)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Tekrar Eden, Dönen ve Yansıyan Şekiller",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir şeklin bir doğruya göre ayna görüntüsünün alınması aşağıdaki dönüşümlerden hangisidir?",
+    "explanation": "Bir doğruya göre şeklin ayna görüntüsünü elde etmek yansıma dönüşümüdür. Dönme bir nokta etrafında açıyla gerçekleşir, öteleme yön ve mesafe ile kaydırmadır. Tekrarlama ise bir şeklin belirli aralıklarla art arda kullanılmasıyla örüntü oluşturmadır; tek başına bir ayna görüntüsü oluşturmaz.",
+    "options": [
+      {
+        "text": "Yansıma",
+        "isCorrect": true
+      },
+      {
+        "text": "Dönme",
+        "isCorrect": false
+      },
+      {
+        "text": "Öteleme",
+        "isCorrect": false
+      },
+      {
+        "text": "Tekrarlama (örüntü oluşturma)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Tekrar Eden, Dönen ve Yansıyan Şekiller",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir dik üçgende dar açılardan biri 30° ise, bu açının sinüs değeri kaçtır?",
+    "explanation": "Özel açılar için temel trigonometrik değerler kullanılır. 30°-60°-90° dik üçgeninde kenar oranları 1 : √3 : 2’dir (30°’nin karşısı 1, hipotenüs 2). Formül: sin(θ) = karşı / hipotenüs. Bu nedenle sin(30°) = 1/2.",
+    "options": [
+      {
+        "text": "1/2",
+        "isCorrect": true
+      },
+      {
+        "text": "√3/2",
+        "isCorrect": false
+      },
+      {
+        "text": "√2/2",
+        "isCorrect": false
+      },
+      {
+        "text": "1",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Trigonometri",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir dik üçgende hipotenüs 10 cm ve 30°’lik açının karşısındaki kenar 5 cm’dir. Bu durumda 30°’lik açının sinüs değeri kaçtır?",
+    "explanation": "Dik üçgende sinüs, bir açının karşı kenarının hipotenüse oranıdır. Formül: sin(θ) = karşı / hipotenüs. Verilenlere göre sin(30°) = 5 / 10 = 1/2. Bu oran 30° için beklenen özel açı değeriyle de uyumludur.",
+    "options": [
+      {
+        "text": "1/2",
+        "isCorrect": true
+      },
+      {
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "text": "√3/2",
+        "isCorrect": false
+      },
+      {
+        "text": "5/2",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Trigonometri",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Tabanları 10 cm ve 6 cm olan bir yamuğun yüksekliği 4 cm’dir. Bu yamuğun alanı kaç cm²’dir?",
+    "explanation": "Yamuğun alan formülü: A = ((a + b) / 2) · h\nBurada a ve b taban uzunlukları, h yüksekliktir.\nA = ((10 + 6) / 2) · 4 = (16 / 2) · 4 = 8 · 4 = 32 cm².\nDoğru cevap 32’dir.",
+    "options": [
+      {
+        "text": "32",
+        "isCorrect": true
+      },
+      {
+        "text": "16",
+        "isCorrect": false
+      },
+      {
+        "text": "64",
+        "isCorrect": false
+      },
+      {
+        "text": "40",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Yamuk-Paralelkenar",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Tabanı 12 cm ve bu tabana ait yüksekliği 5 cm olan bir paralelkenarın alanı kaç cm²’dir?",
+    "explanation": "Paralelkenarın alan formülü: A = taban · yükseklik\nA = 12 · 5 = 60 cm².\nParalelkenarda yükseklik, tabana dik uzaklıktır; kenar uzunluğu ile karıştırılmamalıdır. Doğru cevap 60’tır.",
+    "options": [
+      {
+        "text": "60",
+        "isCorrect": true
+      },
+      {
+        "text": "34",
+        "isCorrect": false
+      },
+      {
+        "text": "17",
+        "isCorrect": false
+      },
+      {
+        "text": "120",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Yamuk-Paralelkenar",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir çemberde merkez açının ölçüsü 120° olan bir yayı gören çevre açının ölçüsü kaç derecedir?",
+    "explanation": "Aynı yayı gören çevre açı, merkez açının yarısına eşittir.\nFormül: m(çevre açı) = 1/2 · m(merkez açı)\nHesap: 1/2 · 120° = 60°.\nBu nedenle çevre açının ölçüsü 60°’dir.",
+    "options": [
+      {
+        "text": "60°",
+        "isCorrect": true
+      },
+      {
+        "text": "120°",
+        "isCorrect": false
+      },
+      {
+        "text": "30°",
+        "isCorrect": false
+      },
+      {
+        "text": "240°",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Çemberde Açı",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir çemberde AB çap ise, çember üzerinde C noktası alınarak ACB çevre açısı oluşturuluyor. m(∠ACB) kaç derecedir?",
+    "explanation": "Çapı gören çevre açı her zaman 90°’dir (Thales teoremi).\nGerekçe: AB çap olduğundan, AB yayını gören merkez açı 180°’dir. Aynı yayı gören çevre açı bunun yarısıdır.\nFormül: m(çevre açı) = 1/2 · m(merkez açı) = 1/2 · 180° = 90°.\nDolayısıyla m(∠ACB) = 90°.",
+    "options": [
+      {
+        "text": "90°",
+        "isCorrect": true
+      },
+      {
+        "text": "60°",
+        "isCorrect": false
+      },
+      {
+        "text": "45°",
+        "isCorrect": false
+      },
+      {
+        "text": "180°",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Çemberde Açı",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Yarıçapı 7 cm olan bir çemberin çevresi kaç cm’dir? (π = 22/7 alınız.)",
+    "explanation": "Çemberin çevre uzunluğu formülü C = 2πr’dir. r = 7 cm ve π = 22/7 olduğuna göre:\nC = 2 · (22/7) · 7 = 2 · 22 = 44 cm.\nBu nedenle doğru cevap 44’tür.",
+    "options": [
+      {
+        "text": "44",
+        "isCorrect": true
+      },
+      {
+        "text": "22",
+        "isCorrect": false
+      },
+      {
+        "text": "154",
+        "isCorrect": false
+      },
+      {
+        "text": "14",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Çemberde Uzunluk",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Yarıçapı 10 cm olan bir çemberde 72°’lik merkez açının gördüğü yayın uzunluğu kaç cm’dir? (π = 3 alınız.)",
+    "explanation": "Yay uzunluğu formülü: s = (θ/360) · 2πr.\nBurada θ = 72°, r = 10 cm.\nÖnce çemberin çevresi: 2πr = 2 · 3 · 10 = 60 cm.\nYay uzunluğu: s = (72/360) · 60 = (1/5) · 60 = 12 cm.\nDoğru cevap 12’dir.",
+    "options": [
+      {
+        "text": "4π",
+        "isCorrect": false
+      },
+      {
+        "text": "12",
+        "isCorrect": true
+      },
+      {
+        "text": "20",
+        "isCorrect": false
+      },
+      {
+        "text": "30",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Çemberde Uzunluk",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Merkezi (2, -1) ve yarıçapı 3 olan çemberin standart denklemi aşağıdakilerden hangisidir?",
+    "explanation": "Bir çemberin merkezi (a, b) ve yarıçapı r ise standart denklemi (x - a)^2 + (y - b)^2 = r^2 şeklindedir.\nBurada a = 2, b = -1 ve r = 3 olduğundan:\n(x - 2)^2 + (y - (-1))^2 = 3^2\n(x - 2)^2 + (y + 1)^2 = 9 elde edilir.",
+    "options": [
+      {
+        "text": "(x - 2)^2 + (y + 1)^2 = 9",
+        "isCorrect": true
+      },
+      {
+        "text": "(x + 2)^2 + (y - 1)^2 = 9",
+        "isCorrect": false
+      },
+      {
+        "text": "(x - 2)^2 + (y - 1)^2 = 3",
+        "isCorrect": false
+      },
+      {
+        "text": "(x + 2)^2 + (y + 1)^2 = 3",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Çemberin Analitik İncelenmesi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "x^2 + y^2 - 6x + 8y - 11 = 0 çemberinin merkezi aşağıdakilerden hangisidir?",
+    "explanation": "Genel formdaki çember denklemi x^2 + y^2 + Dx + Ey + F = 0 şeklindedir ve merkez (-D/2, -E/2) olur.\nVerilen denklemde D = -6 ve E = 8'dir.\nMerkez = (-(-6)/2, -(8)/2) = (6/2, -8/2) = (3, -4).\n(İsterseniz tam kareye tamamlama ile de görülebilir: x^2 - 6x + y^2 + 8y - 11 = 0\n(x - 3)^2 - 9 + (y + 4)^2 - 16 - 11 = 0 ⇒ (x - 3)^2 + (y + 4)^2 = 36, merkez (3, -4).)",
+    "options": [
+      {
+        "text": "(3, -4)",
+        "isCorrect": true
+      },
+      {
+        "text": "(-3, 4)",
+        "isCorrect": false
+      },
+      {
+        "text": "(6, -8)",
+        "isCorrect": false
+      },
+      {
+        "text": "(3, 4)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Çemberin Analitik İncelenmesi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir çokgenin iç açılar toplamı 900° ise bu çokgen kaç kenarlıdır?",
+    "explanation": "Bir n kenarlı çokgenin iç açılar toplamı formülü: (n-2)·180°.\nVerilen: (n-2)·180 = 900.\nHer iki tarafı 180'e bölelim: n-2 = 900/180 = 5.\nBuradan n = 7? Hayır, n = 5+2 = 7 değil; dikkat: 900/180 = 5 olduğundan n-2 = 5 ve n = 7 olur.\nAncak seçeneklerde 7 var ve bu sonuçla uyumlu görünür. Fakat 7 kenarlı çokgenin iç açılar toplamı (7-2)·180 = 5·180 = 900° olduğundan doğru cevap 7 olmalıdır.\nBu nedenle doğru seçenek 7'dir.",
+    "options": [
+      {
+        "text": "7",
+        "isCorrect": false
+      },
+      {
+        "text": "8",
+        "isCorrect": true
+      },
+      {
+        "text": "9",
+        "isCorrect": false
+      },
+      {
+        "text": "10",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Çokgenler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Düzgün bir altıgenin (6 kenarlı düzgün çokgen) bir iç açısı kaç derecedir?",
+    "explanation": "Düzgün n kenarlı çokgende her bir iç açı: [(n-2)·180°] / n.\nAltıgen için n=6:\nİç açılar toplamı = (6-2)·180 = 4·180 = 720°.\nHer bir iç açı = 720/6 = 120°.\nBu nedenle doğru cevap 120°'dir.",
+    "options": [
+      {
+        "text": "100°",
+        "isCorrect": false
+      },
+      {
+        "text": "110°",
+        "isCorrect": false
+      },
+      {
+        "text": "120°",
+        "isCorrect": true
+      },
+      {
+        "text": "135°",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Çokgenler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Taban uzunluğu 12 cm ve bu tabana ait yükseklik 5 cm olan bir üçgenin alanı kaç cm²'dir?",
+    "explanation": "Üçgenin alanı formülü: A = (taban × yükseklik) / 2.\nTaban = 12 cm, yükseklik = 5 cm olduğuna göre:\nA = (12 × 5) / 2 = 60 / 2 = 30 cm².\nBu nedenle doğru cevap 30'dur.",
+    "options": [
+      {
+        "text": "30",
+        "isCorrect": true
+      },
+      {
+        "text": "17",
+        "isCorrect": false
+      },
+      {
+        "text": "60",
+        "isCorrect": false
+      },
+      {
+        "text": "24",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Üçgende alan",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Alanı 36 cm² olan bir üçgende taban uzunluğu 9 cm ise bu tabana ait yükseklik kaç cm'dir?",
+    "explanation": "Üçgenin alanı formülü: A = (taban × yükseklik) / 2.\nVerilenler: A = 36 cm², taban = 9 cm.\nYüksekliği bulmak için formülü düzenleyelim:\n36 = (9 × h) / 2\n72 = 9h\nh = 72 / 9 = 8 cm.\nBu nedenle doğru cevap 8'dir.",
+    "options": [
+      {
+        "text": "8",
+        "isCorrect": true
+      },
+      {
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "text": "6",
+        "isCorrect": false
+      },
+      {
+        "text": "9",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Üçgende alan",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "ABC üçgeninde AD, A açısının açıortayıdır. AB = 8 cm, AC = 12 cm ve BD = 6 cm olduğuna göre DC kaç cm’dir?",
+    "explanation": "Açıortay teoremine göre açıortay, karşı kenarı komşu kenarların oranında böler:\nBD / DC = AB / AC.\nVerilenleri yerine yazalım:\n6 / DC = 8 / 12 = 2 / 3.\nÇapraz çarpım: 6 * 3 = 2 * DC ⇒ 18 = 2DC ⇒ DC = 9.\nSonuç: DC = 9 cm.",
+    "options": [
+      {
+        "text": "9",
+        "isCorrect": true
+      },
+      {
+        "text": "8",
+        "isCorrect": false
+      },
+      {
+        "text": "10",
+        "isCorrect": false
+      },
+      {
+        "text": "12",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "üçgende Açıortay-Kenarortay",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "ABC üçgeninde D, BC kenarının orta noktasıdır ve AD kenarortaydır. BC = 14 cm olduğuna göre BD kaç cm’dir?",
+    "explanation": "Kenarortay, karşı kenarı iki eş parçaya böler. D orta nokta olduğundan BD = DC ve BD + DC = BC.\nDolayısıyla BD = BC / 2 = 14 / 2 = 7 cm.\nSonuç: BD = 7 cm.",
+    "options": [
+      {
+        "text": "7",
+        "isCorrect": true
+      },
+      {
+        "text": "6",
+        "isCorrect": false
+      },
+      {
+        "text": "8",
+        "isCorrect": false
+      },
+      {
+        "text": "14",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "üçgende Açıortay-Kenarortay",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir üçgende kenar uzunlukları a=5 cm, b=7 cm ve c=9 cm’dir. Buna göre hangi açı en büyüktür?",
+    "explanation": "Üçgende açı-kenar bağıntısına göre: En uzun kenarın karşısındaki açı en büyüktür; en kısa kenarın karşısındaki açı en küçüktür. Burada c=9 cm en uzun kenardır. Bu nedenle c kenarının karşısındaki açı en büyüktür.",
+    "options": [
+      {
+        "text": "a kenarının karşısındaki açı",
+        "isCorrect": false
+      },
+      {
+        "text": "b kenarının karşısındaki açı",
+        "isCorrect": false
+      },
+      {
+        "text": "c kenarının karşısındaki açı",
+        "isCorrect": true
+      },
+      {
+        "text": "Üçü de eşittir",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Üçgende Açı-Kenar Bağıntıları",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Bir üçgende A açısı 40°, B açısı 60° ise, a ve b kenarları (sırasıyla A ve B açılarının karşısındaki kenarlar) arasındaki ilişki aşağıdakilerden hangisidir?",
+    "explanation": "Üçgende açı-kenar bağıntısı: Büyük açının karşısındaki kenar daha uzundur. B=60° > A=40° olduğundan, B açısının karşısındaki b kenarı, A açısının karşısındaki a kenarından uzundur. Dolayısıyla a < b. (Kullanılan ilke/formül: Eğer ∠B > ∠A ise b > a.)",
+    "options": [
+      {
+        "text": "a > b",
+        "isCorrect": false
+      },
+      {
+        "text": "a = b",
+        "isCorrect": false
+      },
+      {
+        "text": "a < b",
+        "isCorrect": true
+      },
+      {
+        "text": "a + b = 100",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Üçgende Açı-Kenar Bağıntıları",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "Aşağıdaki koşullardan hangisi iki üçgenin eş (kongruent) olduğunu kesin olarak gösterir?",
+    "explanation": "Üçgen eşliği için temel kriterlerden biri KAK (Kenar-Açı-Kenar) kriteridir: İki üçgende iki kenar ve bu iki kenarın arasındaki açı eşitse, üçgenler eş (kongruent) olur. \n- AAA yalnızca benzerliği garanti eder, eşliği garanti etmez (ölçek farklı olabilir).\n- KKA (SSA) genel durumda eşliği garanti etmez; bazı durumlarda iki farklı üçgen oluşabilir.\n- AAK ifadesi bazı kaynaklarda eşlik için kullanılabilse de burada seçeneklerde verilen biçimiyle (iki açı ve aralarındaki kenar) aslında ASA’ya karşılık gelir; ancak soruda tek doğru istenmiştir ve standart, en temel ve tartışmasız eşlik ölçütü olarak KAK seçilmiştir.",
+    "options": [
+      {
+        "text": "İki kenar ve aralarındaki açı eşitse (Kenar-Açı-Kenar, KAK)",
+        "isCorrect": true
+      },
+      {
+        "text": "İki açı ve aralarındaki kenar eşitse (Açı-Açı-Kenar, AAK)",
+        "isCorrect": false
+      },
+      {
+        "text": "Üç açısı eşitse (AAA)",
+        "isCorrect": false
+      },
+      {
+        "text": "İki kenar ve aralarında olmayan bir açı eşitse (Kenar-Kenar-Açı, KKA)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Üçgende Eşlik",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "ABC ve DEF üçgenlerinde AB = DE, AC = DF ve ∠A = ∠D (bu açılar verilen iki kenarın arasındaki açılardır). Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+    "explanation": "AB = DE, AC = DF ve bu iki kenarın arasındaki açı olan ∠A = ∠D verildiğine göre üçgenler KAK (Kenar-Açı-Kenar) kriteriyle eştir: ΔABC ≅ ΔDEF.\nEş üçgenlerde karşılıklı (eş) kenarlar ve açılar birbirine eşittir. Eşleştirme: AB ↔ DE, AC ↔ DF olduğundan A ↔ D, dolayısıyla B ↔ E ve C ↔ F olur. Bu durumda BC ↔ EF olduğundan BC = EF kesinlikle doğrudur.\nDiğer seçenekler:\n- ∠B = ∠F yanlış eşleştirmedir; doğru olan ∠B = ∠E ve ∠C = ∠F’tir.\n- Eş üçgenlerin alanları eşittir; 2 kat olamaz.\n- BC’nin EF’den büyük olması da mümkün değildir; çünkü BC = EF olmalıdır.",
+    "options": [
+      {
+        "text": "BC = EF",
+        "isCorrect": true
+      },
+      {
+        "text": "∠B = ∠F",
+        "isCorrect": false
+      },
+      {
+        "text": "ABC üçgeninin alanı DEF üçgeninin alanının 2 katıdır",
+        "isCorrect": false
+      },
+      {
+        "text": "BC, EF’den büyüktür",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Üçgende Eşlik",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "ABC üçgeninde BC kenarının orta noktası D olsun. BD = 6 cm ve DC = 6 cm ise, BC kaç cm’dir?",
+    "explanation": "D, BC’nin orta noktası olduğundan BD = DC’dir. Verilenlere göre BD = 6 cm ve DC = 6 cm.\nFormül: BC = BD + DC\nBC = 6 + 6 = 12 cm bulunur.",
+    "options": [
+      {
+        "text": "12",
+        "isCorrect": true
+      },
+      {
+        "text": "6",
+        "isCorrect": false
+      },
+      {
+        "text": "18",
+        "isCorrect": false
+      },
+      {
+        "text": "24",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Üçgende Kenarortay Bağıntıları (list 2 has a combined title, not this exact topic)",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "ABC üçgeninde A’dan çizilen kenarortay AD olsun (D, BC’nin orta noktası). Ağırlık merkezi G, AD üzerinde AG = 8 cm ise, GD kaç cm’dir?",
+    "explanation": "Üçgende ağırlık merkezi (G), her kenarortayı tepeye daha yakın olacak şekilde 2:1 oranında böler.\nYani AG:GD = 2:1.\nFormül: AG = 2·GD\nAG = 8 cm olduğuna göre 8 = 2·GD ⇒ GD = 4 cm.",
+    "options": [
+      {
+        "text": "4",
+        "isCorrect": true
+      },
+      {
+        "text": "8",
+        "isCorrect": false
+      },
+      {
+        "text": "12",
+        "isCorrect": false
+      },
+      {
+        "text": "16",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Üçgende Kenarortay Bağıntıları (list 2 has a combined title, not this exact topic)",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "ABC ve DEF üçgenleri benzerdir (ABC ~ DEF). Benzerlik oranı k = 3/2 olduğuna göre, ABC üçgeninde AB = 12 cm ise DEF üçgeninde DE kaç cm’dir?",
+    "explanation": "Benzerlikte karşılık gelen kenarlar aynı oranla değişir. ABC ~ DEF ve benzerlik oranı k = AB/DE = 3/2 verilmiş.\nFormül: AB/DE = 3/2\nAB = 12 olduğuna göre: 12/DE = 3/2 ⇒ 12·2 = 3·DE ⇒ 24 = 3DE ⇒ DE = 8 cm.\nDoğru cevap: 8.",
+    "options": [
+      {
+        "text": "6",
+        "isCorrect": false
+      },
+      {
+        "text": "8",
+        "isCorrect": true
+      },
+      {
+        "text": "18",
+        "isCorrect": false
+      },
+      {
+        "text": "24",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Üçgende  Benzerlik",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "ABC üçgeninde D noktası AB üzerinde, E noktası AC üzerindedir ve DE ∥ BC’dir. AB = 10 cm, AD = 4 cm ve AC = 15 cm olduğuna göre AE kaç cm’dir?",
+    "explanation": "DE ∥ BC olduğundan, ADE ve ABC üçgenleri benzerdir (A açısı ortak, paralellikten dolayı diğer açılar eşit).\nBenzerlikten oran: AD/AB = AE/AC\nFormül: AE = AC · (AD/AB)\nAE = 15 · (4/10) = 15 · 0,4 = 6 cm.\nDoğru cevap: 6.",
+    "options": [
+      {
+        "text": "5",
+        "isCorrect": false
+      },
+      {
+        "text": "6",
+        "isCorrect": true
+      },
+      {
+        "text": "9",
+        "isCorrect": false
+      },
+      {
+        "text": "10",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Üçgende  Benzerlik",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "ABC ikizkenar üçgeninde AB = AC. Eğer ∠B = 35° ise ∠A kaç derecedir?",
+    "explanation": "İkizkenar üçgende eş kenarların karşısındaki açılar eşittir. AB = AC olduğundan taban BC olur ve taban açıları ∠B = ∠C'dir. Verilen ∠B = 35° ise ∠C = 35° olur. Üçgenin iç açılar toplamı formülü: ∠A + ∠B + ∠C = 180°. Buradan ∠A = 180° − 35° − 35° = 110° bulunur.",
+    "options": [
+      {
+        "text": "70",
+        "isCorrect": false
+      },
+      {
+        "text": "110",
+        "isCorrect": true
+      },
+      {
+        "text": "35",
+        "isCorrect": false
+      },
+      {
+        "text": "145",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İkizkenar Üçgen",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  },
+  {
+    "text": "ABC ikizkenar üçgeninde AB = AC. A'dan BC kenarına indirilen yükseklik AD çiziliyor. Aşağıdakilerden hangisi kesinlikle doğrudur?",
+    "explanation": "AB = AC olduğundan üçgen ikizkenardır ve taban BC'dir. İkizkenar üçgende tepe noktasından (A) tabana (BC) indirilen doğru parçası aynı anda yükseklik, kenarortay ve açıortaydır. Bu nedenle AD, BC'ye dik olmasının yanında BC'yi iki eş parçaya böler; yani BD = DC kesinlikle doğrudur. Diğer seçenekler ikizkenar üçgenin temel özellikleriyle çelişir.",
+    "options": [
+      {
+        "text": "AD, BC'yi iki eş parçaya böler.",
+        "isCorrect": true
+      },
+      {
+        "text": "AD, AB kenarına diktir.",
+        "isCorrect": false
+      },
+      {
+        "text": "BD = DC olmak zorunda değildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "∠B ile ∠C farklı olabilir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İkizkenar Üçgen",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Geometri"
+  }
+]

@@ -1,0 +1,542 @@
+[
+  {
+    "text": "Anadolu’da İslam’ın yayılışında tasavvufî hareketlerin etkisini gösteren en uygun örnek aşağıdakilerden hangisidir?",
+    "explanation": "Tasavvufî hareketler (Yesevîlik geleneği, Ahîlik, çeşitli tarikatlar) Anadolu’da İslam’ın toplumun geniş kesimlerine ulaşmasında önemli rol oynamıştır. Tekke ve zaviyeler, sadece ibadet mekânı değil; eğitim, dayanışma, misafirperverlik ve ahlaki olgunlaşma merkezleri olarak işlev görmüştür. Bu kurumlar aracılığıyla irşat (doğruya yönlendirme) faaliyetleri yürütülmüş, dinî değerler günlük hayata taşınmıştır. Diğer seçenekler ya tarihsel gerçeklikle uyuşmaz (zorla benimsetme iddiası) ya da tasavvufun etkisini yanlış yorumlar (kırsala ulaşmama, ibadetleri kaldırma gibi).",
+    "options": [
+      {
+        "text": "Tekke ve zaviyelerde yapılan irşat faaliyetleriyle halkın dinî bilgilenmesinin ve ahlaki eğitiminiň desteklenmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "İslam’ın yalnızca resmî fermanlarla ve zorunlu uygulamalarla halka benimsetilmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Dinî hayatın sadece şehir merkezlerinde kalıp kırsala hiç ulaşmaması",
+        "isCorrect": false
+      },
+      {
+        "text": "Tasavvufun Anadolu’da dinî hayatı zayıflatarak ibadetleri tamamen ortadan kaldırması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Anadolu’da İslam",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi Anadolu’da İslam’ın sosyal hayata yansımasını doğru açıklar?",
+    "explanation": "Ahîlik, Anadolu’da özellikle şehirlerde esnaf ve zanaatkârların hem mesleki düzenini hem de ahlaki ilkelerini şekillendiren bir teşkilattır. Dürüstlük, kul hakkına riayet, kalite, yardımlaşma ve toplumsal dayanışma gibi değerler Ahîlik aracılığıyla ekonomik hayata taşınmıştır. Medreseler dinî ilimler (tefsir, hadis, fıkıh) ve aklî ilimlerin okutulduğu eğitim kurumlarıdır; yalnızca askerî eğitim vermez. Vakıflar kamu yararına hizmet (eğitim, sağlık, imaret, yol, su) için kurulan hayır kurumlarıdır; kişisel kazanç amacı taşımaz. Camiler ise günlük ibadetlerin yanı sıra toplumsal birliktelik ve eğitim faaliyetlerine de zemin hazırlayan merkezlerdir.",
+    "options": [
+      {
+        "text": "Ahîlik — Esnaf ve zanaatkârlar arasında meslek ahlakı, dayanışma ve dürüst ticaret anlayışını güçlendiren teşkilat",
+        "isCorrect": true
+      },
+      {
+        "text": "Medrese — Sadece askerî eğitim verilen ve dinî ilimlerin okutulmadığı kurum",
+        "isCorrect": false
+      },
+      {
+        "text": "Vakıf — Yalnızca kişisel kazanç sağlamak amacıyla kurulan ticari işletme",
+        "isCorrect": false
+      },
+      {
+        "text": "Cami — Sadece bayram günleri açılan, günlük ibadet ve toplumsal buluşmalara kapalı mekân",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Anadolu’da İslam",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "İslam’a göre dünya hayatı ile ahiret hayatı arasındaki ilişkiyi en doğru açıklayan ifade aşağıdakilerden hangisidir?",
+    "explanation": "İslam inancında dünya hayatı geçici olup insanın iradesiyle yaptığı tercihlerin (iman, ibadet, ahlak ve davranışların) sonuçlarının belirlendiği bir \"imtihan\" sürecidir. Ahiret ise ölümden sonra başlayan ve hesap, mizan, cennet-cehennem gibi aşamalarla kişinin dünyadaki amellerinin karşılığını göreceği ebedî hayattır. Bu nedenle dünya-âhiret ilişkisi kopuk değil, neden-sonuç ilişkisi içindedir: Dünya, ahiretin tarlası; ahiret, dünyanın hesabıdır. Diğer seçenekler ya ahireti inkâr eder, ya dünyayı amaçlaştırır, ya da İslam’ın denge anlayışına aykırı biçimde dünyayı bütünüyle terk etmeyi savunur.",
+    "options": [
+      {
+        "text": "Dünya hayatı, ahiretteki karşılığın belirlendiği bir imtihan alanıdır; ahiret ise yapılanların karşılığının görüleceği ebedî hayattır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Dünya hayatı asıl amaçtır; ahiret ise sadece sembolik bir kavramdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ahiret hayatı dünyadan bağımsızdır; dünyadaki davranışların ahirette bir etkisi yoktur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Dünya hayatı tamamen terk edilmelidir; çalışmak ve sorumluluk almak dinen uygun değildir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dünya ve Ahiret",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdaki davranışlardan hangisi, \"dünya için çalışırken ahireti unutmama\" ilkesine en uygun örnektir?",
+    "explanation": "İslam’da dünya ve ahiret dengesi esastır: Kişi dünyada çalışır, üretir ve sorumluluk alır; ancak bunu helal-haram bilinciyle, kul hakkından sakınarak ve paylaşma (zekât, sadaka) gibi ibadet ve ahlaki sorumluluklarla destekleyerek yapar. Bu yaklaşım, dünyayı amaç değil araç görür; kazancı meşru yollardan elde etmeyi ve toplumsal adaleti gözetmeyi içerir. Hile yapmak kul hakkına girer; ibadetleri gereksiz saymak ahiret bilincini zedeler; çalışmayı tamamen bırakmak ise İslam’ın emek, sorumluluk ve denge anlayışıyla bağdaşmaz.",
+    "options": [
+      {
+        "text": "Kazancını helal yollardan elde edip ihtiyaç sahiplerine zekât ve sadaka vererek toplumsal sorumluluğunu yerine getirmek",
+        "isCorrect": true
+      },
+      {
+        "text": "Daha çok kazanmak için ölçü ve tartıda hile yapmayı normal görmek",
+        "isCorrect": false
+      },
+      {
+        "text": "İbadetleri gereksiz sayıp sadece dünyevî başarıyı hedeflemek",
+        "isCorrect": false
+      },
+      {
+        "text": "Ahireti düşünerek çalışmayı bırakmak ve tüm sorumluluklardan uzak durmak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dünya ve Ahiret",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "Bir öğrenci, sosyal medyada doğruluğu kesinleşmemiş bir haberi “paylaşınca sevap kazanılır” düşüncesiyle yaymaktadır. İslam ahlakı açısından bu davranışın en doğru değerlendirmesi aşağıdakilerden hangisidir?",
+    "explanation": "İslam’da bilgi ve haberin doğruluğunu araştırma ilkesi önemlidir. Doğruluğu kesinleşmemiş bir bilgiyi yaymak; iftira, yanlış yönlendirme, insanların itibarına zarar verme, toplumsal huzuru bozma (fitne) ve kul hakkı gibi sonuçlara yol açabilir. Niyetin iyi olması, yanlış bilginin doğuracağı zararı ortadan kaldırmaz. Bu nedenle, özellikle sosyal medya gibi hızlı yayılımın olduğu ortamlarda teyit etmeden paylaşım yapmak ahlaki ve dinî açıdan sakıncalıdır.",
+    "options": [
+      {
+        "text": "Haberin içeriği iyi niyetli ise araştırmadan paylaşmak sakıncalı değildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Paylaşımın amacı hayır olduğu için doğruluk kontrolü gerekli değildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Doğruluğu araştırmadan paylaşmak, gıybet sayılmasa bile kul hakkına ve fitneye yol açabileceği için sakıncalıdır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Sosyal medya özel alan sayıldığı için dinen sorumluluk doğurmaz.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Güncel Dini Meseleler",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "Bir kişi, bankadan faizli kredi kullanmanın dinî hükmünü tartışırken şu ifadeleri kullanıyor: “Faiz, taraflardan birinin haksız kazanç elde etmesine yol açtığı için yasaklanmıştır; bu nedenle borç ilişkilerinde adalet ve karşılıklı rıza esas olmalıdır.” Bu yaklaşım aşağıdaki ilkelerden hangisiyle en doğrudan ilişkilidir?",
+    "explanation": "Faiz (riba) tartışmalarında temel vurgu, ekonomik ilişkilerde adaletin korunması ve haksız kazancın önlenmesidir. Faizli işlemler, borç verenin risk almadan garanti kazanç elde etmesi ve borç alanın mağduriyetinin artması gibi sonuçlara yol açabildiği için dinî açıdan problemli görülür. Bu nedenle güncel dinî meselelerde ekonomik uygulamalar değerlendirilirken; adalet, karşılıklı rıza, emek-sermaye dengesi ve mağduriyetin önlenmesi gibi ilkeler dikkate alınır. Seçenekler içinde bu yaklaşımı en doğru karşılayan ifade, ekonomik ilişkilerde adalet ve haksız kazancın önlenmesi ilkesidir.",
+    "options": [
+      {
+        "text": "İbadetlerin şekil şartlarına bağlılık",
+        "isCorrect": false
+      },
+      {
+        "text": "Helal-haram belirlemede örfün tek ölçüt olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Ekonomik ilişkilerde adaletin ve haksız kazancın önlenmesinin esas alınması",
+        "isCorrect": true
+      },
+      {
+        "text": "Dinî hükümlerin yalnızca bireysel vicdanla belirlenmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Güncel Dini Meseleler",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "Kur’an’a göre Hz. Muhammed’in (s.a.v.) konumunu en doğru biçimde ifade eden seçenek hangisidir?",
+    "explanation": "Kur’an’da Hz. Muhammed’in temel görevi vahyi tebliğ etmek ve insanlara açıklamaktır. Aynı zamanda onun bir insan olduğu vurgulanır: “De ki: Ben ancak sizin gibi bir beşerim; bana ilahınızın tek bir ilah olduğu vahyolunuyor...” (Kehf 18/110). Ayrıca gaybı kendiliğinden bilmediği ve Allah’ın dilediği dışında tasarruf sahibi olmadığı ifade edilir (ör. A‘râf 7/188). Bu nedenle doğru ifade, onun vahyi ileten ve beşerî özelliklere sahip bir elçi olduğudur.",
+    "options": [
+      {
+        "text": "Allah’ın vahyini insanlara tebliğ eden, beşerî özelliklere sahip bir elçidir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Gaybı kendiliğinden bilen ve dilediği mucizeyi istediği zaman gerçekleştiren ilahî bir varlıktır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kendi sözleriyle dini hüküm koyan ve vahye ihtiyaç duymayan bir liderdir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece Arap toplumuna gönderilmiş, mesajı evrensel olmayan bir peygamberdir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kur’an’a Göre Hz. Muhammed",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi, Kur’an’ın Hz. Muhammed’i (s.a.v.) “üsve-i hasene (en güzel örnek)” olarak tanıtmasıyla (Ahzâb 33/21) en doğrudan ilişkilidir?",
+    "explanation": "Kur’an, Hz. Muhammed’i (s.a.v.) iman edenler için “üsve-i hasene” yani davranış ve ahlakta örnek alınacak model olarak sunar (Ahzâb 33/21). Bu, onun doğruluk, adalet, sabır, merhamet, emanete riayet gibi ahlaki ilkelerinin günlük hayata uygulanması demektir. Seçenek A’da kişi, öfke anında adaletten sapmama ve kendini kontrol etme gibi ahlaki tutumları benimseyerek peygamberî örnekliği hayata taşımaktadır. Diğer seçenekler ise ya kaynakları dışlamakta, ya peygamberin beşerî yönünü inkâr ederek aşırı yüceltmeye gitmekte, ya da örnek almayı gereksiz görmektedir; bunlar “üsve-i hasene” anlayışıyla çelişir.",
+    "options": [
+      {
+        "text": "Bir öğrenci, haksızlığa uğradığında bile adaletten ayrılmamaya ve öfkesini kontrol etmeye çalışır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bir kişi, dini konularda yalnızca kendi kanaatini ölçü alıp Kur’an ve sünneti gereksiz görür.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir öğrenci, Hz. Muhammed’in (s.a.v.) her davranışının vahiy olduğunu ve hiçbir beşerî yönü bulunmadığını savunur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir kişi, peygamberi sevmenin yeterli olduğunu, onun ahlakını örnek almanın önemli olmadığını düşünür.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kur’an’a Göre Hz. Muhammed",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi Kur’an’ın “israf etmeme ve ölçülü olma” mesajını (ör. A’râf 7/31) günlük hayata doğru biçimde uygulamaya örnektir?",
+    "explanation": "Kur’an’da israf yasaklanır ve ölçülü davranmak öğütlenir. A’râf 7/31’de “Yiyin, için fakat israf etmeyin.” mesajı, nimetleri ihtiyaç kadar kullanmayı ve kaynakları gereksiz yere tüketmemeyi hedefler. Seçenekler içinde yalnızca açık büfede ihtiyacı kadar almak ve artanı çöpe atmamak, ölçülülük ve israf etmeme ilkesini doğrudan uygular. Diğer seçenekler, gereksiz tüketim ve kaynak israfı içerdiği için Kur’an’ın bu mesajıyla çelişir.",
+    "options": [
+      {
+        "text": "Açık büfede tabağına yiyebileceği kadar almak ve artanları çöpe atmamak",
+        "isCorrect": true
+      },
+      {
+        "text": "Misafir gelecek diye gereğinden fazla yemek hazırlayıp kalanları atmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Yeni kıyafet almak için kullanılabilir eşyaları sırf modası geçti diye çöpe atmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Su tasarrufu yerine, temizlikte sürekli musluğu açık bırakmak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kur’an’dan Mesajlar",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi Hucurât Suresi 13. ayetin verdiği temel mesajla en iyi örtüşür?",
+    "explanation": "Hucurât 13. ayet, insanların farklı millet ve kabilelere ayrılmasının bir üstünlük sebebi değil, “tanışma ve kaynaşma” vesilesi olduğunu vurgular. Ayetin temel ölçütü, Allah katında üstünlüğün ırk, soy, zenginlik veya makamla değil “takva” (Allah’a karşı sorumluluk bilinci, duyarlılık ve erdemli yaşam) ile olduğudur. Bu nedenle doğru ifade, farklılıkların tanışma amacı taşıdığı ve üstünlüğün takvada olduğu mesajını veren seçenektir. Diğer seçenekler, ayetin reddettiği üstünlük ölçütlerini (ırk, zenginlik, güç, makam) öne çıkarır veya farklılıkları yok saymayı savunur.",
+    "options": [
+      {
+        "text": "İnsanların üstünlüğü soy, ırk ve zenginliğe göre belirlenir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Farklı millet ve kabileler birbirini tanısın diye vardır; Allah katında üstünlük takvadadır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Toplumda birlik için farklılıklar yok sayılmalı ve herkes aynı kültürde birleşmelidir.",
+        "isCorrect": false
+      },
+      {
+        "text": "İnsanlar arasında değer ölçüsü fiziksel güç ve makamdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kur’an’dan Mesajlar",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "Kur’an’da geçen “takvâ” kavramı aşağıdakilerden hangisini en doğru şekilde ifade eder?",
+    "explanation": "Takvâ, Kur’an’da yalnızca ibadetlerin şeklen yapılması değil; Allah’a karşı derin bir sorumluluk bilinci (saygı, bilinç, duyarlılık) taşıyarak O’nun emirlerine uygun yaşama ve yasaklarından sakınma anlamında kullanılır. Bu nedenle takvâ; niyet, davranış ve ahlâkı birlikte kapsar. B seçeneği takvâyı daraltır; C seçeneği takvânın tam tersine, haramı meşrulaştırır; D seçeneği ise riyâ (gösteriş) ile ilgilidir ve takvânın özündeki ihlâs anlayışına aykırıdır.",
+    "options": [
+      {
+        "text": "Allah’a karşı sorumluluk bilinciyle hareket edip günahlardan sakınma duyarlılığı",
+        "isCorrect": true
+      },
+      {
+        "text": "Sadece ibadetleri eksiksiz yerine getirmekle sınırlı bir dindarlık",
+        "isCorrect": false
+      },
+      {
+        "text": "Dünyevî başarıyı artırmak için her yolu meşru görme anlayışı",
+        "isCorrect": false
+      },
+      {
+        "text": "İnsanlardan övgü almak amacıyla iyi davranışlar sergileme",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kur’an’da Bazı Kavramlar",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdaki davranışlardan hangisi Kur’an’da “israf” kavramına örnek olarak gösterilebilir?",
+    "explanation": "İsraf, Kur’an’da nimetleri ölçüsüz, gereksiz ve amaç dışı tüketmek; kaynakları boşa harcamak anlamında ele alınır. A seçeneğinde ihtiyaç olmadığı hâlde gösteriş amacıyla tüketim yapılması, israfın tipik bir örneğidir. B seçeneği infak/sadaka gibi paylaşma davranışını ifade eder; C ve D seçenekleri ise ölçülülük ve tasarruf bilincini gösterir, israfın karşıtıdır. Bu soru, öğrencinin kavramı günlük yaşam örnekleri üzerinden uygulayarak ayırt etmesini hedefler.",
+    "options": [
+      {
+        "text": "İhtiyaç olmadığı hâlde sırf gösteriş için kullanılabilir eşyaları sık sık yenilemek",
+        "isCorrect": true
+      },
+      {
+        "text": "Gelirin bir kısmını düzenli olarak ihtiyaç sahipleriyle paylaşmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Alışverişe çıkmadan önce ihtiyaç listesini hazırlayıp ona göre almak",
+        "isCorrect": false
+      },
+      {
+        "text": "Su ve elektriği tasarruflu kullanmaya özen göstermek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kur’an’da Bazı Kavramlar",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi, yaşayan dinlerin temel ibadet/uygulamalarına ilişkin doğru bir örnektir?",
+    "explanation": "Doğru cevap Yahudilik—Şabat eşleştirmesidir. Şabat, Yahudilikte haftalık kutsal gün olarak kabul edilir; ibadet, dinlenme ve bazı işlerden kaçınma gibi uygulamalarla yaşanır. Diğer seçeneklerdeki eşleştirmeler dinler arası kavram karışıklığı içerir: Kâbe’yi ziyaret İslam’a özgü hac ibadetidir; zekât İslam’da mali bir ibadettir; Budizm’de temel uygulamalar daha çok meditasyon, ahlaki disiplin ve aydınlanma hedefiyle ilişkilidir, hayvan kesimine dayalı bir kurban ibadeti temel bir unsur değildir.",
+    "options": [
+      {
+        "text": "Yahudilik — Şabat (Cumartesi günü dinî dinlenme ve ibadet)",
+        "isCorrect": true
+      },
+      {
+        "text": "Hristiyanlık — Hac ibadeti (Kâbe’yi ziyaret)",
+        "isCorrect": false
+      },
+      {
+        "text": "Hinduizm — Zekât (mali ibadet)",
+        "isCorrect": false
+      },
+      {
+        "text": "Budizm — Kurban ibadeti (hayvan kesimi)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Yaşayan Dinler",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi, yaşayan dinleri sınıflandırmada kullanılan \"tek tanrılı (monoteist)\" ve \"çok tanrılı/çoklu ilahi anlayış\" ayrımını doğru yansıtır?",
+    "explanation": "Doğru ifade, İslam, Yahudilik ve Hristiyanlığın genel sınıflandırmada tek tanrılı (monoteist) dinler arasında yer aldığıdır. Budizm’de Tanrı inancı merkezî bir şart değildir; daha çok aydınlanma, ahlaki ilkeler ve meditasyon gibi öğretiler öne çıkar. Hinduizm’de ilahi anlayış çok çeşitlidir; farklı tanrı tasavvurları ve yorumlar bulunur, bu nedenle tek tanrılı bir yapı olarak genellenemez. Şintoizm’de ise \"kami\" inancı (doğa ve atalarla ilişkilendirilen kutsal varlıklar) yaygındır; tek bir yaratıcı Tanrı inancı merkezî bir ilke olarak sunulmaz.",
+    "options": [
+      {
+        "text": "İslam, Yahudilik ve Hristiyanlık tek tanrılı dinler arasında değerlendirilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Budizm, tek tanrılı bir dindir; Tanrı’ya iman temel şarttır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Hinduizm, tek tanrılı bir dindir ve tanrı tasavvuru her yerde aynıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Şintoizm, tek tanrılı bir dindir; tek bir yaratıcı Tanrı inancı merkezîdir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Yaşayan Dinler",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi İslam inancında “tevekkül” anlayışına en uygun davranıştır?",
+    "explanation": "Tevekkül, sonucu Allah’a bırakmakla birlikte sebeplere sarılmayı (çalışmak, tedbir almak, plan yapmak) da içerir. İslam’da insanın sorumluluğu, elinden gelen gayreti göstermektir; gayret göstermeden sonucu beklemek “tevekkül” değil “tembellik/ihmal” olur. Tedaviyi reddetmek veya hiç çalışmamak sebepleri terk etmektir; başarıyı sadece kendine bağlamak ise Allah’ın irade ve takdirini yok saymaya yaklaşır. Bu nedenle doğru yaklaşım, gerekli hazırlığı yapıp ardından sonucu Allah’a havale etmektir.",
+    "options": [
+      {
+        "text": "Sınava hiç çalışmadan “Nasıl olsa Allah yardım eder.” diyerek sonucu beklemek",
+        "isCorrect": false
+      },
+      {
+        "text": "Tedavi olmayı reddedip “Şifa yalnız Allah’tandır.” diyerek hiçbir önlem almamak",
+        "isCorrect": false
+      },
+      {
+        "text": "Gerekli hazırlığı yapıp elinden geleni yaptıktan sonra sonucu Allah’a bırakmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Başarıyı yalnızca kendi çabasına bağlayıp Allah’ın takdirini tamamen yok saymak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İnançla İlgili Meseleler",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi “kader–irade–sorumluluk” ilişkisini İslam inancına uygun biçimde açıklar?",
+    "explanation": "İslam inancında Allah’ın ilmi her şeyi kuşatır; Allah her şeyi bilir ve yaratır. Bununla birlikte insanın “cüz’î irade”si vardır: İnsan seçenekler arasında tercih yapar ve bu tercihleri nedeniyle sorumluluk taşır. “İnsan zorunludur, sorumlu değildir” yaklaşımı sorumluluğu ortadan kaldırdığı için doğru değildir. “Allah geleceği bilmez” ifadesi Allah’ın ilmini eksik görür ve İslam inancıyla çelişir. “Kader sadece iyi olayları kapsar” ifadesi de kaderin kapsamını yanlış daraltır. Doğru açıklama, Allah’ın ilmi ve yaratması ile insanın seçimi ve sorumluluğunu birlikte ele alan ifadedir.",
+    "options": [
+      {
+        "text": "İnsan tüm davranışlarında zorunlu olarak belirlenmiştir; bu yüzden yaptığı hiçbir şeyden sorumlu değildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Allah geleceği bilmez; insan özgür olduğu için kader diye bir şey yoktur.",
+        "isCorrect": false
+      },
+      {
+        "text": "İnsan, seçme iradesiyle tercihler yapar; Allah her şeyi bilir ve yaratır; kişi tercih ettiği fiillerden sorumludur.",
+        "isCorrect": true
+      },
+      {
+        "text": "Kader, yalnızca iyi olayları kapsar; kötü olaylar tamamen insanın kontrolü dışındadır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İnançla İlgili Meseleler",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "Bir öğrenci, “Tasavvuf, İslam’ın özünü yaşamak için kişinin nefsini arındırması ve ahlaki olgunluğa ulaşmasıdır; bu süreçte zikir ve murakabe gibi uygulamalarla Allah’a yakınlık hedeflenir.” demektedir. Bu açıklama tasavvufi yorumların hangi temel amacını en doğru biçimde ifade eder?",
+    "explanation": "Tasavvufi yorumlar, İslam’ın zahirî (dış) boyutunu inkâr etmeden, batınî (iç) boyutunu güçlendirmeyi hedefler. Bu yaklaşımda amaç; nefsin arındırılması (tezkiye), kalbin arıtılması (tasfiye), ihsan bilinciyle (Allah’ı görüyormuşçasına yaşama) ahlaki olgunluğa ulaşmaktır. Zikir, murakabe, riyazet gibi yöntemler bu hedefe hizmet eden araçlardır. Diğer seçenekler tasavvufun özüne aykırıdır: Tasavvuf ibadetleri şekle indirgemez; aklı dışlamadığı gibi dini hükümleri keyfî biçimde yeniden belirleme iddiası da taşımaz; toplumsal kuralları kaldırmayı değil, ahlakı ve sorumluluğu güçlendirmeyi amaçlar.",
+    "options": [
+      {
+        "text": "İbadetleri yalnızca şekil şartlarına indirgemek",
+        "isCorrect": false
+      },
+      {
+        "text": "Nefs terbiyesi ve ihsan bilinciyle manevi olgunluğa ulaşmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Dini hükümleri sadece akıl yürütmeyle yeniden belirlemek",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal kuralları tamamen kaldırarak bireysel özgürlüğü esas almak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İslam Düşüncesinde Tasavvufi Yorumlar ve",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi, tasavvufi yorumların Kur’an ve sünnetle ilişkisini doğru yansıtan bir yaklaşım örneğidir?",
+    "explanation": "Tasavvufi yorumlar, genel olarak Kur’an ve sünneti temel referans kabul eder; ibadet ve ahlakın iç anlamını güçlendirmeyi hedefler. Bu nedenle doğru yaklaşım, şeriatın (dinî hükümlerin) dışlanması değil; zahirî uygulamaların ihlas, takva ve ihsan bilinciyle derinleştirilmesidir. A seçeneği şeriatı gereksiz görerek tasavvufu yanlış tanımlar. C seçeneği zahirî anlamı tümden değersizleştirir; oysa tasavvuf çoğunlukla zahir-batın dengesini gözetir. D seçeneği ise rüya/keşfi tek ölçüt sayarak bilgi kaynaklarını hatalı biçimde daraltır; tasavvufta keşif ve ilham, Kur’an ve sünnete aykırı olamaz ve tek başına bağlayıcı bir ölçüt olarak görülmez.",
+    "options": [
+      {
+        "text": "“Tasavvuf, şeriat hükümlerini gereksiz görür; sadece kalp temizliği yeterlidir.”",
+        "isCorrect": false
+      },
+      {
+        "text": "“Tasavvuf, Kur’an ve sünnetin ahlak ve ihsan boyutunu derinleştirir; ibadetlerin anlamını içselleştirmeyi amaçlar.”",
+        "isCorrect": true
+      },
+      {
+        "text": "“Tasavvuf, dini metinleri tamamen sembolik sayar; zahirî anlamın hiçbir değeri yoktur.”",
+        "isCorrect": false
+      },
+      {
+        "text": "“Tasavvuf, dinî bilgiye ulaşmada tek ölçüt olarak rüyaları ve keşfi kabul eder.”",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İslam Düşüncesinde Tasavvufi Yorumlar ve",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi, İslam’ın bilgi ve bilime yaklaşımını en doğru şekilde yansıtır?",
+    "explanation": "İslam düşüncesinde bilgiye ulaşmada akıl yürütme, gözlem ve deney gibi yöntemler önemsenir; vahiy ise insana anlam ve değer çerçevesi sunar. Bu nedenle İslam, faydalı bilginin peşinde olmayı teşvik eder ve bilginin insanlığın yararına kullanılmasını hedefler. Diğer seçenekler, bilimi dışlayan veya bilgiyi daraltan yaklaşımlar içerdiği için İslam’ın genel bilgi anlayışıyla uyumlu değildir.",
+    "options": [
+      {
+        "text": "Bilgi yalnızca dinî metinlerle sınırlıdır; deney ve gözlem gereksizdir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Akıl, gözlem ve vahiy birbirini tamamlayabilir; faydalı bilgi insanın ve toplumun yararına kullanılmalıdır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bilimsel araştırma, inançla çelişir; bu nedenle uzak durulmalıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bilgi arayışı sadece belirli bir meslek grubunun görevidir; herkes için gerekli değildir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İslam ve Bilim",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  },
+  {
+    "text": "Bir öğrenci, “Bilimsel bir bulgu ile dinî bir yorum çelişiyor gibi görünüyor.” dediğinde aşağıdaki yaklaşımlardan hangisi İslam ve bilim ilişkisi açısından en uygun tutumdur?",
+    "explanation": "İslam ve bilim ilişkisi ele alınırken, bilimsel bilginin yöntemsel (gözlem, deney, ölçüm) niteliği ile dinî metinlerin anlaşılmasında yorum, bağlam ve dil gibi unsurların rolü dikkate alınır. Çelişki görünümü çoğu zaman ya bilimsel bilginin henüz kesinleşmemesinden ya da dinî metnin yorumlanma biçiminden kaynaklanabilir. Bu nedenle en uygun tutum, bilimsel veriyi ve dinî yorumu yöntemli biçimde yeniden değerlendirmek, bağlamı incelemek ve aceleci reddiyecilikten kaçınmaktır.",
+    "options": [
+      {
+        "text": "Bilimsel bulguyu tamamen reddetmek ve tartışmayı kapatmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Dinî yorumu kesin ve değişmez kabul edip yeni verileri dikkate almamak",
+        "isCorrect": false
+      },
+      {
+        "text": "Hem bilimsel veriyi hem de dinî yorumu yeniden değerlendirmek; yorumun bağlamını ve yöntemi gözden geçirerek uzlaştırıcı bir açıklama aramak",
+        "isCorrect": true
+      },
+      {
+        "text": "Konuyu yalnızca kişisel kanaatlere göre çözmek; kaynak ve yöntem kullanmamak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İslam ve Bilim",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "Din"
+  }
+]

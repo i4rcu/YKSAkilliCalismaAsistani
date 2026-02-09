@@ -1,0 +1,470 @@
+[
+  {
+    "text": "Aşağıdaki maddelerden hangisi suda çözündüğünde H+ (veya H3O+) iyonu oluşturarak asit özelliği gösterir?",
+    "explanation": "Arrhenius tanımına göre asitler suda çözündüğünde H+ (gerçekte H3O+) iyonu oluşturur. HCl suda iyonlaşarak H+ ve Cl− verir: HCl(aq) → H+(aq) + Cl−(aq). NaOH bazdır (OH− verir), NaCl nötr tuzdur (suda Na+ ve Cl− olarak ayrışır, H+ oluşturmaz), NH3 ise suda baz gibi davranıp OH− oluşturur (NH3 + H2O ⇌ NH4+ + OH−).",
+    "options": [
+      {
+        "text": "HCl",
+        "isCorrect": true
+      },
+      {
+        "text": "NaOH",
+        "isCorrect": false
+      },
+      {
+        "text": "NaCl",
+        "isCorrect": false
+      },
+      {
+        "text": "NH3",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Asitler-Bazlar ve Tuzlar",
+    "difficulty": "Easy",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "HCl(aq) ile NaOH(aq) tepkimesi sonucu oluşan tuz aşağıdakilerden hangisidir?",
+    "explanation": "Asit-baz nötrleşme tepkimesinde asidin H+ iyonu ile bazın OH− iyonu birleşerek su oluşturur; geriye kalan iyonlar tuzu oluşturur. Tepkime: HCl(aq) + NaOH(aq) → NaCl(aq) + H2O(l). Burada Na+ (bazdan) ve Cl− (asitten) birleşerek NaCl tuzunu verir. Diğer seçeneklerdeki tuzlar farklı asit/baz çiftlerinden oluşur.",
+    "options": [
+      {
+        "text": "NaCl",
+        "isCorrect": true
+      },
+      {
+        "text": "Na2CO3",
+        "isCorrect": false
+      },
+      {
+        "text": "NH4Cl",
+        "isCorrect": false
+      },
+      {
+        "text": "Na2SO4",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Asitler-Bazlar ve Tuzlar",
+    "difficulty": "Easy",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Atom numarası 17 olan bir elementin nötr atomunda aşağıdakilerden hangisi kesinlikle doğrudur?",
+    "explanation": "Atom numarası (Z), çekirdekteki proton sayısına eşittir. Bu nedenle Z = 17 olan bir elementin proton sayısı kesinlikle 17’dir. Nötr atomlarda elektron sayısı proton sayısına eşit olduğundan elektron sayısı da 17 olur (18 değil). Nötron sayısı ve kütle numarası ise izotopa bağlıdır; yalnızca atom numarasından kesin olarak belirlenemez.",
+    "options": [
+      {
+        "text": "Proton sayısı 17’dir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Nötron sayısı 17’dir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kütle numarası 17’dir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Elektron sayısı 18’dir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Atom ve Periyodik Sistem",
+    "difficulty": "Easy",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Periyodik tabloda aynı grupta (dikey sütunda) bulunan elementler için aşağıdakilerden hangisi genellikle doğrudur?",
+    "explanation": "Aynı gruptaki elementlerin değerlik (son katman) elektron sayıları genellikle aynıdır. Bu durum onların benzer kimyasal özellikler göstermesine neden olur (ör. aynı tür bileşikler oluşturma eğilimi). Aynı periyotta olmak katman sayısının aynı olmasıyla ilgilidir; bu grup için zorunlu değildir. Atom numaraları hiçbir zaman eşit olmaz ve aynı grupta metal, ametal veya yarı metal bulunabilir (ör. 14. grup).",
+    "options": [
+      {
+        "text": "Benzer kimyasal özellik gösterirler çünkü değerlik elektron sayıları benzerdir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Aynı periyotta oldukları için katman (enerji düzeyi) sayıları aynıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Atom numaraları eşittir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Hepsi ametaldir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Atom ve Periyodik Sistem",
+    "difficulty": "Easy",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi doğada gerçekleşen bir kimyasal değişime örnektir?",
+    "explanation": "Kimyasal değişimde yeni maddeler oluşur. Demirin paslanması, demirin oksijen ve su ile tepkimeye girerek demir oksit (pas) oluşturmasıdır; yani yeni bir madde meydana gelir. Buzun erimesi ve suyun buharlaşması hâl değişimidir (fiziksel değişim). Tuzun suda çözünmesi de genellikle fiziksel bir olay olarak değerlendirilir; tuzun kimyasal yapısı değişmez ve su buharlaştırıldığında tuz geri kazanılabilir.",
+    "options": [
+      {
+        "text": "Demirin paslanması",
+        "isCorrect": true
+      },
+      {
+        "text": "Buzun erimesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Suyun buharlaşması",
+        "isCorrect": false
+      },
+      {
+        "text": "Tuzun suda çözünmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Doğa ve Kimya",
+    "difficulty": "Easy",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Aşağıdaki olaylardan hangisi asit yağmurlarının oluşumunda doğrudan rol oynayan bir kimyasal süreçle ilişkilidir?",
+    "explanation": "Asit yağmurları, özellikle fosil yakıtların yanmasıyla atmosfere salınan SO2 ve NOx gazlarının oksitlenip su buharı ile tepkimeye girerek sülfürik asit (H2SO4) ve nitrik asit (HNO3) gibi asitleri oluşturması sonucu meydana gelir. Bu asitler yağışla yeryüzüne iner ve çevreye zarar verebilir. Diğer seçenekler kimyasal asit oluşumu ile ilgili değildir; hâl değişimi veya fiziksel süreç örnekleridir.",
+    "options": [
+      {
+        "text": "Kükürt dioksit (SO2) ve azot oksitlerin (NOx) atmosferde su buharı ile tepkimeye girerek asit oluşturması",
+        "isCorrect": true
+      },
+      {
+        "text": "Okyanuslarda tuzun çözünerek deniz suyunu oluşturması",
+        "isCorrect": false
+      },
+      {
+        "text": "Rüzgârın kayaçları fiziksel olarak aşındırması",
+        "isCorrect": false
+      },
+      {
+        "text": "Suyun 0 °C’de donması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Doğa ve Kimya",
+    "difficulty": "Easy",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi homojen karışıma (çözeltiye) örnektir?",
+    "explanation": "Homojen karışımlar her yerinde aynı özellik gösterir ve tek fazlı görünür. Tuzlu suda tuz (çözünen) su içinde (çözücü) iyonlarına ayrılarak tamamen dağılır; karışım gözle tek fazlıdır ve her yerinden alınan örnek aynı derişimdedir. Kumlu su heterojendir (katı tanecikler görülür ve çöker), yağ-su iki fazlıdır, duman ise gaz içinde katı taneciklerin dağıldığı bir aerosoldür ve heterojen kabul edilir.",
+    "options": [
+      {
+        "text": "Tuzlu su",
+        "isCorrect": true
+      },
+      {
+        "text": "Kumlu su",
+        "isCorrect": false
+      },
+      {
+        "text": "Yağ-su karışımı",
+        "isCorrect": false
+      },
+      {
+        "text": "Duman",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Karışımlar",
+    "difficulty": "Easy",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Aşağıdaki ayırma yöntemlerinden hangisi, kum ve su karışımını ayırmak için en uygundur?",
+    "explanation": "Kum ve su heterojen bir karışımdır; kum suda çözünmez ve tanecik boyutu filtre kâğıdının gözeneklerinden büyük olduğu için süzme ile ayrılabilir. Damıtma, kaynama noktası farkına dayalı olarak genellikle çözeltileri veya birbirine karışan sıvıları ayırmada kullanılır. Mıknatısla ayırma yalnızca manyetik maddeler (ör. demir tozu) için uygundur. Kromatografi ise genellikle çözelti hâlindeki bileşenleri (ör. mürekkep boyaları) ayırmada kullanılır.",
+    "options": [
+      {
+        "text": "Süzme (filtrasyon)",
+        "isCorrect": true
+      },
+      {
+        "text": "Damıtma (distilasyon)",
+        "isCorrect": false
+      },
+      {
+        "text": "Mıknatısla ayırma",
+        "isCorrect": false
+      },
+      {
+        "text": "Kromatografi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Karışımlar",
+    "difficulty": "Easy",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Kütlenin korunumu kanununa göre aşağıdaki tepkimelerden hangisinde ürünlerin toplam kütlesi 15 g olur?",
+    "explanation": "Kütlenin korunumu kanunu: Tepkimeye girenlerin toplam kütlesi = ürünlerin toplam kütlesi.\nFormül: m(girenler) = m(ürünler)\nA seçeneğinde girenlerin toplam kütlesi 10 g + 5 g = 15 g olduğundan ürünlerin toplam kütlesi de 15 g olmalıdır. Diğer seçeneklerde ya ürün kütlesi girenlere eşit değildir ya da girenlerin toplamı 15 g değildir.",
+    "options": [
+      {
+        "text": "10 g A + 5 g B → C",
+        "isCorrect": true
+      },
+      {
+        "text": "10 g A + 5 g B → 12 g C",
+        "isCorrect": false
+      },
+      {
+        "text": "8 g A + 5 g B → 15 g C",
+        "isCorrect": false
+      },
+      {
+        "text": "10 g A + 7 g B → 15 g C",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kimyanın Temel Kanunları ve Kimsayal Hesaplamalar",
+    "difficulty": "Easy",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Sabit oranlar kanununa göre su (H2O) bileşiğinde kütlece hidrojen:oksijen oranı kaçtır? (H=1, O=16)",
+    "explanation": "Sabit oranlar kanunu: Bir bileşikte elementler her zaman sabit kütle oranlarında birleşir.\nFormül: Kütle oranı = (atom sayısı × atom kütlesi)\nH2O için:\nH kütlesi = 2 × 1 = 2\nO kütlesi = 1 × 16 = 16\nH:O = 2:16 = 1:8 (sadeleştirilmiş). Bu nedenle doğru seçenek 1:8’dir.",
+    "options": [
+      {
+        "text": "1:8",
+        "isCorrect": true
+      },
+      {
+        "text": "2:16",
+        "isCorrect": false
+      },
+      {
+        "text": "8:1",
+        "isCorrect": false
+      },
+      {
+        "text": "1:16",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kimyanın Temel Kanunları ve Kimsayal Hesaplamalar",
+    "difficulty": "Easy",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Aşağıdaki etkileşim türlerinden hangisi iki zıt yüklü iyon arasında gerçekleşir?",
+    "explanation": "İyon-iyon etkileşimi, pozitif ve negatif yüklü iyonlar (ör. Na+ ve Cl−) arasındaki elektrostatik çekimdir ve iyonik bileşiklerin temelini oluşturur. Dipol-dipol etkileşimi polar moleküller arasında, London kuvvetleri tüm tanecikler arasında (özellikle apolar maddelerde baskın), hidrojen bağı ise H’nin F, O veya N’a bağlı olduğu moleküller arasında görülür.",
+    "options": [
+      {
+        "text": "İyon-iyon etkileşimi",
+        "isCorrect": true
+      },
+      {
+        "text": "Dipol-dipol etkileşimi",
+        "isCorrect": false
+      },
+      {
+        "text": "London (indüklenmiş dipol–indüklenmiş dipol) etkileşimi",
+        "isCorrect": false
+      },
+      {
+        "text": "Hidrojen bağı",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kimyasal Türler Arası Etkileşimler",
+    "difficulty": "Easy",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Aşağıdaki moleküllerden hangileri arasında hidrojen bağı oluşması beklenir?",
+    "explanation": "Hidrojen bağı oluşabilmesi için hidrojenin çok elektronegatif bir atoma (F, O veya N) kovalent bağlı olması ve karşı tarafta bu atomlardan birinin ortaklanmamış elektron çifti bulunması gerekir. Su (H2O) molekülünde H–O bağı bulunduğundan ve oksijenin ortaklanmamış elektron çiftleri olduğundan H2O molekülleri arasında hidrojen bağı oluşur. CH4 apolardır ve uygun bağ içermez; CO2 doğrusal ve apolardır; HCl’de H, F/O/N’a bağlı olmadığı için tipik hidrojen bağı beklenmez (dipol-dipol etkileşimi baskındır).",
+    "options": [
+      {
+        "text": "H2O – H2O",
+        "isCorrect": true
+      },
+      {
+        "text": "CH4 – CH4",
+        "isCorrect": false
+      },
+      {
+        "text": "CO2 – CO2",
+        "isCorrect": false
+      },
+      {
+        "text": "HCl – HCl",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kimyasal Türler Arası Etkileşimler",
+    "difficulty": "Easy",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi kimyanın temel inceleme alanlarından biridir?",
+    "explanation": "Kimya; maddeyi (atom, molekül, iyon gibi tanecik düzeyinde), maddenin özelliklerini (erime noktası, yoğunluk, tepkimeye girme eğilimi vb.) ve maddenin geçirdiği değişimleri (fiziksel ve kimyasal değişimler) inceler. Diğer seçenekler sırasıyla biyoloji (kalıtım), jeoloji (levha hareketleri) ve astronomi/fizik (gezegen hareketleri) alanlarına girer.",
+    "options": [
+      {
+        "text": "Maddenin yapısı, özellikleri ve geçirdiği değişimler",
+        "isCorrect": true
+      },
+      {
+        "text": "Canlıların kalıtım mekanizmaları",
+        "isCorrect": false
+      },
+      {
+        "text": "Yerkabuğunun levha hareketleri",
+        "isCorrect": false
+      },
+      {
+        "text": "Gezegenlerin yörünge hareketleri",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kimya Bilimi",
+    "difficulty": "Easy",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi kimyasal değişime örnektir?",
+    "explanation": "Kimyasal değişimde yeni maddeler oluşur ve maddenin kimliği değişir. Demirin paslanması sırasında demir, oksijenle tepkimeye girerek demir oksit gibi yeni bileşikler oluşturur; bu nedenle kimyasal değişimdir. Buzun erimesi ve suyun buharlaşması hâl değişimidir (fiziksel değişim). Şekerin suda çözünmesi de genellikle fiziksel değişim kabul edilir; şeker molekülleri yapısını değiştirmeden su içinde dağılır.",
+    "options": [
+      {
+        "text": "Demirin paslanması",
+        "isCorrect": true
+      },
+      {
+        "text": "Buzun erimesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Suyun buharlaşması",
+        "isCorrect": false
+      },
+      {
+        "text": "Şekerin suda çözünmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kimya Bilimi",
+    "difficulty": "Easy",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi günlük yaşamda gerçekleşen bir KİMYASAL değişime örnektir?",
+    "explanation": "Kimyasal değişimde yeni maddeler oluşur ve genellikle geri döndürmek zordur. Demirin paslanması sırasında demir, oksijen ve su ile tepkimeye girerek demir oksit (pas) gibi yeni bir madde oluşturur; bu nedenle kimyasal değişimdir. Buzun erimesi ve kâğıdın yırtılması fiziksel değişimdir (madde türü değişmez). Tuzun suda çözünmesi de çoğu temel düzeyde fiziksel değişim olarak değerlendirilir; tuz suyun buharlaştırılmasıyla geri kazanılabilir.",
+    "options": [
+      {
+        "text": "Buzun erimesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Kâğıdın yırtılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Demirin paslanması",
+        "isCorrect": true
+      },
+      {
+        "text": "Tuzun suda çözünmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kimya Her Yerde",
+    "difficulty": "Easy",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Aşağıdaki ürün–kimyasal madde eşleştirmelerinden hangisi doğrudur?",
+    "explanation": "Kabartma tozunun temel bileşenlerinden biri sodyum bikarbonattır (NaHCO3). Sirke esas olarak asetik asit (CH3COOH) içerir, NaCl içermez. Çamaşır suyu genellikle sodyum hipoklorit (NaClO) içerir; etil alkol değildir. Kolonya ise etil alkol (etanol) ve su karışımıdır; hidroklorik asit içermez. Bu nedenle doğru eşleştirme kabartma tozu — sodyum bikarbonat (NaHCO3) şeklindedir.",
+    "options": [
+      {
+        "text": "Sirke — Sodyum klorür (NaCl)",
+        "isCorrect": false
+      },
+      {
+        "text": "Kabartma tozu — Sodyum bikarbonat (NaHCO3)",
+        "isCorrect": true
+      },
+      {
+        "text": "Çamaşır suyu — Etil alkol (C2H5OH)",
+        "isCorrect": false
+      },
+      {
+        "text": "Kolonya — Hidroklorik asit (HCl)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kimya Her Yerde",
+    "difficulty": "Easy",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi gaz hâlinin bir özelliğidir?",
+    "explanation": "Gaz hâlinde tanecikler arasındaki boşluk çok fazladır ve tanecikler serbestçe hareket eder. Bu nedenle gazlar bulundukları kabın hem şeklini hem de hacmini alır. Tanecikler arası boşluk büyük olduğundan gazlar kolayca sıkıştırılabilir. A seçeneği katılara, D seçeneği katılara, B seçeneği ise gazların tersine bir duruma işaret eder.",
+    "options": [
+      {
+        "text": "Belirli bir şekli ve belirli bir hacmi vardır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sıkıştırılamaz ve kabın şeklini almaz.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bulunduğu kabın şeklini ve hacmini alır; kolayca sıkıştırılabilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Tanecikleri yalnızca titreşim hareketi yapar ve aralarındaki boşluk çok azdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Maddenin Halleri",
+    "difficulty": "Easy",
+    "subject": "KİMYA"
+  },
+  {
+    "text": "Aşağıdaki hâl değişimlerinden hangisi ısı alarak gerçekleşir?",
+    "explanation": "Isı alarak gerçekleşen (endotermik) hâl değişimlerinde madde taneciklerinin enerjisi artar ve tanecikler birbirinden uzaklaşma eğilimi gösterir. Buharlaşma, sıvı taneciklerinin yeterli enerji alarak gaz fazına geçmesidir ve ısı alır. Yoğuşma, donma ve kırağılaşma ise ısı vererek gerçekleşen (ekzotermik) hâl değişimleridir.",
+    "options": [
+      {
+        "text": "Yoğuşma (gazdan sıvıya)",
+        "isCorrect": false
+      },
+      {
+        "text": "Donma (sıvıdan katıya)",
+        "isCorrect": false
+      },
+      {
+        "text": "Kırağılaşma (gazdan katıya)",
+        "isCorrect": false
+      },
+      {
+        "text": "Buharlaşma (sıvıdan gaza)",
+        "isCorrect": true
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Maddenin Halleri",
+    "difficulty": "Easy",
+    "subject": "KİMYA"
+  }
+]

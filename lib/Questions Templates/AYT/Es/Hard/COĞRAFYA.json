@@ -1,0 +1,380 @@
+[
+  {
+    "text": "Aşağıdaki tabloda iki ülkeye ait bazı beşerî göstergeler verilmiştir.\n\nÜlke X: Doğurganlık hızı yüksek, bebek ölüm oranı yüksek, kentleşme oranı düşük, hizmet sektörünün payı düşük.\nÜlke Y: Doğurganlık hızı düşük, bebek ölüm oranı düşük, kentleşme oranı yüksek, hizmet sektörünün payı yüksek.\n\nBu verilere göre aşağıdaki yargılardan hangisi en tutarlı çıkarımdır?",
+    "explanation": "Ülke X’in göstergeleri (yüksek doğurganlık, yüksek bebek ölümü, düşük kentleşme ve düşük hizmet payı) genellikle gelişmişlik düzeyi daha düşük, nüfus artış hızının görece yüksek ve yaş yapısının genç olduğu ülkelerle uyumludur. Bu durumda genç bağımlı nüfus (0–14 yaş) oranı artma eğilimindedir; eğitim (okul, öğretmen) ve sağlık (aşı, anne-çocuk sağlığı) hizmetlerine talep hızla yükselir ve altyapı üzerinde baskı oluşabilir.\n\nB seçeneği ters ilişki kurar: kentleşme artışı genellikle tarım istihdamını azaltır. C seçeneği mantıksal olarak hatalıdır; bebek ölüm oranı yüksekse ortalama yaşam süresi genellikle düşer. D seçeneği deterministtir; hizmet sektörünün payı dış ticaret açığını zorunlu olarak artırmaz, ülkenin üretim yapısı, rekabet gücü ve ihracat kompozisyonuna bağlıdır.",
+    "options": [
+      {
+        "text": "X ülkesinde nüfus artış hızının yüksek olması, kısa vadede genç bağımlı nüfus oranını artırarak eğitim ve sağlık altyapısı üzerinde baskı oluşturabilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Y ülkesinde kentleşme oranının yüksek olması, tarım sektöründe istihdamın artmasına ve kırsal nüfusun büyümesine yol açar.",
+        "isCorrect": false
+      },
+      {
+        "text": "X ülkesinde bebek ölüm oranının yüksek olması, ortalama yaşam süresinin kesin olarak Y ülkesinden daha yüksek olduğunu gösterir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Y ülkesinde hizmet sektörünün payının yüksek olması, ülkenin dış ticaret açığının zorunlu olarak artacağı anlamına gelir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Beşeri Sistemler",
+    "section": "Es",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir ülkede iç göçün yönü son 10 yılda belirgin biçimde değişmiştir. Önceden kırsaldan büyükşehirlere göç baskınken, son yıllarda büyükşehirlerden orta ölçekli kentlere ve kıyıdaki ilçelere doğru net göç artmıştır. Aynı dönemde uzaktan çalışma yaygınlaşmış, büyükşehirlerde konut kiraları hızla yükselmiş, bazı sanayi tesisleri lojistik maliyetleri nedeniyle çevre illere taşınmıştır.\n\nBu değişimi en iyi açıklayan değerlendirme aşağıdakilerden hangisidir?",
+    "explanation": "Soruda verilen ipuçları (uzaktan çalışma, konut kiralarının artması, sanayinin çevre illere desantralizasyonu) göçün itici-çekici faktörlerle açıklanmasını gerektirir. Büyükşehirlerde artan yaşam maliyeti, trafik/yoğunluk ve konut sorunu itici faktörleri güçlendirirken; orta ölçekli kentlerde daha düşük maliyet, daha iyi yaşam kalitesi ve yeni istihdam (sanayi/lojistik/uzaktan çalışma ile hizmetler) çekici faktörleri artırır. Bu, beşerî sistemlerde mekânsal örgütlenmenin (iş, konut, ulaşım) değişmesiyle göç akımlarının yeniden yönlenmesine örnektir.\n\nB seçeneği göçün çok nedenli yapısını yok sayar. C seçeneği kesinlik içerir; büyükşehirden çevreye göç, kentleşme oranını mutlaka düşürmez, çünkü göç edilen yerler de kentsel yerleşmeler olabilir. D seçeneği sanayi taşınmasını mevsimlik tarım işçiliğine indirger ve verilen verilerle uyuşmaz.",
+    "options": [
+      {
+        "text": "Göç yönündeki değişim, itici-çekici faktörlerin yeniden dengelenmesiyle ilişkilidir; büyükşehirlerde yaşam maliyetleri ve yoğunluk itici faktör olurken, orta ölçekli kentlerde yaşam kalitesi ve iş olanakları çekici faktör hâline gelmiştir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Göç yönündeki değişim yalnızca doğal nüfus artışının azalmasıyla açıklanır; ekonomik ve teknolojik faktörlerin göç kararında etkisi yoktur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Büyükşehirlerden çevre illere göç artışı, kentleşme oranının kesin olarak düşeceğini ve kır nüfusunun hızla artacağını gösterir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sanayi tesislerinin çevre illere taşınması, göçün sadece mevsimlik tarım işçiliği şeklinde gerçekleştiğini kanıtlar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Beşeri Sistemler",
+    "section": "Es",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir kıyı yerleşmesi için aşağıdaki tehlike-azaltım paketlerinden hangisi, tsunami riskini azaltma açısından en tutarlı ve bütüncül yaklaşımdır?",
+    "explanation": "Tsunami riskinin azaltılmasında en etkili yaklaşım, yalnızca tek bir yapısal önleme (ör. duvar) dayanmak yerine tehlike analizi + maruziyetin azaltılması + erken uyarı + tahliye planlaması + eğitim/tatbikat bileşenlerini birlikte uygulamaktır. \n\nDoğru seçenek (C) şu nedenle bütüncüldür:\n- Tehlike haritaları ve imar kısıtlarıyla maruziyet azaltılır (düşük kotlu kıyı şeridinde yapılaşma sınırlandırılır).\n- Sismik ağlar ve deniz seviyesi ölçerler (mareograf/DART benzeri) ile çoklu erken uyarı sağlanır; siren gibi yerel uyarı kanalları kritik önemdedir.\n- İşaretli tahliye güzergâhları ve güvenli toplanma alanları, uyarı sonrası doğru davranışı hızlandırır.\n- Düzenli tatbikat ve risk iletişimi, panik ve gecikmeyi azaltır.\n\nDiğer seçenekler ya erken uyarı ve tahliyeyi ihmal eder, ya maruziyeti artırır (kıyı dolgu/yoğun yapılaşma), ya da tek kanallı uyarı ve tek güzergâh gibi kırılgan çözümler önerir. Bu nedenle tsunami riskini azaltmada en tutarlı paket C’dir.",
+    "options": [
+      {
+        "text": "Kıyı boyunca yüksek duvarlar inşa etmek; erken uyarı sistemi kurmamak; tahliye güzergâhlarını işaretlememek; kıyı dolgusuyla yeni yerleşim alanı açmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Kıyı çizgisinde yoğun yapılaşmayı teşvik etmek; yalnızca deprem yönetmeliğini sıkılaştırmak; tsunami tehlike haritası hazırlamamak; halk eğitimini gereksiz görmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Tsunami tehlike haritalarına göre kıyıdaki düşük kotlu alanlarda yapılaşmayı sınırlandırmak; çoklu erken uyarı (sismik + deniz seviyesi) ve siren sistemi kurmak; işaretli tahliye güzergâhları ve toplanma alanları oluşturmak; düzenli tatbikat ve risk iletişimi yapmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Kıyıdaki tüm binaları aynı yükseklikte yapmak; yalnızca sosyal medyadan uyarı vermek; tahliye için tek bir ana yol belirlemek; kıyı ekosistemlerini (kumul/lagün) doldurarak düzleştirmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Doğal Afetler",
+    "section": "Es",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki senaryolardan hangisi, \"tehlike\" ile \"risk\" arasındaki farkı coğrafi bakışla en doğru biçimde ortaya koyar?",
+    "explanation": "Coğrafyada \"tehlike\" (hazard), zarar verme potansiyeli olan doğal olayın gerçekleşme olasılığı ve şiddetiyle ilgilidir (ör. tsunami oluşma olasılığı ve dalga yüksekliği). \"Risk\" ise tehlikenin; maruziyet (insan, yapı, altyapı) ve kırılganlık (dayanıklılık düzeyi, hazırlık, sosyoekonomik koşullar) ile birleşmesi sonucu ortaya çıkan olası kayıptır. \n\nBu ilişki çoğu kaynakta şu şekilde özetlenir: Risk ≈ Tehlike × Maruziyet × Kırılganlık (kapasite/direnç arttıkça risk azalır). \n\nDoğru seçenek (C), tehlikenin varlığının tek başına riski belirlemediğini; nüfus ve kritik altyapının daha güvenli alanlara taşınması (maruziyetin azaltılması) ve tahliye planlarının uygulanması (kırılganlığın azaltılması/kapasitenin artırılması) ile riskin düşebileceğini gösterir. \n\nDiğer seçenekler, riskin değişmez olduğunu (A), maruziyet yokken bile riskin yüksek olacağını (B) veya insan faaliyetlerinin ve planlamanın risk üzerindeki etkisini yok saymayı (D) savunarak kavramları hatalı kurar.",
+    "options": [
+      {
+        "text": "Aynı büyüklükteki deprem, her yerde aynı sayıda can kaybına yol açar; çünkü tehlike sabittir ve risk değişmez.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir bölgede heyelan tehlikesi yüksekse, nüfus olmasa bile risk yüksektir; çünkü tehlike tek başına riski belirler.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kıyıdaki alçak kotlu bir mahallede tsunami tehlikesi varken, nüfusun ve kritik altyapının daha yüksek kotlara taşınması ve tahliye planlarının uygulanmasıyla risk azalır; tehlike aynı kalsa bile maruziyet ve kırılganlık düşer.",
+        "isCorrect": true
+      },
+      {
+        "text": "Sel riski yalnızca yağış miktarına bağlıdır; dere yatağına yapılaşma, geçirimsiz yüzeyler ve drenaj kapasitesi risk üzerinde belirleyici değildir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Doğal Afetler",
+    "section": "Es",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir göl ekosisteminde tarımsal gübre kullanımının artmasıyla birlikte (I) fitoplankton patlaması, (II) suyun bulanıklığının artması, (III) dipte çözünmüş oksijenin azalması ve (IV) balık ölümlerinin görülmesi gözleniyor. Bu zincirin madde döngüleri açısından en doğru açıklaması aşağıdakilerden hangisidir?",
+    "explanation": "Tarımsal gübrelerle göle taşınan nitrat (NO3−) ve fosfat (PO43−) gibi besin tuzları, azot ve fosfor döngülerinin yerel ölçekte hızlanmasına ve birincil üretimin (fitoplankton) artmasına yol açar. Fitoplankton patlaması (ötrofikasyon) suyu bulanıklaştırır ve ışık geçirgenliğini azaltır. Üretilen biyokütlenin önemli bir kısmı öldüğünde dibe çöker; ayrıştırıcılar (bakteri ve mantarlar) bu organik maddeyi parçalamak için yoğun solunum yapar ve çözünmüş oksijeni tüketir. Özellikle dipte su sirkülasyonu zayıfsa hipoksi/anoksi gelişir; bu durum balıklar ve diğer aerob canlılar için ölümcül olabilir. Bu süreç, madde döngülerinin (özellikle N ve P) ekosistem dengesini nasıl bozabildiğine tipik bir örnektir.",
+    "options": [
+      {
+        "text": "Azot ve fosfor girdisi artınca birincil üretim yükselir; ayrıştırıcıların organik maddeyi parçalama hızı artar ve solunumla O2 tüketimi yükseldiği için dipte hipoksi/anoksi gelişebilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Gübre artışı suyun pH’ını düşürerek fotosentezi durdurur; bu nedenle fitoplankton azalır ve oksijen artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Gübre artışı karbon döngüsünü yavaşlatır; ayrıştırıcılar baskılandığı için dipte oksijen birikir ve balık ölümleri azalır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Gübre artışı yalnızca suyun tuzluluğunu artırır; azot ve fosfor döngüleri etkilenmediğinden fitoplankton ve oksijen düzeyi değişmez.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Ekosistem ve Madde Döngüleri",
+    "section": "Es",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir orman ekosisteminde aynı büyüklükte iki parsel düşünülüyor. A parselinde yoğun otlatma ve sık toprak işleme nedeniyle bitki örtüsü seyrekleşmiş ve toprak sıkışmıştır; B parselinde ise doğal bitki örtüsü korunmuştur. Yağış miktarı ve sıcaklık benzer olduğuna göre, karbon ve azot döngüleri açısından A parselinde B’ye kıyasla aşağıdaki sonuçlardan hangisinin birlikte görülmesi en olasıdır?",
+    "explanation": "A parselinde bitki örtüsünün seyrekleşmesi, fotosentezle ekosisteme giren karbon miktarını (net birincil üretim) azaltır; ayrıca kök ve yaprak döküntüsü gibi organik madde girdileri düşer. Toprak işleme ve sıkışma, agregat yapısını bozarak organik maddenin fiziksel korunmasını azaltabilir; erozyonla üst toprağın taşınması da toprak organik karbonunu (TOK) ve besin elementlerini azaltır. Bitki örtüsü zayıfladığında yağışın toprağa sızması azalır, yüzey akışı artar; bu da nitrat gibi çözünmüş azot formlarının yıkanma ve akışla taşınma kayıplarını artırır. Sonuç olarak karbon döngüsünde toprak karbon depolama kapasitesi düşerken, azot döngüsünde sistemden azot kaybı (yıkanma/erozyon) artma eğilimindedir. Bu değerlendirme, ekosistem bileşenleri (bitki-toprak-su) arasındaki etkileşimleri birlikte ele almayı gerektirir.",
+    "options": [
+      {
+        "text": "Toprak organik karbonu ve toplam azot zamanla azalır; yüzey akışı ve erozyon arttığı için azotun (özellikle nitratın) yıkanma/kayıp riski yükselir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Toprak organik karbonu artar; bitki örtüsü azaldığı için fotosentez artar ve azot bağlanması hızlanır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Toprak organik karbonu değişmez; çünkü karbon döngüsü yalnızca atmosferle ilgilidir ve toprak süreçlerinden etkilenmez.",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplam azot artar; çünkü toprak sıkışması denitrifikasyonu tamamen durdurur ve nitrat birikimi her zaman verimliliği artırır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Ekosistem ve Madde Döngüleri",
+    "section": "Es",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi Türkiye’de tarımsal üretimin mekânsal dağılımını belirleyen iklim–toprak–pazar koşulları birlikte değerlendirildiğinde en tutarlı olanıdır?",
+    "explanation": "Doğru eşleştirme Çukurova–pamuktur. Pamuk; uzun ve sıcak vejetasyon dönemi, yeterli su (sulama) ve işleme sanayisine/pazara yakınlık gibi koşulları ister. Çukurova’da Akdeniz ikliminin sıcak yazları, geniş alüvyal ovalar ve sulama imkânları pamuk tarımını destekler; ayrıca Adana-Mersin hattında tekstil ve ilgili sanayi/pazar bağlantıları güçlüdür.\n\nDiğer seçenekler iklim ve ekolojik istekler açısından tutarsızdır: Zeytin donlara hassastır; Erzurum-Kars’ta kışlar çok soğuk ve don riski yüksektir. Çay yüksek yağış ve nem ister; bu koşullar Konya’da değil Doğu Karadeniz’de belirgindir. Şeker pancarı ise daha çok İç Anadolu ve geçiş bölgelerinde, yaz kuraklığının sulama ile yönetildiği alanlarda yaygındır; Doğu Karadeniz’in yıl boyu nemli koşulları ve arazi yapısı bu ürün için tipik değildir.",
+    "options": [
+      {
+        "text": "Çukurova – Pamuk: Yazların uzun ve sıcak olması, sulama olanakları ve sanayi/pazar bağlantılarının güçlü olması",
+        "isCorrect": true
+      },
+      {
+        "text": "Erzurum-Kars Platosu – Zeytin: Kışların ılıman geçmesi ve don riskinin düşük olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Konya Ovası – Çay: Yıl boyu yüksek yağış ve nemin etkili olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Doğu Karadeniz – Şeker pancarı: Yaz kuraklığının belirgin olması ve sulama gereksiniminin düşük olması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Türkiye’de Tarım ve Hayvancılık",
+    "section": "Es",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki politika/uygulama paketlerinden hangisi, Türkiye’de mera hayvancılığının gerilemesi ve yem maliyetlerinin artması sorununu aynı anda azaltmaya en doğrudan katkıyı sağlar?",
+    "explanation": "Doğru seçenek; mera ıslahı + otlatma planlaması + yem bitkileri üretimi + kooperatifleşme bileşenlerini birlikte içeren pakettir. Mera hayvancılığının gerilemesinde meraların amaç dışı kullanımı, aşırı otlatma ve verim düşüklüğü önemli rol oynar. Mera ıslahı (ot verimini artırma, erozyonu azaltma) ve taşıma kapasitesine uygun otlatma planı, meradan elde edilen kaba yem miktarını yükseltir. Yem bitkileri ekiminin desteklenmesi ise kesif yem bağımlılığını azaltarak yem maliyetlerini düşürür ve hayvansal üretimde sürdürülebilirliği artırır. Kooperatifleşme; girdi temininde ölçek ekonomisi, pazarlama gücü ve fiyat dalgalanmalarına karşı dayanıklılık sağlar.\n\nDiğer seçenekler sorunun kök nedenlerine doğrudan çözüm üretmez: Seracılık ve narenciye teşvikleri hayvancılığın yem/mera sorununu hedeflemez. Nadası artırmak ve tarım arazilerini yerleşime açmak üretim kapasitesini düşürür, meralar üzerindeki baskıyı artırabilir. İthal yeme bağımlılığı ise maliyet ve dışa bağımlılığı artırarak sorunu derinleştirir.",
+    "options": [
+      {
+        "text": "Mera ıslahı ve otlatma planlaması (taşıma kapasitesine göre), yem bitkileri ekiminin (yonca, fiğ, silajlık mısır) desteklenmesi ve yem–et/süt tedarik zincirinde kooperatifleşmenin güçlendirilmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Kıyı ovalarında seracılığın yaygınlaştırılması ve narenciye ihracatına yönelik teşviklerin artırılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Nadas alanlarının artırılması ve tarım arazilerinin yerleşime açılmasının kolaylaştırılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece ithal yem kullanımının artırılması ve yerli yem bitkisi üretim desteklerinin azaltılması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Türkiye’de Tarım ve Hayvancılık",
+    "section": "Es",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi, bölgesel kalkınma projelerinin temel hedefleri ile Türkiye’deki ilgili bölgesel sorunlar arasındaki ilişkiyi en doğru biçimde kurar?",
+    "explanation": "GAP (Güneydoğu Anadolu Projesi), Fırat ve Dicle havzalarındaki su kaynaklarını sulama ve hidroelektrik üretimi için değerlendirerek tarımsal üretimi artırmayı, sanayiye girdi sağlamayı ve bölgesel gelişmişlik farklarını azaltmayı hedefler. Bu, iş olanaklarını artırarak göç baskısını azaltma hedefiyle de doğrudan ilişkilidir.\n\nDiğer seçenekler bölge-proje-hedef uyumu açısından hatalıdır: DAP (Doğu Anadolu Projesi) daha çok tarım-hayvancılık, altyapı ve gelir düzeyi farklarını azaltma odaklıdır; kıyı turizmi Doğu Anadolu’nun temel kalkınma ekseni değildir. KOP (Konya Ovası Projesi) su kıtlığı, kuraklık ve tarımsal sürdürülebilirlik (sulama verimliliği, su yönetimi) gibi konulara odaklanır; heyelan ve ormanlaştırma ana hedef değildir. DOKAP (Doğu Karadeniz Projesi) ise engebeli relief, dağınık yerleşme, ulaşım güçlükleri, tarım alanlarının darlığı gibi koşullarda tarım, turizm ve altyapı iyileştirmelerine yönelir; çölleşme ve geniş ölçekli sulama kanalları bölgenin temel sorunu/çözümü değildir.",
+    "options": [
+      {
+        "text": "GAP: Sulama ve hidroelektrik üretimiyle tarımsal verimi artırma ve göç baskısını azaltma",
+        "isCorrect": true
+      },
+      {
+        "text": "DAP: Kıyı turizmini geliştirerek mevsimlik işsizliği azaltma",
+        "isCorrect": false
+      },
+      {
+        "text": "KOP: Orman varlığını artırarak heyelan riskini azaltma",
+        "isCorrect": false
+      },
+      {
+        "text": "DOKAP: Çölleşmeyi önlemek için geniş ölçekli sulama kanalları kurma",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Türkiye’nin Bölgeleri ve Bölgesel Kalkınma Projeleri",
+    "section": "Es",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir öğrencinin hazırladığı raporda şu çıkarım yer alıyor: “Bir bölgesel kalkınma projesi, su kıtlığı ve kuraklık koşullarında tarımsal üretimi artırmayı hedefliyorsa; öncelikli müdahale alanı su yönetimi (havza ölçeğinde planlama), sulama verimliliği ve tarımsal ürün deseninin yeniden düzenlenmesi olmalıdır.” Bu çıkarıma dayanarak aşağıdaki seçeneklerden hangisi, proje-bölge ve gerekçe bakımından en tutarlı değerlendirmedir?",
+    "explanation": "Çıkarım, kurak/yarı kurak koşullarda tarımsal kalkınmanın ana kısıtının su olduğunu vurgular. Bu durum Türkiye’de en belirgin biçimde İç Anadolu’da (özellikle Konya Kapalı Havzası) görülür. KOP (Konya Ovası Projesi) bu bağlamda su yönetimi, sulama verimliliği (damla/yağmurlama gibi), yer altı suyu kullanımının dengelenmesi ve ürün deseninin su tüketimine göre planlanması gibi müdahaleleri öne çıkarır. Bu nedenle A seçeneği hem bölge hem gerekçe açısından tutarlıdır.\n\nB seçeneği yanlıştır: Doğu Karadeniz’de yağış fazladır; temel sorun su kıtlığı değil, engebeli relief, ulaşım güçlükleri, heyelan riski ve tarım alanlarının darlığı gibi faktörlerdir. C seçeneği yanlıştır: Doğu Anadolu kıyı ovalarıyla tanımlanmaz; ayrıca “yalnızca turunçgiller” gibi tek ürüne indirgeme coğrafi ve ekonomik gerçeklikle bağdaşmaz. D seçeneği yanlıştır: GAP Güneydoğu Anadolu ile ilişkilidir; Marmara’da sanayi yoğunluğu olsa da GAP’ın mekânsal kapsamı ve hedefleri bu değildir; ayrıca kalkınma yaklaşımı tek bir sektöre indirgenemez.",
+    "options": [
+      {
+        "text": "KOP – İç Anadolu: Kuraklık ve yer altı sularının aşırı kullanımı nedeniyle su yönetimi ve sulama verimliliği önceliklidir.",
+        "isCorrect": true
+      },
+      {
+        "text": "DOKAP – Doğu Karadeniz: Yıl boyu yağış fazlalığı nedeniyle su kıtlığı temel sorun olduğundan sulama kanalları önceliklidir.",
+        "isCorrect": false
+      },
+      {
+        "text": "DAP – Doğu Anadolu: Kıyı ovalarında tuzlanma yaygın olduğu için ürün deseni yalnızca turunçgillere kaydırılmalıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "GAP – Marmara: Sanayi yoğunluğu nedeniyle tarımsal sulama yerine yalnızca maden işletmeciliği geliştirilmelidir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Türkiye’nin Bölgeleri ve Bölgesel Kalkınma Projeleri",
+    "section": "Es",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir havzada son 20 yılda; (I) orman alanlarının tarım ve yerleşime açılması, (II) dere yataklarının daraltılması ve taşkın ovasına yapılaşma, (III) yağışların kısa sürede şiddetli sağanaklar şeklinde gerçekleşmesinin artması gözleniyor. Yerel yönetim, taşkın riskini azaltmak için tek bir ana strateji seçecektir. Aşağıdaki seçeneklerden hangisi, hem insan kaynaklı etkileri azaltıp hem de iklim kaynaklı aşırılıklara uyum sağlayarak taşkın riskini en bütüncül biçimde düşürür?",
+    "explanation": "Taşkın riski; tehlike (şiddetli yağış), maruziyet (taşkın ovasında yapılaşma) ve kırılganlığın birlikte artmasıyla büyür. En bütüncül yaklaşım, riski oluşturan birden fazla bileşeni aynı anda hedefler: (1) Taşkın ovasından yapılaşmayı geri çekmek maruziyeti azaltır. (2) Dere koridorunu genişletmek ve doğal taşkın alanlarını geri kazandırmak, akışın güvenli biçimde yayılmasını sağlar; beton kanal ise akışı hızlandırıp aşağı havzada pik debiyi artırarak riski başka yere taşıyabilir. (3) Havzada ağaçlandırma ve erozyon kontrolü, yüzey akışını azaltır, infiltrasyonu artırır ve sediman birikimini düşürerek yatağın dolmasını yavaşlatır. Sadece baraj yapmak tek noktaya bağımlılık yaratır ve aşırı olaylarda yetersiz kalabilir; yalnız sigorta ise tehlike ve maruziyeti azaltmaz, sadece sonuçları yönetir.",
+    "options": [
+      {
+        "text": "Dere yatağını tamamen beton kanala alıp akışı hızlandırmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Taşkın ovasındaki yapılaşmayı kademeli olarak geri çekmek, dere koridorunu genişletmek ve havzada ağaçlandırma/erozyon kontrolü uygulamak",
+        "isCorrect": true
+      },
+      {
+        "text": "Sadece yeni baraj inşa ederek tüm taşkınları depolamaya çalışmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Taşkın sonrası zararları azaltmak için yalnızca sigorta ve afet yardımlarını artırmak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Çevre ve İnsan",
+    "section": "Es",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir kıyı kentinde yaz aylarında nüfus turizmle birlikte 2 katına çıkıyor. Kentin içme suyu kaynağı kıyıya yakın alüvyal akifer ve akiferin denizle hidrolik bağlantısı var. Son yıllarda yeraltı suyu çekimi artmış, bazı kuyularda klorür (Cl−) değerleri yükselmiştir. Belediye, hem su güvenliğini hem de ekosistem sağlığını korumak için tek bir politika paketi uygulayacaktır. Aşağıdakilerden hangisi, tuzlu su girişimi (deniz suyu sokulumu) riskini azaltmada en etkili ve sürdürülebilir yaklaşımdır?",
+    "explanation": "Deniz suyu sokulumu, kıyı akiferlerinde tatlı su basıncının düşmesiyle (aşırı pompaj) tuzlu suyun içeri ilerlemesi sonucu oluşur; klorür artışı tipik bir göstergedir. En etkili çözüm, akiferdeki hidrolik dengeyi yeniden kurmaktır: (1) Çekimi güvenli verime göre sınırlamak su tablasının aşırı düşmesini önler. (2) Pompajı kıyıdan iç kesimlere kaydırmak, kıyıda oluşan çekim konisini azaltarak tuzlu su ilerlemesini yavaşlatır. (3) Arıtılmış atık suyla kontrollü yapay besleme, tatlı su başını artırıp deniz suyu girişimine karşı hidrolik bariyer etkisi yaratabilir. Kıyıya yakın kuyu sayısını artırmak sorunu büyütür; klorlama tuzluluğu çözmez (tat ve korozyon gibi sorunlar sürer); yalnız yeni otellerde tasarruf önlemi ise toplam talebin önemli kısmını oluşturan mevcut kullanım ve sistem kayıplarını kapsamadan yetersiz kalır.",
+    "options": [
+      {
+        "text": "Kıyıya en yakın kuyuların sayısını artırarak suyu daha kısa mesafeden çekmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Yeraltı suyu çekimini akiferin güvenli verimine göre sınırlamak, çekimi iç kesimlere kaydırmak ve arıtılmış atık suyla kontrollü yapay besleme (recharge) yapmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Klorür artışını maskelemek için suyu daha fazla klorlayarak dağıtmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Sorunu yalnızca yeni otellerde su tasarruflu armatür zorunluluğu getirerek çözmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Çevre ve İnsan",
+    "section": "Es",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki ülke–özellik eşleştirmelerinden hangisi, ülkenin fiziki coğrafyası ile ekonomik faaliyetleri arasındaki ilişki açısından en tutarlı çıkarımı verir?",
+    "explanation": "Doğru seçenek Hollanda’dır. Hollanda’nın büyük bölümü alçak ve düz alanlardan oluşur; denizle mücadele (polderler), yoğun kanal ağı ve çok gelişmiş liman/ulaşım altyapısı ülkenin mekânsal organizasyonunu belirler. Bu fiziki koşullar ve altyapı, Rotterdam gibi mega limanların Avrupa içlerine dağıtım yapmasını kolaylaştırarak Hollanda’yı lojistik ve dış ticarette bir “aktarma/dağıtım merkezi” konumuna taşır.\n\nDiğer seçenekler tutarsızdır:\n- Norveç’te fiyortlu kıyılar deniz ulaşımını tamamen sınırlamaz; aksine kıyı taşımacılığı ve denizcilik güçlüdür. Karayolu, engebeli relief nedeniyle her yerde baskın değildir.\n- Suudi Arabistan’da muson yağışları yıl boyu düzenli değildir; çöl iklimi ve su kıtlığı tarımı sınırlar, ekonomi büyük ölçüde petrol/doğal gaz gelirlerine dayanır.\n- Şili’de kıyı ovaları geniş ve kesintisiz değildir; And Dağları’nın etkisiyle dar kıyı şeridi ve yer yer engebeli yapı görülür. Ülke ekonomisinde bakır başta olmak üzere madencilik çok önemli bir yer tutar.",
+    "options": [
+      {
+        "text": "Norveç — Kıyıların fiyortlu olması ve kıta sahanlığının dar olması nedeniyle denizel ulaşımın sınırlı kalması, bu yüzden dış ticaretin ağırlıkla karayoluna dayanması",
+        "isCorrect": false
+      },
+      {
+        "text": "Hollanda — Alçak ve düz topoğrafya ile gelişmiş kanal/liman altyapısının, lojistik ve dış ticarette (özellikle Rotterdam çevresi) ülkeyi Avrupa’nın dağıtım merkezlerinden biri hâline getirmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Suudi Arabistan — Muson yağışlarının yıl boyu düzenli olması sayesinde yoğun nüfus ve tarımsal üretimin ülke ekonomisinin temelini oluşturması",
+        "isCorrect": false
+      },
+      {
+        "text": "Şili — Geniş ve kesintisiz kıyı ovaları sayesinde tarımın ülke genelinde başat ekonomik faaliyet olması, madenciliğin ikincil kalması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Ülkeler Coğrafyası",
+    "section": "Es",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki ülkelerden hangisinde, nüfusun ülke içinde mekânsal dağılışını belirleyen temel etken olarak “kurak iç kesimler–daha elverişli kıyı kuşağı” karşıtlığı en belirgin biçimde görülür ve bu durum büyük ölçüde çöl koşullarının iç bölgelerde yerleşmeyi sınırlamasıyla açıklanır?",
+    "explanation": "Doğru cevap Avustralya’dır. Avustralya’da nüfusun büyük bölümü doğu, güneydoğu ve güneybatı kıyı kuşaklarında yoğunlaşır. Bunun temel nedeni iç kesimlerin geniş alanlarında çöl ve yarı kurak koşulların (su kıtlığı, yüksek sıcaklık farkları, tarımsal üretim ve yerleşme için elverişsiz çevre) hâkim olmasıdır. Kıyı kuşakları ise daha ılıman iklim, daha iyi su kaynakları, tarım ve hizmet/liman ekonomileri nedeniyle çekim merkezidir.\n\nDiğer ülkelerde nüfus dağılışını belirleyen ana karşıtlık bu biçimde değildir:\n- Almanya’da iklim ve su koşulları genel olarak yerleşmeye elverişlidir; nüfus dağılışı daha çok sanayi, hizmetler, ulaşım ağları ve tarihsel kentleşme ile açıklanır.\n- Japonya’da nüfus kıyılarda yoğunlaşsa da temel sınırlayıcı etken çöl değil, dağlık reliefin yerleşilebilir alanları daraltmasıdır.\n- Kanada’da nüfusun güneyde yoğunlaşmasında soğuk iklim, tarım kuşağı ve ABD’ye yakınlık/ekonomik bağlar etkilidir; çöl kaynaklı “kurak iç kesimler” karşıtlığı belirleyici değildir.",
+    "options": [
+      {
+        "text": "Avustralya",
+        "isCorrect": true
+      },
+      {
+        "text": "Almanya",
+        "isCorrect": false
+      },
+      {
+        "text": "Japonya",
+        "isCorrect": false
+      },
+      {
+        "text": "Kanada",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Ülkeler Coğrafyası",
+    "section": "Es",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  }
+]

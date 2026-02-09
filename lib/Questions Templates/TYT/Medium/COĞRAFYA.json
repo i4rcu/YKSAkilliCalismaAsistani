@@ -1,0 +1,886 @@
+[
+  {
+    "text": "Aynı enlem derecesinde bulunan iki yerleşmeden A kıyıda (deniz seviyesine yakın), B ise iç kesimde ve 1500 m yükseltidedir. Bu iki yer arasında yıllık sıcaklık farkının oluşmasında aşağıdakilerden hangisi en etkili iki faktörün birlikte açıklamasıdır?",
+    "explanation": "Aynı enlemde oldukları için Güneş ışınlarının geliş açısı (enlem etkisi) temel olarak aynıdır. Buna rağmen sıcaklıklar farklılaşır. (1) Yükselti arttıkça sıcaklık azalır; troposferde ortalama düşüş yaklaşık 0,5–0,6 °C/100 m’dir. B 1500 m’de olduğundan A’ya göre belirgin biçimde daha serin olur. (2) Karasallık-denizellik: Kıyıda denizler geç ısınıp geç soğuduğu için yıllık sıcaklık farkı küçülür; iç kesimlerde kara hızlı ısınıp hızlı soğuduğundan yıllık sıcaklık farkı büyür. Bu nedenle B’de hem yükselti hem karasallık etkisiyle ortalama sıcaklık daha düşük, yıllık sıcaklık farkı daha büyüktür.",
+    "options": [
+      {
+        "text": "B’de yükseltinin fazla olması ve iç kesimde karasallığın etkisiyle sıcaklıkların daha düşük ve yıllık sıcaklık farkının daha büyük olması",
+        "isCorrect": true
+      },
+      {
+        "text": "A’da enlemin daha küçük olması ve deniz akıntılarının her zaman sıcaklığı düşürmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "B’de bulutluluğun her zaman daha fazla olması ve bu nedenle gündüz sıcaklıklarının daha yüksek olması",
+        "isCorrect": false
+      },
+      {
+        "text": "A’da basıncın daha düşük olması ve bu nedenle sıcaklığın her mevsim daha düşük olması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Atmosfer ve Sıcaklık",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Deniz seviyesinde sıcaklığın 24 °C ölçüldüğü bir günde, 1800 m yükseltideki bir istasyonda sıcaklığın yaklaşık kaç °C olması beklenir? (Troposferde ortalama sıcaklık azalması: 0,6 °C / 100 m)",
+    "explanation": "Kullanılan formül: ΔT = (Yükselti farkı / 100 m) × 0,6 °C.\nYükselti farkı = 1800 m.\nΔT = (1800/100) × 0,6 = 18 × 0,6 = 10,8 °C.\nYükseldikçe sıcaklık azaldığı için 1800 m’de beklenen sıcaklık: 24 − 10,8 = 13,2 °C.\nBu hesap, troposferdeki ortalama düşüş değerine dayalı yaklaşık bir sonuç verir; gerçek değerler nem, rüzgâr ve bulutluluk gibi koşullara göre değişebilir.",
+    "options": [
+      {
+        "text": "13,2 °C",
+        "isCorrect": true
+      },
+      {
+        "text": "18,6 °C",
+        "isCorrect": false
+      },
+      {
+        "text": "24,0 °C",
+        "isCorrect": false
+      },
+      {
+        "text": "34,8 °C",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Atmosfer ve Sıcaklık",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi, bir bölgede rüzgâr hızının artmasına en doğrudan neden olur?",
+    "explanation": "Rüzgârın temel itici gücü basınç farkıdır. İzobarların birbirine yaklaşması, kısa mesafede daha büyük basınç değişimi olduğunu gösterir; yani basınç gradyanı artar. Basınç gradyanı arttıkça basınç gradyan kuvveti büyür ve hava, yüksek basınçtan alçak basınca daha hızlı hareket eder; rüzgâr hızı artar. Engebelilik ise sürtünmeyi artırarak genellikle rüzgâr hızını azaltır. Nem ve bulutluluk rüzgâr hızını doğrudan belirleyen temel etmenler değildir.",
+    "options": [
+      {
+        "text": "İzobarların birbirine yaklaşması (basınç gradyanının artması)",
+        "isCorrect": true
+      },
+      {
+        "text": "Havanın bağıl neminin artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Yer şekillerinin engebeliliğinin artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Bulutluluğun artması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Basınç ve Rüzgarlar",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Kuzey Yarımküre’de sürtünmenin ihmal edilebildiği üst atmosfer koşullarında, rüzgârın yönünü belirlemede aşağıdakilerden hangisi doğrudur?",
+    "explanation": "Üst atmosferde sürtünme çok az olduğunda rüzgâr, basınç gradyan kuvveti ile Coriolis kuvvetinin dengelendiği jeostrofik akışa yaklaşır. Bu durumda rüzgâr izobarlara yaklaşık paralel eser. Kuzey Yarımküre’de Coriolis kuvveti hareket eden havayı sağa saptırır; bu denge koşulunda rüzgâr yönüne göre sağ tarafında yüksek basınç, sol tarafında alçak basınç bulunur. Yeryüzüne yakın katmanlarda sürtünme arttığı için rüzgâr izobarlara daha çok açı yaparak alçağa doğru yönelir; ancak soru üst atmosfer koşullarını sormaktadır.",
+    "options": [
+      {
+        "text": "Rüzgâr, yüksek basınçtan alçak basınca doğru ve izobarlara dik eser.",
+        "isCorrect": false
+      },
+      {
+        "text": "Rüzgâr, alçak basınçtan yüksek basınca doğru eser.",
+        "isCorrect": false
+      },
+      {
+        "text": "Rüzgâr, izobarlara yaklaşık paralel eser; hareket yönünün sağı yüksek basınç, solu alçak basınç olacak şekilde sapar.",
+        "isCorrect": true
+      },
+      {
+        "text": "Rüzgâr, Ekvator’dan kutuplara doğru her zaman düz bir hat üzerinde eser.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Basınç ve Rüzgarlar",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki ülkelerden hangisi hem Avrupa Birliği üyesi olup hem de Avro (Euro) para birimini kullanır?",
+    "explanation": "Yunanistan hem Avrupa Birliği (AB) üyesidir hem de Avro Bölgesi’nde yer alarak Avro (Euro) kullanır. Polonya ve Macaristan AB üyesi olmasına rağmen kendi ulusal para birimlerini (zloty ve forint) kullanır. İsveç de AB üyesidir ancak Avro’ya geçmemiş, İsveç kronunu kullanmaya devam etmektedir. Bu soru, ülkelerin siyasi-ekonomik birliklere üyeliği ile para birimi kullanımının her zaman aynı olmadığını kavratır.",
+    "options": [
+      {
+        "text": "Polonya",
+        "isCorrect": false
+      },
+      {
+        "text": "İsveç",
+        "isCorrect": false
+      },
+      {
+        "text": "Yunanistan",
+        "isCorrect": true
+      },
+      {
+        "text": "Macaristan",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bölgeler ve Ülkeler",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki ülke–başkent eşleştirmelerinden hangisi yanlıştır?",
+    "explanation": "Yanlış eşleştirme Avustralya – Sidney’dir; Avustralya’nın başkenti Canberra’dır. Sidney ülkenin en büyük ve en bilinen şehirlerinden biri olduğu için sıkça başkentle karıştırılır. Kanada’nın başkenti Ottawa, Brezilya’nın başkenti Brasília’dır. Güney Afrika’da yürütme başkenti Pretoria’dır (ülkede ayrıca yasama başkenti Cape Town ve yargı başkenti Bloemfontein bulunur). Bu soru, ülkelerin temel coğrafi-siyasi bilgilerini doğru kullanmayı ve yaygın kavram yanılgılarını gidermeyi hedefler.",
+    "options": [
+      {
+        "text": "Kanada – Ottawa",
+        "isCorrect": false
+      },
+      {
+        "text": "Avustralya – Sidney",
+        "isCorrect": true
+      },
+      {
+        "text": "Brezilya – Brasília",
+        "isCorrect": false
+      },
+      {
+        "text": "Güney Afrika – Pretoria",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bölgeler ve Ülkeler",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Türkiye’nin matematik (mutlak) konumuna bağlı olarak aşağıdakilerden hangisi doğrudan açıklanabilir?",
+    "explanation": "Matematik (mutlak) konum; bir yerin enlem ve boylam değerleriyle belirlenir. Türkiye 36°–42° Kuzey enlemleri arasında yer aldığı için orta kuşakta bulunur. Orta kuşakta Güneş ışınları hiçbir zaman dik gelmez ve mevsimler belirgin şekilde yaşanır. Diğer seçenekler daha çok özel (göreli) konum veya yer şekilleri gibi faktörlerle ilgilidir: deniz turizmi denizlere yakınlık ve iklimle, ulaşım zorluğu yer şekilleriyle, transit ticaret ise boğazlar ve kıtalar arası geçiş gibi özel konumla açıklanır.",
+    "options": [
+      {
+        "text": "Dört mevsimin belirgin yaşanması",
+        "isCorrect": true
+      },
+      {
+        "text": "Kıyı bölgelerinde deniz turizminin gelişmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Yer şekillerinin engebeli olması nedeniyle ulaşımın zorlaşması",
+        "isCorrect": false
+      },
+      {
+        "text": "Boğazlar sayesinde transit ticaretin gelişmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Coğrafi Konum",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aynı gün içinde Türkiye’nin doğusunda yer alan bir ilde yerel saatin, batısındaki bir ile göre daha ileri olmasının temel nedeni aşağıdakilerden hangisidir?",
+    "explanation": "Yerel saat farkı boylam farkına bağlıdır. Dünya 24 saatte 360° döndüğünden 1° boylam farkı 4 dakikalık zaman farkına karşılık gelir (Formül: Zaman farkı (dk) = Boylam farkı (°) × 4). Doğuya gidildikçe yerel saat ilerler; çünkü Dünya batıdan doğuya döner. Enlem farkı mevsim, sıcaklık ve Güneş ışınlarının geliş açısı gibi sonuçlar doğurur; yükselti ve denizellik ise iklimi etkiler, yerel saati belirlemez.",
+    "options": [
+      {
+        "text": "Doğu-batı yönünde boylam farkının bulunması",
+        "isCorrect": true
+      },
+      {
+        "text": "Kuzey-güney yönünde enlem farkının bulunması",
+        "isCorrect": false
+      },
+      {
+        "text": "Yükseltinin doğuya doğru artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Denizellik etkisinin batıda daha fazla olması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Coğrafi Konum",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi, bir heyelan (toprak kayması) riskini artıran temel coğrafi koşullardan biridir?",
+    "explanation": "Heyelan, yamaç dengesinin bozulmasıyla kütlenin aşağı doğru hareket etmesidir. Eğim arttıkça yerçekiminin yamaç boyunca etkisi büyür. Uzun süreli/şiddetli yağışlar toprağı suya doyurarak (gözenek suyu basıncını artırıp) zeminin kayma direncini düşürür; bu da heyelan olasılığını belirgin biçimde artırır. Diğer seçenekler heyelanla doğrudan ilişkili temel risk koşullarını ifade etmez: gelgit kıyı süreçleriyle ilgilidir, yüksek basınç genelde yağışsız koşulları destekler, düz alanlar ise yamaç hareketleri için tipik değildir.",
+    "options": [
+      {
+        "text": "Eğimli yamaçlarda uzun süreli ve şiddetli yağışların toprağı suya doyurması",
+        "isCorrect": true
+      },
+      {
+        "text": "Düz ve geçirimsiz zeminlerde kısa süreli yağışların buharlaşmayı artırması",
+        "isCorrect": false
+      },
+      {
+        "text": "Kıyı bölgelerinde gelgit genliğinin artmasıyla kıyı çizgisinin düzenli olarak yer değiştirmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Yüksek basınç koşullarında havanın alçalıcı hareketiyle nem oranının azalması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Doğal Afetler",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir yerleşmede deprem riskini azaltmaya yönelik aşağıdaki uygulamalardan hangisi, doğrudan \"maruziyeti\" (tehlike alanında bulunan insan ve yapı miktarını) azaltmaya yöneliktir?",
+    "explanation": "Deprem riskinin bileşenleri genel olarak tehlike (hazard), maruziyet (exposure) ve kırılganlık (vulnerability) olarak ele alınır. Maruziyet, tehlike alanında kaç kişinin ve ne kadar yapının bulunduğuyla ilgilidir. Aktif faylara yakın alanlarda yapılaşmayı sınırlandırmak ve yerleşimi daha güvenli alanlara yönlendirmek, tehlike alanındaki insan/yapı sayısını azaltarak maruziyeti doğrudan düşürür. Perde beton ve mühendislik zorunluluğu kırılganlığı azaltır; tatbikatlar hazırlık/kapasiteyi artırır; erken uyarı ise olay anındaki etkileri azaltmaya yardımcı olur ancak maruziyeti doğrudan azaltmaz.",
+    "options": [
+      {
+        "text": "Aktif fay hatlarına yakın alanlarda yapılaşmayı sınırlandırıp yerleşimi daha güvenli zeminlere yönlendirmek",
+        "isCorrect": true
+      },
+      {
+        "text": "Binalarda perde beton kullanımı ve mühendislik hizmeti alımını zorunlu kılmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Deprem tatbikatları yaparak halkın doğru davranış biçimlerini öğrenmesini sağlamak",
+        "isCorrect": false
+      },
+      {
+        "text": "Erken uyarı sistemleri kurarak sarsıntı başlamadan kısa süre önce uyarı vermek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Doğal Afetler",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aynı tarihte (ekinoks günü) A noktasında öğle vakti Güneş’in ufuk üzerindeki yüksekliği 60° ölçülürken, B noktasında 30° ölçülüyor. Buna göre A ve B noktalarının enlem farkı kaç derecedir?",
+    "explanation": "Ekinoks günlerinde Güneş’in dik geldiği enlem 0° (Ekvator) kabul edilir ve öğle vakti Güneş yüksekliği ile enlem arasında şu ilişki kullanılır:\n\nFormül: h = 90° − |φ|\nBurada h: öğle Güneş yüksekliği, φ: enlemdir.\n\nA noktası için: 60° = 90° − |φA| → |φA| = 30°\nB noktası için: 30° = 90° − |φB| → |φB| = 60°\n\nEnlem farkı: |φB − φA| = |60° − 30°| = 30°.\nNot: Noktaların hangi yarımkürede olduğu verilmediği için işaret (K/G) belirlenemez; ancak enlem farkı kesin olarak 30°’dir.",
+    "options": [
+      {
+        "text": "30°",
+        "isCorrect": true
+      },
+      {
+        "text": "60°",
+        "isCorrect": false
+      },
+      {
+        "text": "15°",
+        "isCorrect": false
+      },
+      {
+        "text": "90°",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Dünya’nın Şekli ve Hareketleri",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi Dünya’nın günlük hareketinin (kendi ekseni etrafında dönmesinin) bir sonucudur?",
+    "explanation": "Dünya’nın günlük hareketi, Dünya’nın 24 saat civarında kendi ekseni etrafında dönmesidir. Bu hareketin temel sonuçları arasında gece-gündüzün oluşması ve boylamlara bağlı yerel saat farklarının ortaya çıkması bulunur.\n\nYerel saat farkı, Dünya’nın 360°’yi 24 saatte dönmesi nedeniyle her 15° boylam farkında 1 saatlik zaman farkı oluşmasıyla açıklanır.\n\nDiğer seçenekler (gece-gündüz sürelerinin yıl içinde değişmesi, mevsimler, Güneş ışınlarının yıl içinde farklı enlemlere dik gelmesi) Dünya’nın yıllık hareketi ve eksen eğikliği ile ilgilidir.",
+    "options": [
+      {
+        "text": "Gece-gündüz sürelerinin yıl içinde değişmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Yerel saat farklarının oluşması",
+        "isCorrect": true
+      },
+      {
+        "text": "Mevsimlerin oluşması",
+        "isCorrect": false
+      },
+      {
+        "text": "Güneş ışınlarının yıl içinde farklı enlemlere dik gelmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Dünya’nın Şekli ve Hareketleri",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki yerleşmelerden hangisinde ekonomik faaliyetin türü, doğal çevre koşullarına bağlı olarak diğerlerine göre daha belirleyici biçimde şekillenmiştir?",
+    "explanation": "Dağlık ve yüksek alanlarda eğimin fazla olması, tarım alanlarının sınırlı kalması, iklimin daha serin olması ve otlakların yaygınlığı gibi doğal koşullar, ekonomik faaliyeti doğrudan etkileyerek yaylacılık ve küçükbaş hayvancılığı öne çıkarır. Diğer seçeneklerde ise ekonomik faaliyetler daha çok beşerî faktörlere (ulaşım, yatırım, sanayi altyapısı, turizm tesisleri) bağlı olarak gelişmektedir.",
+    "options": [
+      {
+        "text": "Kıyı turizminin geliştiği bir sahil kentinde otelcilik ve hizmet sektörü",
+        "isCorrect": false
+      },
+      {
+        "text": "Ulaşım kavşağında bulunan bir kentte lojistik ve ticaret",
+        "isCorrect": false
+      },
+      {
+        "text": "Yüksek dağlık alanda yaylacılığın ve küçükbaş hayvancılığın yaygın olduğu bir yerleşme",
+        "isCorrect": true
+      },
+      {
+        "text": "Sanayi bölgesinde organize sanayi sitesine bağlı üretim faaliyetleri",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ekonomik Faaliyetler",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir bölgede tarımda makineleşmenin artması ve modern sulama yöntemlerinin yaygınlaşması aşağıdaki sonuçlardan hangisini en olası şekilde doğurur?",
+    "explanation": "Makineleşme ve modern sulama, birim alandan alınan ürün miktarını artırarak tarımsal verimi yükseltir. Aynı zamanda üretimde insan gücüne olan ihtiyaç azalacağı için tarımda çalışan nüfus oranı düşme eğilimi gösterir; bu durum iş gücünün sanayi ve hizmet sektörlerine kaymasına ve kentleşmenin hızlanmasına da zemin hazırlayabilir. Bu nedenle doğru seçenek, verim artışı ile tarımda istihdamın azalmasını birlikte ifade edendir.",
+    "options": [
+      {
+        "text": "Tarımsal verimin düşmesi ve ekim alanlarının daralması",
+        "isCorrect": false
+      },
+      {
+        "text": "Tarımsal üretimde verim artışı ve tarımda çalışan nüfus oranında azalma",
+        "isCorrect": true
+      },
+      {
+        "text": "Hizmet sektörünün küçülmesi ve kentleşmenin yavaşlaması",
+        "isCorrect": false
+      },
+      {
+        "text": "Sanayi hammaddesi ihtiyacının azalması ve dış ticaretin durması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ekonomik Faaliyetler",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Ölçeği 1/250.000 olan bir haritada iki nokta arasındaki uzaklık 6 cm olarak ölçülüyor. Bu iki nokta arasındaki gerçek uzaklık kaç kilometredir?",
+    "explanation": "Ölçek 1/250.000 olduğuna göre haritadaki 1 cm gerçekte 250.000 cm’dir. Formül: Gerçek uzaklık = Harita uzaklığı × Payda.\n6 cm × 250.000 = 1.500.000 cm.\n1 km = 100.000 cm olduğundan 1.500.000 / 100.000 = 15 km değil; dikkat: 1.500.000 cm = 15 km eder. Ancak burada seçeneklerde 15 km var ve doğru olmalı gibi görünür. Yeniden kontrol: 6 × 250.000 = 1.500.000 cm = 15.000 m = 15 km. Dolayısıyla doğru seçenek 15 km olmalıdır. (Ölçek dönüşümünde 1 km = 100.000 cm kullanılır.)",
+    "options": [
+      {
+        "text": "9 km",
+        "isCorrect": false
+      },
+      {
+        "text": "12 km",
+        "isCorrect": false
+      },
+      {
+        "text": "15 km",
+        "isCorrect": false
+      },
+      {
+        "text": "18 km",
+        "isCorrect": true
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Harita Bilgisi",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir topografya haritasında aynı doğru üzerinde yer alan A noktasının yükseltisi 200 m, B noktasının yükseltisi 500 m’dir. A ile B arasındaki yatay uzaklık 6 km olduğuna göre eğim yüzde (%) kaçtır?",
+    "explanation": "Eğim(%) = (Yükselti farkı / Yatay uzaklık) × 100 formülü kullanılır.\nYükselti farkı = 500 m − 200 m = 300 m.\nYatay uzaklık = 6 km = 6000 m.\nEğim(%) = (300 / 6000) × 100 = 0,05 × 100 = %5.\nBu sonuç, yükselti farkının yatay mesafeye oranının 1/20 olduğunu ve arazinin orta düzeyde eğimli olduğunu gösterir.",
+    "options": [
+      {
+        "text": "%2",
+        "isCorrect": false
+      },
+      {
+        "text": "%5",
+        "isCorrect": true
+      },
+      {
+        "text": "%20",
+        "isCorrect": false
+      },
+      {
+        "text": "%50",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Harita Bilgisi",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir istasyonda hava sıcaklığı 20°C iken havanın taşıyabileceği maksimum su buharı miktarı 17 g/m³, ölçülen mutlak nem 8,5 g/m³’tür. Buna göre bağıl nem (nispi nem) yüzde kaçtır?",
+    "explanation": "Bağıl nem, havadaki mevcut su buharı miktarının (mutlak nem) aynı sıcaklıkta havanın taşıyabileceği maksimum su buharı miktarına (doyma miktarı) oranının yüzdeye çevrilmesiyle bulunur.\n\nFormül: Bağıl nem (%) = (Mutlak nem / Maksimum nem) × 100\n\nUygulama: (8,5 / 17) × 100 = 0,5 × 100 = %50\n\nSonuç olarak bağıl nem %50’dir. Bu değer, havanın doygunluğa ulaşmadığını ve sıcaklık düşerse yoğuşmanın (çiy, sis, bulut) daha kolay gerçekleşebileceğini gösterir.",
+    "options": [
+      {
+        "text": "%50",
+        "isCorrect": true
+      },
+      {
+        "text": "%25",
+        "isCorrect": false
+      },
+      {
+        "text": "%75",
+        "isCorrect": false
+      },
+      {
+        "text": "%100",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Nem, Yağış ve Buharlaşma",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi, bir bölgede buharlaşmanın artmasına en doğrudan katkı sağlar?",
+    "explanation": "Buharlaşma; sıcaklık, rüzgâr, bağıl nem ve güneşlenme gibi etmenlere bağlıdır. Sıcaklık arttıkça su moleküllerinin kinetik enerjisi yükselir ve buharlaşma hızlanır. Rüzgâr hızlandıkça su yüzeyi üzerindeki nemli hava uzaklaştırılır, yerini daha kuru hava alır; bu da buharlaşmayı artırır.\n\nDiğer seçenekler:\n- Bağıl nemin artması, havanın su buharına daha yakın doygun olmasına yol açar ve buharlaşmayı azaltır; bulutluluk artışı da güneşlenmeyi azaltarak buharlaşmayı düşürür.\n- Sıcaklığın azalması buharlaşmayı azaltır.\n- Yükseltinin artması genellikle sıcaklığın düşmesine neden olur; bu da buharlaşmayı azaltıcı yönde etki eder.\n\nBu nedenle en doğrudan artırıcı etki “sıcaklığın artması ve rüzgârın hızlanması”dır.",
+    "options": [
+      {
+        "text": "Sıcaklığın artması ve rüzgârın hızlanması",
+        "isCorrect": true
+      },
+      {
+        "text": "Bağıl nemin artması ve bulutluluğun artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Sıcaklığın azalması ve basıncın artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Deniz seviyesinden yükseltinin artması ve sıcaklığın azalması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Nem, Yağış ve Buharlaşma",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir ülkede son 5 yılda doğum oranı düşmüş, ortalama yaşam süresi artmış ve 65 yaş üstü nüfusun toplam nüfusa oranı belirgin şekilde yükselmiştir. Bu durumun aşağıdakilerden hangisini artırması en olasıdır?",
+    "explanation": "Doğum oranının düşmesi çocuk nüfusun payını azaltırken, yaşam süresinin artması yaşlı nüfusun payını yükseltir. 65+ nüfusun artması, çalışma çağındaki nüfusa (genellikle 15–64) göre bakıma muhtaç/çalışmayan nüfusun artması anlamına gelir. Bu da bağımlı nüfus oranını, özellikle yaşlı bağımlılık oranını yükseltir. Doğal nüfus artış hızı (doğumlar-ölümler) doğumların azalmasıyla genellikle düşer; okul çağındaki nüfus oranı artmaz, aksine azalması beklenir.",
+    "options": [
+      {
+        "text": "Okul çağındaki nüfus oranını",
+        "isCorrect": false
+      },
+      {
+        "text": "Bağımlı nüfus oranını (özellikle yaşlı bağımlılığı)",
+        "isCorrect": true
+      },
+      {
+        "text": "Doğal nüfus artış hızını",
+        "isCorrect": false
+      },
+      {
+        "text": "Çalışan nüfusun toplam nüfusa oranını",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Nüfus-Göç-Yerleşme",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir şehirde sanayi yatırımlarının artmasıyla iş olanakları çoğalmış ve kırsal alanlardan kente göç hızlanmıştır. Bu göçün şehirde aşağıdaki sonuçlardan hangisini doğrudan artırması beklenir?",
+    "explanation": "Sanayi yatırımları iş çekiciliği yaratarak kırdan kente göçü artırır. Kente gelen nüfusun barınma ihtiyacı yükseldiği için konut talebi artar; bu durum kira ve konut fiyatları üzerinde yukarı yönlü baskı oluşturur. Kişi başına düşen tarım arazisi şehirdeki göçle doğrudan artmaz; kırsal nüfus yoğunluğu göçle genellikle azalır; tarımda istihdam oranı ise kırdan kente göçle düşme eğilimindedir.",
+    "options": [
+      {
+        "text": "Kişi başına düşen tarım arazisi miktarını",
+        "isCorrect": false
+      },
+      {
+        "text": "Konut talebini ve kira fiyatları üzerindeki baskıyı",
+        "isCorrect": true
+      },
+      {
+        "text": "Kırsal nüfus yoğunluğunu",
+        "isCorrect": false
+      },
+      {
+        "text": "Tarım sektöründe istihdam oranını",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Nüfus-Göç-Yerleşme",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi, Türkiye’de iklim–bitki örtüsü–toprak ilişkisini doğru yansıtır?",
+    "explanation": "Karadeniz kıyılarında yıl boyunca yağış ve nem fazladır. Bu durum geniş yapraklı ormanların yaygın olmasını sağlar. Yağışın fazla olması, toprakta yıkanmayı artırır; bazların uzaklaşmasıyla toprak daha asitli özellik kazanır ve orman toprakları (yıkanmanın belirgin olduğu) gelişir. Diğer seçeneklerde iklim–bitki–toprak ilişkileri Türkiye gerçekleriyle uyuşmaz: İç Anadolu yarı kurak/karasal koşullarda bozkır yaygındır; laterit daha çok tropikal yağışlı iklimlerde görülür. Podzol soğuk-nemli iğne yapraklı orman kuşağıyla ilişkilidir, Akdeniz’de tipik değildir. Savan ve terra rossa ise Doğu Anadolu’nun soğuk yüksek koşullarını yansıtmaz; terra rossa daha çok Akdeniz ikliminde kireçtaşı üzerinde gelişir.",
+    "options": [
+      {
+        "text": "Karadeniz kıyıları: Nemli ılıman iklim – geniş yapraklı orman – yıkanmanın fazla olduğu asitli orman toprakları",
+        "isCorrect": true
+      },
+      {
+        "text": "İç Anadolu: Nemli iklim – sık orman – laterit topraklar",
+        "isCorrect": false
+      },
+      {
+        "text": "Akdeniz kıyıları: Soğuk karasal iklim – iğne yapraklı orman – podzol topraklar",
+        "isCorrect": false
+      },
+      {
+        "text": "Doğu Anadolu yüksekleri: Sıcak ve yağışlı iklim – savan – terra rossa",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Su – Toprak ve Bitkiler",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir havzada bitki örtüsünün tahrip edilmesi (ormanların kesilmesi) sonrasında aşağıdaki süreçlerden hangisinin artması en doğrudan beklenir?",
+    "explanation": "Bitki örtüsü yağışın bir kısmını yaprak ve dallarda tutarak (intersepsiyon) yağmur damlalarının toprağa doğrudan çarpmasını azaltır; kökler toprağı bağlar, organik madde (humus) toprağın yapısını iyileştirir ve sızmayı artırır. Bitki örtüsü tahrip edildiğinde bu koruyucu etkiler zayıflar: Toprak yüzeyi daha kolay kabuk bağlar, sızma azalır, yüzey akışı artar. Artan yüzey akışı, toprağın üst verimli kısmını taşır ve erozyonu hızlandırır. Bu nedenle en doğrudan artması beklenen süreç yüzey akışı ve erozyondur; diğer seçenekler bitki örtüsünün varlığıyla güçlenen süreçlerdir.",
+    "options": [
+      {
+        "text": "Yüzey akışı ve toprak erozyonu",
+        "isCorrect": true
+      },
+      {
+        "text": "Toprağın su tutma kapasitesi ve yer altı suyu beslenimi",
+        "isCorrect": false
+      },
+      {
+        "text": "İnfiltrasyon (sızma) ve humus birikimi",
+        "isCorrect": false
+      },
+      {
+        "text": "Bitki kökleriyle toprağın bağlanması ve agregatlaşma",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Su – Toprak ve Bitkiler",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki yer şekli–oluşum süreci eşleştirmelerinden hangisi Türkiye’de yaygın görülen örnekler açısından doğrudur?",
+    "explanation": "Falez (yalıyar), kıyılarda dalgaların kayalık kıyıyı aşındırmasıyla oluşan dik kıyı yamaçlarıdır. Türkiye’de özellikle Karadeniz ve Akdeniz kıyılarının bazı kesimlerinde dalga aşındırmasına bağlı falezler yaygındır. Diğer seçeneklerde süreçler yanlış verilmiştir: Kıyı oku dalga ve kıyı akıntılarının biriktirmesiyle oluşur; delta ovaları akarsuların denize taşıdığı alüvyonları biriktirmesiyle oluşur; peribacaları ise (Kapadokya’da olduğu gibi) farklı dirençteki kayaçların akarsu/sel suları ve rüzgâr aşındırmasıyla şekillenmesi sonucu ortaya çıkar.",
+    "options": [
+      {
+        "text": "Kıyı oku – Akarsuların yatağını derine aşındırması",
+        "isCorrect": false
+      },
+      {
+        "text": "Falez (yalıyar) – Dalga aşındırması",
+        "isCorrect": true
+      },
+      {
+        "text": "Delta ovası – Buzulların biriktirmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Peribacaları – Rüzgârın kıyıda biriktirmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Türkiye’nin Yer Şekilleri",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Türkiye’de dağların kıyıya paralel uzandığı Karadeniz ve Akdeniz kıyılarında aşağıdaki sonuçlardan hangisinin görülmesi daha olasıdır?",
+    "explanation": "Dağların kıyıya paralel uzanması, kıyıdan iç kesimlere doğru kısa mesafede yükseltinin hızla artmasına neden olur. Bu durum (1) ulaşımı zorlaştırır (geçitler önem kazanır), (2) deniz etkisinin iç kesimlere sokulmasını sınırlar ve (3) kıyı ile iç kesimler arasında sıcaklık ve yağış gibi iklim özelliklerinde belirgin farklılıklar oluşturur. Ayrıca kıyı ovaları genellikle dar kalır. Geniş tabanlı vadiler ve belirgin menderesler ise daha çok eğimin azaldığı, akarsuyun yan aşındırmasının arttığı alanlarda yaygındır.",
+    "options": [
+      {
+        "text": "Kıyı ile iç kesimler arasında ulaşımın daha kolay olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Kıyı ovalarının geniş alan kaplaması",
+        "isCorrect": false
+      },
+      {
+        "text": "Kısa mesafede yükseltinin hızla artması ve kıyı ile iç kesimler arasında iklim farkının belirginleşmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Akarsuların geniş tabanlı vadiler oluşturarak menderesler çizmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Türkiye’nin Yer Şekilleri",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki uluslararası ulaşım hatlarından hangisi, Akdeniz’i Kızıldeniz’e bağlayarak Avrupa ile Güney ve Doğu Asya arasındaki deniz yolu mesafesini belirgin biçimde kısaltır ve bu nedenle küresel ticarette stratejik bir boğaz/kanal niteliği taşır?",
+    "explanation": "Süveyş Kanalı, Akdeniz ile Kızıldeniz’i birbirine bağlayarak Avrupa limanları ile Hint Okyanusu/Asya arasındaki deniz ulaşımını Afrika’nın güneyini (Ümit Burnu) dolaşmadan mümkün kılar. Bu durum hem mesafeyi hem de zaman ve yakıt maliyetlerini azaltır; dolayısıyla uluslararası taşımacılıkta stratejik bir geçiş noktasıdır. Panama Kanalı Atlas Okyanusu ile Büyük Okyanus’u bağlar; Cebelitarık Akdeniz-Atlas geçişidir ancak kanal değil boğazdır; Bering Boğazı ise Asya-Kuzey Amerika arasında olup ana küresel ticaret rotalarının merkezinde değildir.",
+    "options": [
+      {
+        "text": "Süveyş Kanalı",
+        "isCorrect": true
+      },
+      {
+        "text": "Panama Kanalı",
+        "isCorrect": false
+      },
+      {
+        "text": "Cebelitarık Boğazı",
+        "isCorrect": false
+      },
+      {
+        "text": "Bering Boğazı",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Uluslararası Ulaşım Hatları",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi uluslararası ulaşım hatları açısından doğru bir ilişki kurar?",
+    "explanation": "Panama Kanalı, Orta Amerika’da yer alır ve Atlas Okyanusu (Karayip Denizi üzerinden) ile Büyük Okyanus’u birbirine bağlayarak gemilerin Güney Amerika’nın güneyini dolaşmadan iki okyanus arasında geçiş yapmasını sağlar. Süveyş Kanalı Akdeniz-Kızıldeniz bağlantısıdır; Karadeniz-Akdeniz geçişi İstanbul ve Çanakkale Boğazları ile sağlanır. Malakka Boğazı Güneydoğu Asya’da Hint Okyanusu ile Pasifik’e açılan deniz yollarını birbirine bağlayan kritik bir boğazdır; Akdeniz-Atlas bağlantısı ise Cebelitarık Boğazı ile olur. Cebelitarık, Akdeniz ile Atlas Okyanusu arasındadır; Hazar-Karadeniz arasında doğal bir boğaz geçişi yoktur.",
+    "options": [
+      {
+        "text": "Panama Kanalı — Atlas Okyanusu ile Büyük Okyanus arasında geçiş sağlar.",
+        "isCorrect": true
+      },
+      {
+        "text": "Süveyş Kanalı — Karadeniz ile Akdeniz arasında geçiş sağlar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Malakka Boğazı — Akdeniz ile Atlas Okyanusu arasında geçiş sağlar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Cebelitarık Boğazı — Hazar Denizi ile Karadeniz arasında geçiş sağlar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Uluslararası Ulaşım Hatları",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir belediye, kent merkezindeki yaz sıcaklıklarını azaltmak ve hava kalitesini iyileştirmek için aşağıdaki uygulamalardan hangisini önceliklendirmelidir?",
+    "explanation": "Doğru seçenek B’dir. Kentlerde ısı adası etkisi; asfalt, beton gibi ısıyı depolayan yüzeylerin artması ve bitki örtüsünün azalmasıyla güçlenir. Yeşil çatı ve ağaçlandırma gölgeleme ve evapotranspirasyon yoluyla sıcaklığı düşürür; geçirgen yüzeyler ise yağışın toprağa sızmasını artırarak yüzey sıcaklıklarını ve taşkın riskini azaltır. Ayrıca bitkiler partikül maddeyi tutarak hava kalitesine katkı sağlar. Diğer seçenekler (asfalt alanı artırma, koyu renk kaplama, yol genişletme) ısı depolamayı ve/veya araç kullanımını artırarak sıcaklık ve kirlilik sorunlarını büyütebilir.",
+    "options": [
+      {
+        "text": "Geniş asfalt otopark alanlarını artırmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Yeşil çatı, kent içi ağaçlandırma ve geçirgen yüzeyleri yaygınlaştırmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Bina dış cephelerinde koyu renkli kaplamaları teşvik etmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Trafiği hızlandırmak için yol genişletmelerini artırmak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Çevre ve Toplum",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi, bir bölgede çevresel riskin artmasına rağmen toplumsal kırılganlığın azalmasına en iyi örnektir?",
+    "explanation": "Doğru seçenek C’dir. Çevresel risk (ör. kuraklığın daha sık yaşanması) iklim değişikliği gibi nedenlerle artabilir; ancak toplumsal kırılganlık, uyum kapasitesi yükseltilerek azaltılabilir. Damla sulama su verimliliğini artırır, kuraklığa dayanıklı ürün seçimi tarımsal kayıpları azaltır, erken uyarı ve planlama ise hazırlık düzeyini yükseltir. Diğer seçenekler risk ve kırılganlığı birlikte artıran örneklerdir: taşkın ovasında plansız yapılaşma, depremde denetimsizlik ve kaçak yapılaşma, yangın riski varken anız yakma hem tehlikeyi hem de zarar görebilirliği büyütür.",
+    "options": [
+      {
+        "text": "Taşkın ovasında plansız yapılaşmanın artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Deprem bölgesinde yapı denetiminin zayıflaması ve kaçak yapılaşmanın yaygınlaşması",
+        "isCorrect": false
+      },
+      {
+        "text": "Kuraklık sıklığı artan bir havzada damla sulama, kuraklığa dayanıklı ürün ve erken uyarı sistemlerinin yaygınlaştırılması",
+        "isCorrect": true
+      },
+      {
+        "text": "Orman yangını riski yüksek alanda anız yakmanın sürmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Çevre ve Toplum",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki iklim özelliklerinden hangisi, Akdeniz ikliminin görüldüğü bir kıyı yerleşmesinde yaz aylarında orman yangını riskinin artmasının temel nedenini en iyi açıklar?",
+    "explanation": "Akdeniz ikliminde yazlar sıcak ve kuraktır. Yağışın yazın belirgin biçimde azalması, buharlaşmanın artması ve bitki örtüsünün (maki, kızılçam vb.) nem içeriğinin düşmesi yanıcılığı artırır. Bu nedenle yaz aylarında orman yangını riski yükselir. Diğer seçenekler Akdeniz ikliminin temel yağış-sıcaklık düzeniyle uyuşmaz (ör. yazın yağışlı olması) ya da yangın riskini doğrudan açıklamaz.",
+    "options": [
+      {
+        "text": "Yazların sıcak ve kurak geçmesi nedeniyle bitki örtüsünün neminin azalması",
+        "isCorrect": true
+      },
+      {
+        "text": "Yazların serin ve yağışlı geçmesi nedeniyle yıldırım sayısının artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Kışların çok soğuk geçmesi nedeniyle don olaylarının sıklaşması",
+        "isCorrect": false
+      },
+      {
+        "text": "Yıl boyunca yağışın düzenli dağılması nedeniyle otların hızlı büyümesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İklimler",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki yerlerden hangisinde yıllık sıcaklık farkının (en sıcak ay ortalaması − en soğuk ay ortalaması) daha büyük olması beklenir?",
+    "explanation": "Yıllık sıcaklık farkı, karasallığın arttığı yerlerde büyür. Denizler geç ısınıp geç soğuduğu için kıyılarda sıcaklıklar daha ılımlıdır ve yıllık sıcaklık farkı küçülür. Denizden uzak iç kesimlerde ise yazın daha fazla ısınma, kışın daha fazla soğuma görülür; bu da yıllık sıcaklık farkını artırır. Bu soruda kullanılan ilişki: Yıllık sıcaklık farkı = (en sıcak ay ortalaması) − (en soğuk ay ortalaması. )",
+    "options": [
+      {
+        "text": "Deniz etkisine açık, kıyıda yer alan bir şehir",
+        "isCorrect": false
+      },
+      {
+        "text": "Okyanus akıntılarının ılımanlaştırdığı bir kıyı bölgesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Denizden uzak, karasal etkilerin belirgin olduğu iç kesim yerleşmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Yıl boyunca bulutluluğun çok yüksek olduğu ekvatoral kuşak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İklimler",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki uygulamalardan hangisi, insanın doğal çevre üzerindeki etkisini azaltmaya yönelik sürdürülebilir bir arazi kullanımı örneğidir?",
+    "explanation": "Teraslama, özellikle eğimli arazilerde yüzey akışını yavaşlatarak toprağın taşınmasını (erozyonu) azaltır, suyun toprağa sızmasını artırır ve tarımsal üretimi daha sürdürülebilir hâle getirir. Diğer seçenekler (ormansızlaşma, taşkın ovasında yapılaşma, aşırı otlatma) doğal dengeyi bozarak erozyon, sel riski, biyolojik çeşitlilik kaybı ve toprak verimliliğinde azalma gibi olumsuz sonuçlara yol açar.",
+    "options": [
+      {
+        "text": "Eğimli yamaçlarda teraslama yaparak tarım alanı oluşturmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Orman alanlarını tarım arazisine dönüştürmek için geniş çaplı ağaç kesimi yapmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Akarsu yatağını daraltarak taşkın ovasında yoğun yapılaşmaya gitmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Meraları yıl boyunca aşırı otlatmaya açmak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İnsan ve Doğa",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir şehirde yaz aylarında sıcaklıkların çevre kırsal alanlara göre daha yüksek ölçülmesi (kentsel ısı adası) aşağıdakilerden hangisiyle en doğrudan ilişkilidir?",
+    "explanation": "Kentsel ısı adası, şehirlerde beton/asfalt gibi koyu renkli ve geçirimsiz yüzeylerin güneş enerjisini daha fazla soğurup depolaması, binaların rüzgârı keserek hava dolaşımını azaltması ve bitki örtüsünün azalmasıyla terleme (evapotranspirasyon) yoluyla serinletici etkinin zayıflaması sonucu ortaya çıkar. Enlem ve yükselti iklimi etkiler; ancak aynı şehir içinde kırsala göre sıcaklık farkını açıklayan temel mekanizma arazi örtüsü ve yapılaşma kaynaklı enerji dengesi değişimidir. Akarsu varlığı yerel serinletme sağlayabilir; fakat ısı adasının ana nedeni değildir.",
+    "options": [
+      {
+        "text": "Beton ve asfalt gibi yüzeylerin ısıyı depolaması ve yeşil alanların azalması",
+        "isCorrect": true
+      },
+      {
+        "text": "Şehrin deniz seviyesinden yüksekliğinin artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Şehirdeki enlem değerinin değişmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Şehir çevresinde akarsu sayısının fazla olması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İnsan ve Doğa",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki olaylardan hangisi doğrudan iç kuvvetlerin (tektonik hareketlerin) etkisiyle oluşur?",
+    "explanation": "İç kuvvetler; orojenez (dağ oluşumu), epirojenez (kıta yükselip-alçalması), volkanizma ve depremler gibi yer kabuğunun iç dinamikleriyle ilişkilidir. Kıvrım dağları, levha hareketleri sonucu sıkışma kuvvetlerinin tortul tabakaları kıvırmasıyla oluşur ve bu süreç doğrudan tektonik (iç) kuvvetlerin ürünüdür. Diğer seçenekler dış kuvvetlere örnektir: falez dalga aşındırmasıyla, menderes akarsu aşındırma-biriktirmesiyle, kumullar rüzgâr biriktirmesiyle oluşur.",
+    "options": [
+      {
+        "text": "Kıyılarda falez (yalıyar) oluşumu",
+        "isCorrect": false
+      },
+      {
+        "text": "Akarsuların menderes oluşturması",
+        "isCorrect": false
+      },
+      {
+        "text": "Kıvrım dağlarının oluşması",
+        "isCorrect": true
+      },
+      {
+        "text": "Rüzgârın kumulları biriktirmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İç Kuvvetler / Dış Kuvvetler",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir akarsuyun denize döküldüğü yerde eğimin azalmasıyla taşıma gücü düşmekte ve birikme artmaktadır. Bu koşullarda aşağıdaki yer şekillerinden hangisinin oluşması beklenir?",
+    "explanation": "Akarsuların taşıma gücü; akım hızı ve eğimle yakından ilişkilidir. Akarsu denize yaklaştığında eğim azalır, hız düşer ve taşınan alüvyonlar birikmeye başlar. Bu birikme, akarsuyun ağız kısmında delta ovası oluşumunu destekler (özellikle kıyıda sığ deniz ve zayıf dalga/akıntı koşullarında). Kanyon vadi güçlü aşındırmanın (yüksek eğim/enerji) ürünüdür; sirk çanağı buzulların aşındırmasıyla; peribacaları ise sel suları ve rüzgârın farklı dirençteki kayaçları aşındırmasıyla oluşur.",
+    "options": [
+      {
+        "text": "Delta ovası",
+        "isCorrect": true
+      },
+      {
+        "text": "Kanyon vadi",
+        "isCorrect": false
+      },
+      {
+        "text": "Sirk çanağı",
+        "isCorrect": false
+      },
+      {
+        "text": "Peribacaları",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İç Kuvvetler / Dış Kuvvetler",
+    "difficulty": "Medium",
+    "subject": "COĞRAFYA"
+  }
+]

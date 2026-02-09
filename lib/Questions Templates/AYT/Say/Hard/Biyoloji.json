@@ -1,0 +1,1271 @@
+[
+  {
+    "text": "Bir araştırmacı, bir bitkinin yaprağında fotosentez hızını artırmak için iki farklı müdahale planlıyor: (I) Stomaların daha uzun süre açık kalmasını sağlayacak bir düzenleme, (II) Ksilemde su taşınımını artıracak bir düzenleme. Ancak bitki, sıcak ve kuru bir ortamda yetiştiriliyor. Bu koşullarda, fotosentez hızını sürdürülebilir biçimde artırmak için en kritik sınırlayıcı etken aşağıdakilerden hangisidir?",
+    "explanation": "Sıcak ve kuru koşullarda bitkiler su kaybını azaltmak için stomalarını kapatma eğilimindedir. Stomalar açık kaldığında CO₂ alımı artabilir; ancak aynı anda transpirasyon (su buharı kaybı) da artar. Ortam kuru ve sıcak olduğunda bu su kaybı hızlanır, yaprak su potansiyeli düşer, turgor azalır ve stomalar kapanmaya zorlanır. Ayrıca su stresi, fotosentez enzimlerinin çalışmasını ve kloroplast içi süreçleri dolaylı olarak olumsuz etkileyebilir. Bu nedenle sürdürülebilir fotosentez artışı için kritik sınırlayıcı etken su dengesidir: su kaybı kontrol edilemezse stomaların açık tutulması kısa vadede CO₂ alımını artırsa bile uzun vadede fotosentez hızını düşürür. Ksilem taşınımının artırılması su teminini iyileştirebilir; fakat ortamın buharlaştırıcı gücü yüksekse (sıcak-kuru), su kaybı yine temel sınırlayıcı olmaya devam eder.",
+    "options": [
+      {
+        "text": "Stomaların uzun süre açık kalması, CO₂ alımını artırırken transpirasyonu da artıracağı için su kaybı kritik sınırlayıcıdır; su dengesi bozulursa fotosentez düşer.",
+        "isCorrect": true
+      },
+      {
+        "text": "Ksilemde su taşınımı artsa bile CO₂ alımı stomalardan bağımsızdır; bu nedenle stomaların kapanması fotosentezi etkilemez.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sıcak ve kuru ortamda fotosentezi sınırlayan temel etken ışık şiddetidir; su ve stomalar ikincil önemdedir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Stomaların açık kalması yalnızca O₂ çıkışını etkiler; CO₂ alımı mezofilden difüzyonla gerçekleştiği için stomaların rolü yoktur.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Bitki Biyolojisi",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir bitkide floem taşınımının (basınç-akış hipotezi) doğru işleyebilmesi için kaynak (source) ve havuz (sink) dokular arasında ozmotik ve basınç gradyentleri oluşmalıdır. Aşağıdaki deneysel müdahalelerden hangisi, floemde kaynak bölgeden havuz bölgeye doğru taşınımı en doğrudan şekilde azaltır?",
+    "explanation": "Basınç-akış (Münch) hipotezine göre floem taşınımı şu mantıkla işler: (1) Kaynak dokuda (genellikle olgun yaprak) sakkaroz, arkadaş hücreleri ve kalburlu borulara aktif olarak yüklenir. Bu yükleme floemde çözünen madde derişimini artırır, su potansiyelini düşürür. (2) Ksilemden floeme su osmozla girer ve turgor basıncı yükselir. (3) Oluşan yüksek turgor basıncı, floem özsuyunu havuz dokulara doğru iter. (4) Havuzda sakkaroz boşaltılır; floemde çözünen madde azalır, su potansiyeli yükselir, su tekrar ksileme döner ve basınç düşer.\nBu mekanizmanın başlatıcı ve kritik adımı kaynakta sakkarozun floeme yüklenmesidir. H⁺/sakkaroz simporterlerinin inhibisyonu, sakkaroz yüklenmesini azaltır; böylece floemde ozmotik çekim azalır, ksilemden su girişi ve turgor basıncı düşer, kaynak-havuz arasındaki basınç gradyenti zayıflar ve taşınım doğrudan azalır. Diğer seçenekler floem basınç gradyentini bu kadar doğrudan hedeflemez: ksilem lignifikasyonu floem yüklemesini çözmez; havuzda nişasta sentezinin artması genellikle havuz gücünü artırarak boşaltımı destekleyebilir; klorofil artışı ise fotosentez kapasitesini etkileyebilir ama floem yükleme basamağını doğrudan bloke etmez.",
+    "options": [
+      {
+        "text": "Kaynak yapraklarda sakkarozun arkadaş hücrelerine aktif yüklenmesini sağlayan H⁺/sakkaroz simporterlerinin inhibe edilmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Ksilemde lignin birikiminin artırılmasıyla suyun daha hızlı taşınmasının sağlanması",
+        "isCorrect": false
+      },
+      {
+        "text": "Havuz dokuda (ör. kök ucu) nişasta sentezinin artırılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Yaprak mezofilinde klorofil miktarının artırılması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Bitki Biyolojisi",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir gölde tarımsal gübre kaynaklı nitrat ve fosfat artışı sonrası aşağıdaki gözlemler yapılmıştır: (I) Fitoplankton patlaması, (II) Suda çözünmüş oksijenin özellikle geceleri belirgin azalması, (III) Dipte ayrıştırıcıların etkinliğinin artması, (IV) Balık ölümlerinin artması. Bu olaylar zincirini ekosistem enerji akışı ve madde döngüsü açısından en iyi açıklayan değerlendirme hangisidir?",
+    "explanation": "Gübrelerle suya taşınan nitrat ve fosfat, tatlı su ekosistemlerinde çoğu zaman sınırlayıcı besin elementleridir. Bu besinlerin artması fitoplankton (üreticiler) biyokütlesini hızla artırarak ötrofikasyona neden olur (I). Alg patlaması sonrası alglerin önemli bir kısmı ölür ve organik madde olarak dibe çöker. Ayrıştırıcılar (bakteri ve mantarlar) bu organik maddeyi parçalamak için yoğun solunum yapar; solunum O2 tüketir ve CO2 üretir. Özellikle geceleri fotosentez durduğu için (ışık yok), tüm canlıların solunumu baskın hale gelir ve çözünmüş oksijen daha da düşer (II). Artan organik madde ayrıştırıcı etkinliğini yükseltir (III) ve bunun sonucu hipoksi/anoksi gelişebilir. Oksijen yetersizliği balıklar gibi yüksek oksijen gereksinimli canlılarda stres ve ölümlere yol açar (IV). Bu zincir, enerji akışının (enerji her trofik düzeyde ısı olarak kaybolur) yanında madde döngüsünün (besin elementlerinin üreticilerce alınması, organik maddeye dönüşmesi ve ayrıştırıcılarla tekrar inorganik forma dönmesi) ekosistem dengesini nasıl etkilediğini gösterir.",
+    "options": [
+      {
+        "text": "Üreticilerin artması, ekosisteme giren enerji miktarını artırır; bu nedenle tüketicilerde oksijen üretimi artar ve balık ölümleri azalır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ötrofikasyonla artan birincil üretim kısa vadede biyokütleyi artırır; ancak ölen alglerin ayrıştırılması sırasında ayrıştırıcıların solunumu çözünmüş oksijeni tüketerek hipoksiye yol açar ve balık ölümlerini artırır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Nitrat ve fosfat artışı yalnızca tüketicileri etkiler; üreticiler sınırlayıcı faktörlerden bağımsız olduğu için alg patlaması beklenmez.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ayrıştırıcıların artması çözünmüş oksijeni yükseltir; çünkü ayrıştırma fotosentezle aynı yönde oksijen üretir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Canlılar ve Çevre",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir ekosistemde biyokütle piramidi aşağıdaki gibidir: Üreticiler 1200 kg, birincil tüketiciler 180 kg, ikincil tüketiciler 24 kg, üçüncül tüketiciler 2,4 kg. Bu verilere göre enerji aktarım verimliliği ve trofik düzeyler arası kayıplar hakkında en tutarlı yorum hangisidir?",
+    "explanation": "Trofik düzeyler arasında enerji aktarımı sınırlıdır; enerjinin önemli kısmı solunumla ısı olarak kaybolur, bir kısmı sindirilemeyen/atık maddelerle sistemden çıkar. Verilen biyokütleler yaklaşık 10 katlık azalmayı gösterir: 1200 → 180 (yaklaşık 6,7 kat), 180 → 24 (7,5 kat), 24 → 2,4 (10 kat). Bu, genel olarak ekolojide sık kullanılan “%10 kuralı” ile uyumludur (yaklaşık değerler). Aktarım verimliliği formülü: Verimlilik (%) = (Bir üst trofik düzey biyokütlesi / Bir alt trofik düzey biyokütlesi) × 100. Hesaplanırsa: Üretici→Birincil: (180/1200)×100 = %15; Birincil→İkincil: (24/180)×100 = %13,3; İkincil→Üçüncül: (2,4/24)×100 = %10. Değerler %10–15 bandında olup üst düzeylere çıkıldıkça kullanılabilir enerji ve dolayısıyla biyokütlenin hızla azaldığını destekler. Seçenek A, bu genel eğilimi doğru yorumlar; B ise “verimlilik artar” sonucunu çıkararak hatalı genelleme yapar.",
+    "options": [
+      {
+        "text": "Her trofik geçişte biyokütle yaklaşık 10 kat azalmakta; bu durum enerji aktarım verimliliğinin yaklaşık %10 olduğunu ve üst düzeylere çıkıldıkça kullanılabilir enerjinin hızla azaldığını gösterir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Üreticiden birincil tüketiciye aktarım verimliliği %15, birincilden ikincile %13,3 ve ikincilden üçüncüle %10’dur; bu nedenle verimlilik trofik düzey yükseldikçe artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Biyokütle piramidindeki azalma, yalnızca birey sayısının azalmasından kaynaklanır; enerji kaybı ile ilişkili değildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Üçüncül tüketicilerin biyokütlesi düşük olduğuna göre, bu ekosistemde üreticilerin fotosentez yapmadığı ve enerjinin dışarıdan geldiği söylenebilir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Canlılar ve Çevre",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir hücrede mitokondri iç zarındaki elektron taşıma zinciri (ETZ) çalışırken iç zar protonlara (H+) geçirimsizdir ve ATP sentaz sağlamdır. Aşağıdaki deneysel müdahalelerden hangisi oksijen tüketimi devam ederken ATP üretimini belirgin biçimde azaltır?",
+    "explanation": "Oksidatif fosforilasyonda ETZ elektronları oksijene aktarırken protonları matriksten zarlar arası boşluğa pompalar ve böylece proton itici kuvvet (Δp) oluşur. ATP sentaz bu gradyanı kullanarak ADP + Pi → ATP sentezler. Ayırıcı (uncoupler) maddeler iç zarı H+ iyonlarına geçirgen hâle getirerek proton gradyanını \"kısa devre\" eder; protonlar ATP sentazdan geçmeden matrikse döner. Bu durumda ETZ elektron akışı ve dolayısıyla oksijen tüketimi devam edebilir (hatta artabilir), ancak Δp azaldığı için ATP sentazın ATP üretimi belirgin biçimde düşer. Diğer seçenekler (ADP/Pi, NADH, pirüvat artışı) genellikle ETZ ve ATP üretimini destekler; gradyanı ortadan kaldırmaz.",
+    "options": [
+      {
+        "text": "İç zarı H+ iyonlarına geçirgen yapan bir ayırıcı (uncoupler) eklemek",
+        "isCorrect": true
+      },
+      {
+        "text": "ADP ve inorganik fosfat (Pi) derişimini artırmak",
+        "isCorrect": false
+      },
+      {
+        "text": "NADH miktarını artırmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Mitokondri matriksine daha fazla pirüvat taşınmasını sağlamak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Canlılık ve Enerji",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir hücrede glikoliz, pirüvat oksidasyonu ve Krebs döngüsü normal çalışmaktadır. Ancak mitokondri iç zarında NADH dehidrogenaz (Kompleks I) tamamen inhibe edilmiştir; buna karşın Kompleks II, III, IV ve ATP sentaz çalışır durumdadır. Hücre, elektronları FADH2 üzerinden ETZ’ye aktarabilecek bir substratı (ör. süksinat) bolca sağlayabiliyor. Bu koşullarda aşağıdaki çıkarımlardan hangisi en doğrudur?",
+    "explanation": "Kompleks I inhibe edilince NADH elektronlarını ubikinona aktaramaz; bu nedenle NADH kaynaklı elektron akışı kesilir. Ancak Kompleks II (süksinat dehidrogenaz) FADH2’den elektronları ubikinona aktarabildiği için ETZ’ye alternatif giriş devam eder. Elektronlar Kompleks III ve IV üzerinden oksijene taşınır; dolayısıyla oksijen tüketimi tamamen durmaz. Proton pompalanması Kompleks I, III ve IV’te gerçekleşir; Kompleks I devre dışı kaldığında pompalanan proton sayısı azalır, proton itici kuvvet daha düşük olur ve ATP sentaz daha az ATP üretir. Bu yüzden oksijen tüketimi ve ATP üretimi sürse de toplam ATP verimi düşer. Ayrıca NADH’nın ETZ’ye girememesi, NAD+ yenilenmesini zorlaştırarak Krebs döngüsü ve pirüvat oksidasyonunu dolaylı olarak da sınırlayabilir; bu da verimi daha da azaltabilir.",
+    "options": [
+      {
+        "text": "Oksijen tüketimi tamamen durur; çünkü ETZ’ye elektron girişi yalnızca NADH ile olur.",
+        "isCorrect": false
+      },
+      {
+        "text": "ATP üretimi tamamen durur; çünkü proton pompalanması yalnızca Kompleks I’de gerçekleşir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Oksijen tüketimi ve ATP üretimi devam eder; ancak NADH kaynaklı elektron girişi engellendiği için toplam ATP verimi azalır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Krebs döngüsü hızlanır ve toplam ATP verimi artar; çünkü Kompleks I inhibisyonu NADH birikimini önler.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Canlılık ve Enerji",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir öğrencinin uyluk kemiğinde (femur) epifiz plağı (büyüme kıkırdağı) erken yaşta hasar görmüş ve bu bölgede kemikleşme hızlanmıştır. Aynı öğrencide D vitamini eksikliği de saptanmıştır. Bu iki durumun birlikte, uzun kemikte boyca uzama ve kemik dokunun mineralizasyonu üzerindeki en olası birleşik etkisi aşağıdakilerden hangisidir?",
+    "explanation": "Uzun kemiklerin boyca uzaması epifiz plağındaki kıkırdak hücrelerinin (kondrositlerin) çoğalması ve ardından bu kıkırdak dokunun kemik dokuya dönüşmesiyle gerçekleşir. Epifiz plağının erken hasarı ve erken kemikleşmesi, büyüme plağının daha erken kapanmasına yol açarak boyca uzamayı azaltır. D vitamini, bağırsaktan kalsiyum ve fosfat emilimini artırarak kemik dokunun mineralizasyonunda kritik rol oynar. D vitamini eksikliğinde kalsiyum-fosfat dengesi bozulur, hidroksiapatit birikimi azalır ve kemik mineralizasyonu düşer (çocukta raşitizm eğilimi). Bu nedenle birleşik etki: boyca uzama azalır + mineralizasyon azalır.",
+    "options": [
+      {
+        "text": "Boyca uzama artar; mineralizasyon artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Boyca uzama azalır; mineralizasyon azalır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Boyca uzama azalır; mineralizasyon artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Boyca uzama değişmez; mineralizasyon azalır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Destek ve Hareket Sistemi",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdaki olaylardan hangisi, iskelet kasında kasılmanın başlatılmasında ve sürdürülmesinde gerçekleşen süreçlerin doğru bir neden-sonuç zincirini en iyi ifade eder?",
+    "explanation": "İskelet kasında kasılma, nöromüsküler kavşakta motor nörondan asetilkolin (ACh) salınmasıyla başlar. ACh, kas hücresi zarında (sarkolemma) depolarizasyona yol açar; uyarı T-tübüller üzerinden iletilir ve sarkoplazmik retikulumdan (SR) Ca2+ salınmasını tetikler. Ca2+ troponin C’ye bağlanınca troponin-tropomiyozin kompleksi yer değiştirir; tropomiyozin aktin üzerindeki miyozin bağlanma bölgelerini açığa çıkarır. Böylece miyozin başları (ATP hidroliziyle enerji kazanmış durumda) aktine bağlanır ve güç vuruşu ile filamentler kayar. Yanlış seçeneklerde Ca2+’un yanlış proteine bağlanması (tropomiyozin), SR’nin Ca2+ salmak yerine depolaması, ATP hidrolizi olmadan çapraz köprü kurulması veya Ca2+’un geri pompalanmasının kasılmayı sürdürmesi gibi biyolojik olarak hatalı ilişkiler verilmiştir.",
+    "options": [
+      {
+        "text": "Asetilkolin sinaptik aralığa salınır → sarkoplazmik retikulumdan Ca2+ salınır → Ca2+ troponine bağlanır → tropomiyozin aktin üzerindeki bağlanma bölgelerinden çekilir → miyozin başları aktine bağlanır ve güç vuruşu gerçekleşir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Asetilkolin sinaptik aralığa salınır → Ca2+ troponine bağlanır → sarkoplazmik retikulum Ca2+ depolarını artırır → tropomiyozin aktin bağlanma bölgelerini kapatır → kasılma başlar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Motor nöron uyarılır → T-tübüller depolarize olur → miyozin başları ATP’yi ADP+Pi’ye hidroliz etmeden aktine bağlanır → Ca2+ sarkoplazmaya geri pompalanır → kasılma sürer.",
+        "isCorrect": false
+      },
+      {
+        "text": "Asetilkolin sinaptik aralığa salınır → sarkoplazmik retikulumdan Ca2+ salınır → Ca2+ tropomiyozine bağlanır → aktin-miyozin köprüleri ayrılır → kasılma kuvveti artar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Destek ve Hareket Sistemi",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdaki olaylardan hangisi, inflamasyon (iltihap) sürecinde lökositlerin kılcal damardan dokuya geçişini (diapedez) ve hedef bölgeye yönelimini (kemotaksi) en doğru şekilde açıklar?",
+    "explanation": "İnflamasyonun erken evresinde mast hücrelerinden salınan histamin ve benzeri mediyatörler kılcal damarların genişlemesine (vazodilatasyon) ve geçirgenliğinin artmasına yol açar. Bu durum plazma proteinlerinin ve lökositlerin damar dışına çıkmasını kolaylaştırır. Ayrıca endotel hücrelerinde selektin/integrin gibi adezyon moleküllerinin ekspresyonu artar; lökositler önce damar duvarına tutunur (margination/rolling/adezyon) ardından damar duvarından geçerek (diapedez) dokuya çıkar. Dokuya çıkan lökositler, hasarlı hücrelerden, bakterilerden veya kompleman ürünlerinden kaynaklanan kemotaktik maddelerin (ör. C5a, bazı sitokinler) yoğunluk gradyanını izleyerek hedef bölgeye yönelir (kemotaksi). Diğer seçeneklerde eritrositlerin fagositoz yapması gibi biyolojik olarak yanlış ifadeler veya pıhtının lökosit göçünü açıklamaması gibi hatalar vardır.",
+    "options": [
+      {
+        "text": "Histamin salınımı ile kılcal damar geçirgenliği artar; endotel hücrelerinde adezyon molekülleri artar; lökositler damar dışına çıkar ve kemotaktik maddelerin yoğun olduğu bölgeye doğru hareket eder.",
+        "isCorrect": true
+      },
+      {
+        "text": "Fibrinojenin fibrine dönüşmesiyle pıhtı oluşur; pıhtı lökositleri damar içinde tutar; lökositler kemotaksi ile damar içinde enfeksiyon bölgesine ilerler.",
+        "isCorrect": false
+      },
+      {
+        "text": "Antikorlar patojene bağlanır; eritrositler fagositoz yaparak patojeni yok eder; ardından lökositler diapedez ile dokuya geçer.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kompleman sistemi yalnızca virüsleri parçalar; damar geçirgenliği azalır; lökositler dokuya geçemediği için kemotaksi gerçekleşmez.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dolaşım ve Bağışıklık Sistemi",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir bireye A antijenine sahip eritrositler (A grubu kan) yanlışlıkla verilmiştir. Alıcının plazmasında anti-A antikorları bulunduğu biliniyor. Bu durumda aşağıdaki olay dizilerinden hangisi hem dolaşım hem bağışıklık sistemi açısından en olası ve doğru sonuçları birlikte açıklar?",
+    "explanation": "ABO uyuşmazlığında alıcının plazmasındaki doğal (çoğunlukla IgM) anti-A antikorları, verilen A antijenli eritrositlerin yüzeyine hızla bağlanır. IgM, kompleman sistemini güçlü biçimde aktive eder; bu da intravasküler hemolize (eritrositlerin damar içinde parçalanması) ve aglütinasyona (eritrositlerin kümelenmesi) yol açabilir. Aglütinasyon ve hemoliz, mikrodolaşımda tıkanma, hipotansiyon ve şok gibi ciddi dolaşım sorunlarını tetikleyebilir. Hemoliz sonucu açığa çıkan hemoglobin böbrek tübüllerinde hasara yol açarak akut böbrek yetmezliği riskini artırabilir. Yanlış seçeneklerde antikor üretiminin T lenfositlerine bağlanması (antikorları B hücreleri/plazma hücreleri üretir), komplemanın devreye girmeyeceği iddiası veya ABO antijenlerinin eritrositlerde bulunmadığı gibi hatalı bilgiler yer alır.",
+    "options": [
+      {
+        "text": "Anti-A antikorları eritrositlere bağlanır; kompleman aktivasyonu ile hemoliz ve aglütinasyon gelişir; serbest hemoglobin böbrekleri zorlayabilir ve dolaşımda tıkanma/şok riski artar.",
+        "isCorrect": true
+      },
+      {
+        "text": "Anti-A antikorları yalnızca T lenfositleri tarafından üretilir; bu nedenle reaksiyon gecikir ve ilk olarak hücresel bağışıklıkla eritrositler apoptoza zorlanır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Anti-A antikorları eritrositlere bağlansa bile kompleman devreye girmez; eritrositler yalnızca dalakta yavaşça parçalanır ve akut dolaşım etkisi beklenmez.",
+        "isCorrect": false
+      },
+      {
+        "text": "Anti-A antikorları eritrositleri tanımaz; çünkü ABO antijenleri yalnızca lökositlerde bulunur; bu yüzden transfüzyon reaksiyonu oluşmaz.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dolaşım ve Bağışıklık Sistemi",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdaki olay dizilerinden hangisi, gözde uzak bir cismin net görülmesi (akomodasyon) sırasında gerçekleşen değişimleri doğru sırayla ve doğru yönde verir?",
+    "explanation": "Uzak cisimlere bakarken gözün kırma gücünün azalması gerekir. Bu durumda siliyer kaslar gevşer. Siliyer kasların gevşemesi, zonula (askı) liflerinin gerilmesine yol açar. Zonula lifleri gerilince mercek çekilerek daha yassı (ince) hale gelir ve merceğin kırma gücü azalır. Yakına bakmada ise bunun tersi olur: siliyer kaslar kasılır, zonula lifleri gevşer, mercek küreselleşir ve kırma gücü artar. Bu soru, akomodasyon mekanizmasındaki neden-sonuç ilişkisini ve yön bilgisini ölçer.",
+    "options": [
+      {
+        "text": "Siliyer kaslar kasılır → zonula lifleri gevşer → mercek daha küresel olur → kırma gücü artar",
+        "isCorrect": false
+      },
+      {
+        "text": "Siliyer kaslar gevşer → zonula lifleri gerilir → mercek daha yassılaşır → kırma gücü azalır",
+        "isCorrect": true
+      },
+      {
+        "text": "Siliyer kaslar kasılır → zonula lifleri gerilir → mercek daha yassılaşır → kırma gücü azalır",
+        "isCorrect": false
+      },
+      {
+        "text": "Siliyer kaslar gevşer → zonula lifleri gevşer → mercek daha küresel olur → kırma gücü artar",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Duyu Organları",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir öğrenci, işitme kaybının hangi basamakta oluştuğunu ayırt etmek için aşağıdaki iki bulguyu değerlendiriyor: (I) Rinne testinde kemik yolu ile işitme, hava yolu ile işitmeden daha uzun sürüyor. (II) Weber testinde ses, şikâyet edilen kulağa doğru lateralize oluyor. Bu iki bulgu birlikte değerlendirildiğinde en olası durum aşağıdakilerden hangisidir?",
+    "explanation": "Rinne testinde normalde hava yolu (AC) kemik yolundan (BC) daha uzundur (AC > BC). Eğer kemik yolu daha uzun çıkıyorsa (BC > AC), bu bulgu iletim tipi işitme kaybını düşündürür; çünkü dış/orta kulaktaki iletim bozukluğu hava yolu ile gelen sesin iletimini daha çok azaltır. Weber testinde iletim tipi kayıpta ses, kaybın olduğu kulağa lateralize olur (çevresel gürültü azalır ve kemik iletimi göreceli olarak daha baskın algılanır). Sensörinöral kayıpta ise ses sağlam kulağa lateralize olur. Bu nedenle (I) ve (II) birlikte, şikâyet edilen kulakta iletim tipi işitme kaybı ile en uyumludur. Bu soru, test bulgularını sentezleyerek lezyon yerini değerlendirmeyi ölçer.",
+    "options": [
+      {
+        "text": "Şikâyet edilen kulakta iletim tipi işitme kaybı (dış/orta kulak kaynaklı)",
+        "isCorrect": true
+      },
+      {
+        "text": "Şikâyet edilen kulakta sensörinöral işitme kaybı (iç kulak/işitme siniri kaynaklı)",
+        "isCorrect": false
+      },
+      {
+        "text": "Karşı kulakta iletim tipi işitme kaybı",
+        "isCorrect": false
+      },
+      {
+        "text": "Her iki kulakta eşit derecede sensörinöral işitme kaybı",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Duyu Organları",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Hipofiz ön lobundan salgılanan ACTH’nin hedef dokusu ve bu hedef dokudan salgılanan temel hormon(lar) dikkate alındığında, aşağıdaki senaryolardan hangisi primer adrenal yetmezlik (Addison hastalığı) ile en iyi uyumludur?",
+    "explanation": "ACTH (adrenokortikotropik hormon) hipofiz ön lobundan salgılanır ve böbreküstü bezinin korteksini uyararak başta kortizol (ayrıca adrenal androjenler; zona glomeruloza aldosteron daha çok RAAS ile kontrol edilir) salgısını artırır. Primer adrenal yetmezlikte sorun böbreküstü korteksindedir; bu nedenle kortizol üretimi azalır. Negatif geri bildirim zayıfladığı için hipofiz daha fazla ACTH salgılar (ACTH yükselir). ACTH’nin öncülü POMC’den aynı zamanda MSH (melanosit uyarıcı hormon) türevleri oluşabildiğinden ACTH artışı hiperpigmentasyona yol açabilir. Bu nedenle “kortizol düşük + ACTH yüksek + hiperpigmentasyon” primer adrenal yetmezlik ile en uyumlu tablodur. Sekonder (hipofizer) yetmezlikte ise ACTH düşük olacağından hiperpigmentasyon beklenmez.",
+    "options": [
+      {
+        "text": "Kortizol düşük, ACTH yüksek; hiperpigmentasyon görülebilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Kortizol yüksek, ACTH düşük; hiperpigmentasyon belirgindir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kortizol düşük, ACTH düşük; hiperpigmentasyon belirgindir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kortizol normal, ACTH normal; hiperpigmentasyon belirgindir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Endokrin Sistem",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir öğrencinin tiroit hormonlarının düzenlenmesini değerlendirmek için yaptığı deneyde, sağlıklı bir bireye dışarıdan yüksek doz T3 verilmiştir. Birkaç gün sonra hipotalamus-hipofiz-tiroit ekseninde beklenen değişiklikler aşağıdakilerden hangisidir?",
+    "explanation": "Tiroit ekseni şu şekilde işler: Hipotalamus TRH salgılar → hipofiz ön lobu TSH salgılar → tiroit bezi T3/T4 üretir. T3 ve T4 hem hipofizde TSH salgısını hem de hipotalamusta TRH salgısını negatif geri bildirimle baskılar. Dışarıdan yüksek doz T3 verilmesi, kanda tiroit hormonu düzeyini artırır ve bu artış hipotalamus ile hipofizi baskılar: TRH azalır, TSH azalır. TSH tiroit bezinin temel uyarıcısı olduğundan, TSH düşüşü tiroit bezinin endojen (kendi) T3/T4 üretimini azaltır. Bu soru, öğrencinin yalnızca “hangi hormon artar/azalır” bilgisini değil, eksen boyunca nedensel zinciri ve negatif geri bildirimin sonucunu birlikte kurmasını gerektirir.",
+    "options": [
+      {
+        "text": "TRH azalır, TSH azalır, tiroit bezinin endojen T3/T4 üretimi azalır.",
+        "isCorrect": true
+      },
+      {
+        "text": "TRH artar, TSH artar, tiroit bezinin endojen T3/T4 üretimi artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "TRH azalır, TSH artar, tiroit bezinin endojen T3/T4 üretimi artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "TRH artar, TSH azalır, tiroit bezinin endojen T3/T4 üretimi değişmez.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Endokrin Sistem",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdaki deney düzeneğinde, aynı türden sağlıklı iki su bitkisi (Elodea) eşit ışık şiddetinde tutuluyor. Kap I: Su + NaHCO3 (karbonat) eklenmiş. Kap II: Su (ekleme yok). Her iki kapta da sıcaklık, pH ve ışık şiddeti sabit tutuluyor. Belirli bir süre sonra kaplarda biriken O2 miktarı ölçülüyor. Bu deneyden elde edilecek en güçlü çıkarım aşağıdakilerden hangisidir?",
+    "explanation": "NaHCO3 suda çözündüğünde HCO3−/CO2 dengesini CO2 yönünde destekleyerek bitkinin kullanabileceği inorganik karbonu artırır. Fotosentezde O2, ışık reaksiyonlarında suyun fotoliziyle oluşur; ancak ışık reaksiyonlarının sürdürülebilmesi için NADP+ ve ADP’nin yeniden sağlanması gerekir. Bu da Calvin döngüsünün (karanlık reaksiyonlar) CO2’yi bağlayıp NADPH ve ATP’yi tüketmesine bağlıdır. CO2 sınırlayıcı olduğunda Calvin döngüsü yavaşlar, NADP+ yenilenmesi azalır ve ışık reaksiyonlarının hızı dolaylı olarak düşebilir. NaHCO3 eklenmesi CO2 sınırlamasını azaltır, Calvin döngüsü hızlanır, NADP+ daha hızlı yenilenir ve ışık reaksiyonları daha yüksek hızda çalışarak daha fazla O2 birikimine yol açar. Diğer seçenekler: (A) NaHCO3 su fotolizini doğrudan katalizlemez. (C) Kısa süreli deneyde klorofil sentezi temel belirleyici değildir. (D) O2 birikimi, solunumun baskılanmasından çok fotosentez hızındaki artışla açıklanır; ayrıca deneyde solunumu seçici baskılayan bir değişken yoktur.",
+    "options": [
+      {
+        "text": "NaHCO3 eklenmesi, ışık reaksiyonlarında suyun fotolizini hızlandırdığı için O2 üretimini artırır.",
+        "isCorrect": false
+      },
+      {
+        "text": "NaHCO3 eklenmesi, Calvin döngüsünde kullanılabilir CO2 miktarını artırarak net fotosentez hızını yükseltir ve O2 birikimini artırır.",
+        "isCorrect": true
+      },
+      {
+        "text": "NaHCO3 eklenmesi, klorofil sentezini artırdığı için ışık soğurumu artar ve O2 üretimi artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "NaHCO3 eklenmesi, mitokondride oksijenli solunumu baskıladığı için O2 birikimi artar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Fotosentez ve Kemosentez",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir kemosentetik bakteri türü, enerji kaynağı olarak H2S’yi oksitleyip elektron taşıma zinciri üzerinden ATP sentezliyor ve oluşan indirgen güç (NADPH) ile CO2’yi organik maddeye çeviriyor. Aynı ortamda ışık yoktur. Aşağıdaki ifadelerden hangisi bu canlının enerji ve karbon kazanımı açısından en doğru değerlendirmedir?",
+    "explanation": "Kemosentez yapan kemoototrof bakteriler, ışık enerjisi yerine inorganik maddelerin (ör. H2S, NH3, NO2−, Fe2+, H2) oksidasyonundan elde ettikleri kimyasal enerjiyi kullanır. Bu oksidasyon sırasında elektronlar elektron taşıma zincirine aktarılır; proton gradyenti oluşturulur ve ATP sentaz aracılığıyla kemiozmoz (oksidatif fosforilasyon benzeri) ile ATP sentezlenir. Ayrıca CO2’nin organik maddeye indirgenmesi için indirgen güç (NADPH/NADH) gerekir; bu da elektron akışıyla sağlanır (bazı türlerde ters elektron taşınımı gerekebilir). Dolayısıyla enerji kaynağı inorganik bileşiğin oksidasyonu, karbon kaynağı ise CO2’dir. (A) ışık zorunlu değildir. (B) klorofil olmaması CO2 bağlamayı engellemez; kemosentetikler de ototroftur. (D) H2S oksidasyonu suyun fotolizi değildir; kemosentezde O2 üretimi beklenmez, tersine çoğu durumda O2 son elektron alıcısı olarak tüketilebilir.",
+    "options": [
+      {
+        "text": "ATP üretimi için zorunlu olarak ışığa ihtiyaç duyar; ışık olmadığında CO2 bağlayamaz.",
+        "isCorrect": false
+      },
+      {
+        "text": "Karbon kaynağı organik maddelerdir; CO2’yi kullanamaz çünkü klorofil içermez.",
+        "isCorrect": false
+      },
+      {
+        "text": "Enerji kaynağı inorganik bir maddenin oksidasyonudur; karbon kaynağı CO2’dir ve ATP sentezi kemiozmozla gerçekleşir.",
+        "isCorrect": true
+      },
+      {
+        "text": "O2 üretir; çünkü H2S oksidasyonu suyun fotoliziyle aynı mekanizmadır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Fotosentez ve Kemosentez",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir ökaryot hücrede aşağıdaki olaylar gerçekleşiyor: (1) DNA’daki bir genin transkripsiyonu, (2) pre-mRNA’nın 5' kap ve poli-A kuyruğu kazanması, (3) intronların çıkarılıp ekzonların birleştirilmesi, (4) olgun mRNA’nın sitoplazmaya taşınması, (5) ribozomda translasyon. Aşağıdaki durumlardan hangisi, aynı DNA dizisinden farklı proteinlerin üretilebilmesini en doğrudan açıklar?",
+    "explanation": "Ökaryotlarda aynı genin pre-mRNA’sı farklı şekillerde işlenebilir. Alternatif kesip-birleştirme (alternatif splicing) sırasında bazı ekzonlar çıkarılabilir ya da farklı ekzon kombinasyonları birleştirilebilir. Böylece aynı DNA dizisinden (aynı gen bölgesinden) farklı olgun mRNA’lar oluşur; bu mRNA’lar farklı amino asit dizilerine sahip proteinlere çevrilebilir. Diğer seçenekler (okuma yönü, 5' kap, kodon-antikodon eşleşmesi) protein sentezinin genel mekanizmasını açıklar; ancak tek başına aynı DNA’dan farklı protein üretimini en doğrudan açıklayan süreç alternatif splicing’tir.",
+    "options": [
+      {
+        "text": "Transkripsiyon sırasında RNA polimerazın DNA’nın kalıp zincirini 3'→5' yönde okuması",
+        "isCorrect": false
+      },
+      {
+        "text": "mRNA’nın 5' ucuna kap eklenmesiyle ribozomun mRNA’yı tanımasının kolaylaşması",
+        "isCorrect": false
+      },
+      {
+        "text": "Alternatif kesip-birleştirme (alternatif splicing) ile farklı ekzon kombinasyonlarının oluşturulması",
+        "isCorrect": true
+      },
+      {
+        "text": "Translasyonda tRNA antikodonlarının mRNA kodonlarıyla tamamlayıcı eşleşmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Genetik Şifre ve Protein Sentezi",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir mRNA dizisinin ilgili bölümü 5'–AUG UUU GGC UAA–3' şeklindedir. Bu mRNA’da ikinci kodondaki (UUU) tek baz değişimi sonucu UUA oluştuğu gözleniyor. Aşağıdaki yargılardan hangisi bu mutasyonun protein üzerindeki etkisini en doğru değerlendirir?",
+    "explanation": "Verilen mRNA: 5'–AUG UUU GGC UAA–3'. Başlangıç kodonu AUG metiyonini başlatır. UUU normalde fenilalanin (Phe) kodlar. Mutasyonla UUU → UUA olur; UUA ise lösin (Leu) kodlar. Bu nedenle amino asit değişimi vardır: Phe yerine Leu eklenir. Bu, yanlış anlamlı (missense) mutasyondur. Dur kodonları UAA, UAG, UGA’dır; UUA dur kodonu değildir, dolayısıyla nonsense değildir. Tek bazın yer değiştirmesi (substitüsyon) okuma çerçevesini kaydırmaz; frameshift genellikle ekleme/çıkarma (insersiyon/delesyon) ile olur. Polipeptidin uzunluğu da değişmez; çünkü dur kodonu (UAA) aynı konumda kalır.",
+    "options": [
+      {
+        "text": "Sessiz (eş anlamlı) mutasyondur; çünkü UUU ve UUA aynı amino asidi kodlar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Anlamsız (nonsense) mutasyondur; çünkü UUA bir dur kodonuna dönüşmüştür.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yanlış anlamlı (missense) mutasyondur; çünkü fenilalanin yerine lösin eklenmesine yol açar ve polipeptidin uzunluğu değişmez.",
+        "isCorrect": true
+      },
+      {
+        "text": "Çerçeve kayması (frameshift) mutasyonudur; çünkü tek baz değişimi okuma çerçevesini kaydırır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Genetik Şifre ve Protein Sentezi",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir ökaryot hücrede glikoliz normal hızda devam ederken mitokondri iç zarındaki elektron taşıma zinciri (ETZ) bir inhibitör nedeniyle tamamen durduruluyor. Hücrede kısa süre içinde aşağıdaki değişimlerden hangisinin birlikte gerçekleşmesi en olasıdır?",
+    "explanation": "ETZ durduğunda NADH ve FADH2 elektronlarını oksijene aktaramaz; bu nedenle NADH/FADH2 oksitlenemez ve NAD+/FAD yenilenmesi azalır. NAD+ azalınca glikolizdeki gliseraldehit-3-fosfat dehidrogenaz basamağı için gerekli oksitleyici koenzim sınırlanır; glikolizin sürdürülebilmesi için hücre NAD+’ı sitoplazmada yeniden üretmek zorunda kalır. Bu da oksijensiz koşullarda pirüvatın laktata (veya bazı hücrelerde etanole) indirgenmesiyle gerçekleşen fermantasyonu artırır. Ayrıca mitokondride NAD+ azlığı pirüvatın asetil-KoA’ya dönüşümünü (pirüvat dehidrogenaz) ve Krebs döngüsündeki NAD+-bağımlı dehidrogenazları yavaşlatır; dolayısıyla Krebs döngüsü akışı düşer. Oksijen tüketimi ETZ çalışmadığı için artmaz, aksine azalır; proton gradyenti de ETZ olmadan sürdürülemez.",
+    "options": [
+      {
+        "text": "NADH birikir, NAD+ azalır; pirüvatın asetil-KoA’ya dönüşümü ve Krebs döngüsü yavaşlar/durur; laktat fermantasyonu artar.",
+        "isCorrect": true
+      },
+      {
+        "text": "NADH azalır, NAD+ artar; Krebs döngüsü hızlanır; ATP üretimi artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Oksijen tüketimi artar; proton gradyenti güçlenir; ATP sentaz daha fazla ATP üretir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Glikoliz durur çünkü sitoplazmada ATP hiç üretilemez; fermantasyon gerçekleşmez.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Hücresel Solunum",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir deneyde, mitokondrilerde ATP sentazın çalışması durduruluyor (ör. oligomisin etkisi) ancak elektron taşıma zinciri kompleksleri başlangıçta sağlam. Bu durumda kısa süre içinde aşağıdaki sonuçlardan hangisi beklenir?",
+    "explanation": "ATP sentaz protonların matrikse geri dönüşü için ana yoldur. ATP sentaz inhibe edilince protonlar intermembran aralıkta birikir ve proton itici kuvvet (Δp) yükselir. Δp çok yükseldiğinde ETZ komplekslerinin proton pompalaması termodinamik olarak zorlaşır; bu da elektron akışını yavaşlatır. Elektron akışı yavaşlayınca oksijen son elektron alıcısı olarak daha az indirgenir, yani oksijen tüketimi düşer. NADH’ın oksitlenmesi de yavaşladığı için NADH birikme eğilimi gösterir ve NAD+ yenilenmesi azalır; bu durum zamanla Krebs döngüsünü de dolaylı olarak baskılayabilir. Bu ilişki, oksidatif fosforilasyonda ‘sıkı eşleşme’ (coupling) ilkesinin bir sonucudur: ADP/ATP sentaz aktivitesi, ETZ hızını ve oksijen tüketimini belirgin biçimde etkiler.",
+    "options": [
+      {
+        "text": "Proton gradyenti hızla artar ve ETZ elektron akışı uzun süre yüksek hızda devam eder; oksijen tüketimi artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Proton gradyenti artar; iç zar üzerinden proton geri akışı azalınca ETZ elektron akışı yavaşlar ve oksijen tüketimi düşer; NADH birikme eğilimi gösterir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Proton gradyenti azalır; çünkü ATP sentaz durunca protonlar matrikse daha hızlı geçer; oksijen tüketimi artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Krebs döngüsü hızlanır; çünkü ATP üretimi durduğunda ADP artar ve tüm dehidrogenazlar maksimum çalışır; NADH azalır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Hücresel Solunum",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir gölde iki balık türü (Tür A ve Tür B) aynı zooplankton kaynağını tüketmektedir. Deneyde başlangıçta her iki tür de tek başına bulunduğunda popülasyonları artmaktadır. Ancak birlikte bulundurulduklarında uzun vadede Tür A popülasyonu kararlı bir düzeye otururken Tür B popülasyonu giderek azalıp yok olmaktadır. Aşağıdaki yorumlardan hangisi bu sonucu komünite ekolojisi açısından en iyi açıklar?",
+    "explanation": "Verilen senaryoda iki tür aynı sınırlayıcı kaynağı (zooplankton) benzer biçimde kullanmaktadır ve birlikte bulundurulduklarında uzun vadede bir türün (Tür B) yok olması gözlenmektedir. Bu durum, Gause’un rekabetçi dışlama ilkesine (competitive exclusion) uygundur: Ekolojik nişleri büyük ölçüde çakışan ve aynı sınırlayıcı kaynağı aynı şekilde kullanan iki tür, uzun vadede kararlı biçimde birlikte var olamaz; daha iyi rekabet eden tür (Tür A) diğerini eler. Niş ayrışması olsaydı iki türün birlikte kalıcı yaşaması beklenirdi. Amensalizmde bir tür zarar görürken diğerinin etkilenmemesi beklenir; burada ise Tür A’nın kaynak rekabetiyle avantaj sağladığı bir rekabet ilişkisi vardır. Mutualizm ise iki türün de fayda gördüğü bir ilişkidir ve verilen sonuçla çelişir.",
+    "options": [
+      {
+        "text": "Türler arasında kaynak paylaşımı (niş ayrışması) gerçekleştiği için iki tür uzun vadede birlikte yaşar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Tür A, Tür B üzerinde amensalizm etkisi oluşturduğu için Tür B yok olur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Rekabetçi dışlama ilkesi gereği, aynı sınırlayıcı kaynağı aynı biçimde kullanan iki türden biri (Tür B) ortamdan elenir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Mutualizm ilişkisi kurulduğu için Tür A’nın artışı Tür B’nin azalmasına yol açar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Komünite ve Popülasyon Ekolojisi",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir adada yaşayan bir kuş popülasyonunda bir yıl içinde doğum sayısı 120, ölüm sayısı 80, adaya göç eden birey sayısı 30 ve adadan göç eden birey sayısı 50’dir. Yıl başındaki popülasyon büyüklüğü 400’dür. Buna göre yıl sonundaki popülasyon büyüklüğü kaç olur ve bu değişimi en doğru açıklayan ifade hangisidir?",
+    "explanation": "Popülasyon büyüklüğündeki değişim şu formülle hesaplanır: ΔN = (B − D) + (I − E). Burada B=doğum, D=ölüm, I=immigrasyon (göç alma), E=emigrasyon (göç verme). Verilen değerlere göre: (B − D) = 120 − 80 = 40 (doğal artış pozitif). (I − E) = 30 − 50 = −20 (net göç negatif). Toplam değişim ΔN = 40 + (−20) = 20. Başlangıç N0=400 olduğuna göre Nson = N0 + ΔN = 400 + 20 = 420. Bu sonuç, popülasyonun artmasına rağmen göç kaybının artışı kısmen azalttığını gösterir; yani doğal artış net göç kaybından daha büyüktür.",
+    "options": [
+      {
+        "text": "420; çünkü doğal artış (doğum-ölüm) pozitiftir ve net göç (göç-göç) sıfırdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "400; çünkü doğumlar ölümleri dengeler ve göçler popülasyonu değiştirmez.",
+        "isCorrect": false
+      },
+      {
+        "text": "420; çünkü ΔN = (B − D) + (I − E) formülüne göre ΔN = (120−80) + (30−50) = 20, Nson = 400 + 20 = 420’dir.",
+        "isCorrect": true
+      },
+      {
+        "text": "380; çünkü net göç negatiftir ve bu, doğal artıştan daha büyüktür.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Komünite ve Popülasyon Ekolojisi",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir araştırmacı, çift sarmallı bir DNA molekülünde adenin (A) oranını %30 olarak ölçüyor. Bu DNA’nın baz bileşimiyle ilgili aşağıdaki çıkarımlardan hangisi kesinlikle doğrudur?",
+    "explanation": "Çift sarmallı DNA’da Chargaff kuralına göre A=T ve G=C’dir. A oranı %30 ise T oranı da %30 olmak zorundadır. G ve C’nin toplamı %40’tır; ancak G ile C’nin tek tek yüzdeleri (ör. %20-%20) ancak G=C koşuluyla belirlenebilir, yine de bu durumda G %20 olur; dolayısıyla “G %30” yanlıştır. “C %10” da yanlıştır. Toplam pürin (A+G) oranı ise A+G = 30 + 20 = %50 olur; %60 değildir. Kesin doğru olan tek ifade T’nin %30 olmasıdır.",
+    "options": [
+      {
+        "text": "Timin (T) oranı %30’dur.",
+        "isCorrect": true
+      },
+      {
+        "text": "Guanin (G) oranı %30’dur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sitozin (C) oranı %10’dur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplam pürin (A+G) oranı %60’tır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Nükleik Asitler",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir DNA parçasında aynı iplik üzerinde ardışık üç nükleotitlik bir bölgede, ikinci nükleotitteki bazın deaminasyona uğrayarak urasile (U) dönüştüğü saptanıyor. Hücre bu hatayı onarmadan DNA replikasyonu gerçekleşirse, bir sonraki replikasyon turu sonunda bu bölgeyle ilgili aşağıdakilerden hangisi en olası sonuçtur?",
+    "explanation": "DNA’da sitozinin (C) deaminasyonu urasile (U) dönüşümüne yol açar. Onarım (özellikle baz çıkarım onarımı) gerçekleşmezse, replikasyonda U genellikle timin gibi davranarak adenine (A) eşleşebilir. Başlangıçta normal durumda karşı iplikte G bulunurken (G≡C), C→U dönüşümü sonrası replikasyon U’ya karşı A yerleştirilmesine neden olabilir. Bir sonraki replikasyon turunda bu A’nın karşısına T gelir ve böylece başlangıçtaki G≡C çifti A=T çiftine dönüşerek C→T (ve karşı iplikte G→A) geçiş (transition) mutasyonu sabitlenebilir. Diğer seçenekler: A→G transversiyon değildir (A↔G pürin-pürin geçiştir) ve ayrıca bu senaryonun beklenen sonucu değildir. U’nun her zaman C ile eşleşmesi doğru değildir; U-A eşleşmesi olasıdır. U içeren ipliğin replikasyonda asla kalıp olamaması da doğru değildir; hücre onarmadan replikasyon gerçekleşebilir ve mutasyon sabitlenebilir.",
+    "options": [
+      {
+        "text": "Bir yavru DNA’da ilgili pozisyonda C→T (G≡C’den A=T’ye) geçiş mutasyonu sabitlenebilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bir yavru DNA’da ilgili pozisyonda A→G (A=T’den G≡C’ye) transversiyon mutasyonu sabitlenebilir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Mutasyon oluşmaz; çünkü U, DNA polimeraz tarafından her zaman C ile eşleştirilir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Mutasyon oluşmaz; çünkü U içeren iplik replikasyonda kalıp olarak kullanılamaz ve tamamen yıkılır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Nükleik Asitler",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdaki deney düzeneklerinde, eşit miktarda nişasta çözeltisi farklı koşullarda 37°C’de 30 dakika bekletiliyor. Süre sonunda her tüpe iyot (Lugol) damlatılarak nişasta varlığı test ediliyor (mavi-siyah renk: nişasta var). Buna göre hangi tüpte mavi-siyah renk oluşması EN olasıdır?\n\nI) Nişasta + tükürük (amilaz) + pH 7\nII) Nişasta + tükürük (amilaz) + pH 2\nIII) Nişasta + pankreas amilazı + pH 8\nIV) Nişasta + safra + pH 8",
+    "explanation": "İyot testi nişasta varlığında mavi-siyah renk verir; yani nişasta parçalanmamışsa renk oluşur. Amilaz enzimleri (tükürük amilazı ve pankreas amilazı) nişastayı daha küçük şekerlere parçalar; ancak enzimlerin etkinliği pH’a duyarlıdır.\n- I: Tükürük amilazı pH ~7’de etkindir; nişasta parçalanır, mavi-siyah renk beklenmez.\n- II: pH 2 (mide asidine yakın) tükürük amilazını denatüre eder/inaktive eder; nişasta büyük ölçüde parçalanamaz, mavi-siyah renk oluşması en olasıdır.\n- III: Pankreas amilazı ince bağırsakta bazik ortamda (pH ~8) etkindir; nişasta parçalanır, mavi-siyah renk beklenmez.\n- IV: Safra enzim içermez; yağları emülsifiye eder. Nişastayı kimyasal olarak parçalayamaz; ancak seçeneklerde tek doğru istenmektedir. Bu düzende nişasta teorik olarak parçalanmayabilir ve renk oluşabilir gibi görünse de soru, sindirimde nişastanın kimyasal sindiriminin enzimle gerçekleştiği ve pH’ın enzim etkinliğini belirlediği kavramını ölçer. Safra nişasta sindiriminde görevli olmadığından, nişastanın parçalanmamasının temel ve doğrudan nedeni pH 2’de amilazın inaktivasyonudur; bu nedenle en olası ve ayırt edici doğru seçenek II’dir.",
+    "options": [
+      {
+        "text": "Yalnız II",
+        "isCorrect": true
+      },
+      {
+        "text": "I ve III",
+        "isCorrect": false
+      },
+      {
+        "text": "Yalnız IV",
+        "isCorrect": false
+      },
+      {
+        "text": "II ve IV",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sindirim Sistemi",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "İnce bağırsakta yağ sindirimi ve emilimiyle ilgili aşağıdaki ifadelerden hangisi en doğru değerlendirmedir?\n\nA) Safra tuzları trigliseritleri kimyasal olarak hidroliz ederek yağ asidi ve gliserol oluşturur.\nB) Pankreatik lipazın etkinliği, safra tuzlarının emülsifikasyonuyla artar; oluşan ürünler (yağ asidi ve monogliserit) misellerle enterosite taşınır.\nC) Yağ asitleri ve gliserol doğrudan kapı toplardamarına (hepatik portal ven) geçerek karaciğere taşınır.\nD) Yağların sindirimi yalnızca midede gerçekleşir; ince bağırsakta emilim için ek bir düzenek gerekmez.",
+    "explanation": "Yağ sindirimi; fiziksel (emülsifikasyon) ve kimyasal (enzimatik hidroliz) süreçlerin birlikte yürüdüğü, çok basamaklı bir olaydır.\n- A yanlış: Safra tuzları enzim değildir; trigliseritleri hidroliz etmez. Yağ damlacıklarını küçülterek yüzey alanını artırır (emülsifikasyon).\n- B doğru: Safra tuzları yağları emülsifiye ederek pankreatik lipazın etki edeceği yüzeyi artırır. Pankreatik lipaz trigliseritleri ağırlıklı olarak monogliserit + serbest yağ asitlerine parçalar. Bu ürünler safra tuzlarıyla misel oluşturur ve miseller lipitleri fırçamsı kenara taşıyarak emilimi kolaylaştırır.\n- C yanlış: Uzun zincirli yağ asitleri ve monogliseritler enterositte tekrar trigliseride çevrilip şilomikronlara paketlenir ve lenf yoluyla dolaşıma katılır; doğrudan portal vene geçiş temel yol değildir (istisna: kısa/orta zincirli yağ asitleri daha çok portal dolaşıma geçebilir).\n- D yanlış: Yağ sindiriminin ana kısmı ince bağırsakta pankreatik lipazla gerçekleşir; mide lipazı sınırlı katkı sağlar.\nBu nedenle en doğru değerlendirme B seçeneğidir.",
+    "options": [
+      {
+        "text": "B",
+        "isCorrect": true
+      },
+      {
+        "text": "A",
+        "isCorrect": false
+      },
+      {
+        "text": "C",
+        "isCorrect": false
+      },
+      {
+        "text": "D",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sindirim Sistemi",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir nöronda akson başlangıç bölgesinde (axon hillock) voltaj kapılı Na+ kanallarının yoğunluğu belirgin biçimde azaltılırsa, aşağıdaki sonuçlardan hangisi en olasıdır?",
+    "explanation": "Aksiyon potansiyeli genellikle akson başlangıç bölgesinde başlatılır; bunun temel nedeni bu bölgede voltaj kapılı Na+ kanallarının yoğunluğunun yüksek olmasıdır. Na+ kanalları açıldığında hızlı Na+ girişi membranı hızla depolarize eder ve pozitif geri besleme ile eşik aşılıp aksiyon potansiyeli başlar. Bu kanalların yoğunluğu azaltılırsa, aynı sinaptik girdilerle membranın eşik değere ulaşması zorlaşır; dolayısıyla aksiyon potansiyeli başlatma olasılığı düşer. Genliğin artması beklenmez (Na+ akımı azalır), nörotransmitter salınımı ise presinaptik uçta voltaj kapılı Ca2+ kanallarının açılmasına bağlıdır ve öncelikle aksiyon potansiyelinin uca ulaşmasına ihtiyaç duyar. Refrakter dönem esas olarak Na+ kanallarının inaktivasyonu ve K+ kanallarının aktivitesiyle ilişkilidir; Na+ kanal yoğunluğunu azaltmak refrakter dönemi doğrudan kısaltmaz.",
+    "options": [
+      {
+        "text": "Eşik değere ulaşmak zorlaşır; aksiyon potansiyeli başlatma olasılığı azalır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Aksiyon potansiyelinin genliği artar; çünkü Na+ girişi daha hızlı olur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sinaptik iletimde nörotransmitter salınımı artar; çünkü Ca2+ kanalları daha fazla açılır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Refrakter dönem kısalır; çünkü K+ kanalları daha erken kapanır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sinir Sistemi",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir sinir lifinde miyelin kılıfın belirli bir segmentte hasar gördüğü (demyelinizasyon) biliniyor. Bu segmentte aşağıdaki değişimlerden hangisi iletim hızını düşürmenin yanı sıra iletim blokajı riskini en iyi açıklar?",
+    "explanation": "Miyelin, akson zarının elektriksel özelliklerini değiştirerek iletimi hızlandırır: membran direncini artırır (sızıntıyı azaltır) ve membran kapasitansını düşürür (zarın şarj olma süresini azaltır). Demyelinizasyonda bunun tersi olur: membran direnci azalır ve sızıntı artar; ayrıca kapasitans artar. Bu iki etki, bir Ranvier boğumunda oluşan depolarizasyonun bir sonraki boğuma yeterli büyüklükte ve hızda ulaşmasını zorlaştırır. Sonuç olarak iletim yavaşlar ve depolarizan akım eşik değeri oluşturamayacak kadar zayıflarsa iletim blokajı gelişebilir. Ranvier boğumlarındaki Na+ kanalları tamamen ortadan kalkmaz; sorun daha çok internodal bölgede artan sızıntı ve artmış kapasitans nedeniyle yerel akımın etkin taşınamamasıdır. Akson çapının artması iç direnci azaltır (artırmaz) ve genelde iletimi hızlandırır; miyelin kaybı membran direncini artırmaz, azaltır.",
+    "options": [
+      {
+        "text": "Membran kapasitansının artması ve akım sızıntısının artması nedeniyle Ranvier boğumuna ulaşan depolarizan akımın azalması",
+        "isCorrect": true
+      },
+      {
+        "text": "Ranvier boğumlarında voltaj kapılı Na+ kanallarının tamamen ortadan kalkması nedeniyle aksiyon potansiyelinin genliğinin sıfırlanması",
+        "isCorrect": false
+      },
+      {
+        "text": "Akson çapının artması nedeniyle iç direnç artar ve iletim hızlanır",
+        "isCorrect": false
+      },
+      {
+        "text": "Miyelin kaybı, membran direncini artırarak yerel akımın daha uzağa yayılmasını sağlar",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sinir Sistemi",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Alveol-kapiller gaz değişiminde difüzyon hızını belirleyen etmenler Fick yasası ile açıklanır. Aşağıdaki değişikliklerden hangisi, diğerleri sabitken, alveolden kana O2 geçişini en belirgin şekilde AZALTIR?",
+    "explanation": "Fick yasasına göre difüzyon hızı: V̇gaz = (A / T) × D × (P1 − P2). Burada A yüzey alanı, T membran kalınlığı, D difüzyon katsayısı, (P1−P2) parsiyel basınç farkıdır. Membran kalınlığının artması (T↑) difüzyon hızını ters orantılı olarak azaltır. Diğer seçenekler ise ya yüzey alanını artırarak (A↑) ya da parsiyel basınç farkını büyüterek (P1−P2↑) O2 geçişini artırır. Bu nedenle O2 difüzyonunu azaltan değişiklik membran kalınlığının artmasıdır.",
+    "options": [
+      {
+        "text": "Alveol-kapiller membran kalınlığının artması (ör. fibrozis)",
+        "isCorrect": true
+      },
+      {
+        "text": "Alveol yüzey alanının artması (ör. egzersizde alveol açılımının artması)",
+        "isCorrect": false
+      },
+      {
+        "text": "Alveol havasındaki O2 parsiyel basıncının artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Kapiller kanda O2 parsiyel basıncının azalması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Solunum Sistemi",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Solunum fizyolojisinde ventilasyon-perfüzyon (V/Q) uyumsuzluğu hipokseminin önemli nedenlerindendir. Aşağıdaki senaryolardan hangisi, ilgili alveolde V/Q oranının EN YÜKSEK olmasına en iyi örnektir?",
+    "explanation": "V/Q oranı, alveoler ventilasyonun (V) alveoler perfüzyona (Q) oranıdır. V/Q’nun yükselmesi genellikle perfüzyonun azalmasıyla (Q↓) olur; bu durum alveolün \"boşluk ventilasyonu\" (dead space) gibi davranmasına yol açar. Pulmoner embolide ilgili bölgeye kan akımı azalır veya kesilir (Q çok azalır), ventilasyon görece korunabilir; bu nedenle V/Q artar ve en yüksek değerlere yaklaşır. Diğer seçeneklerde ortak nokta ventilasyonun azalmasıdır (V↓); bu durum V/Q’yu düşürür ve şant benzeri (low V/Q) tabloya yaklaştırır. Dolayısıyla en yüksek V/Q örneği pulmoner embolidir.",
+    "options": [
+      {
+        "text": "Pulmoner emboli nedeniyle ilgili bölgeye kan akımının belirgin azalması",
+        "isCorrect": true
+      },
+      {
+        "text": "Mukus tıkacı nedeniyle ilgili bronşiolün tıkanması ve ventilasyonun azalması",
+        "isCorrect": false
+      },
+      {
+        "text": "Pnömonide alveol içinin sıvı/eksüda ile dolması ve ventilasyonun azalması",
+        "isCorrect": false
+      },
+      {
+        "text": "Astım atağında bronkokonstriksiyonla ventilasyonun azalması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Solunum Sistemi",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "İnsanda spermatogenez ve oogenezin karşılaştırılmasına ilişkin aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "Doğru seçenek B’dir. Spermatogenezde sitokinez eşit gerçekleştiği için bir birincil spermatosit (2n) mayoz I ve mayoz II sonunda 4 haploid (n) spermatid oluşturur ve bunlar olgunlaşarak işlevsel sperm hücrelerine dönüşür. Oogenezde ise sitokinez eşit değildir; sitoplazma ve organellerin büyük kısmı tek bir hücrede (sekonder oosit/ovum) toplanır. Bu, erken embriyonik gelişimde (zigotun ilk bölünmeleri sırasında) gerekli sitoplazmik kaynakların tek bir hücrede yoğunlaşmasını sağlar. Bu nedenle bir birincil oositten genellikle 1 işlevsel ovum ve 2–3 kutup hücresi oluşur. Diğer seçenekler yanlıştır: Oogenez fetal dönemde başlar ve profaz I’de uzun süre duraklar; mayoz II ise döllenme gerçekleşmeden tamamlanmaz.",
+    "options": [
+      {
+        "text": "Spermatogenezde mayoz I tamamlanmadan önce sitokinez gerçekleşmez; oogenezin her evresinde sitokinez eşit olur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Spermatogenezde bir birincil spermatositten 4 işlevsel gamet oluşurken, oogenezin sonunda bir birincil oositten 1 işlevsel ovum ve kutup hücreleri oluşur; bunun temel nedeni oogenezin sitoplazmayı tek hücrede toplamasıdır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Oogenezde mayoz bölünmeler ergenlikten sonra başlar ve döllenme olmasa bile her döngüde mayoz II mutlaka tamamlanır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Spermatogenezde mayoz bölünmeler döllenme ile tetiklenir; oogenezin mayoz I’i ise fetal dönemde başlar ve profaz I’de duraklamaz.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Üreme Sistemi ve Embriyonik Gelişim",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "İnsanda embriyonik gelişimin erken döneminde gerçekleşen olaylar için aşağıdaki sıralamalardan hangisi doğrudur?",
+    "explanation": "Doğru seçenek B’dir. Döllenme ile zigot oluşur. Ardından segmentasyon (klivaj) denilen hızlı mitoz bölünmeler başlar; bu bölünmelerde hücre sayısı artarken toplam embriyo hacmi belirgin artmaz. Klivajın devamında hücreler sıkı bir küre oluşturur: morula. Morula sıvı dolu bir boşluk (blastosöl) oluşturarak blastula evresine geçer; insanda bu yapı blastokist olarak adlandırılır (iç hücre kitlesi + trofoblast). Blastokist rahim endometriumuna tutunarak implantasyon yapar. İmplantasyondan sonra (ve onunla eşzamanlı ilerleyen süreçlerde) gastrulasyon gerçekleşir ve üç embriyonik tabaka (ektoderm, mezoderm, endoderm) oluşur. Diğer seçeneklerde implantasyonun blastokistten önce verilmesi veya gastrulasyonun morula/blastokist öncesine yerleştirilmesi gibi biyolojik olarak hatalı sıralamalar vardır.",
+    "options": [
+      {
+        "text": "Zigot → gastrulasyon → morula → blastula (blastokist) → implantasyon",
+        "isCorrect": false
+      },
+      {
+        "text": "Zigot → segmentasyon (klivaj) → morula → blastokist → implantasyon → gastrulasyon",
+        "isCorrect": true
+      },
+      {
+        "text": "Zigot → implantasyon → segmentasyon (klivaj) → blastokist → morula → gastrulasyon",
+        "isCorrect": false
+      },
+      {
+        "text": "Zigot → morula → implantasyon → blastokist → gastrulasyon → segmentasyon (klivaj)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Üreme Sistemi ve Embriyonik Gelişim",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdaki değişikliklerden hangisi, böbreğin afferent arteriyolünde belirgin daralma (vazokonstriksiyon) oluştuğunda beklenen sonuçlarla en tutarlıdır?",
+    "explanation": "Afferent arteriyol glomerüle kan getiren damardır. Afferent arteriyolde vazokonstriksiyon olduğunda glomerüle gelen kan akımı azalır → renal plazma akımı (RPF) düşer. Glomerüler kapillerdeki hidrostatik basınç (P_GC) da düşeceği için net filtrasyon basıncı azalır ve buna bağlı olarak glomerüler filtrasyon hızı (GFR) azalır. Bu ilişki, GFR’nin temel belirleyicilerinden biri olan glomerüler kapiller hidrostatik basıncın afferent arteriyol tonusuna duyarlı olmasına dayanır. (Hatırlatma: Net filtrasyon basıncı ≈ P_GC − P_BS − π_GC; afferent daralma P_GC’yi azaltır.)",
+    "options": [
+      {
+        "text": "Glomerüler kapiller hidrostatik basınç artar, GFR artar, filtrasyon fraksiyonu artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Glomerüler kapiller hidrostatik basınç azalır, renal plazma akımı azalır, GFR azalır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Renal plazma akımı artar, GFR azalır, peritübüler kapiller onkotik basınç azalır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Glomerüler kapiller hidrostatik basınç değişmez, GFR değişmez, idrar miktarı artar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Üriner Sistem",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir hastada plazma glukoz düzeyi belirgin yükselmiştir. Proksimal tübülde glukoz geri emilimi taşıyıcılarla (SGLT) gerçekleştiğine göre, aşağıdaki durumlardan hangisi glukozüri (idrarda glukoz) gelişimini en iyi açıklar?",
+    "explanation": "Glukoz, glomerülde serbestçe filtre edilir ve normalde proksimal tübülde SGLT taşıyıcılarıyla neredeyse tamamen geri emilir. Ancak taşıyıcı aracılı geri emilimde bir maksimum taşıma kapasitesi (Tm) vardır. Filtre edilen yük (Filtered load) = GFR × P_glukoz formülüyle ifade edilir. Plazma glukozu çok yükseldiğinde (ve/veya GFR yüksek olduğunda) filtre edilen glukoz yükü Tm’yi aşabilir; bu durumda taşıyıcılar doygunluğa ulaşır, geri emilemeyen glukoz tübül sıvısında kalır ve idrarla atılır (glukozüri). Henle kulpu ve toplayıcı kanal glukoz geri emiliminin temel yeri değildir; ADH’nin ana etkisi su geçirgenliğini artırmaktır, glukoz taşınmasını doğrudan belirlemez.",
+    "options": [
+      {
+        "text": "Glomerüler filtrasyon hızı azaldığı için filtre edilen glukoz miktarı azalır ve glukozüri artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Filtre edilen glukoz yükü, proksimal tübülün maksimum taşıma kapasitesini (Tm) aştığı için glukoz geri emilimi doygunluğa ulaşır ve glukoz idrarda görülür.",
+        "isCorrect": true
+      },
+      {
+        "text": "Henle kulpunun inen kolunda glukoz geri emilimi arttığı için glukoz idrarda görülür.",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplayıcı kanalda ADH artışı glukozun geri emilimini azaltır ve glukozüri oluşur.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Üriner Sistem",
+    "section": "Say",
+    "difficulty": "Hard",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir nöronun miyelin kılıfını oluşturan Schwann hücreleri, akson etrafında sıkıca sarılıdır. Bu miyelin kılıfının aksonda iletim hızını artırmasının temel fiziksel nedeni aşağıdakilerden hangisidir?",
+    "explanation": "Miyelin kılıfı, aksonu yalıtıcı bir tabaka ile kaplayarak akson zarının kapasitansını azaltır ve elektriksel direncini artırır. Bu durum, zarın daha hızlı bir şekilde deşarj olmasını (depolarize olmasını) ve aksiyon potansiyelinin Ranvier boğumları arasında sıçramalı iletim (saltatuvar iletim) ile çok daha hızlı ilerlemesini sağlar. Akson çapının artması da iletim hızını artırır ancak bu durum miyelinizasyonun fiziksel etkisinden farklıdır. İyon kanalı sayısı Ranvier boğumlarında yoğunlaşmıştır, miyelinli bölgelerde değil. Nörotransmitter salınımı presinaptik uçta gerçekleşir ve miyelin kılıfı ile doğrudan ilişkili değildir.",
+    "options": [
+      {
+        "text": "Akson zarının kapasitansını azaltarak aksiyon potansiyelinin sıçramalı iletimle daha hızlı yayılmasını sağlar.",
+        "isCorrect": true
+      },
+      {
+        "text": "Aksonun çapını fiziksel olarak genişleterek iletim hızını artırır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Akson boyunca voltaj kapılı iyon kanalı sayısını artırarak iletimi hızlandırır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Presinaptik uçta nörotransmitter salınım hızını doğrudan artırır.",
+        "isCorrect": false
+      }
+    ],
+    "topic": "Sinir Sistemi",
+    "exam": "AYT",
+    "section": "Say",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "İnsülin ve glukagon hormonlarının kan şekeri regülasyonundaki etkileri ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "İnsülin, pankreasın beta hücrelerinden salgılanan ve kan şekerini düşüren bir hormondur. Hücrelerin glikoz alımını artırır, glikojen sentezini uyarır ve glukoneogenezi inhibe eder. Glukagon ise pankreasın alfa hücrelerinden salgılanan ve kan şekerini yükselten bir hormondur. Glikojenolizi ve glukoneogenezi uyararak karaciğerden glikoz salınımını artırır. Bu nedenle, insülin salgısının artması kan glikoz seviyesini düşürürken, glukagon salgısının artması kan glikoz seviyesini yükseltir.",
+    "options": [
+      {
+        "text": "İnsülin salgısının artması kan glikoz seviyesini yükseltir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Glukagon salgısının artması kan glikoz seviyesini düşürür.",
+        "isCorrect": false
+      },
+      {
+        "text": "İnsülin salgısının artması kan glikoz seviyesini düşürür.",
+        "isCorrect": true
+      },
+      {
+        "text": "Glukagon salgısının artması karaciğerde glikojen sentezini uyarır.",
+        "isCorrect": false
+      }
+    ],
+    "topic": "Endokrin Sistem",
+    "exam": "AYT",
+    "section": "Say",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "İnsanda işitme fizyolojisi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "explanation": "Korti organı, iç kulaktaki kokleanın içinde bulunan ve ses dalgalarını sinirsel uyarılara dönüştüren temel yapıdır. Ses dalgaları, oval pencereye ulaştığında perilenf sıvısında basınç dalgaları oluşturur. Bu dalgalar, bazilar zarın farklı bölgelerinde rezonansa neden olarak tüy hücrelerinin stereosilyumlarının hareket etmesini sağlar. Ancak, tüy hücrelerinin stereosilyumları, tektorial zar ile doğrudan kaynaşmış (füze olmuş) halde değildir. Stereosilyumlar tektorial zara temas eder, ancak bu bir kaynaşma değil, mekanik bir temastır. Ses dalgası geldiğinde stereosilyumlar eğilir ve bu temas, iyon kanallarının açılıp kapanmasını tetikler. Bu nedenle 'stereosilyumların tektorial zara kaynaşmış olması' ifadesi anatomik ve fizyolojik olarak hatalıdır.",
+    "options": [
+      {
+        "text": "Ses dalgaları oval pencereye ulaşarak perilenf sıvısında basınç dalgaları oluşturur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Korti organı, ses enerjisini sinirsel uyarıya dönüştürür.",
+        "isCorrect": false
+      },
+      {
+        "text": "Farklı frekanstaki sesler, bazilar zarın farklı bölgelerinde rezonansa neden olur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Tüy hücrelerinin stereosilyumları, tektorial zara kaynaşmış haldedir ve bu nedenle hareket eder.",
+        "isCorrect": true
+      }
+    ],
+    "topic": "Duyu Organları",
+    "exam": "AYT",
+    "section": "Say",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Kemik dokusunun yeniden şekillenmesi (remodeling) sürecinde, osteoklast aktivitesi ile kemik rezorpsiyonu başlatılır. Bu süreçte osteoklastlar, asit ve proteaz enzimleri salgılayarak mineral matriks ve organik matriksin parçalanmasını sağlar. Bir deneyde, belirli bir kemikte osteoklast aktivitesi normalin çok üzerinde artırılmış, ancak osteoblast aktivitesi normal seviyede tutulmuştur. Bu koşullar altında kemik dokuda gözlenmesi beklenen en doğrudan sonuç aşağıdakilerden hangisidir?",
+    "explanation": "Kemik remodelingi, osteoklastların eski veya hasarlı kemiği yıkması (rezorpsiyon) ve osteoblastların yeni kemik matriksini sentezlemesi (depozisyon) ile dengeli bir süreçtir. Osteoklast aktivitesi aşırı artırıldığında, kemik yıkım hızı, yapım hızını (osteoblast aktivitesi normal olsa bile) belirgin şekilde aşar. Bu durumda, kemik kütlesinde net bir azalma, kemik yoğunluğunda düşüş ve kemikte delikli (porotik) bir yapı oluşumu beklenir. Bu, osteoporoz patogenezine benzer bir durumdur.",
+    "options": [
+      {
+        "text": "Kemik kütlesi ve yoğunluğunda artış gözlenir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kemik kütlesi ve yoğunluğunda belirgin azalma gözlenir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Kemikte kalsifikasyon oranı artar, ancak kollajen sentezi durur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kemik dokunun esnekliği artar, çünkü mineral matriks azalmıştır.",
+        "isCorrect": false
+      }
+    ],
+    "topic": "Destek ve Hareket Sistemi",
+    "exam": "AYT",
+    "section": "Say",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "İnce bağırsak epitel hücrelerinde, besin monomerlerinin hücre içine taşınması sırasında aşağıdaki taşıma mekanizmalarından hangisi hem glikoz hem de amino asitler için ORTAK olarak kullanılır?\n\nI) Sodyum bağımlı kotransport (ikincil aktif taşıma)\nII) Basit difüzyon\nIII) Pasif difüzyon\nIV) Fagositoz",
+    "explanation": "İnce bağırsakta, glikoz ve galaktoz gibi monosakkaritlerin ve çeşitli amino asitlerin emilimi, sodyum iyonlarının (Na+) bağırsak lümeninden epitel hücre içine olan yoğunluk gradyanından yararlanan 'Sodyum bağımlı kotransport' (ikincil aktif taşıma) mekanizması ile gerçekleşir. Bu mekanizmada, Na+ iyonları kendi gradyanı ile hücre içine girerken, bu enerjiyi kullanarak bir taşıyıcı protein glikoz veya amino asiti de hücre içine taşır. Basit difüzyon ve pasif difüzyon (bu bağlamda aynı anlama gelir, küçük ve lipofilik moleküller içindir) glikoz ve amino asitlerin başlıca emilim yolu değildir. Fagositoz ise katı parçacıkların alınmasıdır ve sindirim sisteminde monomer emiliminde rol oynamaz. Dolayısıyla, glikoz ve amino asitler için ortak ve birincil taşıma mekanizması Sodyum bağımlı kotransport'tur.",
+    "options": [
+      {
+        "text": "Yalnız I",
+        "isCorrect": true
+      },
+      {
+        "text": "I ve II",
+        "isCorrect": false
+      },
+      {
+        "text": "II ve III",
+        "isCorrect": false
+      },
+      {
+        "text": "III ve IV",
+        "isCorrect": false
+      }
+    ],
+    "topic": "Sindirim Sistemi",
+    "exam": "AYT",
+    "section": "Say",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisinde, bir bireyin kan grubu sistemi göz önüne alındığında, Rh uyuşmazlığına bağlı hemolitik hastalık (eritroblastosis fetalis) riski kesinlikle YOKTUR?",
+    "explanation": "Rh uyuşmazlığına bağlı hemolitik hastalık riski, Rh(-) bir annenin Rh(+) bir fetüsü taşıması ve annenin daha önce Rh(+) kana karşı antikor (anti-D) geliştirmiş olması durumunda ortaya çıkar. İlk gebelikte genellikle risk yoktur çünkü fetüs kanının anneye geçtiği doğum sırasında anne antikor üretir, bu antikorlar bir sonraki Rh(+) gebelikte fetüsün alyuvarlarını parçalar. Seçenekler incelendiğinde: A) Rh(-) anne ve Rh(+) baba kombinasyonu her zaman risk oluşturmaz, risk annenin önceden duyarlanmış olmasına bağlıdır. B) Rh(+) anne ve Rh(-) baba durumunda fetüs Rh(+) veya Rh(-) olabilir, ancak anne Rh(+) olduğu için fetüsün Rh faktörüne karşı antikor üretmez, bu nedenle risk KESİNLİKLE YOKTUR. C) Rh(-) anne ve Rh(-) baba durumunda fetüs kesinlikle Rh(-) olur, uyuşmazlık olmaz. D) Rh(-) anne (önceden duyarlanmış) ve Rh(+) fetüs durumu ise riskin gerçekleştiği durumdur. Soru 'kesinlikle yoktur' ifadesiyle en güvenli ve risksiz durumu sorduğu için doğru cevap, annenin Rh(+) olduğu ve dolayısıyla fetüsün Rh faktörüne karşı asla antikor üretmeyeceği B seçeneğidir.",
+    "options": [
+      {
+        "text": "Rh(-) anne ve Rh(+) babanın ilk bebeği.",
+        "isCorrect": false
+      },
+      {
+        "text": "Rh(+) anne ve Rh(-) babanın bebeği.",
+        "isCorrect": true
+      },
+      {
+        "text": "Rh(-) anne ve Rh(-) babanın bebeği.",
+        "isCorrect": false
+      },
+      {
+        "text": "Daha önce Rh(+) bebek doğurmuş ve anti-D antikoru geliştirmiş Rh(-) annenin ikinci bebeği (fetüs Rh(+)).",
+        "isCorrect": false
+      }
+    ],
+    "topic": "Dolaşım ve Bağışıklık Sistemi",
+    "exam": "AYT",
+    "section": "Say",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "İnsanda solunum sisteminin kontrolü ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "explanation": "Solunumun temel kontrol merkezi medulla oblongata'daki inspirasyon ve ekspirasyon merkezleridir. Pons'taki apneustik ve pnömotaksik merkezler bu ritmi düzenler. Oksijen seviyesindeki düşüşler, periferik kemoreseptörler (aort ve karotis cisimcikleri) tarafından algılanır ve solunum hızını artırmak için medullaya sinyal gönderir. Ancak, medulladaki merkezler doğrudan kandaki oksijen seviyelerine karşı oldukça az duyarlıdır; asıl olarak kanda artan CO2 seviyelerinin (asidoz) neden olduğu pH değişikliklerine (merkezi kemoreseptörler aracılığıyla) yanıt verirler. Bu nedenle, medulla oblongatanın doğrudan kandaki oksijen azalmasına duyarlı olduğu ifadesi yanlıştır.",
+    "options": [
+      {
+        "text": "Medulla oblongata, solunumun temel ritmini oluşturan merkezleri içerir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Pons'taki merkezler, medulla oblongata tarafından oluşturulan solunum ritminin düzenlenmesine yardımcı olur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Medulla oblongatadaki merkezler, kandaki oksijen seviyesindeki azalmaya doğrudan duyarlıdır ve solunumu hızlandırır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Kanda karbondioksit birikmesi (hiperkapni), kan pH'sını düşürerek solunum merkezlerini uyarır ve solunumu hızlandırır.",
+        "isCorrect": false
+      }
+    ],
+    "topic": "Solunum Sistemi",
+    "exam": "AYT",
+    "section": "Say",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir insanda, böbrek korteksinde bulunan Henle kulpunun ince iniş kolu için aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "Henle kulpunun ince iniş kolu suya karşı yüksek geçirgen, iyonlara ve üreye karşı düşük geçirgendir. Bu bölgede su, interstisyumun hipertonik ortamı nedeniyle osmozla pasif olarak dışarı çıkar. Bu su kaybı, tübüler sıvıyı giderek daha konsantre hale getirir. İnce çıkış kolu ise suya karşı geçirgen değildir ancak Na+ ve Cl- iyonlarını aktif olarak dışarı atar.",
+    "options": [
+      {
+        "text": "Suya karşı geçirgen değildir, Na+ ve Cl- iyonlarının aktif taşınması gerçekleşir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Suya karşı yüksek geçirgendir, su osmozla pasif olarak dışarı çıkar.",
+        "isCorrect": true
+      },
+      {
+        "text": "Üreye karşı geçirgen değildir, suyun aktif taşınması gerçekleşir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Su ve iyonlara karşı geçirgen değildir, sadece glikoz geri emilimi yapar.",
+        "isCorrect": false
+      }
+    ],
+    "topic": "Üriner Sistem",
+    "exam": "AYT",
+    "section": "Say",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "İnsanda embriyonik gelişim sırasında meydana gelen gastrulasyon evresi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "Doğru seçenek C'dir. Gastrulasyon, blastula evresinden sonra gerçekleşen ve embriyonik tabakaların (ektoderm, mezoderm, endoderm) oluştuğu kritik bir evredir. Bu süreçte hücre göçleri ve yeniden düzenlenmeler sonucu ilkel çizgi (primitive streak) oluşur ve üç germ tabakası farklılaşır. Bu tabakalar daha sonra tüm doku ve organları meydana getirir. Diğer seçenekler yanlıştır: A seçeneği yanlıştır çünkü gastrulasyon sırasında hücre sayısı artmaya devam eder. B seçeneği yanlıştır çünkü amniyon sıvısı gastrulasyon evresinden sonra oluşur. D seçeneği yanlıştır çünkü organogenez, gastrulasyonu takip eden ve germ tabakalarından organların oluştuğu bir sonraki evredir.",
+    "options": [
+      {
+        "text": "Gastrulasyon sırasında hücre bölünmesi durur ve sadece hücre göçü ile farklılaşma gerçekleşir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Gastrulasyon, amniyon kesesi ve sıvısının oluştuğu ilk embriyonik evredir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Gastrulasyon ile ektoderm, mezoderm ve endoderm olmak üzere üç temel embriyonik tabaka oluşur.",
+        "isCorrect": true
+      },
+      {
+        "text": "Gastrulasyon, organ taslaklarının belirlendiği organogenez evresinden hemen sonra meydana gelir.",
+        "isCorrect": false
+      }
+    ],
+    "topic": "Üreme Sistemi ve Embriyonik Gelişim",
+    "exam": "AYT",
+    "section": "Say",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir orman komünitesinde, bir tür ağacın (Tür X) yoğunluğu arttıkça, aynı bölgede yaşayan ve tohumlarıyla beslenen bir kuş türünün (Tür Y) popülasyon büyüklüğü de artmaktadır. Ancak, Tür Y'nin popülasyonu belirli bir yoğunluğa ulaştığında, Tür X'in genç bireylerinin sayısında önemli bir azalma gözlemlenmektedir. Bu durum aşağıdaki popülasyon modellerinden hangisi ile en iyi açıklanır?",
+    "explanation": "Bu senaryo, bir popülasyonun (Tür Y) büyüklüğünün diğerinin (Tür X) büyüklüğüne bağlı olduğu, ancak bu ilişkinin zamanla değiştiği bir durumu tanımlar. Başlangıçta Tür Y, Tür X'in artan popülasyonundan fayda görür (pozitif etki). Fakat Tür Y'nin popülasyonu çok arttığında, Tür X'in genç bireylerine (tohumlara) aşırı baskı uygulayarak onun büyümesini engeller (negatif etki). Bu, bir türün diğerine olan etkisinin, tüketici popülasyonunun yoğunluğuna bağlı olarak pozitiften negatife döndüğü 'Yoğunluk Bağımlı Etkileşim' modelidir. Mutualizmde etki her zaman pozitif, parazitizmde her zaman negatiftir. Av-avcı ilişkisinde ise genellikle zaman gecikmeli salınımlar görülür ve burada tanımlanan karmaşık yoğunluk bağımlılığı kadar net değildir.",
+    "options": [
+      {
+        "text": "Mutualizm (Karşılıklılık), çünkü iki tür de birbirinin varlığından fayda görür.",
+        "isCorrect": false
+      },
+      {
+        "text": "Klasik Av-Avcı İlişkisi, çünkü bir tür diğerinin popülasyonunu kontrol eder.",
+        "isCorrect": false
+      },
+      {
+        "text": "Parazitizm, çünkü Tür Y, Tür X'e zarar vermektedir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yoğunluk Bağımlı Etkileşim, çünkü Tür Y'nin Tür X üzerindeki etkisi, Y'nin popülasyon yoğunluğuna bağlı olarak faydadan zarara dönüşmektedir.",
+        "isCorrect": true
+      }
+    ],
+    "topic": "Komünite ve Popülasyon Ekolojisi",
+    "exam": "AYT",
+    "section": "Say",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir DNA molekülünün replikasyonu sırasında, yeni sentezlenen zincirdeki bir nükleotitin yapısında bulunan deoksiriboz şekerine bağlı fosfat grubu, hangi karbon atomuna bağlanır?",
+    "explanation": "DNA'nın yapı taşı olan bir deoksiribonükleotit üç kısımdan oluşur: bir azotlu organik baz, bir deoksiriboz şekeri ve bir fosfat grubu. Fosfat grubu, şekerin 5' numaralı karbon atomuna ester bağı ile bağlanır. Bu bağlanma, nükleotitlerin fosfodiester bağları ile birbirine bağlanarak DNA zincirini oluşturmasının temelini teşkil eder. 1' karbonu baza, 3' karbonu ise bir sonraki nükleotitin fosfat grubuna bağlanır.",
+    "options": [
+      {
+        "text": "1' karbonuna",
+        "isCorrect": false
+      },
+      {
+        "text": "3' karbonuna",
+        "isCorrect": false
+      },
+      {
+        "text": "5' karbonuna",
+        "isCorrect": true
+      },
+      {
+        "text": "2' karbonuna",
+        "isCorrect": false
+      }
+    ],
+    "topic": "Nükleik Asitler",
+    "exam": "AYT",
+    "section": "Say",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir bakteri hücresinde, bir mRNA molekülü üzerinde aynı anda birden fazla ribozomun çalıştığı gözlemlenmiştir. Bu mRNA'nın 5' ucundaki başlangıç kodonu (AUG), bir mutasyon sonucu UAG durdurma kodonuna dönüşmüştür. Bu mutasyonun protein sentezi üzerindeki en olası etkisi aşağıdakilerden hangisidir?",
+    "explanation": "Başlangıç kodonu (AUG), translasyonun başlaması için ribozomun tanıdığı ve ilk amino asidi (genellikle metiyonin) getiren özel bir koddur. Başlangıç kodonunun UAG (dur) kodonuna dönüşmesi, ribozomların mRNA'ya bağlanıp translasyona başlayamayacağı anlamına gelir. Ribozomlar başlangıç kodonunu tanıyamayacağı için, mRNA üzerinde poliribozom (polisom) oluşumu gerçekleşemez ve bu mRNA'dan hiç protein sentezlenemez. Diğer seçeneklerdeki durumlar (tek bir protein sentezi, hatalı protein sentezi, farklı bir başlangıç kodonunun kullanılması) bu spesifik mutasyon için beklenen bir sonuç değildir.",
+    "options": [
+      {
+        "text": "Sadece bir ribozom mRNA'ya bağlanır ve tek bir protein zinciri sentezlenir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Hiçbir ribozom mRNA'ya bağlanamaz ve protein sentezi başlayamaz.",
+        "isCorrect": true
+      },
+      {
+        "text": "Ribozomlar hatalı bir başlangıç yapar ve anlamsız bir protein sentezlenir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ribozomlar, mRNA üzerinde başka bir AUG kodonu bulana kadar ilerler ve protein sentezi gecikir.",
+        "isCorrect": false
+      }
+    ],
+    "topic": "Genetik Şifre ve Protein Sentezi",
+    "exam": "AYT",
+    "section": "Say",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir bitki hücresinde fotosentez sırasında, ışık reaksiyonlarında üretilen ATP ve NADPH miktarı, Calvin döngüsünün ihtiyaç duyduğundan belirgin şekilde fazladır. Bu durumda aşağıdaki mekanizmalardan hangisi, ışık reaksiyonlarında enerji kaybını önlemek için devreye girer?",
+    "explanation": "Fotosentezin ışık reaksiyonlarında, ışık enerjisi ATP ve NADPH'ye dönüştürülür. Ancak Calvin döngüsü bu enerji taşıyıcılarını kullanarak karbon fiksasyonu yapar. Eğer Calvin döngüsünün hızı, ışık reaksiyonlarının hızından düşükse, fazla ATP ve NADPH birikir. Bu durumda, kloroplastın tilakoid zarındaki elektron taşıma zincirinde 'döngüsel elektron akışı' devreye girer. Döngüsel elektron akışında elektronlar, Ferredoksinden geriye, sitokrom b6f kompleksine aktarılır. Bu süreçte NADPH üretilmez, ancak protonlar tilakoid lumen'e pompalanarak sadece ATP sentezi için proton gradyanı oluşturulur. Böylece fazla ışık enerjisi, NADPH üretmeden ATP'ye dönüştürülerek harcanır ve fotooksidatif hasar önlenir.",
+    "options": [
+      {
+        "text": "Döngüsel elektron akışının aktive olması",
+        "isCorrect": true
+      },
+      {
+        "text": "Fotorespirasyonun hızlanması",
+        "isCorrect": false
+      },
+      {
+        "text": "Non-siklik elektron akışının durması",
+        "isCorrect": false
+      },
+      {
+        "text": "Klorofilin ana absorbsiyon spektrumunun değişmesi",
+        "isCorrect": false
+      }
+    ],
+    "topic": "Canlılık ve Enerji",
+    "exam": "AYT",
+    "section": "Say",
+    "difficulty": "Zor",
+    "subject": "Biyoloji"
+  }
+]

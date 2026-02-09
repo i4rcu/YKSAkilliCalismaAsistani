@@ -1,0 +1,326 @@
+[
+  {
+    "text": "Sosyolojide “toplumsallaşma (sosyalleşme)” kavramı aşağıdakilerden hangisini ifade eder?",
+    "explanation": "Toplumsallaşma, bireyin doğumdan itibaren aile, okul, akran grubu ve kitle iletişim araçları gibi toplumsallaştırıcılar aracılığıyla toplumun kültürünü (değerler, normlar, inançlar) öğrenmesi ve toplumsal rolleri içselleştirerek topluma uyum sağlaması sürecidir. Bu süreç, bireyin kişilik gelişimini ve toplum içinde nasıl davranacağını belirlemede temel rol oynar. Diğer seçenekler ya toplumsallaşmayı yanlış biçimde “tam benzeşme” olarak görür ya da bireyi toplumdan kopuk/yalnızca biyolojiye indirger.",
+    "options": [
+      {
+        "text": "Bireyin toplumun değer, norm ve rollerini öğrenerek topluma uyum sağlaması süreci",
+        "isCorrect": true
+      },
+      {
+        "text": "Toplumun tüm üyelerinin aynı düşünce ve davranışlara sahip olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Bireyin yalnızca biyolojik özellikleriyle kişilik kazanması",
+        "isCorrect": false
+      },
+      {
+        "text": "Bireyin toplumdan tamamen bağımsız kararlar alması ve yaşaması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Birey ve Toplum",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi birey ile toplum arasındaki ilişkiyi en doğru biçimde açıklar?",
+    "explanation": "Sosyolojide birey-toplum ilişkisi karşılıklı etkileşim olarak ele alınır. Birey, toplumsal normlar, değerler ve kurumlar aracılığıyla davranışlarını şekillendirir (toplumun birey üzerindeki etkisi). Aynı zamanda bireylerin tercihleri, eylemleri ve kolektif hareketleri toplumsal değişime yol açabilir (bireyin toplum üzerindeki etkisi). Bu nedenle ilişki tek yönlü değil, çift yönlüdür. Diğer seçenekler etkileşimi yok sayarak sosyolojik bakışla çelişir.",
+    "options": [
+      {
+        "text": "Birey ve toplum karşılıklı etkileşim içindedir; birey toplumdan etkilenir, toplum da bireylerin eylemleriyle değişebilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Toplum bireyi hiç etkilemez; birey tamamen özgür ve bağımsızdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Birey toplum üzerinde hiçbir etkiye sahip değildir; toplum değişmez bir yapıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Birey ve toplum arasında ilişki yoktur; ikisi birbirinden tamamen ayrı alanlardır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Birey ve Toplum",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Sosyolojinin temel inceleme konusu aşağıdakilerden hangisidir?",
+    "explanation": "Sosyoloji, toplumun nasıl işlediğini anlamaya çalışan bir sosyal bilimdir. Temel olarak toplumsal yaşamı; bireylerin birbirleriyle kurduğu ilişkileri, grupları, kurumları (aile, eğitim, din, ekonomi vb.) ve bu yapıların değişimini bilimsel yöntemlerle inceler. Diğer seçenekler sırasıyla psikoloji (bilinçdışı ve kişilik), biyoloji (kalıtım ve canlı yapısı) ve fizik (doğa yasaları) gibi farklı disiplinlerin konularını ifade eder.",
+    "options": [
+      {
+        "text": "Toplumsal yaşamı, toplumsal ilişkileri ve kurumları bilimsel yöntemlerle incelemek",
+        "isCorrect": true
+      },
+      {
+        "text": "Bireyin bilinçdışı süreçlerini ve kişilik gelişimini açıklamak",
+        "isCorrect": false
+      },
+      {
+        "text": "Canlıların biyolojik yapısını ve kalıtım mekanizmalarını araştırmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Doğa olaylarının fiziksel yasalarını deneylerle ortaya koymak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sosyolojiye Giriş",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi sosyolojide \"toplumsal kurum\"a örnek olarak verilebilir?",
+    "explanation": "Toplumsal kurum, toplumun temel ihtiyaçlarını karşılamak üzere oluşmuş, görece kalıcı ve düzenli davranış örüntülerini ve bu örüntüleri taşıyan yapıları ifade eder. Aile; toplumsallaşma, bakım, dayanışma ve neslin devamı gibi işlevleri olan temel bir toplumsal kurumdur. Hücre ve atom doğa bilimlerinin inceleme alanına giren biyolojik/fiziksel yapılardır; volkanik patlama ise doğal bir olaydır ve toplumsal kurum değildir.",
+    "options": [
+      {
+        "text": "Aile",
+        "isCorrect": true
+      },
+      {
+        "text": "Hücre",
+        "isCorrect": false
+      },
+      {
+        "text": "Atom",
+        "isCorrect": false
+      },
+      {
+        "text": "Volkanik patlama",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sosyolojiye Giriş",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi toplumsal değişmenin tanımına en uygun ifadedir?",
+    "explanation": "Toplumsal değişme; toplumun yapısında, kurumlarında (aile, eğitim, ekonomi, siyaset vb.), değer ve normlarında, toplumsal ilişkilerinde zaman içinde ortaya çıkan dönüşümleri ifade eder. Bu değişim yalnızca ekonomik büyüme ile sınırlı değildir; kültürel, teknolojik ve demografik boyutları da kapsar. Diğer seçenekler ya biyolojik kalıtımı toplumsal değişme ile karıştırmakta ya da değişmeyi tek bir alana indirgemekte ya da değişmenin hiç olmadığını savunmaktadır.",
+    "options": [
+      {
+        "text": "Toplumun kurumlarında, değerlerinde ve ilişkilerinde zaman içinde meydana gelen dönüşümlerdir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bireylerin doğuştan getirdiği özelliklerin kuşaktan kuşağa aynen aktarılmasıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece ekonomik göstergelerdeki artışın toplumun tümünü aynı ölçüde etkilemesidir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumun hiçbir koşulda değişmemesi ve geleneklerin sabit kalmasıdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplumsal Değişme ve Gelişme",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi toplumsal değişmeyi hızlandıran bir faktöre örnektir?",
+    "explanation": "Teknolojik gelişmeler, üretim biçimlerini, iletişimi, çalışma hayatını ve gündelik yaşam pratiklerini dönüştürerek toplumsal değişmeyi hızlandırır. Örneğin internetin yaygınlaşması; bilgiye erişimi, sosyal ilişkileri ve ekonomik faaliyetleri değiştirir. Diğer seçenekler ise iletişimin kapanması, bilginin üretilmemesi veya hareketliliğin azalması gibi değişmeyi genellikle yavaşlatabilecek durumları ifade eder.",
+    "options": [
+      {
+        "text": "Teknolojik yeniliklerin (ör. internetin) yaygınlaşması",
+        "isCorrect": true
+      },
+      {
+        "text": "Toplumda iletişim kanallarının tamamen kapanması",
+        "isCorrect": false
+      },
+      {
+        "text": "Eğitim düzeyinin uzun süre aynı kalması ve yeni bilginin üretilmemesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal hareketliliğin azalması ve bireylerin yer değiştirmemesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplumsal Değişme ve Gelişme",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi sosyolojide “toplumsal kurum” kavramını en doğru biçimde tanımlar?",
+    "explanation": "Toplumsal kurumlar (aile, eğitim, din, ekonomi, siyaset, hukuk vb.), toplumun temel ihtiyaçlarını karşılamak ve toplumsal düzeni sürdürmek için oluşmuş görece kalıcı yapılardır. Bu yapılar; normlar (uyulması beklenen kurallar), roller (anne, öğrenci, öğretmen gibi konumlara bağlı beklentiler) ve değerler aracılığıyla davranışları düzenler. Bu nedenle doğru tanım, kurumları yalnızca yazılı kurallara (hukuk) ya da yalnızca ekonomiye indirgemeyen; norm-rol-değer bütünlüğünü ve sürekliliği vurgulayan tanımdır.",
+    "options": [
+      {
+        "text": "Toplumda temel ihtiyaçları karşılamak için oluşmuş, görece kalıcı ve düzenleyici normlar ile roller bütünüdür.",
+        "isCorrect": true
+      },
+      {
+        "text": "Sadece devletin koyduğu yazılı kuralların tamamıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bireylerin kişisel tercihlerine göre her gün değişen davranış biçimleridir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yalnızca ekonomik üretim ve tüketim faaliyetlerini ifade eden bir kavramdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplumsal Kurumlar",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi aile kurumunun temel işlevlerinden biridir?",
+    "explanation": "Aile kurumu, bireyin doğumdan itibaren ilk etkileşim içinde olduğu kurumdur ve en temel işlevlerinden biri toplumsallaştırmadır. Toplumsallaştırma, çocuğun toplumun değerlerini, normlarını ve uygun davranış kalıplarını öğrenmesi sürecidir. Diğer seçenekler farklı kurumların işlevleridir: para politikası ekonomi/siyaset alanıyla, yasaların yapılması siyaset ve hukuk kurumuyla, üniversite müfredatı ise eğitim kurumuyla ilişkilidir.",
+    "options": [
+      {
+        "text": "Toplumsallaştırma (bireye temel değer ve normların kazandırılması)",
+        "isCorrect": true
+      },
+      {
+        "text": "Para politikasını belirlemek",
+        "isCorrect": false
+      },
+      {
+        "text": "Yasaları yapmak ve yürürlüğe koymak",
+        "isCorrect": false
+      },
+      {
+        "text": "Üniversite müfredatını hazırlamak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplumsal Kurumlar",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Toplumsal yapı kavramı aşağıdakilerden hangisini en iyi ifade eder?",
+    "explanation": "Toplumsal yapı, bir toplumun görece kalıcı ve düzenli biçimde işleyen örgütlenmesini anlatır. Bu yapı; aile, eğitim, din, ekonomi, siyaset gibi kurumları; bu kurumlar içinde yer alan statü ve rolleri; ayrıca bu unsurlar arasındaki düzenli ilişkileri kapsar. B seçeneği daha çok mikro düzeyde anlık etkileşimleri, C seçeneği toplumsal yapıyı tek bir boyuta indirgemeyi, D seçeneği ise toplumsal yapıyı demografik/coğrafi özelliklerle karıştırmayı ifade eder.",
+    "options": [
+      {
+        "text": "Toplumdaki kurumlar, roller, statüler ve bunlar arasındaki düzenli ilişkiler bütünü",
+        "isCorrect": true
+      },
+      {
+        "text": "Bireylerin günlük yaşamda anlık olarak kurduğu geçici etkileşimler",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece ekonomik faaliyetlerin toplamı ve piyasa ilişkileri",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumun yalnızca coğrafi sınırları ve nüfus büyüklüğü",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplumsal Yapı",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi toplumsal yapının temel unsurlarından biri olan \"toplumsal kurum\"a örnektir?",
+    "explanation": "Toplumsal kurumlar, toplumun temel ihtiyaçlarını karşılamak için oluşmuş, görece kalıcı ve düzenleyici yapılardır. Aile; toplumsallaşma, bakım, dayanışma ve neslin devamı gibi işlevleriyle temel bir toplumsal kurumdur. Kişilik özellikleri ve ruh hali bireysel düzeyde özelliklerdir; tesadüfi kalabalık ise süreklilik ve normatif düzen taşımaz, bu nedenle kurum sayılmaz.",
+    "options": [
+      {
+        "text": "Aile",
+        "isCorrect": true
+      },
+      {
+        "text": "Bireyin kişilik özellikleri",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir kişinin o günkü ruh hali",
+        "isCorrect": false
+      },
+      {
+        "text": "Tesadüfi bir kalabalığın kısa süreli toplanması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplumsal Yapı",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi kültürün temel özelliklerinden biri olan “öğrenilmiş olma”ya en iyi örnektir?",
+    "explanation": "Kültür; doğuştan getirilen biyolojik özelliklerden değil, toplum içinde öğrenilen ve kuşaktan kuşağa aktarılan davranış, değer, inanç ve sembollerden oluşur. Selamlaşma biçimleri toplumdan topluma değişir ve birey bunları aile, okul, arkadaş çevresi gibi sosyalleşme ajanları aracılığıyla öğrenir. Diğer seçeneklerdeki örnekler (ağlama, göz kırpma, kalp atışı) biyolojik/bedensel tepkilerdir ve kültürel öğrenmeye dayanmaz.",
+    "options": [
+      {
+        "text": "Bir bebeğin acıkınca ağlaması",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir kişinin toplumda selamlaşma biçimlerini (tokalaşma, el öpme vb.) ailesinden ve çevresinden öğrenmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "İnsanın refleks olarak gözünü kırpması",
+        "isCorrect": false
+      },
+      {
+        "text": "Kalbin istemsiz şekilde atması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplum ve Kültür",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi “maddi kültür”e örnektir?",
+    "explanation": "Maddi kültür, bir toplumun ürettiği ve somut olarak var olan kültürel öğeleri kapsar (ör. araç-gereçler, binalar, kıyafetler, sanat eserleri). Geleneksel kilim/halı gibi somut bir ürün maddi kültüre girer. Misafirperverlik, dayanışma inancı ve ahlaki kurallar ise soyut nitelikte olup “manevi (maddi olmayan) kültür” kapsamındadır.",
+    "options": [
+      {
+        "text": "Misafirperverlik değeri",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal dayanışma inancı",
+        "isCorrect": false
+      },
+      {
+        "text": "Geleneksel bir kilim (halı) deseni ve dokuması",
+        "isCorrect": true
+      },
+      {
+        "text": "Ahlaki kurallar",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplum ve Kültür",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "SOSYOLOJİ"
+  }
+]

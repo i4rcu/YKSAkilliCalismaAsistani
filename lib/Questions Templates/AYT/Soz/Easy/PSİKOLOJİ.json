@@ -1,0 +1,218 @@
+[
+  {
+    "text": "Aşağıdakilerden hangisi psikolojide “duyum (sensation)” kavramını en doğru şekilde tanımlar?",
+    "explanation": "Duyum, çevreden gelen fiziksel enerjinin (ör. ışık dalgaları, ses titreşimleri) duyu organları tarafından alınması ve sinir sistemi tarafından işlenebilecek sinirsel sinyallere dönüştürülmesi sürecidir. Bu dönüşüm (transdüksiyon) duyumun temel özelliğidir. Seçenek B algıyı (perception) tanımlar: duyusal girdilerin anlamlandırılması ve yorumlanması. Seçenek C bellek süreçleriyle, seçenek D ise öğrenme (edimsel koşullanma) ile ilgilidir.",
+    "options": [
+      {
+        "text": "Duyusal organların çevreden gelen fiziksel uyarıları (ışık, ses, basınç vb.) sinirsel iletilere dönüştürmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Duyusal bilgilerin geçmiş yaşantılarla anlamlandırılarak yorumlanması",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir bilginin kısa süreli bellekten uzun süreli belleğe aktarılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Davranışın ödül ve ceza yoluyla şekillenmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Psikolojinin Temel Süreçleri",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi kısa süreli bellek (KSB) için en uygun ifadedir?",
+    "explanation": "Kısa süreli bellek (KSB), bilginin sınırlı bir kapasiteyle kısa süre (genellikle saniyeler düzeyinde) tutulduğu bir sistemdir. Dikkat ve özellikle tekrar (ör. içten yineleme) yapılırsa bilgi KSB’de daha uzun süre korunabilir ve uzun süreli belleğe aktarım kolaylaşabilir. Seçenek A duyusal belleği tanımlar. Seçenek C uzun süreli belleği tanımlar. Seçenek D ise işlemsel (prosedürel) bellekle ilişkilidir; ancak KSB’nin tanımı değildir ve “yalnızca motor beceriler” ifadesi de aşırı sınırlayıcıdır.",
+    "options": [
+      {
+        "text": "Bilginin çok kısa süreli (milisaniyeler–saniyeler) duyusal izler halinde tutulduğu bellek türüdür.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bilginin sınırlı kapasiteyle kısa süre tutulduğu ve dikkat/tekrar ile sürdürülebildiği bellek sistemidir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bilginin yıllarca kalıcı olarak depolandığı ve geniş kapasiteye sahip bellek sistemidir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Davranışların otomatikleşmesini sağlayan, yalnızca motor becerileri içeren bellek türüdür.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Psikolojinin Temel Süreçleri",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Psikoloji biliminin en uygun tanımı aşağıdakilerden hangisidir?",
+    "explanation": "Psikoloji, davranışları (gözlenebilir eylemler) ve zihinsel süreçleri (düşünme, algı, bellek, duygu gibi) bilimsel yöntemlerle inceleyen bir bilim dalıdır. B seçeneği psikiyatriyi (tıp alanı) tanımlar; C sosyolojiye, D ise ekonomi/ davranışsal ekonomi alanına daha yakındır. Bu nedenle doğru tanım A seçeneğidir.",
+    "options": [
+      {
+        "text": "İnsan ve hayvan davranışlarını ve zihinsel süreçleri bilimsel yöntemlerle inceleyen bilim dalıdır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Sadece ruhsal hastalıkların tanı ve tedavisiyle ilgilenen tıp dalıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumların kültürel yapısını ve kurumlarını inceleyen bilim dalıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bireylerin ekonomik kararlarını ve piyasa davranışlarını inceleyen bilim dalıdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Psikoloji Bilimini Tanıyalım",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi psikolojide bilimsel araştırma yaparken kullanılan temel bir ilkeyi en iyi ifade eder?",
+    "explanation": "Psikoloji bir bilim dalı olduğu için bilgi üretirken bilimsel yöntemi kullanır. Bilimsel yöntemin temel özelliklerinden biri, iddiaların gözlem ve ölçüme dayalı kanıtlarla desteklenmesidir. B seçeneği öznel deneyimi abartır; C seçeneği bilimin tekrarlanabilirlik (yeniden test edilebilirlik) ilkesine aykırıdır; D seçeneği ise popülerliğin doğruluk ölçütü olduğunu varsayan bir yanılgıdır. Bu nedenle doğru cevap A’dır.",
+    "options": [
+      {
+        "text": "İddialar gözlem ve ölçüme dayalı kanıtlarla desteklenmelidir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Kişisel deneyimler her zaman bilimsel kanıttan daha güvenilirdir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Araştırma sonuçları, tekrar edilemese bile kesin kabul edilir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir görüş ne kadar yaygınsa o kadar doğrudur.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Psikoloji Bilimini Tanıyalım",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi ruh sağlığının temel göstergelerinden biri olarak en doğru şekilde kabul edilir?",
+    "explanation": "Ruh sağlığı, yalnızca olumlu duyguların sürekli yaşanması değildir. Temel göstergeler; stresle başa çıkabilme, duyguları tanıyıp düzenleyebilme, gerçekçi düşünme, ilişkileri sürdürebilme ve günlük yaşam rollerini (okul/iş/aile) işlevsel biçimde yerine getirebilme gibi alanlarda uyum gösterebilmektir. Bu nedenle en doğru seçenek, kişinin stresle başa çıkabilmesi ve günlük işlevlerini sürdürebilmesidir. Diğer seçenekler ruh sağlığını gerçekçi olmayan biçimde “sürekli mutluluk”, “hiç kaygı yaşamama” veya “asla yardım almama” ile eşitleyerek hatalı bir ölçüt sunar.",
+    "options": [
+      {
+        "text": "Kişinin stresle başa çıkabilmesi ve günlük işlevlerini sürdürebilmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Her zaman mutlu ve neşeli hissetmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Hiç kaygı yaşamaması ve olumsuz duygu hissetmemesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Tüm sorunlarını tek başına çözmesi ve kimseden yardım almaması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Ruh Sağlığının Temelleri",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi ruh sağlığını korumaya yönelik birincil (primer) koruma yaklaşımına örnektir?",
+    "explanation": "Birincil (primer) koruma, ruhsal sorunlar ortaya çıkmadan önce riskleri azaltmayı ve koruyucu etkenleri güçlendirmeyi hedefler. Okullarda stres yönetimi ve problem çözme becerileri eğitimi, bireylerin başa çıkma kaynaklarını artırarak ruhsal sorunların gelişme olasılığını azaltmaya yönelik önleyici bir uygulamadır. Depresyon tedavisi, panik bozukluğuna terapi ve intihar girişimi sonrası kriz müdahalesi ise sorun ortaya çıktıktan sonra uygulanan tedavi/iyileştirme odaklı yaklaşımlardır (primer koruma değildir).",
+    "options": [
+      {
+        "text": "Okullarda stres yönetimi ve problem çözme becerileri eğitimi verilmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Depresyon tanısı almış bir bireye antidepresan tedavisi başlanması",
+        "isCorrect": false
+      },
+      {
+        "text": "Panik bozukluğu olan bir kişiye bilişsel davranışçı terapi uygulanması",
+        "isCorrect": false
+      },
+      {
+        "text": "İntihar girişimi sonrası hastanede kriz müdahalesi yapılması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Ruh Sağlığının Temelleri",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Klasik koşullanma sürecinde, başlangıçta nötr olan bir uyarıcının (ör. zil sesi) koşulsuz uyarıcıyla (ör. yiyecek) tekrar tekrar eşleştirilmesi sonucunda tek başına tepki oluşturur hâle gelmesine ne ad verilir?",
+    "explanation": "Klasik koşullanmada başlangıçta tepki doğurmayan nötr uyarıcı (zil), koşulsuz uyarıcı (yiyecek) ile tekrar tekrar birlikte sunulduğunda anlam kazanır ve koşullu uyarıcıya (CS) dönüşür. Bu noktadan sonra zil tek başına koşullu tepkiyi (ör. salya) ortaya çıkarabilir. Edimsel koşullanma davranışın sonuçlarıyla (pekiştirme/ceza) ilgilidir; sönme, CS’nin KU olmadan tekrar sunulmasıyla tepkinin azalmasıdır; genelleme ise benzer uyarıcılara da benzer tepki verilmesidir.",
+    "options": [
+      {
+        "text": "Edimsel koşullanma",
+        "isCorrect": false
+      },
+      {
+        "text": "Koşullu uyarıcı (CS) oluşumu",
+        "isCorrect": true
+      },
+      {
+        "text": "Sönme",
+        "isCorrect": false
+      },
+      {
+        "text": "Genelleme",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Öğrenme Bellek Düşünme",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi kısa süreli belleğin (çalışma belleği) temel özelliklerinden biridir?",
+    "explanation": "Kısa süreli bellek/çalışma belleği, bilgiyi kısa bir süre (genellikle saniyeler düzeyinde) aktif olarak tutar ve işler; kapasitesi sınırlıdır (klasik yaklaşımda yaklaşık 7±2 birim olarak anılır). Uzun süreli bellek ise görece kalıcı depolamayı ifade eder ve kapasitesi çok daha geniş kabul edilir. Motor beceriler daha çok örtük (prosedürel) bellekle ilişkilidir. Bilginin kalıcı hâle gelmesi için tekrar, örgütleme ve anlamlandırma gibi süreçler önemlidir; otomatik ve her zaman kendiliğinden gerçekleşmez.",
+    "options": [
+      {
+        "text": "Bilgiyi sınırsız kapasiteyle ömür boyu depolar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bilgiyi çok kısa süre tutar ve kapasitesi sınırlıdır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Yalnızca motor becerilerle ilgili bilgileri içerir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bilgi, anlamlandırma olmadan otomatik olarak kalıcı hâle gelir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Öğrenme Bellek Düşünme",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "PSİKOLOJİ"
+  }
+]

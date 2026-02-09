@@ -1,0 +1,1136 @@
+[
+  {
+    "text": "Osmanlı Devleti’nde “Arayış Yılları” olarak adlandırılan dönemde, devletin dağılmasını önlemek amacıyla ortaya çıkan fikir akımlarından hangisi, tüm Osmanlı tebaasını din ve etnik köken ayrımı yapmadan “eşit vatandaş” kabul ederek ortak bir Osmanlı kimliği oluşturmayı hedeflemiştir?",
+    "explanation": "Osmanlıcılık, özellikle 19. yüzyılda milliyetçilik hareketlerinin imparatorluğu parçalama riskine karşı geliştirilen bir yaklaşımdır. Amaç, Müslim-gayrimüslim ayrımı yapmadan tüm tebaanın kanun önünde eşit kabul edilmesi ve ortak bir “Osmanlı milleti” bilinci oluşturulmasıdır. Bu düşünce, Tanzimat ve Islahat Fermanları gibi düzenlemelerle de desteklenmeye çalışılmıştır. İslamcılık ümmet birliğini, Türkçülük Türk kimliğini, Batıcılık ise Batı kurum ve değerlerini örnek alarak modernleşmeyi önceler; bu nedenle doğru seçenek Osmanlıcılıktır.",
+    "options": [
+      {
+        "text": "Osmanlıcılık",
+        "isCorrect": true
+      },
+      {
+        "text": "İslamcılık (Panislamizm)",
+        "isCorrect": false
+      },
+      {
+        "text": "Türkçülük",
+        "isCorrect": false
+      },
+      {
+        "text": "Batıcılık",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Arayış Yılları",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdaki gelişmelerden hangisi, Osmanlı Devleti’nde “Arayış Yılları”nda meşrutiyet düşüncesinin güçlenmesine ve anayasal yönetime geçiş arayışlarına doğrudan zemin hazırlayan bir gelişme olarak değerlendirilebilir?",
+    "explanation": "Arayış Yılları’nda (özellikle 19. yüzyılın ikinci yarısında) devletin sorunlarına çözüm arayışları hız kazanmış; yönetimde hukukun üstünlüğü, temsil ve denetim gibi kavramlar tartışılmıştır. Genç Osmanlılar, padişahın yetkilerinin anayasa ile sınırlandırılması ve meclisli bir yönetim kurulması gerektiğini savunarak meşrutiyet fikrinin toplumsal ve siyasal zeminde güçlenmesine katkı sağlamıştır. Diğer seçenekler ya farklı dönemlere aittir (İstanbul’un fethi, tımarın genişlemesi) ya da tarihsel olarak bu bağlamda doğru değildir (kapitülasyonların tek taraflı kaldırılması).",
+    "options": [
+      {
+        "text": "Genç Osmanlılar (Yeni Osmanlılar) hareketinin, padişahın yetkilerini sınırlayan bir meclis ve anayasa fikrini savunması",
+        "isCorrect": true
+      },
+      {
+        "text": "Kapitülasyonların ilk kez Osmanlı Devleti tarafından tek taraflı olarak kaldırılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Tımar sisteminin klasik dönemde en geniş sınırlarına ulaşması",
+        "isCorrect": false
+      },
+      {
+        "text": "İstanbul’un fethiyle Bizans’ın siyasi varlığının sona ermesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Arayış Yılları",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Osmanlı Beyliği’nin kuruluş döneminde Bizans sınırında yer almasının aşağıdakilerden hangisine doğrudan katkı sağladığı söylenebilir?",
+    "explanation": "Osmanlı Beyliği’nin Bizans sınırında (uç bölgesinde) bulunması, fetihlerin çoğunlukla Bizans topraklarına yönelmesine ve bu süreçte gaza anlayışını benimseyen gazilerin beyliğe akın etmesine zemin hazırlamıştır. Uç bölgesindeki sürekli mücadele ortamı, askeri tecrübeyi artırmış ve fetihçi kimliği güçlendirmiştir. Deniz ticareti, İpek Yolu şehirleri veya Memlüklerle doğrudan ittifak ise bu coğrafi konumun doğrudan ve ilk elden sonucu değildir.",
+    "options": [
+      {
+        "text": "Gaza ve fetih anlayışıyla hareket eden savaşçıların (gazilerin) beyliğe katılımının artmasına",
+        "isCorrect": true
+      },
+      {
+        "text": "Deniz ticaretinden yüksek gelir elde edilmesine",
+        "isCorrect": false
+      },
+      {
+        "text": "İpek Yolu üzerindeki büyük kervan şehirlerinin kontrol altına alınmasına",
+        "isCorrect": false
+      },
+      {
+        "text": "Memlük Devleti ile doğrudan siyasi ittifak kurulmasına",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Beylikten Devlete",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdaki uygulamalardan hangisi, Osmanlı Beyliği’nin beylikten devlete dönüşüm sürecinde merkezi otoriteyi güçlendirmeye yönelik bir adım olarak değerlendirilebilir?",
+    "explanation": "Beylikten devlete geçişte en belirgin göstergelerden biri, merkezî otoritenin kurumsallaşmasıdır. Düzenli askeri teşkilatın oluşturulması, savaş gücünü aşiret kuvvetlerinin geçici desteğinden çıkarıp daha sürekli ve denetlenebilir bir yapıya kavuşturur; bu da hükümdarın/merkezin otoritesini güçlendirir. Göçebe yaşamın sürdürülmesi ve kararların aşiret ileri gelenlerine bağımlı kalması merkezîleşmeyi zayıflatır. Fethedilen yerlerde tüm yerel unsurların zorla göç ettirilmesi ise Osmanlı’nın erken dönem iskân ve yönetim anlayışını genelleyen, tarihsel olarak da doğru olmayan bir ifadedir.",
+    "options": [
+      {
+        "text": "Düzenli bir askeri teşkilatın oluşturulması (yaya ve müsellem gibi)",
+        "isCorrect": true
+      },
+      {
+        "text": "Boylar arası göçebe yaşam tarzının sürdürülmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Fethedilen yerlerde tüm yerel unsurların zorla göç ettirilmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Siyasi kararların yalnızca aşiret ileri gelenlerinin ortak onayıyla alınması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Beylikten Devlete",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi Osmanlı Devleti’nin I. Dünya Savaşı’na Almanya yanında katılmasında etkili olan nedenlerden biri olarak değerlendirilemez?",
+    "explanation": "Osmanlı Devleti’nin savaşa girişinde; kapitülasyonlardan kurtulma, kaybedilen toprakları geri alma düşüncesi, Almanya’nın güçlü olduğu ve savaşı kazanacağı beklentisi gibi etkenler öne çıkmıştır. Buna karşılık Osmanlı’nın I. Dünya Savaşı’na girerken temel hedefi denizaşırı sömürgeler edinmek değildir. Devlet, mevcut toprak bütünlüğünü koruma ve kayıpları telafi etme gibi daha yakın ve zorunlu amaçlara odaklanmıştır.",
+    "options": [
+      {
+        "text": "Kapitülasyonlardan kurtulma ve siyasi-ekonomik bağımsızlığı güçlendirme isteği",
+        "isCorrect": false
+      },
+      {
+        "text": "Kaybedilen toprakları geri alma (özellikle Balkanlar ve Kafkasya çevresi) düşüncesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Almanya’nın savaşı kısa sürede kesin olarak kazanacağının düşünülmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Sömürge elde ederek denizaşırı bir imparatorluk kurma hedefi",
+        "isCorrect": true
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Birinci Dünya Savaşı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "I. Dünya Savaşı’nda Çanakkale Cephesi’nin İtilaf Devletleri açısından başarısızlıkla sonuçlanmasının aşağıdaki sonuçlardan hangisine doğrudan zemin hazırladığı söylenebilir?",
+    "explanation": "Çanakkale’de İtilaf Devletleri boğazları geçemediği için Rusya’ya deniz yoluyla güvenli bir ikmal ve yardım hattı açılamamıştır. Bu durum, Rusya’nın savaş yükünü daha ağır hissetmesine, ekonomik sıkıntıların ve toplumsal huzursuzluğun artmasına katkı sağlamış; dolaylı olarak 1917’deki iç karışıklıkların (devrim süreci) derinleşmesine zemin hazırlamıştır. Diğer seçenekler cephe başarısızlığının sonuçlarıyla çelişir: yardım hattı açılamamış, savaş kısa sürede bitmemiş ve Osmanlı savaş dışı kalmamıştır.",
+    "options": [
+      {
+        "text": "Rusya’ya boğazlar üzerinden düzenli ve güvenli askeri-yardım hattının açılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Savaşın kısa sürede bitmesi ve İtilaf Devletleri’nin kesin üstünlük sağlaması",
+        "isCorrect": false
+      },
+      {
+        "text": "Rusya’nın dış yardımdan mahrum kalmasının artması ve iç bunalımın derinleşmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Osmanlı Devleti’nin savaş dışı kalması ve tarafsızlığını ilan etmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Birinci Dünya Savaşı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Osmanlı Devleti’nde Tanzimat Fermanı (1839) ile Islahat Fermanı (1856) birlikte değerlendirildiğinde, aşağıdakilerden hangisi bu iki belgenin ortak hedeflerinden biridir?",
+    "explanation": "Tanzimat Fermanı (1839) can, mal ve namus güvenliği, vergi ve askerlik gibi alanlarda düzenlemeler getirerek hukuk devleti anlayışını güçlendirmeyi ve merkezî otoriteyi pekiştirmeyi amaçlamıştır. Islahat Fermanı (1856) ise özellikle gayrimüslimlere yönelik hakları genişleterek eşitlik ilkesini vurgulamış, Avrupa devletlerinin baskısını azaltmayı ve iç bütünlüğü korumayı hedeflemiştir. İki belgenin ortak paydası; Osmanlıcılık anlayışı doğrultusunda tebaayı devlete bağlı tutmak, iç karışıklıkları azaltmak ve dağılmayı önlemek için hukuk-yönetim alanında reform yapmaktır. Diğer seçenekler ya bu belgelerin amaçlarıyla çelişir (ayanların güçlenmesi), ya daha sonraki gelişmelere aittir (meşrutiyetin ilanı), ya da bu belgelerde yer almayan bir hedefi ifade eder (kapitülasyonların kaldırılması).",
+    "options": [
+      {
+        "text": "Merkezi otoriteyi zayıflatıp yerel ayanların yetkilerini artırmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Devletin dağılmasını önlemek için hukuk ve yönetim alanında düzenlemeler yaparak tebaayı devlete bağlı tutmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Meşrutiyet yönetimine geçerek padişahın yetkilerini tamamen kaldırmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Kapitülasyonları kaldırarak dış ticareti tamamen devlet tekeline almak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "En Uzun Yüzyıl",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "1876 Kanun-ı Esasi’nin ilanı ve I. Meşrutiyet’in başlaması sürecinde aşağıdaki gelişmelerden hangisi, Osmanlı yönetiminin iç ve dış baskılar karşısında meşruiyet arayışına girdiğini en iyi gösterir?",
+    "explanation": "Kanun-ı Esasi’nin ilanı (1876) ile Osmanlı Devleti ilk kez anayasal bir çerçeve oluşturmuş, Meclis-i Mebusan ve Meclis-i Ayan ile temsil ilkesini yönetim sistemine dahil etmiştir. Bu adım, hem içeride aydınların ve reform yanlılarının taleplerine yanıt verme hem de dışarıda özellikle Balkan bunalımı ve büyük devletlerin müdahaleleri karşısında devletin meşruiyetini güçlendirme arayışının bir göstergesidir. A seçeneği tarihsel olarak doğru değildir; Divan-ı Hümayun klasik döneme aittir. B seçeneği 1876 için yanlıştır; cumhuriyet 1923’te ilan edilmiştir. D seçeneği 1826 Vak’a-i Hayriye ile ilgilidir ve meşrutiyet sürecini doğrudan açıklamaz.",
+    "options": [
+      {
+        "text": "Divan-ı Hümayun’un yeniden kurulması ve sadrazamın seçimle belirlenmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Padişahın yetkilerinin tamamen kaldırılması ve cumhuriyetin ilan edilmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Anayasanın ilan edilerek meclisin açılması ve yönetimde temsil ilkesinin kabul edilmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Yeniçeri Ocağı’nın kaldırılması ve Asakir-i Mansure’nin kurulması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "En Uzun Yüzyıl",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi 1990’lardan itibaren küreselleşmenin hızlanmasında doğrudan etkili olan bir gelişmedir?",
+    "explanation": "Küreselleşmenin 1990’lardan itibaren hızlanmasında en belirleyici etkenlerden biri bilgi ve iletişim teknolojilerindeki (internet, uydu, mobil iletişim) hızlı gelişme ve yaygınlaşmadır. Bu gelişmeler; sermaye, bilgi, haber ve kültürel ürünlerin sınır aşırı dolaşımını kolaylaştırmış; çok uluslu şirketlerin üretim ve pazarlama ağlarını küresel ölçekte kurmasını hızlandırmıştır. Diğer seçenekler farklı tarihsel dönemlere ait olup 1990’lar küreselleşme dinamiklerini doğrudan açıklamaz.",
+    "options": [
+      {
+        "text": "İnternet ve uydu iletişimi gibi bilgi-iletişim teknolojilerinin yaygınlaşması",
+        "isCorrect": true
+      },
+      {
+        "text": "Feodalitenin Avrupa’da güç kazanması",
+        "isCorrect": false
+      },
+      {
+        "text": "Kapitülasyonların Osmanlı Devleti’nde ilk kez uygulanması",
+        "isCorrect": false
+      },
+      {
+        "text": "Haçlı Seferleri’nin başlaması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Küreselleşen Dünya",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Bir ülkenin otomobil üretiminde motoru bir ülkeden, elektronik aksamı başka bir ülkeden temin edip montajı üçüncü bir ülkede yaparak ürünü dünya pazarına sunması aşağıdaki kavramlardan hangisiyle en iyi açıklanır?",
+    "explanation": "Parçaların farklı ülkelerde üretilip montajın başka bir ülkede yapılması ve ürünün küresel pazara sunulması, üretim süreçlerinin ülkeler arasında bölünmesi anlamına gelir. Bu durum küreselleşmenin ekonomik boyutunda görülen \"küresel tedarik zinciri\" ve \"üretimin uluslararasılaşması\" kavramlarıyla açıklanır. Merkantilizm (16–18. yüzyıl) devletçi dış ticaret anlayışıdır; kapitülasyon belirli devletlere verilen ticari ayrıcalıklardır; izolasyon ise dışa açılmanın tersidir. Bu nedenle doğru seçenek A’dır.",
+    "options": [
+      {
+        "text": "Küresel tedarik zinciri ve üretimin uluslararasılaşması",
+        "isCorrect": true
+      },
+      {
+        "text": "Merkantilizm",
+        "isCorrect": false
+      },
+      {
+        "text": "Kapitülasyon",
+        "isCorrect": false
+      },
+      {
+        "text": "İzolasyon (içe kapanma) politikası",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Küreselleşen Dünya",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Orta Çağ Avrupa’sında feodal sistemin işleyişi düşünüldüğünde aşağıdakilerden hangisi senyör–vassal ilişkisini en doğru biçimde açıklar?",
+    "explanation": "Feodal düzende siyasal otorite parçalıdır ve ilişkiler kişisel bağlılık üzerine kuruludur. Senyör (lord), vassalına bir fief (toprak/gelir kaynağı) tahsis ederek onu korumayı ve himaye etmeyi üstlenir. Vassal ise senyöre sadakat yemini eder; özellikle askerî hizmet (seferlere katılma, şövalye sağlama) ve danışma/yardım yükümlülükleriyle karşılık verir. Diğer seçenekler, feodal ilişkinin temelini oluşturan toprak karşılığı askerî hizmet ve bağlılık ilkesini yansıtmadığı için yanlıştır.",
+    "options": [
+      {
+        "text": "Senyör, vassalına toprak (fief) ve koruma sağlar; vassal da senyöre askerî hizmet ve bağlılık yeminiyle karşılık verir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Senyör, vassalından yalnızca ticaret vergisi alır; vassal ise şehir meclisinde senyörü temsil eder.",
+        "isCorrect": false
+      },
+      {
+        "text": "Vassal, senyöre bağlı olmadan toprağı serbestçe satabilir; senyör ise vassalın iç işlerine karışamaz.",
+        "isCorrect": false
+      },
+      {
+        "text": "Senyör, vassalına kilise makamı verir; vassal da karşılığında dinî aforoz yetkisi kullanır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Orta Çağ’da Avrupa",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdaki gelişmelerden hangisi Orta Çağ Avrupa’sında Haçlı Seferleri’nin uzun vadeli sonuçlarından biri olarak değerlendirilebilir?",
+    "explanation": "Haçlı Seferleri, Doğu ile Batı arasındaki temasları artırmış; özellikle Akdeniz ticaret yollarının hareketlenmesine katkı sağlamıştır. Bu süreçte Venedik ve Ceneviz gibi İtalyan şehir devletleri taşımacılık, liman hizmetleri ve ticaret aracılığıyla zenginleşmiş, Avrupa ekonomisinde daha etkili hâle gelmiştir. Diğer seçenekler tarihsel gerçeklikle uyuşmaz: Haçlı Seferleri merkezi krallıkları tamamen ortadan kaldırmamış; serfliğin bütünüyle bitmesi gibi doğrudan ve kısa vadeli bir sonuç doğurmamış; üniversitelerin kapanması yerine 12–13. yüzyıllarda üniversitelerin geliştiği bir ortam oluşmuştur.",
+    "options": [
+      {
+        "text": "Akdeniz ticaretinin canlanması ve İtalyan şehir devletlerinin (Venedik, Ceneviz gibi) ekonomik gücünün artması",
+        "isCorrect": true
+      },
+      {
+        "text": "Batı Avrupa’da merkezi krallıkların tamamen ortadan kalkması ve yerel derebeyliklerin tek yönetim biçimi hâline gelmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Avrupa’da köleci üretim tarzının yaygınlaşması ve serfliğin bütünüyle sona ermesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Skolastik düşüncenin tamamen terk edilmesi ve üniversitelerin kapatılması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Orta Çağ’da Avrupa",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Osmanlı Devleti’nde vakıfların aşağıdaki işlevlerinden hangisi, şehirlerde sosyal dayanışmayı güçlendirmeye en doğrudan katkı sağlamıştır?",
+    "explanation": "Vakıflar, Osmanlı kültür ve medeniyetinde kamusal hizmetlerin önemli bir kısmını üstlenen sivil/yarı-sivil kurumlardı. İmaretlerde yemek dağıtımı, darüşşifalarda ücretsiz/uygun maliyetli sağlık hizmeti, kervansaraylarda yolcu ve tüccarın barınma-güvenlik ihtiyacının karşılanması gibi uygulamalar doğrudan sosyal yardım ve dayanışma alanına girer. Bu nedenle şehirlerde sosyal dayanışmayı en doğrudan güçlendiren işlev, ihtiyaç sahiplerine ve yolculara hizmet sunan sosyal kurumların vakıflar aracılığıyla işletilmesidir. Diğer seçenekler (eğitim, tımar, bürokrasi) Osmanlı yapısında önemli olsa da sosyal dayanışmaya doğrudan ve yaygın günlük katkı bakımından B seçeneği kadar belirleyici değildir.",
+    "options": [
+      {
+        "text": "Medrese ve kütüphane kurarak eğitim faaliyetlerini desteklemesi",
+        "isCorrect": false
+      },
+      {
+        "text": "İmaret, darüşşifa ve kervansaray gibi kurumlarla yoksullara ve yolculara hizmet sunması",
+        "isCorrect": true
+      },
+      {
+        "text": "Tımar sisteminin işleyişini düzenleyerek askerî teşkilatı güçlendirmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Divan-ı Hümâyun kararlarını kayda geçirerek bürokrasiyi düzenlemesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Osmanlı Kültür ve Medeniyeti",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Osmanlı eğitim sisteminde medreselerin programında yer alan dersler ve yetiştirdiği insan tipi dikkate alındığında, aşağıdaki yargılardan hangisi en doğru çıkarımdır?",
+    "explanation": "Osmanlı’da eğitim kurumları farklı amaçlara hizmet ederdi: Enderun saray bürokrasisi ve yönetici kadrolar için; loncalar esnaf-çırak ilişkisiyle mesleki eğitim için; medreseler ise ilmiye sınıfının yetişmesi için temel kurumlardı. Medreselerde tefsir, hadis, fıkıh gibi dinî ilimlerin yanı sıra mantık, matematik, astronomi gibi aklî ilimler de (döneme ve medrese seviyesine göre değişmekle birlikte) okutulmuştur. Bu yapı, kadı, müderris, müftü gibi ilmiye mensuplarının yetişmesine kurumsal zemin hazırlamıştır. Bu nedenle doğru çıkarım B seçeneğidir; diğer seçenekler medreseyi askerî eğitim, lonca eğitimi veya Enderun’la karıştırmaktadır.",
+    "options": [
+      {
+        "text": "Medreseler yalnızca askerî eğitim vererek yeniçeri yetiştiren kurumlardır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Medreseler, dinî ilimlerin yanında aklî ilimleri de öğreterek ilmiye sınıfının (kadı, müderris vb.) yetişmesine zemin hazırlamıştır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Medreseler, tamamen lonca teşkilatına bağlı olup esnaf-çırak eğitimini yürütmüştür.",
+        "isCorrect": false
+      },
+      {
+        "text": "Medreseler, yalnızca saray görevlilerinin eğitim gördüğü Enderun’un bir parçasıdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Osmanlı Kültür ve Medeniyeti",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi Soğuk Savaş döneminde ABD’nin Sovyet yayılmasını sınırlamaya yönelik “çevreleme (containment)” politikasının Avrupa’daki ekonomik ayağı olarak değerlendirilebilir?",
+    "explanation": "Marshall Planı (1947), II. Dünya Savaşı sonrası Avrupa ekonomilerini canlandırmak için ABD tarafından sağlanan kapsamlı mali ve teknik yardımdır. Amaç yalnızca ekonomik toparlanma değil, aynı zamanda yoksulluk ve istikrarsızlığın komünizmin yayılmasına zemin hazırlamasını engelleyerek Sovyet etkisini sınırlamaktı. Bu nedenle çevreleme politikasının Avrupa’daki ekonomik aracı olarak görülür. Varşova Paktı askeri bir ittifaktır; Kominform Sovyetlerin komünist partiler üzerindeki koordinasyon mekanizmasıdır; Comecon ise Sovyet blokunun ekonomik iş birliği örgütüdür.",
+    "options": [
+      {
+        "text": "Marshall Planı",
+        "isCorrect": true
+      },
+      {
+        "text": "Varşova Paktı",
+        "isCorrect": false
+      },
+      {
+        "text": "Kominform",
+        "isCorrect": false
+      },
+      {
+        "text": "Comecon (SEV)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Soğuk Savaş Dönemi",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Berlin Krizi bağlamında aşağıdaki eşleştirmelerden hangisi doğrudur?",
+    "explanation": "1948–1949 Berlin Ablukası’nda Sovyetler Birliği, Batı Berlin’e kara ve su yollarıyla erişimi keserek Batılı müttefikleri baskı altına almaya çalıştı. ABD ve müttefikleri, kenti terk etmek yerine “hava köprüsü” (Berlin Airlift) ile gıda ve yakıt başta olmak üzere temel ihtiyaçları uçaklarla taşıyarak ablukayı etkisizleştirdi. 1961’de inşa edilen Berlin Duvarı ise Doğu Almanya’dan Batı Berlin’e kaçışları engellemek amacıyla yapıldı; Batı Berlin’in ilhakı anlamına gelmez. NATO 1949’da kuruldu ancak ablukayı doğrudan askeri müdahaleyle kaldırma şeklinde bir süreç yaşanmadı; temel çözüm hava ikmali ve diplomatik baskı oldu.",
+    "options": [
+      {
+        "text": "1948–1949 Berlin Ablukası — Batı’nın hava köprüsüyle (Berlin Airlift) kenti ikmal etmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "1961 Berlin Duvarı’nın inşası — Batı Berlin’in Sovyetler tarafından tamamen ilhak edilmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "1948–1949 Berlin Ablukası — NATO’nun kurulmasıyla ablukayı doğrudan askeri müdahaleyle kaldırması",
+        "isCorrect": false
+      },
+      {
+        "text": "1961 Berlin Duvarı’nın inşası — Doğu Almanya’dan Batı’ya göçü artırmak için sınırların açılması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Soğuk Savaş Dönemi",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Bir tarihçi, 1915 tarihli bir resmi yazışma ile aynı olayı anlatan bir hatıratı birlikte kullanarak olayın seyrini yeniden kurmaya çalışmaktadır. Bu yaklaşım aşağıdaki tarih yöntem basamaklarından hangisine en doğrudan örnektir?",
+    "explanation": "Resmi yazışma (birincil kaynak) ile hatırat (öznel anlatım içerebilen birincil/kişisel kaynak) birlikte kullanıldığında tarihçi, önce kaynakların güvenilirliğini ve bağlamını değerlendirir: belgenin özgünlüğü, yazarı, amacı, yazıldığı koşullar (dış eleştiri) ve içerikteki tutarlılık, taraflılık, abartı, çelişki gibi unsurlar (iç eleştiri). Ardından farklı kaynaklardan elde edilen bilgileri karşılaştırıp birleştirerek olayın seyrine dair daha tutarlı bir anlatı kurar; bu da sentezleme aşamasıdır. Deneyle doğrulama tarih biliminde temel yöntem değildir.",
+    "options": [
+      {
+        "text": "Kaynakları tasnif etme (sınıflandırma)",
+        "isCorrect": false
+      },
+      {
+        "text": "Kaynakları tenkit etme (iç ve dış eleştiri) ve sentezleme",
+        "isCorrect": true
+      },
+      {
+        "text": "Kronoloji oluşturma",
+        "isCorrect": false
+      },
+      {
+        "text": "Tarihi olayları deneyle doğrulama",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Tarih Bilimine Giriş",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdaki kaynak türlerinden hangisi, tarihçinin geçmişe ilişkin bilgi üretirken genellikle \"birincil kaynak\" olarak değerlendireceği bir örnektir?",
+    "explanation": "Birincil kaynak, incelenen dönemde üretilmiş ve olaya/döneme doğrudan tanıklık eden belgelerdir. Mahkeme (kadı) sicilleri, dönemin idari, sosyal ve ekonomik hayatına ilişkin doğrudan kayıtlar içerdiği için birincil kaynaktır. Ders kitabı, ansiklopedi maddesi ve derleme belgesel ise genellikle daha önceki çalışmaların yorum ve özetlerine dayandığından ikincil (hatta üçüncül) kaynak niteliği taşır. Tarihçi, birincil kaynakları kullanırken yine de güvenilirlik ve bağlam açısından kaynak tenkidi yapmak zorundadır.",
+    "options": [
+      {
+        "text": "Bir tarihçinin Osmanlı ekonomisini anlattığı ders kitabı",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir belgesel yapımcısının farklı eserlerden derlediği televizyon programı",
+        "isCorrect": false
+      },
+      {
+        "text": "Döneme ait bir mahkeme sicili (kadı sicili) kaydı",
+        "isCorrect": true
+      },
+      {
+        "text": "Bir ansiklopedide yer alan özet madde",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Tarih Bilimine Giriş",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi, 1923-1938 döneminde Türkiye’de devletçilik ilkesinin uygulanmasına doğrudan örnek olarak gösterilebilir?",
+    "explanation": "Devletçilik ilkesi, özellikle 1930’lu yıllarda özel sektörün yetersiz kaldığı alanlarda devletin ekonomik hayata doğrudan müdahalesini ve üretim/finansman süreçlerinde aktif rol almasını ifade eder. Sümerbank (sanayi yatırımları ve finansmanı) ve Etibank (maden ve enerji alanları) gibi kurumların kurulması, devletin bizzat yatırımcı ve işletmeci olarak ekonomiye girmesine örnektir. Teşvik-i Sanayi Kanunu daha çok özel girişimi desteklemeye yöneliktir; Aşar’ın kaldırılması ise vergi düzenlemesi olup devletçilikten ziyade ekonomik ve sosyal rahatlama hedefi taşır. Kapitülasyonların sürdürülmesi ise Cumhuriyet’in ekonomik bağımsızlık anlayışına aykırıdır.",
+    "options": [
+      {
+        "text": "Teşvik-i Sanayi Kanunu ile özel girişimciliğin desteklenmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Sümerbank ve Etibank gibi kamu iktisadi teşebbüslerinin kurulması",
+        "isCorrect": true
+      },
+      {
+        "text": "Kapitülasyonların Osmanlı dönemindeki gibi sürdürülmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Aşar vergisinin kaldırılmasıyla tarımda vergi yükünün azaltılması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Türkiye Tarihi",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Lozan Barış Antlaşması’nda Türkiye’nin ekonomik egemenliği açısından önemli bir kazanım olan “kapitülasyonların kaldırılması” aşağıdaki sonuçlardan hangisini doğrudan desteklemiştir?",
+    "explanation": "Kapitülasyonlar, yabancılara Osmanlı ülkesinde hukuki ve ekonomik ayrıcalıklar tanıyan düzenlemelerdi. Lozan’da kapitülasyonların kaldırılması, Türkiye’nin ekonomik ve hukuki egemenliğini güçlendirmiş; özellikle gümrük tarifeleri, ticaret ve vergi düzenlemeleri gibi alanlarda bağımsız karar alabilmesinin önünü açmıştır. Osmanlı borçları ise belirli esaslara göre paylaştırılmıştır; yabancı devletlerin tamamen üstlenmesi söz konusu değildir. Boğazlar meselesi Lozan’da uluslararası bir komisyon ve sınırlı egemenlik çerçevesinde düzenlenmiş, tam denetim daha sonra Montrö ile sağlanmıştır. Azınlıklara ayrı mahkemeler ve siyasi ayrıcalıklar tanınması ise Türkiye’nin egemenlik anlayışıyla bağdaşmaz; Lozan’da azınlıklar Türk vatandaşı kabul edilerek eşitlik ilkesi esas alınmıştır.",
+    "options": [
+      {
+        "text": "Yabancı devletlerin Osmanlı borçlarını tamamen üstlenmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Türkiye’nin gümrük tarifeleri ve ticari düzenlemelerde bağımsız karar alabilmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Boğazların tamamen askerden arındırılarak Türkiye’nin denetiminden çıkarılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Azınlıklara siyasi ayrıcalıklar tanınması ve ayrı mahkemeler kurulması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Türkiye Tarihi",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi Coğrafi Keşifler’in Avrupa’da ortaya çıkardığı sonuçlardan biri olarak doğrudan değerlendirilebilir?",
+    "explanation": "Coğrafi Keşifler (15-16. yüzyıllar) ile yeni deniz yolları bulunmuş, ticaretin ağırlık merkezi Akdeniz’den Atlas Okyanusu’na kaymıştır. Bu durum Portekiz ve İspanya gibi Atlas kıyısındaki devletlerin zenginleşmesine ve sömürge imparatorlukları kurmasına zemin hazırlamıştır. Akdeniz limanlarının öneminin artması tersine bir sonuçtur; feodalitenin ve skolastik düşüncenin güçlenmesi de keşiflerin genel etkileriyle uyuşmaz.",
+    "options": [
+      {
+        "text": "Akdeniz limanlarının öneminin artması ve İtalyan şehir devletlerinin güçlenmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Atlas Okyanusu kıyısındaki devletlerin (Portekiz, İspanya gibi) ticarette öne çıkması",
+        "isCorrect": true
+      },
+      {
+        "text": "Feodalitenin güçlenmesi ve derebeyliklerin siyasi etkisinin artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Skolastik düşüncenin güçlenmesi ve kilisenin bilim üzerindeki denetiminin artması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Yeni ve Yakın Çağ’da Avrupa",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Fransız İhtilali’nin (1789) Avrupa’da yaydığı milliyetçilik düşüncesinin çok uluslu imparatorluklar üzerindeki etkisi aşağıdakilerden hangisiyle en doğru biçimde açıklanabilir?",
+    "explanation": "Fransız İhtilali, \"ulus egemenliği\" ve \"milliyetçilik\" fikirlerini Avrupa’ya yaymıştır. Çok uluslu imparatorluklarda (ör. Avusturya-Macaristan, Osmanlı, Rusya) farklı etnik ve kültürel topluluklar kendi kimlikleriyle bağımsız devlet kurma eğilimine girmiş, bu da isyanlar ve ayrılıkçı hareketleri artırarak imparatorlukların bütünlüğünü zorlamıştır. Bu süreç merkezi otoriteyi güçlendirmekten çok parçalanma riskini artırmıştır; ayrıca ihtilalin etkisi mutlak monarşileri güçlendirmek değil, anayasal yönetim ve yurttaşlık taleplerini yükseltmektir.",
+    "options": [
+      {
+        "text": "Merkezi otoritenin güçlenmesiyle imparatorlukların daha kolay yönetilmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Ulusların kendi devletlerini kurma isteğinin artmasıyla ayrılıkçı hareketlerin hız kazanması",
+        "isCorrect": true
+      },
+      {
+        "text": "Sömürgeciliğin sona ermesiyle Avrupa’da barış döneminin başlaması",
+        "isCorrect": false
+      },
+      {
+        "text": "Mutlak monarşilerin her yerde güçlenmesi ve meşrutiyetin gerilemesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Yeni ve Yakın Çağ’da Avrupa",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Yumuşama Dönemi’nde (Detant) ABD ile SSCB arasında nükleer silahların sınırlandırılmasına yönelik imzalanan SALT I (1972) anlaşmasının temel amacı aşağıdakilerden hangisidir?",
+    "explanation": "SALT I (Strategic Arms Limitation Talks), Yumuşama Dönemi’nin en önemli sonuçlarından biridir. 1972’de ABD ile SSCB arasında imzalanan bu anlaşma, stratejik nükleer silahların (özellikle kıtalararası balistik füzeler ve denizaltıdan fırlatılan füzeler gibi) sınırlandırılması ve silahlanma yarışının kontrol altına alınması hedefiyle yapılmıştır. Bu süreç, iki süper gücün doğrudan çatışma riskini azaltma ve nükleer dengeyi daha öngörülebilir hâle getirme arayışının bir parçasıdır. Diğer seçenekler (Varşova Paktı’nın dağıtılması, NATO’nun kaldırılması, Almanya’nın birleşmesi için ortak hükümet) SALT I’in doğrudan amacı değildir ve tarihsel olarak farklı süreçlerle ilişkilidir.",
+    "options": [
+      {
+        "text": "Stratejik nükleer silahların sayısını ve konuşlandırılmasını sınırlandırarak silahlanma yarışını kontrol altına almak",
+        "isCorrect": true
+      },
+      {
+        "text": "Varşova Paktı’nı dağıtarak Doğu Bloku’nu siyasi olarak sona erdirmek",
+        "isCorrect": false
+      },
+      {
+        "text": "NATO’nun askerî kanadını kaldırarak Avrupa’da ortak savunma sistemi kurmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Almanya’nın yeniden birleşmesini hızlandırmak için iki blok arasında ortak hükümet kurmak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Yumuşama Dönemi",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "1975 Helsinki Nihai Senedi’nin (AGİK süreci) Yumuşama Dönemi’ne katkısı aşağıdakilerden hangisiyle en doğru biçimde açıklanır?",
+    "explanation": "Helsinki Nihai Senedi (1975), Avrupa Güvenlik ve İşbirliği Konferansı (AGİK) sürecinin temel belgesidir ve Yumuşama Dönemi’nin kurumsal/ilkeler düzeyindeki en önemli adımlarındandır. Belge; Avrupa’da sınırların dokunulmazlığı, devletlerin egemen eşitliği, iç işlerine karışmama gibi ilkeleri vurgularken aynı zamanda insan hakları ve temel özgürlüklere ilişkin taahhütler içerir. Bu durum, Doğu-Batı ilişkilerinde güven artırıcı bir zemin oluşturmuş, gerilimi azaltmış ve diplomatik temasları güçlendirmiştir. Diğer seçenekler ya belgenin kapsamını aşar (sömürgeciliği bitiren bağlayıcı yaptırımlar) ya da tarihsel olarak yanlış/doğrudan sonuç değildir (NATO-Varşova birleşmesi, Berlin Duvarı’nın yıkılmasının karara bağlanması).",
+    "options": [
+      {
+        "text": "Avrupa’da sınırların dokunulmazlığı ilkesini ve insan hakları vurgusunu kabul ettirerek bloklar arası gerilimi azaltan bir çerçeve oluşturması",
+        "isCorrect": true
+      },
+      {
+        "text": "Sömürgeciliği tamamen sona erdiren bağlayıcı yaptırımlar getirmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "NATO ile Varşova Paktı’nı tek bir askerî komuta altında birleştirmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Berlin Duvarı’nın yıkılmasını doğrudan karara bağlayarak Almanya’nın birleşmesini hemen sağlaması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Yumuşama Dönemi",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "20. yüzyılın başlarında Avrupa’da bloklaşmayı hızlandıran gelişmelerden hangisi, devletlerin karşılıklı güvenlik kaygılarıyla ittifak sistemlerini daha da sağlamlaştırmasına en doğrudan örnektir?",
+    "explanation": "20. yüzyılın başlarında Avrupa’da bloklaşmayı hızlandıran temel etkenlerden biri silahlanma yarışı ve özellikle deniz gücü rekabetidir. Almanya’nın donanmasını büyütmesi, İngiltere’nin denizlerdeki üstünlüğünü tehdit etmiş; bu durum karşılıklı güvensizliği artırarak devletleri ittifaklarını güçlendirmeye ve yeni güvenlik arayışlarına yöneltmiştir. Diğer seçenekler daha erken dönemlere ait olup (Rönesans, Coğrafi Keşifler, Fransız İhtilali) doğrudan 20. yüzyıl başındaki ittifak sistemlerinin sertleşmesini açıklamaz.",
+    "options": [
+      {
+        "text": "Almanya’nın donanma gücünü artırması ve İngiltere ile denizlerde rekabeti tırmandırması",
+        "isCorrect": true
+      },
+      {
+        "text": "Rönesans hareketlerinin Avrupa’da bilimsel düşünceyi yaygınlaştırması",
+        "isCorrect": false
+      },
+      {
+        "text": "Coğrafi Keşifler sonucunda Amerika kıtasına göçlerin artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Fransız İhtilali’nin eşitlik ve özgürlük düşüncelerini yayması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Yüzyıl Başlarında Dünya",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "20. yüzyılın başlarında sömürgecilik rekabetinin uluslararası gerginliği artırmasının temel nedeni aşağıdakilerden hangisidir?",
+    "explanation": "20. yüzyılın başında sanayileşme hızlandıkça Avrupa devletlerinin hammaddeye (kömür, demir, kauçuk vb.) ve yeni pazarlara ihtiyacı arttı. Bu ihtiyaç, sömürge edinme ve mevcut sömürgeleri genişletme yarışını kızıştırdı. Sömürge alanları sınırlı olduğundan, devletlerin çıkarları sık sık çatıştı ve bu durum uluslararası gerginliği artırdı. Diğer seçenekler tarihsel gerçeklikle uyuşmaz: dış ticaretin durması, sömürgelerin aynı anda barışçıl bağımsızlığı veya sömürgeciliğin terk edilmesi bu dönemin genel eğilimi değildir.",
+    "options": [
+      {
+        "text": "Sanayileşen devletlerin hammadde ve pazar ihtiyacını karşılamak için sömürge alanlarını genişletme çabası",
+        "isCorrect": true
+      },
+      {
+        "text": "Devletlerin tarımsal üretimi azaltarak dış ticareti tamamen durdurması",
+        "isCorrect": false
+      },
+      {
+        "text": "Sömürgelerin tamamının bağımsızlıklarını barışçıl yollarla aynı anda kazanması",
+        "isCorrect": false
+      },
+      {
+        "text": "Avrupa devletlerinin sömürge edinmeyi bırakıp yalnızca iç politikaya yönelmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Yüzyıl Başlarında Dünya",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "XVII. yüzyıl başlarında Osmanlı Devleti’nde tımar sisteminin bozulması ve Celali isyanlarının yaygınlaşması aşağıdaki sonuçlardan hangisini doğrudan hızlandırmıştır?",
+    "explanation": "Tımar sisteminin bozulması, sipahilerin taşrada güvenliği sağlama ve üretimi destekleme işlevini zayıflatmıştır. Bu durum, köylünün toprağını terk etmesine (çiftbozan), üretim ve vergi gelirlerinde düşüşe ve taşrada asayiş sorunlarının artmasına yol açmıştır. Celali isyanları da bu ortamda yaygınlaşarak devletin taşradaki denetimini daha da zayıflatmış, vergi toplama düzenini bozmuş ve merkezî otoriteyi sarsmıştır. Diğer seçenekler XVII. yüzyıl başı için doğrudan ve genel bir sonuç değildir: Kapitülasyonlar kaldırılmamış, Yeniçeri Ocağı bu dönemde kaldırılmamış, iltizam ise aksine yaygınlaşma eğilimi göstermiştir.",
+    "options": [
+      {
+        "text": "Merkezî otoritenin taşrada zayıflaması ve vergi gelirlerinin düzensizleşmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Kapitülasyonların tamamen kaldırılması ve dış ticaretin devlet tekeline alınması",
+        "isCorrect": false
+      },
+      {
+        "text": "Yeniçeri Ocağı’nın kaldırılması ve yerine modern bir ordunun kurulması",
+        "isCorrect": false
+      },
+      {
+        "text": "İltizam sisteminin tümüyle terk edilerek tımarın güçlendirilmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Yüzyıl Başlarında Osmanlı Devleti",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "XVII. yüzyıl başlarında Osmanlı Devleti’nin Avusturya ile yaptığı Zitvatorok Antlaşması (1606) için aşağıdakilerden hangisi en uygun değerlendirmedir?",
+    "explanation": "Zitvatorok Antlaşması (1606), Osmanlı-Avusturya ilişkilerinde Osmanlı’nın geleneksel üstün konumunun tartışmalı hâle geldiğini gösteren önemli bir dönüm noktasıdır. Antlaşma, iki taraf arasında daha dengeli bir diplomatik çerçeve oluştuğuna işaret eder; Osmanlı’nın Avusturya’yı kesin biçimde vergiye bağladığı veya mutlak üstünlüğünü pekiştirdiği şeklinde yorumlanamaz. Ayrıca Kutsal İttifak’ın dağıtılması ya da Avusturya’nın tamamen fethedilmesi gibi sonuçlar bu antlaşmanın kapsamı ve tarihsel gerçeklikle uyumlu değildir.",
+    "options": [
+      {
+        "text": "Osmanlı’nın Avusturya karşısında üstünlük iddiasının zayıfladığını ve diplomatik dengelerin değiştiğini göstermiştir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Osmanlı’nın Avusturya’yı kesin olarak vergiye bağladığını ve üstünlüğünü pekiştirdiğini göstermiştir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Osmanlı’nın Kutsal İttifak’ı dağıtarak Avrupa’da kalıcı barış sağladığını göstermiştir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Osmanlı’nın Avusturya’yı tamamen fethederek Orta Avrupa’da mutlak hâkimiyet kurduğunu göstermiştir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Yüzyıl Başlarında Osmanlı Devleti",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "19. yüzyılda Osmanlı Devleti’nin Avrupa devletleriyle ilişkilerinde “denge politikası” izlemesinin temel amacı aşağıdakilerden hangisidir?",
+    "explanation": "19. yüzyılda Osmanlı Devleti, askeri ve ekonomik zayıflama ile birlikte “Şark Meselesi” bağlamında büyük güçlerin baskısıyla karşı karşıya kaldı. Bu ortamda izlenen denge politikası, İngiltere, Fransa, Rusya ve Avusturya gibi devletlerin çıkar çatışmalarından yararlanarak birinin baskısını diğerinin desteğiyle dengelemeyi hedefler. Amaç, yeni fetihler yapmak değil; parçalanmayı geciktirmek, toprak bütünlüğünü ve devletin siyasi varlığını korumaktır. Diğer seçenekler denge politikasının temel hedefini yansıtmaz: sömürgecilik Osmanlı’nın kapasitesini aşar; kapitülasyonların genişletilmesi koruyucu değil bağımlılığı artırıcıdır; boğazların sürekli açık tutulması ise Osmanlı’nın güvenlik çıkarlarıyla çelişir.",
+    "options": [
+      {
+        "text": "Avrupa’da sömürgecilik yarışına katılarak yeni topraklar elde etmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Büyük devletleri birbirine karşı kullanarak toprak bütünlüğünü ve siyasi varlığını korumak",
+        "isCorrect": true
+      },
+      {
+        "text": "Kapitülasyonları genişleterek dış ticareti tamamen serbestleştirmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Boğazları tüm devletlerin savaş gemilerine sürekli açık tutmak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Yüzyıl Değişim ve Diploması",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi 19. yüzyılda Osmanlı Devleti’nin diplomasi anlayışındaki değişimi en iyi gösteren bir gelişmedir?",
+    "explanation": "19. yüzyılda Avrupa’da güç dengeleri, ittifaklar ve uluslararası hukuk/diplomasi mekanizmaları daha belirleyici hâle geldi. Osmanlı Devleti de bu yeni düzene uyum sağlamak için diplomasi araçlarını kurumsallaştırdı: sürekli elçiliklerin yaygınlaşması, dışişleri teşkilatının güçlenmesi ve uluslararası konferanslarda (ör. büyük güçlerin katıldığı toplantılar) daha görünür olma çabası bu dönüşümün göstergesidir. Bu değişim, askeri fetih merkezli klasik genişleme anlayışından ziyade, müzakere, temsil ve uluslararası meşruiyet arayışına dayalı modern diplomasiye yönelişi ifade eder. Diğer seçenekler diplomasi değişimini değil, iç düzen/ekonomi veya klasik askeri-idari yapıları çağrıştırır.",
+    "options": [
+      {
+        "text": "Devletin fetih siyasetine ağırlık vererek sınırlarını hızla genişletmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Sürekli elçiliklerin yaygınlaştırılması ve uluslararası konferanslara daha düzenli katılımın artması",
+        "isCorrect": true
+      },
+      {
+        "text": "Tımar sisteminin güçlendirilerek taşrada askeri düzenin yeniden kurulması",
+        "isCorrect": false
+      },
+      {
+        "text": "Lonca teşkilatının yeniden yapılandırılarak iç ticaretin tamamen devletleştirilmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Yüzyıl Değişim ve Diploması",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi, 1939’da Almanya’nın Polonya’yı işgalinin ardından İngiltere ve Fransa’nın Almanya’ya savaş ilan etmesinin temel nedenini en doğru şekilde açıklar?",
+    "explanation": "Almanya’nın 1 Eylül 1939’da Polonya’yı işgali, Avrupa’daki güç dengesi ve kolektif güvenlik açısından kritik bir eşikti. İngiltere ve Fransa, Polonya’nın bağımsızlığını korumaya yönelik garanti ve taahhütleri (ittifak ilişkileri ve diplomatik yükümlülükler) nedeniyle bu saldırıyı yalnızca ikili bir sınır çatışması değil, Avrupa düzenini yıkmaya yönelik bir yayılmacılık olarak değerlendirdi. Bu nedenle 3 Eylül 1939’da Almanya’ya savaş ilan ederek İkinci Dünya Savaşı’nın Avrupa’da geniş çaplı bir savaşa dönüşmesinde belirleyici rol oynadılar. Diğer seçenekler kronolojik veya nedensel olarak yanlıştır: Pearl Harbor 1941’dedir; Almanya’nın SSCB’ye saldırısı 1941’de (Barbarossa) gerçekleşmiştir; Polonya’nın Mihver’e katılması gibi bir durum söz konusu değildir.",
+    "options": [
+      {
+        "text": "Polonya’nın Mihver Devletleri’ne katılma kararı alması",
+        "isCorrect": false
+      },
+      {
+        "text": "İngiltere ve Fransa’nın Polonya’nın bağımsızlığını garanti eden ittifak/taahhütleri gereği saldırıyı Avrupa güvenliğine yönelik bir tehdit olarak görmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Almanya’nın Sovyetler Birliği’ne saldırmasıyla Doğu Cephesi’nin açılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Japonya’nın Pearl Harbor saldırısının Avrupa’da savaş ilanlarını tetiklemesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İkinci Dünya Savaşı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdaki gelişmelerden hangisi, İkinci Dünya Savaşı’nın Avrupa’da sona ermesine giden süreçte Almanya’nın askeri kapasitesini zayıflatan ve savaşın seyrini Müttefikler lehine çeviren bir dönüm noktası olarak en doğru biçimde değerlendirilir?",
+    "explanation": "Stalingrad Muharebesi (1942–1943), Doğu Cephesi’nde Alman ilerleyişinin durdurulması ve Alman ordusunun büyük kayıplar vermesi açısından savaşın dönüm noktalarından biridir. Bu yenilgi, Almanya’nın insan gücü, moral ve lojistik kapasitesini ciddi biçimde aşındırmış; Sovyetler Birliği’nin stratejik inisiyatifi ele almasına ve Müttefiklerin Avrupa’da Almanya’yı geri püskürtme sürecinin hızlanmasına katkı sağlamıştır. Diğer seçenekler ya savaşın dönüm noktası değildir ya da kronolojik olarak İkinci Dünya Savaşı’yla doğrudan ilgili değildir: Münih Antlaşması savaş öncesi yatıştırma politikasının bir parçasıdır; Versailles I. Dünya Savaşı sonrası düzenlemedir; Kore Savaşı ise II. Dünya Savaşı’ndan sonra başlamıştır.",
+    "options": [
+      {
+        "text": "Stalingrad Muharebesi’nde Alman ordusunun ağır yenilgi alması (1942–1943)",
+        "isCorrect": true
+      },
+      {
+        "text": "Münih Antlaşması’nın imzalanması (1938)",
+        "isCorrect": false
+      },
+      {
+        "text": "Versailles Antlaşması’nın yürürlüğe girmesi (1919)",
+        "isCorrect": false
+      },
+      {
+        "text": "Kore Savaşı’nın başlaması (1950)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İkinci Dünya Savaşı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi Karahanlılar ile ilgili doğru bir çıkarımdır?",
+    "explanation": "Karahanlılar, İslamiyet’i resmî din olarak kabul eden ilk Türk devletidir. Bu durum, Türklerin İslam dünyasıyla siyasi-kültürel bütünleşmesini hızlandırmış; yönetim anlayışı, hukuk, eğitim ve mimaride Türk-İslam sentezinin temellerini güçlendirmiştir. Diğer seçenekler farklı dönem ve devletlere aittir: Anadolu’da ilk Türk siyasi birliği Türkiye Selçukluları döneminde gelişir; halifeliği ele geçirme Osmanlılarla ilişkilidir; Akdeniz deniz ticareti vurgusu ise Karahanlıların coğrafi ve ekonomik yapısıyla uyumlu değildir.",
+    "options": [
+      {
+        "text": "İslamiyet’i resmî din olarak kabul etmeleri, Türk-İslam devlet geleneğinin oluşmasında dönüm noktasıdır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Anadolu’da ilk Türk siyasi birliğini kurarak Türkiye Selçuklularına zemin hazırlamışlardır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Halifeliği ele geçirerek İslam dünyasının dinî liderliğini üstlenmişlerdir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Deniz ticaretine dayalı bir ekonomi kurup Akdeniz’de üstünlük sağlamışlardır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İlk Türk İslam Devletleri",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Gazneliler döneminde Sultan Mahmud’un Hindistan seferlerinin aşağıdakilerden hangisine yönelik olduğu söylenebilir?",
+    "explanation": "Gazneli Mahmud’un Hindistan seferleri, hem İslamiyet’in Hindistan’da yayılmasını hızlandırmış hem de bölgedeki zenginliklerden (ganimet ve vergi gelirleri) yararlanmayı amaçlamıştır. Bu seferler Gaznelilerin ekonomik gücünü artırmış, aynı zamanda Hindistan’da Türk-İslam etkisinin güçlenmesine zemin hazırlamıştır. Diğer seçenekler farklı tarihsel bağlamlara aittir: Bizans’ı Anadolu’dan çıkarma Malazgirt sonrası süreçle ilişkilidir; Haçlı Seferleri 11. yüzyıl sonlarında başlar ve Gaznelilerin ana mücadele alanı değildir; Moğol istilası ise 13. yüzyılda belirginleşir.",
+    "options": [
+      {
+        "text": "İslamiyet’i yayma ve ganimet/ekonomik kaynak elde etme",
+        "isCorrect": true
+      },
+      {
+        "text": "Bizans’ı Anadolu’dan tamamen çıkararak Türk birliğini sağlama",
+        "isCorrect": false
+      },
+      {
+        "text": "Haçlı Seferlerini durdurarak Kudüs’ü kesin olarak güvence altına alma",
+        "isCorrect": false
+      },
+      {
+        "text": "Moğol istilasını önlemek için Orta Asya’da savunma hattı kurma",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İlk Türk İslam Devletleri",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi, İlk Çağ’da Mezopotamya uygarlıklarında tarımsal üretimin artmasına bağlı olarak ortaya çıkan ve devlet örgütlenmesini güçlendiren bir uygulamadır?",
+    "explanation": "Mezopotamya’da (Dicle-Fırat havzası) tarımın verimli olabilmesi için suyun düzenli biçimde yönetilmesi gerekiyordu. Sulama kanalları, bentler ve setler gibi büyük ölçekli projeler; iş gücünün örgütlenmesini, ürünün depolanmasını ve dağıtımını, dolayısıyla merkezi otoritenin güçlenmesini destekledi. Deniz ticaretine dayalı koloniler daha çok Fenikeliler gibi denizci toplumlarla ilişkilidir. Feodalite Orta Çağ’a aittir; göçebe yaşam ise yerleşik tarım-devlet örgütlenmesiyle doğrudan uyumlu değildir.",
+    "options": [
+      {
+        "text": "Sulama kanalları ve bentler gibi su yönetimi sistemlerinin kurulması",
+        "isCorrect": true
+      },
+      {
+        "text": "Deniz ticaretine dayalı koloniler kurarak gelir elde edilmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Göçebe yaşam tarzının sürdürülerek hayvancılığın temel geçim kaynağı olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Feodal beylerin yerel yönetimi üstlenmesi ve toprağın derebeyliklere bölünmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İlk Çağ Medeniyetleri",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi İlk Çağ medeniyetleri ile bu medeniyetlerin tarihsel katkıları açısından doğru verilmiştir?",
+    "explanation": "Fenikeliler, ses temelli alfabenin geliştirilmesi ve deniz ticaretiyle Akdeniz’de kültürel etkileşimin artmasında önemli rol oynamıştır. İlk yazılı kanunlar denince Mezopotamya’da Sümerler (Urkagina) ve Babil (Hammurabi) öne çıkar; Hititlerin katkısı daha çok antlaşma geleneği (Kadeş Antlaşması) ve anayasal nitelikli Pankuş Meclisi gibi unsurlarla ilişkilendirilir. İlk madeni para Lidyalılara aittir. İyonlar ise bilimsel düşünce ve felsefenin gelişimiyle bilinir; düzenli ordu denince Asurlular gibi askeri örgütlenmesi güçlü devletler daha uygun örnektir.",
+    "options": [
+      {
+        "text": "Fenikeliler — Alfabenin geliştirilmesi ve Akdeniz ticaretinin yaygınlaştırılması",
+        "isCorrect": true
+      },
+      {
+        "text": "Hititler — İlk yazılı kanunların hazırlanması",
+        "isCorrect": false
+      },
+      {
+        "text": "Mısırlılar — İlk madeni paranın basılması",
+        "isCorrect": false
+      },
+      {
+        "text": "İyonlar — İlk düzenli ordunun kurulması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İlk Çağ Medeniyetleri",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi, 1921 Anayasası (Teşkilât-ı Esasiye Kanunu) ile benimsenen yönetim anlayışının bir sonucu olarak değerlendirilebilir?",
+    "explanation": "1921 Anayasası, Millî Mücadele koşullarında hazırlanmış ve “Egemenlik kayıtsız şartsız milletindir.” ilkesini temel alarak meclis hükümeti sistemine yakın bir yapı kurmuştur. Bu anlayışın doğal sonucu, yürütme gücünün de büyük ölçüde TBMM’ye bağlı olması ve TBMM’nin üstünlüğünün vurgulanmasıdır. Saltanatın kaldırılması (1922), halifeliğin kaldırılması (1924) ve çok partili hayata geçiş denemeleri (1924, 1930) ise farklı tarihlerde gerçekleşen ayrı gelişmelerdir; 1921 Anayasası’nın doğrudan sonucu olarak değerlendirilemez.",
+    "options": [
+      {
+        "text": "Egemenliğin kayıtsız şartsız millete ait olduğunun kabul edilmesi ve TBMM’nin üstünlüğünün vurgulanması",
+        "isCorrect": true
+      },
+      {
+        "text": "Saltanatın kaldırılmasıyla Osmanlı hanedanının yönetim yetkisinin tamamen sona ermesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Halifeliğin kaldırılmasıyla dinî otoritenin devlet yönetiminden ayrılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Çok partili hayata geçilerek siyasal rekabetin kurumsallaştırılması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İnkılap Tarihi Tüm Konular",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdaki gelişmelerden hangisi, Türkiye’nin Lozan Antlaşması sonrasında dış politikada “tam bağımsızlık” ilkesini ekonomik alanda güçlendirmeye yönelik bir adımı olarak değerlendirilebilir?",
+    "explanation": "Kabotaj Kanunu (1926), Türkiye’nin kendi karasularında ve limanları arasında yük ve yolcu taşıma hakkını Türk bayraklı gemilere vererek deniz taşımacılığında ekonomik egemenliği güçlendirmiştir. Bu, tam bağımsızlık ilkesinin ekonomik boyutuna doğrudan katkı sağlar. Kapitülasyonların kaldırılması ise Lozan Antlaşması’nın (1923) önemli bir sonucu olup ekonomik bağımsızlık açısından çok kritiktir; ancak soru “Lozan sonrasında atılan adım” vurgusuyla, Lozan’dan sonra çıkarılan somut bir düzenlemeyi hedeflemektedir. Misak-ı Millî (1920) ve Amasya Genelgesi (1919) ise Millî Mücadele’nin başlangıç dönemine ait siyasi belgelerdir ve Lozan sonrası ekonomik bağımsızlık adımı değildir.",
+    "options": [
+      {
+        "text": "Kapitülasyonların kaldırılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Kabotaj Kanunu’nun kabul edilmesi (1926)",
+        "isCorrect": true
+      },
+      {
+        "text": "Misak-ı Millî’nin ilan edilmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Amasya Genelgesi’nin yayımlanması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İnkılap Tarihi Tüm Konular",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi, Abbâsîler döneminde Bağdat’ta kurulan Beytü’l-Hikme’nin İslam medeniyetine katkılarından biri olarak gösterilemez?",
+    "explanation": "Beytü’l-Hikme (Bilgelik Evi), Abbâsîler döneminde özellikle çeviri hareketiyle öne çıkan bir ilim merkezidir. Antik Yunan, Hint ve İran kaynaklarının Arapçaya çevrilmesi; matematik, astronomi, tıp gibi alanlarda araştırma ve telif faaliyetlerinin desteklenmesi; âlimlerin bir arada çalıştığı kurumsal bir bilim ortamının oluşması Beytü’l-Hikme’nin bilinen katkılarıdır. Buna karşılık “feodal toprak düzenini kurumsallaştırma ve siyasi otoriteyi yerelleştirme” Beytü’l-Hikme’nin işlevi değildir; bu ifade daha çok siyasi-idari ve sosyoekonomik yapılarla ilgilidir.",
+    "options": [
+      {
+        "text": "Antik Yunan, Hint ve İran eserlerinin Arapçaya çevrilerek bilimsel birikimin aktarılmasını sağlaması",
+        "isCorrect": false
+      },
+      {
+        "text": "Matematik, astronomi ve tıp gibi alanlarda araştırma ve telif faaliyetlerini teşvik etmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Bilim insanları arasında ortak çalışma kültürünü ve kurumsal araştırma ortamını güçlendirmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "İslam dünyasında feodal toprak düzenini kurumsallaştırarak siyasi otoriteyi yerelleştirmesi",
+        "isCorrect": true
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İslam Tarihi ve Medeniyeti",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Hz. Ömer döneminde fethedilen bölgelerde yönetimin sürdürülebilirliği için uygulanan aşağıdaki politikalardan hangisi, hem vergi düzeninin devamını hem de toplumsal düzenin korunmasını amaçlayan bir uygulamadır?",
+    "explanation": "Hz. Ömer döneminde fetihlerle genişleyen coğrafyada yönetimin kalıcı olması için idari ve mali düzenlemeler yapılmıştır. Fethedilen arazilerin önemli bir kısmının devlet mülkiyetinde bırakılması ve bu topraklardan haraç gibi vergiler alınması, hem düzenli kamu geliri oluşturmayı hem de yerel üretim ve toplumsal düzenin devamını hedeflemiştir. Toprakların tamamen askerlere dağıtılması gelir sürekliliğini zayıflatabilir; zorla din değiştirme İslam’ın genel fetih politikasıyla bağdaşmaz; merkezi idarenin kaldırılması ise siyasi bütünlüğü zedeler.",
+    "options": [
+      {
+        "text": "Fethedilen toprakların tamamının askerlere mülk olarak dağıtılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Gayrimüslim halkın zorla din değiştirmeye mecbur bırakılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Fethedilen arazilerin önemli bir kısmının devlet mülkiyetinde bırakılarak haraç gibi vergilerle gelir sağlanması",
+        "isCorrect": true
+      },
+      {
+        "text": "Merkezi idarenin kaldırılarak her şehrin bağımsız yönetilmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İslam Tarihi ve Medeniyeti",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "İslam öncesi Türk devlet anlayışında “kut” inancı dikkate alındığında, aşağıdaki yargılardan hangisi bu anlayışın bir sonucu olarak değerlendirilemez?",
+    "explanation": "Kut inancı, hükümdarın yönetme yetkisinin Tanrı tarafından verildiği düşüncesine dayanır. Bu nedenle hükümdarın meşruiyeti ilahi kaynaklı kabul edilir; başarısızlıklar ise kutun azaldığı/kaybedildiği şeklinde yorumlanabilir. Ayrıca “ülke hanedanın ortak malıdır” anlayışıyla birlikte ikili teşkilat ve taht kavgaları gibi sonuçlar ortaya çıkabilmiştir. Buna karşılık halkın serbest seçimle hükümdarı belirlemesi, kut anlayışının doğal bir sonucu değildir; İslam öncesi Türklerde hükümdarlık hanedan içinde ve kut sahibi kabul edilen kişiler arasında şekillenir.",
+    "options": [
+      {
+        "text": "Hükümdarın yönetme yetkisinin Tanrı tarafından verildiğine inanılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Ülkenin hanedanın ortak malı sayılması ve yönetimde paylaşıma gidilmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Hükümdarın başarısızlıklarının kutun kaybedildiği şeklinde yorumlanabilmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Yönetimde liyakat esasına göre halkın serbest seçimle hükümdarı belirlemesi",
+        "isCorrect": true
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İslam Öncesi Türk Tarihi",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi, İslam öncesi Türklerde “ikili teşkilat” uygulamasının ortaya çıkardığı durumlara örnek olarak gösterilebilir?",
+    "explanation": "İkili teşkilat, özellikle Asya Hunları ve Göktürkler gibi devletlerde ülkenin doğu (asıl merkez) ve batı (genellikle yabgu/şad yönetimi) şeklinde yönetilmesidir. Batı kanadı çoğunlukla doğuya bağlı kabul edilse de, hanedan üyelerinin farklı bölgelerde güç kazanması merkezî otoriteyi zayıflatabilir. Bu durum, veraset anlayışıyla birleştiğinde taht mücadelelerini artırarak devletin parçalanma riskini yükseltmiştir. Diğer seçenekler ya ikili teşkilatın doğrudan sonucu değildir (törenin önemini kaybetmesi) ya da ters yönde bir etkiyi ifade eder (merkezî otoritenin güçlenmesi).",
+    "options": [
+      {
+        "text": "Devletin doğu ve batı şeklinde iki yönetim bölgesine ayrılması ve batının doğuya bağlı olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Merkezî otoritenin güçlenmesiyle boyların tamamen bağımsız hareket edememesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Taht mücadelelerinin artması ve devletin zaman zaman parçalanma riskiyle karşılaşması",
+        "isCorrect": true
+      },
+      {
+        "text": "Yazılı hukukun gelişmesiyle törenin önemini kaybetmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İslam Öncesi Türk Tarihi",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "TARİH"
+  }
+]

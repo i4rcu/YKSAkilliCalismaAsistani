@@ -1,0 +1,1406 @@
+[
+  {
+    "text": "x^2 - 5x + 6 = 0 denkleminin kökleri aşağıdakilerden hangisidir?",
+    "explanation": "Denklem: x^2 - 5x + 6 = 0. Çarpanlara ayırma yöntemi kullanılır. 6 sayısını veren ve toplamı -5 olan iki sayı -2 ve -3'tür.\n\nx^2 - 5x + 6 = (x - 2)(x - 3) = 0\n\nSıfır çarpım kuralına göre:\n(x - 2) = 0 ⇒ x = 2\n(x - 3) = 0 ⇒ x = 3\n\nDolayısıyla kökler 2 ve 3'tür.",
+    "options": [
+      {
+        "text": "x = 2 ve x = 3",
+        "isCorrect": true
+      },
+      {
+        "text": "x = -2 ve x = -3",
+        "isCorrect": false
+      },
+      {
+        "text": "x = 1 ve x = 6",
+        "isCorrect": false
+      },
+      {
+        "text": "x = -1 ve x = -6",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "2. Dereceden Denklemler",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "x^2 + 4x + 4 = 0 denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+    "explanation": "Denklem: x^2 + 4x + 4 = 0. Bu ifade tam kare açılımıdır:\n\nFormül: (x + a)^2 = x^2 + 2ax + a^2\nBurada 2a = 4 ⇒ a = 2 ve a^2 = 4.\n\nDolayısıyla:\nx^2 + 4x + 4 = (x + 2)^2\n\n(x + 2)^2 = 0 ⇒ x + 2 = 0 ⇒ x = -2\n\nKök çift katlıdır (aynı kök iki kez). Çözüm kümesi {-2} olur.",
+    "options": [
+      {
+        "text": "{-2}",
+        "isCorrect": true
+      },
+      {
+        "text": "{2}",
+        "isCorrect": false
+      },
+      {
+        "text": "{-2, 2}",
+        "isCorrect": false
+      },
+      {
+        "text": "Çözümü yoktur",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "2. Dereceden Denklemler",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Aşağıdaki eşitsizliği çözünüz: 3x - 5 < 7",
+    "explanation": "Verilen eşitsizlik: 3x - 5 < 7\nAdım 1: Her iki tarafa 5 ekleyelim.\n3x - 5 + 5 < 7 + 5  ⇒  3x < 12\nAdım 2: Her iki tarafı 3'e bölelim (3 pozitif olduğu için eşitsizliğin yönü değişmez).\n3x/3 < 12/3  ⇒  x < 4\nKullanılan kural/formül: a>0 iken ax < b ⇒ x < b/a (eşitsizliğin yönü değişmez).",
+    "options": [
+      {
+        "text": "x < 4",
+        "isCorrect": true
+      },
+      {
+        "text": "x > 4",
+        "isCorrect": false
+      },
+      {
+        "text": "x < 2",
+        "isCorrect": false
+      },
+      {
+        "text": "x > 2",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Basit Eşitsizlikler",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Aşağıdaki eşitsizliği sağlayan en büyük tam sayı değeri kaçtır? 2x + 1 ≤ 9",
+    "explanation": "Verilen eşitsizlik: 2x + 1 ≤ 9\nAdım 1: Her iki taraftan 1 çıkaralım.\n2x + 1 - 1 ≤ 9 - 1  ⇒  2x ≤ 8\nAdım 2: Her iki tarafı 2'ye bölelim (2 pozitif olduğu için eşitsizliğin yönü değişmez).\n2x/2 ≤ 8/2  ⇒  x ≤ 4\nx ≤ 4 olduğuna göre bu eşitsizliği sağlayan en büyük tam sayı 4'tür.\nKullanılan kural/formül: a>0 iken ax ≤ b ⇒ x ≤ b/a.",
+    "options": [
+      {
+        "text": "4",
+        "isCorrect": true
+      },
+      {
+        "text": "5",
+        "isCorrect": false
+      },
+      {
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "text": "2",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Basit Eşitsizlikler",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "(x + 2)^4 açılımında x^2 teriminin katsayısı kaçtır?",
+    "explanation": "Binom açılımı: (a+b)^n = Σ_{k=0}^{n} C(n,k) a^{n-k} b^k.\nBurada (x+2)^4 için a=x, b=2, n=4.\nx^2 terimi için x’in üssü 2 olmalı: x^{4-k} = x^2 ⇒ 4-k=2 ⇒ k=2.\nİlgili terim: C(4,2)·x^{4-2}·2^2 = 6·x^2·4 = 24·x^2.\nDolayısıyla x^2 teriminin katsayısı 24’tür.",
+    "options": [
+      {
+        "text": "24",
+        "isCorrect": true
+      },
+      {
+        "text": "16",
+        "isCorrect": false
+      },
+      {
+        "text": "32",
+        "isCorrect": false
+      },
+      {
+        "text": "12",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Binom",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "(2x − 3)^3 açılımında sabit terim kaçtır?",
+    "explanation": "Binom açılımı: (a+b)^n = Σ_{k=0}^{n} C(n,k) a^{n-k} b^k.\n(2x−3)^3 ifadesinde a=2x, b=−3, n=3.\nSabit terim, x içermeyen terimdir. Bu, (2x)^{3-k} ifadesinde x’in üssünün 0 olmasıyla olur:\n3-k=0 ⇒ k=3.\nSabit terim: C(3,3)·(2x)^0·(−3)^3 = 1·1·(−27) = −27.\nBu nedenle sabit terim −27’dir.",
+    "options": [
+      {
+        "text": "-27",
+        "isCorrect": true
+      },
+      {
+        "text": "27",
+        "isCorrect": false
+      },
+      {
+        "text": "-9",
+        "isCorrect": false
+      },
+      {
+        "text": "9",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Binom",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Aşağıdaki sayılardan hangisi 3 ile tam bölünür?",
+    "explanation": "3 ile bölünebilme kuralı: Bir sayının rakamları toplamı 3’ün katı ise sayı 3 ile tam bölünür.\n- 124 için: 1+2+4=7 (3’ün katı değil)\n- 231 için: 2+3+1=6 (6=3×2, 3’ün katı) → 231, 3 ile tam bölünür.\n- 508 için: 5+0+8=13 (3’ün katı değil)\n- 715 için: 7+1+5=13 (3’ün katı değil)\nKullanılan kural (formül): Rakamlar toplamı = a+b+c+...; eğer (rakamlar toplamı) mod 3 = 0 ise sayı 3 ile tam bölünür.",
+    "options": [
+      {
+        "text": "124",
+        "isCorrect": false
+      },
+      {
+        "text": "231",
+        "isCorrect": true
+      },
+      {
+        "text": "508",
+        "isCorrect": false
+      },
+      {
+        "text": "715",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bölme ve Bölünebilme",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Bir bölme işleminde bölünen 96, bölen 8 ise bölüm kaçtır?",
+    "explanation": "Bölme işleminde temel ilişki: Bölünen = Bölen × Bölüm (+ Kalan). Bu soruda kalan verilmediği için tam bölme olduğu kabul edilir.\nFormül: Bölüm = Bölünen ÷ Bölen\nHesap: 96 ÷ 8 = 12\nKontrol: 8 × 12 = 96, doğru.\nBu nedenle bölüm 12’dir.",
+    "options": [
+      {
+        "text": "10",
+        "isCorrect": false
+      },
+      {
+        "text": "11",
+        "isCorrect": false
+      },
+      {
+        "text": "12",
+        "isCorrect": true
+      },
+      {
+        "text": "14",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bölme ve Bölünebilme",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "3x + 5 = 20 denkleminin çözümü olan x değeri kaçtır?",
+    "explanation": "Verilen denklem: 3x + 5 = 20.\nAmaç x’i yalnız bırakmaktır.\n1) Her iki taraftan 5 çıkarılır: 3x + 5 - 5 = 20 - 5 → 3x = 15.\n2) Her iki taraf 3’e bölünür: 3x/3 = 15/3 → x = 5.\nKullanılan temel işlem: Eşitliğin her iki tarafına aynı işlemi uygulama (çıkarma ve bölme).",
+    "options": [
+      {
+        "text": "x = 3",
+        "isCorrect": false
+      },
+      {
+        "text": "x = 5",
+        "isCorrect": true
+      },
+      {
+        "text": "x = 7",
+        "isCorrect": false
+      },
+      {
+        "text": "x = 15",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Denklem Çözme",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "2(x - 4) = 10 denklemini sağlayan x değeri kaçtır?",
+    "explanation": "Verilen denklem: 2(x - 4) = 10.\nKullanılacak yöntem: Dağılma özelliği veya önce her iki tarafı 2’ye bölme.\n1) Her iki taraf 2’ye bölünür: 2(x - 4)/2 = 10/2 → x - 4 = 5.\n2) Her iki tarafa 4 eklenir: x - 4 + 4 = 5 + 4 → x = 9.\nKullanılan temel kural: Eşitliğin her iki tarafına aynı işlemi uygulama (bölme ve toplama).",
+    "options": [
+      {
+        "text": "x = 1",
+        "isCorrect": false
+      },
+      {
+        "text": "x = 5",
+        "isCorrect": false
+      },
+      {
+        "text": "x = 9",
+        "isCorrect": true
+      },
+      {
+        "text": "x = 14",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Denklem Çözme",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "24 ve 36 sayılarının EBOB'u (En Büyük Ortak Bölen) kaçtır?",
+    "explanation": "EBOB bulmak için asal çarpanlara ayırıp ortak asal çarpanların küçük üslerini alırız.\n24 = 2^3 · 3\n36 = 2^2 · 3^2\nOrtak asal çarpanlar: 2 ve 3\nKüçük üsler: 2 için 2^2, 3 için 3^1\nEBOB(24,36) = 2^2 · 3 = 4 · 3 = 12",
+    "options": [
+      {
+        "text": "12",
+        "isCorrect": true
+      },
+      {
+        "text": "6",
+        "isCorrect": false
+      },
+      {
+        "text": "18",
+        "isCorrect": false
+      },
+      {
+        "text": "72",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "EBOB-EKOK",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "8 ve 12 sayılarının EKOK'u (En Küçük Ortak Kat) kaçtır?",
+    "explanation": "EKOK bulmak için asal çarpanlara ayırıp tüm asal çarpanların büyük üslerini alırız.\n8 = 2^3\n12 = 2^2 · 3\nBüyük üsler: 2 için 2^3, 3 için 3^1\nEKOK(8,12) = 2^3 · 3 = 8 · 3 = 24\nAlternatif formül: EKOK(a,b) = (a·b) / EBOB(a,b). Burada EBOB(8,12)=4 olduğundan EKOK = (8·12)/4 = 24.",
+    "options": [
+      {
+        "text": "24",
+        "isCorrect": true
+      },
+      {
+        "text": "12",
+        "isCorrect": false
+      },
+      {
+        "text": "48",
+        "isCorrect": false
+      },
+      {
+        "text": "4",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "EBOB-EKOK",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "f(x) = 2x - 3 fonksiyonu için f(4) değeri kaçtır?",
+    "explanation": "Bir fonksiyonda f(4) değeri, x yerine 4 yazılarak bulunur.\nFormül: f(x) = 2x - 3\nHesaplama: f(4) = 2·4 - 3 = 8 - 3 = 5.\nBu nedenle doğru cevap 5'tir.",
+    "options": [
+      {
+        "text": "5",
+        "isCorrect": true
+      },
+      {
+        "text": "11",
+        "isCorrect": false
+      },
+      {
+        "text": "-5",
+        "isCorrect": false
+      },
+      {
+        "text": "1",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Fonksiyonlar",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi bir fonksiyon belirtir?",
+    "explanation": "Bir eşleştirmenin fonksiyon olabilmesi için tanım kümesindeki (A) her elemanın değer kümesinde (B) tam olarak bir görüntüsü olmalıdır.\n- A seçeneğinde 1, 2 ve 3’ün her birinin tek bir görüntüsü vardır (1→a, 2→a, 3→b). Bu nedenle fonksiyondur.\n- B ve D seçeneklerinde aynı eleman (1 veya 2) iki farklı elemana gönderildiği için fonksiyon değildir.\n- C seçeneğinde 3’ün görüntüsü olmadığı için fonksiyon değildir.\nDolayısıyla doğru cevap A seçeneğidir.",
+    "options": [
+      {
+        "text": "A = {1,2,3}, B = {a,b}; 1→a, 2→a, 3→b",
+        "isCorrect": true
+      },
+      {
+        "text": "A = {1,2,3}, B = {a,b}; 1→a, 1→b, 2→a",
+        "isCorrect": false
+      },
+      {
+        "text": "A = {1,2,3}, B = {a,b}; 1→a, 2→b (3’ün görüntüsü yok)",
+        "isCorrect": false
+      },
+      {
+        "text": "A = {1,2,3}, B = {a,b}; 2→a, 2→b, 3→a",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Fonksiyonlar",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "z = 3 - 4i karmaşık sayısının eşleniği (konjugatı) aşağıdakilerden hangisidir?",
+    "explanation": "Bir karmaşık sayının eşleniği, sanal kısmının işaretini değiştirmekle bulunur.\nFormül: z = a + bi ise z̄ = a - bi.\nBurada z = 3 - 4i olduğundan a = 3 ve b = -4’tür. Eşleniği: z̄ = 3 - (-4)i = 3 + 4i.",
+    "options": [
+      {
+        "text": "3 + 4i",
+        "isCorrect": true
+      },
+      {
+        "text": "-3 + 4i",
+        "isCorrect": false
+      },
+      {
+        "text": "3 - 4i",
+        "isCorrect": false
+      },
+      {
+        "text": "-3 - 4i",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Karmaşık Sayılar",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "(2 + i)(3 - 2i) çarpımının sonucu aşağıdakilerden hangisidir?",
+    "explanation": "Karmaşık sayılar çarpılırken dağılım özelliği kullanılır ve i^2 = -1 alınır.\nFormül: (a + bi)(c + di) = (ac - bd) + (ad + bc)i.\nBurada (2 + i)(3 - 2i) = 2·3 + 2·(-2i) + i·3 + i·(-2i)\n= 6 - 4i + 3i - 2i^2.\nİ^2 = -1 olduğundan -2i^2 = -2(-1) = +2.\nToplayalım: (6 + 2) + (-4i + 3i) = 8 - i.",
+    "options": [
+      {
+        "text": "8 - i",
+        "isCorrect": true
+      },
+      {
+        "text": "6 - 4i",
+        "isCorrect": false
+      },
+      {
+        "text": "4 + i",
+        "isCorrect": false
+      },
+      {
+        "text": "8 + i",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Karmaşık Sayılar",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "8 kişilik bir sınıftan 3 kişilik bir komite kaç farklı şekilde seçilebilir?",
+    "explanation": "Komite seçimi sıralamadan bağımsızdır, bu yüzden kombinasyon kullanılır.\nFormül: C(n, r) = n! / (r!(n-r)!)\nBurada n=8, r=3:\nC(8,3) = 8! / (3!·5!) = (8·7·6)/(3·2·1) = 56.\nDolayısıyla 3 kişilik komite 56 farklı şekilde seçilebilir.",
+    "options": [
+      {
+        "text": "56",
+        "isCorrect": true
+      },
+      {
+        "text": "24",
+        "isCorrect": false
+      },
+      {
+        "text": "336",
+        "isCorrect": false
+      },
+      {
+        "text": "120",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kombinasyon",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "C(7,2) değeri kaçtır?",
+    "explanation": "Kombinasyon formülü: C(n, r) = n! / (r!(n-r)!)\nC(7,2) = 7! / (2!·5!) = (7·6)/(2·1) = 21.\nBu değer, 7 elemandan 2 eleman seçmenin kaç farklı yolu olduğunu gösterir.",
+    "options": [
+      {
+        "text": "21",
+        "isCorrect": true
+      },
+      {
+        "text": "14",
+        "isCorrect": false
+      },
+      {
+        "text": "35",
+        "isCorrect": false
+      },
+      {
+        "text": "42",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kombinasyon",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi sadeleştirildiğinde 6√2 sonucunu verir?",
+    "explanation": "Kural: √(a·b) = √a · √b ve tam kare çarpan dışarı çıkarılır.\n√72 = √(36·2) = √36 · √2 = 6√2.\nDiğerleri: √48 = √(16·3)=4√3, √18=√(9·2)=3√2, √98=√(49·2)=7√2.",
+    "options": [
+      {
+        "text": "√72",
+        "isCorrect": true
+      },
+      {
+        "text": "√48",
+        "isCorrect": false
+      },
+      {
+        "text": "√18",
+        "isCorrect": false
+      },
+      {
+        "text": "√98",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Köklü Sayılar",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Aşağıdaki işlemin sonucu kaçtır?  √12 + √27",
+    "explanation": "Önce kökleri sadeleştirelim.\nFormül/Kural: √(a·b) = √a · √b.\n√12 = √(4·3) = 2√3\n√27 = √(9·3) = 3√3\nToplam: 2√3 + 3√3 = (2+3)√3 = 5√3.\nNot: √12 + √27 ifadesi √(12+27) değildir; kök içleri doğrudan toplanamaz.",
+    "options": [
+      {
+        "text": "5√3",
+        "isCorrect": true
+      },
+      {
+        "text": "√39",
+        "isCorrect": false
+      },
+      {
+        "text": "3√3",
+        "isCorrect": false
+      },
+      {
+        "text": "9√3",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Köklü Sayılar",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "A = {1, 2} ve B = {a, b, c} kümeleri veriliyor. A × B Kartezyen çarpımının eleman sayısı kaçtır?",
+    "explanation": "Kartezyen çarpım A × B, birinci bileşeni A’dan ve ikinci bileşeni B’den seçilen sıralı ikililerden oluşur. Eleman sayısı formülle bulunur: |A × B| = |A| · |B|. Burada |A| = 2 ve |B| = 3 olduğundan |A × B| = 2 · 3 = 6. (Örnek olarak: (1,a), (1,b), (1,c), (2,a), (2,b), (2,c))",
+    "options": [
+      {
+        "text": "6",
+        "isCorrect": true
+      },
+      {
+        "text": "5",
+        "isCorrect": false
+      },
+      {
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "text": "2",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kümeler-Karteszyen Çarpımı",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "A = {0, 1} ve B = {2, 3} kümeleri veriliyor. A × B kümesinde aşağıdaki sıralı ikililerden hangisi bulunur?",
+    "explanation": "A × B, birinci bileşeni A’dan, ikinci bileşeni B’den gelen sıralı ikililerden oluşur. Yani A × B = {(0,2), (0,3), (1,2), (1,3)}. Seçenekler incelendiğinde yalnızca (1,3) bu kümede yer alır. (3,1) ve (2,0) gibi ikililerde birinci bileşen A’dan gelmediği için A × B’de bulunmaz; (0,0) ise ikinci bileşeni B’de olmadığı için yer almaz.",
+    "options": [
+      {
+        "text": "(1, 3)",
+        "isCorrect": true
+      },
+      {
+        "text": "(3, 1)",
+        "isCorrect": false
+      },
+      {
+        "text": "(2, 0)",
+        "isCorrect": false
+      },
+      {
+        "text": "(0, 0)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Kümeler-Karteszyen Çarpımı",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "p: “Bugün yağmur yağıyor.” önermesinin değili (¬p) aşağıdakilerden hangisidir?",
+    "explanation": "Bir önermenin değili (¬p), o önermenin doğruluk değerini tersine çeviren ifadedir. p: “Bugün yağmur yağıyor.” ise ¬p: “Bugün yağmur yağmıyor.” olur. Diğer seçenekler p’ye yeni bilgiler ekler (ve/ya da/ise gibi bağlaçlarla) ve p’nin basit değili değildir.",
+    "options": [
+      {
+        "text": "Bugün yağmur yağmıyor.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bugün yağmur yağıyor ve hava soğuk.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bugün yağmur yağıyorsa hava kapalıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bugün yağmur yağıyor ya da rüzgâr esiyor.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Mantık",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "p: “3 tek sayıdır.” ve q: “4 çift sayıdır.” önermeleri için p ∧ q bileşik önermesinin doğruluk değeri aşağıdakilerden hangisidir?",
+    "explanation": "“Ve” bağlacı (∧) ile kurulan p ∧ q bileşik önermesi, ancak her iki önerme de doğruysa doğrudur. p: “3 tek sayıdır.” doğru, q: “4 çift sayıdır.” doğru olduğundan p ∧ q doğrudur. Kural: p ∧ q = Doğru ⇔ p = Doğru ve q = Doğru.",
+    "options": [
+      {
+        "text": "Doğru",
+        "isCorrect": true
+      },
+      {
+        "text": "Yanlış",
+        "isCorrect": false
+      },
+      {
+        "text": "Hem doğru hem yanlış olabilir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Belirlenemez.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Mantık",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "|-7| + |3 - 8| işleminin sonucu kaçtır?",
+    "explanation": "Mutlak değer tanımı: |a| = a (a ≥ 0 ise), |a| = -a (a < 0 ise).\n|-7| = 7.\n|3 - 8| = |-5| = 5.\nToplam: 7 + 5 = 12.",
+    "options": [
+      {
+        "text": "12",
+        "isCorrect": true
+      },
+      {
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "text": "10",
+        "isCorrect": false
+      },
+      {
+        "text": "15",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Mutlak Değer",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "|x - 2| = 5 denklemini sağlayan x değerleri hangileridir?",
+    "explanation": "Mutlak değer denklemi kuralı: |A| = k (k ≥ 0) ise A = k veya A = -k.\nBurada A = x - 2 ve k = 5.\n1) x - 2 = 5 ⇒ x = 7\n2) x - 2 = -5 ⇒ x = -3\nDolayısıyla çözümler x = 7 ve x = -3'tür.",
+    "options": [
+      {
+        "text": "x = 7 veya x = -3",
+        "isCorrect": true
+      },
+      {
+        "text": "x = 3 veya x = -7",
+        "isCorrect": false
+      },
+      {
+        "text": "x = 5 veya x = -5",
+        "isCorrect": false
+      },
+      {
+        "text": "x = 2 veya x = -2",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Mutlak Değer",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Bir torbada 3 kırmızı, 2 mavi ve 5 yeşil bilye vardır. Torbadan rastgele bir bilye çekildiğinde kırmızı bilye gelme olasılığı kaçtır?",
+    "explanation": "Olasılık formülü: P(A) = (istenen durum sayısı) / (tüm olası durum sayısı).\nToplam bilye sayısı = 3 + 2 + 5 = 10.\nKırmızı bilye sayısı = 3.\nBu nedenle P(kırmızı) = 3/10.",
+    "options": [
+      {
+        "text": "3/10",
+        "isCorrect": true
+      },
+      {
+        "text": "2/10",
+        "isCorrect": false
+      },
+      {
+        "text": "5/10",
+        "isCorrect": false
+      },
+      {
+        "text": "3/5",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Olasılık",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Adil bir altı yüzlü zar bir kez atılıyor. Üste gelen sayının tek sayı olma olasılığı kaçtır?",
+    "explanation": "Olasılık formülü: P(A) = (istenen durum sayısı) / (tüm olası durum sayısı).\nZarın olası sonuçları: {1,2,3,4,5,6} → toplam 6 sonuç.\nTek sayılar: {1,3,5} → 3 sonuç.\nBu nedenle P(tek) = 3/6 = 1/2.",
+    "options": [
+      {
+        "text": "1/2",
+        "isCorrect": true
+      },
+      {
+        "text": "1/3",
+        "isCorrect": false
+      },
+      {
+        "text": "2/3",
+        "isCorrect": false
+      },
+      {
+        "text": "1/6",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Olasılık",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Bir sınıfta kız öğrenci sayısının erkek öğrenci sayısına oranı 3/5'tir. Sınıfta 20 erkek öğrenci olduğuna göre kaç kız öğrenci vardır?",
+    "explanation": "Verilen oran: Kız/Erkek = 3/5. Erkek sayısı 20 ise, 5 pay 20'ye karşılık gelir. Orantı kurulur: 3/5 = K/20. Çapraz çarpım: 5K = 3×20 = 60. Buradan K = 60/5 = 12. Yani 12 kız öğrenci vardır.",
+    "options": [
+      {
+        "text": "12",
+        "isCorrect": true
+      },
+      {
+        "text": "15",
+        "isCorrect": false
+      },
+      {
+        "text": "18",
+        "isCorrect": false
+      },
+      {
+        "text": "25",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Oran Orantı",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "4 kg elma 60 TL ise aynı fiyattan 7 kg elma kaç TL tutar?",
+    "explanation": "Doğru orantı vardır (kg arttıkça fiyat artar). Birim fiyat bulunur: Birim fiyat = Toplam fiyat / kg = 60/4 = 15 TL/kg. 7 kg için: Fiyat = 15×7 = 105 TL. (Kullanılan formül: Fiyat = Birim fiyat × Miktar)",
+    "options": [
+      {
+        "text": "95",
+        "isCorrect": false
+      },
+      {
+        "text": "105",
+        "isCorrect": true
+      },
+      {
+        "text": "110",
+        "isCorrect": false
+      },
+      {
+        "text": "120",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Oran Orantı",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "5 farklı kitap bir rafa yan yana kaç farklı şekilde dizilebilir?",
+    "explanation": "Bu soru, farklı nesnelerin sıralanması (permütasyon) konusudur. 5 farklı kitabın yan yana diziliş sayısı 5 elemanın permütasyonudur.\n\nKullanılan formül: n! (n faktöriyel)\n\nHesap:\n5! = 5 × 4 × 3 × 2 × 1 = 120\n\nDolayısıyla 5 farklı kitap 120 farklı şekilde dizilebilir.",
+    "options": [
+      {
+        "text": "120",
+        "isCorrect": true
+      },
+      {
+        "text": "25",
+        "isCorrect": false
+      },
+      {
+        "text": "60",
+        "isCorrect": false
+      },
+      {
+        "text": "24",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Permütasyon",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "A, B, C, D harflerinden oluşan 4 farklı harf ile 3 harfli kaç farklı sıralama (tekrarsız) yapılabilir?",
+    "explanation": "Bu soru, tekrarsız seçimle sıralama (r'li permütasyon) konusudur. 4 farklı harften 3'ü seçilip sıralanacaktır.\n\nKullanılan formül: P(n, r) = n! / (n − r)!\n\nBurada n = 4, r = 3:\nP(4, 3) = 4! / (4 − 3)! = 4! / 1! = 24 / 1 = 24\n\nSonuç olarak 3 harfli tekrarsız sıralama sayısı 24'tür.",
+    "options": [
+      {
+        "text": "24",
+        "isCorrect": true
+      },
+      {
+        "text": "12",
+        "isCorrect": false
+      },
+      {
+        "text": "64",
+        "isCorrect": false
+      },
+      {
+        "text": "6",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Permütasyon",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "P(x) = 2x^3 - 5x + 4 polinomunun derecesi ve sabit terimi aşağıdakilerden hangisidir?",
+    "explanation": "Bir polinomun derecesi, x’in en büyük üslü teriminin üssüdür. P(x) = 2x^3 - 5x + 4 ifadesinde en büyük üs 3 olduğundan derece 3’tür. Sabit terim ise x içermeyen terimdir; burada sabit terim 4’tür.",
+    "options": [
+      {
+        "text": "Derece 3, sabit terim 4",
+        "isCorrect": true
+      },
+      {
+        "text": "Derece 5, sabit terim 4",
+        "isCorrect": false
+      },
+      {
+        "text": "Derece 3, sabit terim -5",
+        "isCorrect": false
+      },
+      {
+        "text": "Derece 4, sabit terim 2",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Polinomlar",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "P(x) = x^2 - 3x + 2 polinomu için P(2) değeri kaçtır?",
+    "explanation": "Polinomda değer bulma kuralı: P(a) için x yerine a yazılır. Burada a = 2.\nP(2) = (2)^2 - 3·(2) + 2 = 4 - 6 + 2 = 0.\nDolayısıyla P(2) = 0’dır.",
+    "options": [
+      {
+        "text": "-2",
+        "isCorrect": false
+      },
+      {
+        "text": "0",
+        "isCorrect": true
+      },
+      {
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "text": "4",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Polinomlar",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Bir kırtasiyede bir kalem 12 TL, bir defter 18 TL’dir. Ayşe 2 kalem ve 1 defter alıp 50 TL verir. Kaç TL para üstü alır?",
+    "explanation": "Toplam tutarı bulmak için çarpma ve toplama kullanılır.\nFormül: Toplam Tutar = (Kalem sayısı × Kalem fiyatı) + (Defter sayısı × Defter fiyatı)\nHesap:\nKalemler: 2 × 12 = 24 TL\nDefter: 1 × 18 = 18 TL\nToplam: 24 + 18 = 42 TL\nPara üstü = Verilen para − Toplam tutar = 50 − 42 = 8 TL.\nDoğru cevap: 8 TL.",
+    "options": [
+      {
+        "text": "8 TL",
+        "isCorrect": true
+      },
+      {
+        "text": "6 TL",
+        "isCorrect": false
+      },
+      {
+        "text": "10 TL",
+        "isCorrect": false
+      },
+      {
+        "text": "12 TL",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Problemler",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Bir otobüs yolculuğunda 180 km’lik yolun 3/5’i gidilmiştir. Geriye kaç km yol kalmıştır?",
+    "explanation": "Önce gidilen yolu kesirle bulur, sonra toplamdan çıkarırız.\nFormül: Gidilen yol = Toplam yol × (gidilen kesir)\nGidilen yol = 180 × 3/5 = (180 ÷ 5) × 3 = 36 × 3 = 108 km.\nKalan yol = Toplam yol − Gidilen yol = 180 − 108 = 72 km.\nDoğru cevap: 72 km.",
+    "options": [
+      {
+        "text": "72 km",
+        "isCorrect": true
+      },
+      {
+        "text": "108 km",
+        "isCorrect": false
+      },
+      {
+        "text": "60 km",
+        "isCorrect": false
+      },
+      {
+        "text": "90 km",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Problemler",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "0,375 sayısının kesir (rasyonel sayı) olarak en sade hâli aşağıdakilerden hangisidir?",
+    "explanation": "Ondalık sayıyı kesre çevirme kuralı: Virgülden sonra n basamak varsa payda 10^n olur.\n0,375 için n=3 olduğundan:\n0,375 = 375/1000.\nSadeleştirelim: 375 ve 1000 her ikisi de 125’e bölünür.\n375 ÷ 125 = 3, 1000 ÷ 125 = 8.\nSonuç: 0,375 = 3/8.\nDiğer seçenekler: 15/40 ve 375/100 sadeleştirilmemiş/yanlış eşdeğerlik içerir; 5/12 ise 0,4166... eder.",
+    "options": [
+      {
+        "text": "3/8",
+        "isCorrect": true
+      },
+      {
+        "text": "15/40",
+        "isCorrect": false
+      },
+      {
+        "text": "375/100",
+        "isCorrect": false
+      },
+      {
+        "text": "5/12",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Rasyonel Sayılar-Ondalık Sayılar",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Aşağıdaki rasyonel sayılardan hangisinin ondalık gösterimi sonludur?",
+    "explanation": "Bir rasyonel sayının (a/b) ondalık gösterimi, kesir en sade hâle getirildiğinde paydanın asal çarpanları yalnızca 2 ve/veya 5 ise sonlu olur.\nSeçenekleri inceleyelim:\n- 7/20: 20 = 2^2 · 5 → yalnızca 2 ve 5 içerir, sonlu ondalıktır. (7/20 = 0,35)\n- 5/12: 12 = 2^2 · 3 → 3 içerdiği için sonsuz devirlidir.\n- 3/7: 7 asal ve 2,5 değil → sonsuz devirlidir.\n- 11/30: 30 = 2 · 3 · 5 → 3 içerdiği için sonsuz devirlidir.\nBu nedenle doğru cevap 7/20’dir.",
+    "options": [
+      {
+        "text": "7/20",
+        "isCorrect": true
+      },
+      {
+        "text": "5/12",
+        "isCorrect": false
+      },
+      {
+        "text": "3/7",
+        "isCorrect": false
+      },
+      {
+        "text": "11/30",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Rasyonel Sayılar-Ondalık Sayılar",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "5073 sayısında yüzler basamağındaki rakamın basamak değeri kaçtır?",
+    "explanation": "5073 sayısında basamaklar soldan sağa binler-yüzler-onlar-birler şeklindedir: 5 (binler), 0 (yüzler), 7 (onlar), 3 (birler). Yüzler basamağındaki rakam 0’dır.\nBasamak değeri formülü: Basamak değeri = Rakam × Basamak değeri (10’un kuvveti).\nYüzler basamağı 100’dür, dolayısıyla 0 × 100 = 0.",
+    "options": [
+      {
+        "text": "0",
+        "isCorrect": true
+      },
+      {
+        "text": "7",
+        "isCorrect": false
+      },
+      {
+        "text": "70",
+        "isCorrect": false
+      },
+      {
+        "text": "500",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Sayı Basamakları",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Bir sayının onlar basamağındaki rakam 6, birler basamağındaki rakam 4’tür. Bu iki basamağın oluşturduğu iki basamaklı sayı kaçtır?",
+    "explanation": "Onlar basamağı 6 olduğunda sayı 6×10 = 60 katkı yapar. Birler basamağı 4 olduğunda 4×1 = 4 katkı yapar.\nFormül: Sayı = (Onlar basamağı × 10) + (Birler basamağı × 1)\nSayı = 6×10 + 4×1 = 60 + 4 = 64. Bu nedenle doğru cevap 64’tür.",
+    "options": [
+      {
+        "text": "46",
+        "isCorrect": false
+      },
+      {
+        "text": "64",
+        "isCorrect": true
+      },
+      {
+        "text": "604",
+        "isCorrect": false
+      },
+      {
+        "text": "640",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Sayı Basamakları",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi bir doğal sayı değildir?",
+    "explanation": "Doğal sayılar genellikle 0’dan başlayarak pozitif tam sayıları kapsar: 0, 1, 2, 3, ... Negatif tam sayılar (ör. -3) doğal sayı değildir. Bu nedenle doğru seçenek -3’tür.",
+    "options": [
+      {
+        "text": "0",
+        "isCorrect": false
+      },
+      {
+        "text": "7",
+        "isCorrect": false
+      },
+      {
+        "text": "-3",
+        "isCorrect": true
+      },
+      {
+        "text": "15",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Temel Kavramlar",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "Tam sayılar (..., -2, -1, 0, 1, 2, ...) rasyonel sayıların bir alt kümesidir çünkü her tam sayı a/b biçiminde yazılabilir (b ≠ 0). Örneğin 5 = 5/1, -2 = -2/1. Bu yüzden “Her tam sayı rasyonel sayıdır.” ifadesi doğrudur. Diğer seçenekler yanlıştır: Her rasyonel sayı tam sayı değildir (ör. 1/2), irrasyonel sayılar rasyonel değildir (ör. √2), doğal sayılar negatif olamaz.",
+    "options": [
+      {
+        "text": "Her tam sayı rasyonel sayıdır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Her rasyonel sayı tam sayıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Her irrasyonel sayı rasyonel sayıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Her doğal sayı negatif olabilir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Temel Kavramlar",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Aşağıdaki veri grubunun aritmetik ortalaması kaçtır?\nVeriler: 4, 6, 8, 2, 10",
+    "explanation": "Aritmetik ortalama formülü: \nOrtalama = (Verilerin toplamı) / (Veri sayısı)\n\nToplam = 4 + 6 + 8 + 2 + 10 = 30\nVeri sayısı = 5\nOrtalama = 30 / 5 = 6\n\nBu nedenle aritmetik ortalama 6'dır.",
+    "options": [
+      {
+        "text": "6",
+        "isCorrect": true
+      },
+      {
+        "text": "5",
+        "isCorrect": false
+      },
+      {
+        "text": "7",
+        "isCorrect": false
+      },
+      {
+        "text": "8",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Veri Analizi",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Aşağıdaki veri grubunun medyanı (ortanca değeri) kaçtır?\nVeriler: 7, 3, 9, 5, 1",
+    "explanation": "Medyanı bulmak için veriler küçükten büyüğe sıralanır.\nSıralı veri grubu: 1, 3, 5, 7, 9\n\nVeri sayısı 5 (tek sayı) olduğu için medyan, sıralı listenin ortasındaki (3. sıradaki) değerdir.\nOrtadaki değer = 5\n\nBu nedenle medyan 5'tir.",
+    "options": [
+      {
+        "text": "5",
+        "isCorrect": true
+      },
+      {
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "text": "7",
+        "isCorrect": false
+      },
+      {
+        "text": "9",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Veri Analizi",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi 6x + 12 ifadesinin çarpanlara ayrılmış hâlidir?",
+    "explanation": "6x + 12 ifadesinde ortak çarpan aranır. Her iki terimde de 6 ortak çarpandır.\n\nFormül (ortak çarpan parantezine alma):\nax + ay = a(x + y)\n\nBurada a = 6 alınır:\n6x + 12 = 6x + 6·2 = 6(x + 2)\n\nDiğer seçenekler ya eşdeğer değildir ya da doğru şekilde ortak çarpan alınmamıştır.",
+    "options": [
+      {
+        "text": "6(x + 2)",
+        "isCorrect": true
+      },
+      {
+        "text": "3(2x + 12)",
+        "isCorrect": false
+      },
+      {
+        "text": "2(3x + 12)",
+        "isCorrect": false
+      },
+      {
+        "text": "6(x + 12)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Çarpanlara Ayırma",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi x^2 - 9 ifadesinin çarpanlara ayrılmış hâlidir?",
+    "explanation": "x^2 - 9 ifadesi iki kare farkıdır çünkü 9 = 3^2.\n\nFormül (iki kare farkı):\na^2 - b^2 = (a - b)(a + b)\n\nBurada a = x ve b = 3 alınır:\nx^2 - 9 = x^2 - 3^2 = (x - 3)(x + 3)\n\nDiğer seçenekler açıldığında x^2 - 9 sonucunu vermez (örneğin (x - 3)^2 = x^2 - 6x + 9).",
+    "options": [
+      {
+        "text": "(x - 3)(x + 3)",
+        "isCorrect": true
+      },
+      {
+        "text": "(x - 9)(x + 1)",
+        "isCorrect": false
+      },
+      {
+        "text": "(x - 3)^2",
+        "isCorrect": false
+      },
+      {
+        "text": "(x + 3)^2",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Çarpanlara Ayırma",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi 3⁴ ifadesinin doğru açılımıdır?",
+    "explanation": "3⁴ ifadesinde 3 taban, 4 ise üssü gösterir. Bir sayının üssü, o sayının kaç kez kendisiyle çarpılacağını belirtir. Bu nedenle 3⁴ = 3 × 3 × 3 × 3 şeklinde yazılır. Toplama veya 3 × 4 gibi tek çarpma işlemi üslü sayının tanımına uymaz.",
+    "options": [
+      {
+        "text": "3 + 4",
+        "isCorrect": false
+      },
+      {
+        "text": "3 × 4",
+        "isCorrect": false
+      },
+      {
+        "text": "3 × 3 × 3 × 3",
+        "isCorrect": true
+      },
+      {
+        "text": "4 × 4 × 4",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Üslü Sayılar",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi 2⁵ sayısının değeridir?",
+    "explanation": "2⁵ ifadesi, 2 sayısının 5 kez kendisiyle çarpılması anlamına gelir. Yani 2⁵ = 2 × 2 × 2 × 2 × 2. Hesaplayalım: 2 × 2 = 4, 4 × 2 = 8, 8 × 2 = 16, 16 × 2 = 32. Bu nedenle doğru cevap 32'dir.",
+    "options": [
+      {
+        "text": "10",
+        "isCorrect": false
+      },
+      {
+        "text": "25",
+        "isCorrect": false
+      },
+      {
+        "text": "32",
+        "isCorrect": true
+      },
+      {
+        "text": "64",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Üslü Sayılar",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi 10³ ile eşittir?",
+    "explanation": "10³ ifadesi, 10 sayısının 3 kez kendisiyle çarpılması demektir. Yani 10³ = 10 × 10 × 10. Üslü sayılarda üs, tabanın kaç kez çarpılacağını belirtir; toplama işlemiyle karıştırılmamalıdır.",
+    "options": [
+      {
+        "text": "10 + 10 + 10",
+        "isCorrect": false
+      },
+      {
+        "text": "10 × 10 × 10",
+        "isCorrect": true
+      },
+      {
+        "text": "3 × 10",
+        "isCorrect": false
+      },
+      {
+        "text": "10² + 10",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Üslü Sayılar",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi 5² ifadesinin doğru okunuşudur?",
+    "explanation": "5² ifadesi \"beş üzeri iki\" şeklinde okunur. Genel olarak aⁿ ifadesi \"a üzeri n\" diye okunur. \"Beş küp\" ifadesi 5³ için, \"iki üzeri beş\" ifadesi 2⁵ için kullanılır. \"Beş kare\" ifadesi günlük dilde bazen 5² için söylense de matematiksel doğru okunuş \"beş üzeri iki\"dir.",
+    "options": [
+      {
+        "text": "Beş küp",
+        "isCorrect": false
+      },
+      {
+        "text": "Beş üzeri iki",
+        "isCorrect": true
+      },
+      {
+        "text": "İki üzeri beş",
+        "isCorrect": false
+      },
+      {
+        "text": "Beş kare",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Üslü Sayılar",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi 4² sayısının değerini gösterir?",
+    "explanation": "4² ifadesi, 4 sayısının 2 kez kendisiyle çarpılması anlamına gelir. Yani 4² = 4 × 4 = 16. Üslü sayılarda kullanılan temel formül: aⁿ = a × a × ... × a (n kez). 4 + 4 toplama, 4 × 2 ise yalnızca bir kez çarpma işlemidir ve üslü sayının tanımına uymaz. 2 × 2 × 2 × 2 ise 2⁴ ifadesine karşılık gelir.",
+    "options": [
+      {
+        "text": "4 + 4",
+        "isCorrect": false
+      },
+      {
+        "text": "4 × 2",
+        "isCorrect": false
+      },
+      {
+        "text": "4 × 4",
+        "isCorrect": true
+      },
+      {
+        "text": "2 × 2 × 2 × 2",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Üslü Sayılar",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Bir veri grubunda değerler 3, 5, 5, 7, 10 olsun. Bu veri grubunun aritmetik ortalaması kaçtır?",
+    "explanation": "Aritmetik ortalama formülü: \\nOrtalama = (Verilerin toplamı) / (Veri sayısı).\\nVerilerin toplamı: 3 + 5 + 5 + 7 + 10 = 30.\\nVeri sayısı: 5.\\nOrtalama = 30 / 5 = 6.\\nBu nedenle doğru cevap 6'dır.",
+    "options": [
+      {
+        "text": "6",
+        "isCorrect": true
+      },
+      {
+        "text": "5",
+        "isCorrect": false
+      },
+      {
+        "text": "7",
+        "isCorrect": false
+      },
+      {
+        "text": "30",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İstatistik",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Bir sınıftaki matematik sınavı notları 40, 50, 50, 60, 70, 70, 70 şeklindedir. Bu notların modu (tepe değeri) kaçtır?",
+    "explanation": "Mod (tepe değer), bir veri grubunda en çok tekrar eden değerdir.\\nVerilerde tekrar sayıları: 40 (1 kez), 50 (2 kez), 60 (1 kez), 70 (3 kez).\\nEn fazla tekrar eden değer 70 olduğundan mod 70'tir.",
+    "options": [
+      {
+        "text": "70",
+        "isCorrect": true
+      },
+      {
+        "text": "60",
+        "isCorrect": false
+      },
+      {
+        "text": "50",
+        "isCorrect": false
+      },
+      {
+        "text": "55",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İstatistik",
+    "difficulty": "Easy",
+    "subject": "Matematik"
+  },
+  {
+    "text": "Bir bahçede güllerin lalelere oranı 2/3'tür. Bahçede 18 lale olduğuna göre kaç gül vardır?",
+    "explanation": "Gül/Lale = 2/3 oranı verilmiş. Lale sayısı 18 ise, 3 pay 18'e karşılık gelir. Orantı kurulur: 2/3 = G/18. Çapraz çarpım: 3G = 2×18 = 36. Buradan G = 36/3 = 12. Yani 12 gül vardır.",
+    "options": [
+      {
+        "text": "12",
+        "isCorrect": true
+      },
+      {
+        "text": "9",
+        "isCorrect": false
+      },
+      {
+        "text": "15",
+        "isCorrect": false
+      },
+      {
+        "text": "27",
+        "isCorrect": false
+      }
+    ],
+    "topic": "Oran Orantı",
+    "exam": "TYT",
+    "difficulty": "Kolay",
+    "subject": "Matematik"
+  }
+]

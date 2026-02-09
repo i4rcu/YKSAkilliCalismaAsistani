@@ -1,0 +1,218 @@
+[
+  {
+    "text": "Bir öğrenci, ders çalışırken telefonundan gelen bildirim seslerini fark etmemek için telefonu sessize alır. Buna rağmen bir süre sonra, sınıftan gelen çok hafif bir konuşma sesine dikkati kayar ve çalışmayı bırakır. Bu durum, dikkat süreçlerinden hangisiyle en iyi açıklanır?",
+    "explanation": "Senaryoda öğrenci, ders çalışmayı hedefleyerek bazı uyaranları (bildirim sesleri) bilinçli biçimde devre dışı bırakmaya çalışmaktadır. Bu, seçici dikkatin tipik bir örneğidir: kişi belirli bir göreve/uyarana odaklanır ve diğer uyaranları bastırır. Ancak çevredeki bazı uyaranlar (ör. beklenmedik, anlamlı ya da dikkat çekici bir konuşma) “dikkati ele geçirebilir” ve odaklanmayı bozabilir. Bu durum seçici dikkatin sınırlı kapasitesi ve dikkat çekici uyaranların otomatik olarak dikkati yönlendirebilmesiyle açıklanır. Duyusal adaptasyon reseptör düzeyinde duyarlılığın azalmasıyla ilgilidir; burada ise bilişsel düzeyde dikkat yönelimi söz konusudur. İşlemsel koşullanma ve ket vurma ise öğrenme/bellek süreçlerine aittir ve senaryodaki temel mekanizmayı açıklamaz.",
+    "options": [
+      {
+        "text": "Seçici dikkat: İlgili uyarana odaklanıp diğerlerini bastırma; ancak belirgin/önemli bir uyaranın dikkati ele geçirebilmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Duyusal adaptasyon: Sürekli uyarana maruz kalınca reseptörlerin tamamen işlevsizleşmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "İşlemsel koşullanma: Davranışın pekiştireçle artması veya ceza ile azalması",
+        "isCorrect": false
+      },
+      {
+        "text": "Geriye ket vurma: Yeni öğrenmenin eski bilgiyi hatırlamayı zorlaştırması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Psikolojinin Temel Süreçleri",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Bir kişi, yeni taşındığı evin yolunu ilk günlerde sürekli karıştırırken birkaç hafta sonra hiç düşünmeden doğru sokağa sapmaya başlar. Bu değişim, bellek türleri açısından en iyi nasıl açıklanır?",
+    "explanation": "Senaryoda kişi başlangıçta yeni rotayı bilinçli olarak hatırlamaya çalışır (açık/deklaratif bellek; özellikle mekânsal bilgi ve yaşantıya dayalı hatırlama). Tekrar ve pratikle birlikte rota seçimi giderek otomatikleşir; kişi “düşünmeden” doğru sokağa sapar. Bu otomatikleşme, örtük bellek kapsamında değerlendirilen prosedürel bellek (beceri ve alışkanlıklar) ile uyumludur. Duyusal bellek–kısa süreli bellek ayrımı çok kısa süreli bilgi tutulumu ile ilgilidir ve haftalar içinde gelişen otomatikleşmeyi açıklamaz. Episodik belleğin yok olması patolojik bir duruma işaret eder ve senaryoyla uyuşmaz. İleriye ket vurma ise eski öğrenmenin yeni öğrenmeyi engellemesidir; burada temel vurgu engellenme değil, pratikle otomatikleşmedir.",
+    "options": [
+      {
+        "text": "Açık (deklaratif) bellekten örtük (prosedürel) belleğe dayalı otomatikleşme: Başta bilinçli hatırlama, zamanla beceri/alışkanlık haline gelme",
+        "isCorrect": true
+      },
+      {
+        "text": "Duyusal bellekten kısa süreli belleğe geçiş: Bilginin saniyeler içinde kaybolmaması",
+        "isCorrect": false
+      },
+      {
+        "text": "Episodik belleğin tamamen yok olması: Kişisel yaşantıların hatırlanamaması",
+        "isCorrect": false
+      },
+      {
+        "text": "İleriye ket vurma: Eski yol bilgisinin yeni yolu öğrenmeyi engellemesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Psikolojinin Temel Süreçleri",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Bir psikolog, “Sınav kaygısı yaşayan öğrencilerde, sınavdan önceki gece uyku süresi ile sınav performansı arasındaki ilişkiyi” incelemek istiyor. Bu araştırma sorusuna en uygun yöntem aşağıdakilerden hangisidir?",
+    "explanation": "Bu soruda amaç, iki değişken (uyku süresi ve sınav performansı) arasındaki ilişkinin yönünü ve gücünü incelemektir. Değişkenler üzerinde doğrudan bir müdahale/manipülasyon yapılması zorunlu değildir; bu nedenle en uygun yaklaşım korelasyonel (ilişkisel) araştırmadır. Doğal gözlem, davranışın doğal ortamda sistematik izlenmesine dayanır; burada ise ölçümler arası ilişki aranır. Vaka çalışması tek bir kişi/az sayıda örneğin derinlemesine incelenmesidir ve genelleme gücü sınırlıdır. Deneysel araştırma ise bağımsız değişkenin (ör. uyku süresi) araştırmacı tarafından manipüle edilmesini ve kontrol grubu gibi düzenekleri gerektirir; soru, müdahale değil ilişkiyi sormaktadır. Not: Korelasyon nedensellik göstermez; yalnızca birlikte değişimi ortaya koyar.",
+    "options": [
+      {
+        "text": "Korelasyonel araştırma (ilişkisel tarama)",
+        "isCorrect": true
+      },
+      {
+        "text": "Doğal gözlem",
+        "isCorrect": false
+      },
+      {
+        "text": "Vaka çalışması",
+        "isCorrect": false
+      },
+      {
+        "text": "Deneysel araştırma",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Psikoloji Bilimini Tanıyalım",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi psikolojinin bilimsel bir disiplin olarak temel özelliklerini en doğru biçimde yansıtır?",
+    "explanation": "Psikoloji, bilimsel yöntemle çalışan bir disiplindir: gözlem/ölçüm yapar, hipotez kurar, veri toplar ve analiz eder; bulgularını tekrarlanabilirlik ve nesnellik ilkeleriyle desteklemeye çalışır. Bu nedenle A seçeneği psikolojinin kapsamını (davranış ve zihinsel süreçler) ve yöntemini (kanıta dayalı, test edilebilir) doğru ifade eder. B seçeneği bilimsellik ölçütleriyle (ölçüm, veri, istatistik) çelişir. C seçeneği psikolojiyi yalnızca klinik alanla sınırlar; oysa psikoloji gelişim, sosyal, bilişsel, endüstri/örgüt vb. birçok alanı kapsar. D seçeneği ise insan davranışının bağlamsal (kültür, çevre, öğrenme) yönünü yok sayarak psikolojinin güncel bilimsel yaklaşımına aykırı bir genelleme yapar.",
+    "options": [
+      {
+        "text": "Psikoloji, davranış ve zihinsel süreçleri sistematik gözlem ve ölçümle inceler; hipotezleri test ederek kanıta dayalı sonuçlara ulaşmayı amaçlar.",
+        "isCorrect": true
+      },
+      {
+        "text": "Psikoloji, yalnızca içgörü ve kişisel deneyimlere dayanarak insan davranışını açıklar; ölçüm ve istatistik kullanmaz.",
+        "isCorrect": false
+      },
+      {
+        "text": "Psikoloji, yalnızca ruhsal bozuklukların tedavisiyle ilgilenir; normal davranışları incelemez.",
+        "isCorrect": false
+      },
+      {
+        "text": "Psikoloji, insanların davranışlarını kesin ve değişmez yasalarla açıklar; kültür ve çevre etkilerini dikkate almaz.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Psikoloji Bilimini Tanıyalım",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Bir psikolojik danışman, danışanının ruh sağlığını değerlendirirken “stresli bir olaydan sonra kısa sürede toparlanabilme, işlevselliğini sürdürebilme ve yeni koşullara uyum sağlayabilme” özelliklerini özellikle vurguluyor. Bu özellikler aşağıdaki kavramlardan hangisini en iyi açıklar?",
+    "explanation": "Soruda tanımlanan; olumsuz yaşam olayları karşısında yeniden dengeye gelebilme, işlevselliği koruyabilme ve değişen koşullara uyum sağlayabilme kapasitesi “psikolojik dayanıklılık (rezilyans)”tır. Rezilyans, ruh sağlığının temel bileşenlerinden biri olarak risk etmenlerine rağmen uyumlu işlevselliği sürdürmeyi ifade eder. Bastırma, rahatsız edici dürtü/düşünceleri bilinçdışına iten bir savunma mekanizmasıdır; toparlanma ve uyum kapasitesini doğrudan tanımlamaz. Öğrenilmiş çaresizlik, kontrol edilemeyen olumsuz yaşantılar sonrası pasiflik ve umutsuzluk eğilimidir; dayanıklılığın tersine işlevselliği azaltır. Bilişsel çarpıtma ise olayları sistematik hatalı yorumlama biçimleridir (ör. felaketleştirme) ve dayanıklılıkla aynı kavram değildir.",
+    "options": [
+      {
+        "text": "Psikolojik dayanıklılık (rezilyans)",
+        "isCorrect": true
+      },
+      {
+        "text": "Bastırma (savunma mekanizması)",
+        "isCorrect": false
+      },
+      {
+        "text": "Öğrenilmiş çaresizlik",
+        "isCorrect": false
+      },
+      {
+        "text": "Bilişsel çarpıtma",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Ruh Sağlığının Temelleri",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Bir üniversite öğrencisi sınav döneminde yoğun kaygı yaşadığını söylüyor. “Kesin başarısız olacağım” diye düşünüyor, bu nedenle çalışmayı erteliyor ve kaygısı daha da artıyor. Danışman, öğrencinin düşünce-duygu-davranış döngüsünü hedefleyerek düşüncelerini yeniden yapılandırmayı öneriyor. Bu yaklaşım aşağıdaki kuramsal yönelimlerden hangisine dayanır?",
+    "explanation": "Soruda danışmanın hedeflediği temel nokta, öğrencinin “Kesin başarısız olacağım” gibi otomatik düşüncelerinin kaygıyı artırması ve bunun erteleme davranışını tetiklemesiyle oluşan düşünce–duygu–davranış döngüsüdür. Bu döngüyü fark ettirip düşünceleri yeniden yapılandırma (bilişsel yeniden yapılandırma) bilişsel-davranışçı yaklaşımın (BDT) temel tekniklerindendir. Psikanalitik yaklaşım daha çok bilinçdışı çatışmalar, erken dönem yaşantılar ve savunma mekanizmalarına odaklanır. Yalnızca davranışçı yaklaşım, bilişsel süreçleri ikincil görerek daha çok gözlenebilir davranış ve pekiştirme/koşullanma ilkeleriyle çalışır; soruda özellikle düşüncelerin yeniden yapılandırılması vurgulanmıştır. Biyolojik yaklaşım ise genetik, nörokimyasal süreçler ve ilaç tedavisi gibi biyolojik etkenlere odaklanır; burada müdahale bilişsel düzeydedir.",
+    "options": [
+      {
+        "text": "Bilişsel-davranışçı yaklaşım",
+        "isCorrect": true
+      },
+      {
+        "text": "Psikanalitik yaklaşım",
+        "isCorrect": false
+      },
+      {
+        "text": "Davranışçı yaklaşım (yalnızca pekiştirme temelli)",
+        "isCorrect": false
+      },
+      {
+        "text": "Biyolojik yaklaşım",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Ruh Sağlığının Temelleri",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Bir öğrenci, yeni öğrendiği bir telefon numarasını birkaç saniye boyunca içinden tekrar ederek (sessizce tekrarlama) aklında tutmaya çalışmaktadır. Bu strateji, bilginin hangi bellek sisteminde daha uzun süre tutulmasına en doğrudan katkı sağlar?",
+    "explanation": "Tekrarlama (maintenance rehearsal), bilginin kısa süreli/çalışma belleğinde daha uzun süre aktif tutulmasına yardımcı olur ve duyusal bellekten gelen bilginin kaybolmadan çalışma belleğinde sürdürülmesini destekler. Ancak bu tür yüzeysel tekrar, tek başına uzun süreli belleğe kalıcı aktarımı “garanti etmez”; kalıcı öğrenme için genellikle anlamlandırma, örgütleme ve derin işlemleme (elaboratif tekrar) daha etkilidir. İşlemsel bellek beceri ve alışkanlıklarla ilgilidir; epizodik bellek ise yaşantıların zaman-mekân bağlamıyla depolanmasıdır.",
+    "options": [
+      {
+        "text": "Duyusal bellekten kısa süreli/çalışma belleğine aktarımı artırır ve çalışma belleğinde tutmayı sürdürür.",
+        "isCorrect": true
+      },
+      {
+        "text": "İşlemsel (prosedürel) bellekte otomatikleşmeyi sağlar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Epizodik bellekte bağlamsal ipuçlarını güçlendirerek kalıcı depolamayı garanti eder.",
+        "isCorrect": false
+      },
+      {
+        "text": "Uzun süreli bellekte anlamsal ağları kurarak derin kodlamayı zorunlu kılar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Öğrenme Bellek Düşünme",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Bir kişi, bir kelime listesini öğrenirken kelimeleri anlamlı kategorilere ayırıp (ör. meyveler, araçlar, hayvanlar) her kategori için örnekler düşünerek çalışmaktadır. Bu yaklaşımın hatırlamayı artırmasının en temel nedeni aşağıdakilerden hangisidir?",
+    "explanation": "Kelimeleri kategorilere ayırma ve örneklerle zenginleştirme, örgütleme ve elaboratif (anlamlandırıcı) kodlama örneğidir. Bu süreç, bilginin uzun süreli bellekte daha güçlü ve bağlantılı temsillerle depolanmasına yardım eder. Ayrıca kategoriler, hatırlama sırasında geri getirme ipuçları sağlar (ör. “meyveler” kategorisini hatırlamak o gruptaki kelimeleri çağırmayı kolaylaştırır). Duyusal belleğin süresini uzatmak ya da kısa süreli belleğin kapasitesini biyolojik olarak artırmak söz konusu değildir; ayrıca bu strateji unutmayı azaltabilir ama ket vurmayı “tamamen” ortadan kaldırmaz.",
+    "options": [
+      {
+        "text": "Bilgiyi örgütleyip anlamlandırarak kodlamayı derinleştirir; geri getirme için daha fazla ipucu (retrieval cue) oluşturur.",
+        "isCorrect": true
+      },
+      {
+        "text": "Duyusal bellekteki izlerin süresini uzatarak daha çok bilginin otomatik olarak uzun süreli belleğe geçmesini sağlar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kısa süreli belleğin kapasitesini biyolojik olarak artırır ve tekrar gereksinimini ortadan kaldırır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Geriye ket vurmayı tamamen engeller; bu nedenle unutma gerçekleşmez.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Öğrenme Bellek Düşünme",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "PSİKOLOJİ"
+  }
+]

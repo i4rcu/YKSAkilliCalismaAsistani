@@ -1,0 +1,218 @@
+[
+  {
+    "text": "Aşağıdaki kıyaslardan hangisi klasik mantıkta (Aristotelesçi kıyas teorisine göre) geçerlidir?",
+    "explanation": "A seçeneği, birinci şeklin Barbara kipidir (AAA-1) ve klasik kıyasın en temel geçerli biçimlerinden biridir:\n- Büyük önerme: Bütün M’ler P’dir (M ⊆ P)\n- Küçük önerme: Bütün S’ler M’dir (S ⊆ M)\n- Sonuç: Bütün S’ler P’dir (S ⊆ P)\nBu, kapsama ilişkilerinin zincirlenmesiyle zorunlu olarak çıkar.\n\nB seçeneğinde küçük önerme tikel (\"Bazı S’ler M’dir\") olduğu hâlde sonuç tümel (\"Bütün S’ler P’dir\") yapılmıştır; tikelden tümel sonuç çıkarılamaz.\n\nC seçeneğinde \"Hiçbir M P değildir\" ve \"Bütün S’ler M’dir\" ise doğru sonuç \"Hiçbir S P değildir\" olmalıydı; verilen sonuç (\"bazı S’ler P’dir\") öncüllerle çelişir.\n\nD seçeneğinde \"Bazı M’ler P’dir\" ifadesi S hakkında zorunlu bir olumsuz sonuç vermez; ayrıca öncüller S’nin P olmamasını gerektirmez.",
+    "options": [
+      {
+        "text": "Bütün M’ler P’dir. Bütün S’ler M’dir. O hâlde bütün S’ler P’dir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bütün M’ler P’dir. Bazı S’ler M’dir. O hâlde bütün S’ler P’dir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Hiçbir M P değildir. Bütün S’ler M’dir. O hâlde bazı S’ler P’dir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bazı M’ler P’dir. Bütün S’ler M’dir. O hâlde hiçbir S P değildir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Klasik Mantık",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Klasik mantıkta terimlerin dağılımı (dağıtılmış/dağıtılmamış) esas alınarak aşağıdaki çıkarımlardan hangisi geçersizdir ve geçersizliğin temel nedeni \"orta terimin dağıtılmaması\"dır?",
+    "explanation": "Doğru cevap A’dır: Bu kıyas geçersizdir ve klasik hata türü \"orta terimin dağıtılmaması\"dır.\n\nDağılım kuralları (klasik):\n- A (Tümel olumlu): \"Bütün S’ler P’dir\" → S dağıtılır, P dağıtılmaz.\n- E (Tümel olumsuz): \"Hiçbir S P değildir\" → S ve P dağıtılır.\n- I (Tikel olumlu): \"Bazı S’ler P’dir\" → S ve P dağıtılmaz.\n- O (Tikel olumsuz): \"Bazı S’ler P değildir\" → S dağıtılmaz, P dağıtılır.\n\nA seçeneği:\n1) \"Bütün P’ler M’dir\" (A): P dağıtılır, M dağıtılmaz.\n2) \"Bütün S’ler M’dir\" (A): S dağıtılır, M dağıtılmaz.\nOrta terim M’dir ve her iki öncülde de yüklem konumunda A önermesinde yer aldığı için dağıtılmamıştır. Orta terim en az bir öncülde dağıtılmadığında S ile P arasında zorunlu bağ kurulamaz. Bu yüzden sonuç (\"Bütün S’ler P’dir\") geçerli değildir.\n\nB seçeneği geçerlidir (Celarent/E türü yapı): \"Hiçbir P M değildir\" ile \"Bütün S’ler P’dir\" öncüllerinden \"Hiçbir S M değildir\" zorunlu çıkar.\n\nC seçeneği, biçimsel olarak geçersizdir; ancak temel hata orta terimin dağıtılmaması değil, olumsuz öncülden olumsuz sonuç çıkarma şartının yanlış uygulanması ve terim ilişkilerinin sonuçta aşırı genişletilmesidir (\"S, M değildir\" bilgisi S’nin P olmadığını zorunlu kılmaz).\n\nD seçeneği de geçersizdir; iki tikel öncülden zorunlu sonuç çıkmaz (klasik kural: en az bir öncül tümel olmalıdır). Orta terim dağılımı burada da sorunlu olabilir; fakat temel ve ayırt edici hata \"iki tikel öncül\"dür.",
+    "options": [
+      {
+        "text": "Bütün P’ler M’dir. Bütün S’ler M’dir. O hâlde bütün S’ler P’dir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Hiçbir P M değildir. Bütün S’ler P’dir. O hâlde hiçbir S M değildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bütün M’ler P’dir. Hiçbir S M değildir. O hâlde hiçbir S P değildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bazı M’ler P’dir. Bazı S’ler M’dir. O hâlde bazı S’ler P’dir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Klasik Mantık",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Aşağıdaki cümlelerden hangisi, mantık açısından \"önerme\" olma koşulunu sağlamadığı için doğruluk değeri (doğru/yanlış) alamaz?",
+    "explanation": "Önerme, doğruluk değeri taşıyan (doğru ya da yanlış olabilen) bildirici cümledir. \"Bugün hava yağmurludur.\", \"Her asal sayı 1'den büyüktür.\" ve \"Bazı öğrenciler mantığı sever.\" bildirici oldukları için doğruluk değeri alabilir. \"Kapıyı kapat!\" ise emir cümlesidir; bir durumu bildirmez, bu nedenle mantıkta önerme sayılmaz ve doğru/yanlış olarak değerlendirilemez.",
+    "options": [
+      {
+        "text": "Bugün hava yağmurludur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Her asal sayı 1'den büyüktür.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kapıyı kapat!",
+        "isCorrect": true
+      },
+      {
+        "text": "Bazı öğrenciler mantığı sever.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Mantık ve Dil",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi, doğal dildeki belirsizliği azaltmak için nicelik belirleyiciyi (tümel/varlıksal) açıkça gösteren ve bu nedenle mantıksal çözümlemeye en elverişli yeniden yazımdır?\n\nİfade: \"Öğrenciler kitap okur.\"",
+    "explanation": "\"Öğrenciler kitap okur.\" ifadesi doğal dilde nicelik bakımından belirsizdir: kimi bağlamlarda \"tüm öğrenciler\" (tümel niceleme), kimi bağlamlarda ise \"bazı/en az bir öğrenci\" (varlıksal niceleme) anlamına gelebilir. Mantıksal çözümleme için belirsizliği gidermek gerekir; tek bir seçeneği dayatmak (A, B veya C) ifadenin olası anlamlarından birini seçip diğerini dışlar. D seçeneği, belirsizliğin kaynağını gösterip iki olası niceleme ile açık biçimde yeniden yazarak mantıksal çözümlemeye en elverişli yaklaşımı sunar.",
+    "options": [
+      {
+        "text": "Bazı öğrenciler kitap okur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Tüm öğrenciler kitap okur.",
+        "isCorrect": false
+      },
+      {
+        "text": "En az bir öğrenci kitap okur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bağlama göre iki farklı biçimde açıkça yazılabilir: (i) Tüm öğrenciler kitap okur. (ii) En az bir öğrenci kitap okur.",
+        "isCorrect": true
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Mantık ve Dil",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Aşağıdaki argüman biçimini değerlendiriniz:\n\n1) Eğer P ise Q. (P → Q)\n2) Eğer Q ise R. (Q → R)\n3) P.\nSonuç: R.\n\nBu argümanın geçerliliğini en iyi açıklayan seçenek hangisidir?",
+    "explanation": "Argüman iki temel çıkarım kuralının bileşimidir. Önce 1 ve 2 numaralı öncüllerden hipotetik kıyas (zincirleme koşullu) uygulanır: (P → Q) ve (Q → R) ise (P → R) elde edilir. Ardından 3 numaralı öncül P olduğuna göre Modus Ponens uygulanır: (P → R) ve P ise R. Bu nedenle argüman biçimsel olarak geçerlidir; geçerlilik, öncüller doğru kabul edildiğinde sonucun zorunlu olarak doğru olmasını ifade eder. Seçenek B ve D, koşullu önermenin mantıksal yapısını yanlış yorumlar; C ise gereksiz biçimde eşdeğerlik şartı ekler.",
+    "options": [
+      {
+        "text": "Geçerlidir; çünkü (P → Q) ve (Q → R) birlikte (P → R) sonucunu verir (hipotetik kıyas), ayrıca P verildiğinden Modus Ponens ile R elde edilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Geçersizdir; çünkü iki koşullu öncül birleştirilemez, araya yeni bir önerme (R) girdiği için sonuç zorunlu çıkmaz.",
+        "isCorrect": false
+      },
+      {
+        "text": "Geçerlidir; ancak yalnızca P ile R eşdeğer (P ↔ R) ise; aksi halde sonuç çıkarılamaz.",
+        "isCorrect": false
+      },
+      {
+        "text": "Geçersizdir; çünkü P doğru olsa bile Q’nun doğru olması gerekmez, dolayısıyla R de zorunlu değildir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Mantığa Giriş",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Aşağıdaki doğal dil ifadesinin önermeler mantığına en uygun sembolik gösterimi hangisidir?\n\n\"Yalnızca A ise B\".\n\n(Not: A ve B birer önerme olsun.)",
+    "explanation": "\"Yalnızca A ise B\" ifadesi Türkçede \"B ancak A durumunda gerçekleşir\" anlamına gelir; yani A, B için gerekli koşuldur. Gerekli koşul ilişkisi \"B → A\" ile gösterilir: B doğruysa A da doğru olmak zorundadır. Buna karşılık \"A → B\" ifadesi A’nın B için yeterli koşul olduğunu söyler ve \"A ise B\" (\"A olduğunda B\") anlamına gelir; bu, \"yalnızca\" yapısının tersidir. \"A ↔ B\" hem gerekli hem yeterli koşulu birlikte (eşdeğerlik) ifade eder; \"A ∨ B\" ise ayrılama olup koşulluluk içermez. Bu nedenle doğru sembolleştirme B → A’dır.",
+    "options": [
+      {
+        "text": "B → A",
+        "isCorrect": true
+      },
+      {
+        "text": "A → B",
+        "isCorrect": false
+      },
+      {
+        "text": "A ↔ B",
+        "isCorrect": false
+      },
+      {
+        "text": "A ∨ B",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Mantığa Giriş",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Aşağıdaki argüman biçimini sembolik mantıkta değerlendiriniz:\n\n1) (P → Q) ∧ (R → S)\n2) P ∨ R\nSonuç: Q ∨ S\n\nBu çıkarım aşağıdakilerden hangisidir?",
+    "explanation": "Çıkarımın geçerliliği, ∨-eliminasyonu (durum analizi) ile gösterilir:\n- 1. öncülden ayrıştırma (∧-eliminasyonu) ile (P → Q) ve (R → S) elde edilir.\n- 2. öncül P ∨ R’dir. İki olasılık incelenir:\n  (i) P varsayılırsa, (P → Q) ile Modus Ponens’ten Q elde edilir; buradan ∨-giriş ile Q ∨ S çıkar.\n  (ii) R varsayılırsa, (R → S) ile Modus Ponens’ten S elde edilir; buradan ∨-giriş ile Q ∨ S çıkar.\n- Her iki durumda da Q ∨ S elde edildiği için, P ∨ R’den ∨-eliminasyonu ile sonuç olarak Q ∨ S çıkar.\nBu nedenle argüman geçerlidir. Yanlış seçenekler: (B) P ∨ R’den P ve R birlikte çıkarılamaz doğru olsa da, durum analiziyle sonuç yine elde edilebilir. (C) 1. öncül Q ∧ S’yi gerektirmez; P ve R’nin doğruluğu ayrıca gerekir. (D) (P → Q) ∧ (R → S) ifadesi tek başına (P ∨ R) → (Q ∨ S) ile özdeş değildir; ayrıca 2. öncül olmadan Q ∨ S zorunlu değildir.",
+    "options": [
+      {
+        "text": "Geçerlidir; çünkü (P → Q) ve P’den Q, (R → S) ve R’den S elde edilip, 2. öncül ile durumlara göre Q ∨ S çıkarılır (durum analizi / ∨-eliminasyonu).",
+        "isCorrect": true
+      },
+      {
+        "text": "Geçersizdir; çünkü P ∨ R’den hem P hem de R birlikte çıkarılamaz, dolayısıyla Q ∨ S elde edilemez.",
+        "isCorrect": false
+      },
+      {
+        "text": "Geçersizdir; çünkü (P → Q) ∧ (R → S) ifadesi Q ∧ S sonucunu gerektirir, Q ∨ S’yi değil.",
+        "isCorrect": false
+      },
+      {
+        "text": "Geçerlidir; çünkü (P → Q) ∧ (R → S) ifadesi doğrudan (P ∨ R) → (Q ∨ S) ile özdeştir ve 2. öncül olmadan da sonuç çıkar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sembolik Mantık",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Aşağıdaki formülün önermesel mantıkta geçerli (tautoloji) olup olmadığını değerlendiriniz:\n\nF = ((P → Q) ∧ (Q → R)) → (P → R)\n\nAşağıdakilerden hangisi doğrudur?",
+    "explanation": "Formül, koşullu önermelerin geçişliliğini ifade eder ve tautolojidir. Doğal çıkarım ile kanıt:\n1) ((P → Q) ∧ (Q → R)) varsayalım.\n2) Buradan ∧-eliminasyonu ile (P → Q) ve (Q → R) elde edilir.\n3) P varsayalım (P → R’yi göstermek için koşullu kanıt).\n4) (P → Q) ve P’den Modus Ponens ile Q elde edilir.\n5) (Q → R) ve Q’dan Modus Ponens ile R elde edilir.\n6) P varsayımından R elde edildiğine göre, koşullu kanıtla P → R çıkar.\n7) Başta 1) varsayımı altında P → R gösterildiği için, ((P → Q) ∧ (Q → R)) → (P → R) elde edilir.\nDolayısıyla F her değerlemede doğrudur (tautoloji). Yanlış seçenekler: (B) Ön bileşen yanlış olduğunda tüm koşullu ifade otomatik olarak doğru olabilir; bu, çelişki iddiasını çürütür. (C) P yanlışken P → R her zaman doğrudur; dolayısıyla formülün yanlış olacağı bir durum üretmek mümkün değildir. (D) (P → Q) ve (Q → R) ile P doğruysa R zorunlu olur; P yanlışsa zaten P → R doğrudur.",
+    "options": [
+      {
+        "text": "F bir tautolojidir; çünkü P doğru varsayımı altında zincirleme olarak Q ve ardından R elde edilerek P → R gösterilir (hipotetik kıyas / zincirleme koşullu).",
+        "isCorrect": true
+      },
+      {
+        "text": "F bir çelişkidir; çünkü P doğruyken Q yanlış seçilirse (P → Q) yanlış olur ve bu da tüm formülü yanlış yapar.",
+        "isCorrect": false
+      },
+      {
+        "text": "F ne tautoloji ne çelişkidir; P yanlışken formül bazen yanlış olur, bazen doğru olur.",
+        "isCorrect": false
+      },
+      {
+        "text": "F bir tautoloji değildir; çünkü (P → Q) ve (Q → R) doğru olsa bile R’nin doğru olması garanti değildir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sembolik Mantık",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "MANTIK"
+  }
+]

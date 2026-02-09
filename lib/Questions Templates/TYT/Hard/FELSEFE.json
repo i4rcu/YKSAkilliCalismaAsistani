@@ -1,0 +1,418 @@
+[
+  {
+    "text": "Bir öğrenci, “Yalan söylemek çoğu zaman yanlıştır; ancak masum birini haksız yere cezadan kurtarmak için yalan söylemek ahlaken doğrudur” demektedir. Bu yargı, aşağıdaki metaetik yaklaşımlardan hangisiyle en iyi temellendirilebilir?",
+    "explanation": "Öğrencinin ifadesi, “yalan söylemek” eyleminin ahlaki değerinin bağlama göre değişebileceğini savunur: Genel kural olarak yanlış görülen bir eylem, belirli bir durumda (masumu kurtarmak gibi) doğru sayılabilir. Bu, ahlaki doğruların evrensel ve değişmez olmadığını; durum, amaç ve koşullara göre farklılaşabileceğini ileri süren ahlaki görecilik/bağlamsalcılık ile uyumludur.\n\nDiğer seçenekler neden uygun değildir?\n- Ahlaki realizm, ahlaki önermelerin nesnel doğrulara karşılık geldiğini savunabilir; ancak burada vurgulanan “koşula göre değişme” realizmden çok görecilik/bağlamsallığa işaret eder.\n- Emotivizm, “doğru/yanlış”ın bilişsel bir içerik taşımadığını, daha çok onay/ret duygusu olduğunu söyler; öğrencinin ifadesi ise gerekçeli bir doğruluk iddiası taşır.\n- Hedonizm, ölçütü haz olarak belirler; örnekte ölçüt haz değil, masumun korunması gibi bağlamsal bir değer gerekçesidir.",
+    "options": [
+      {
+        "text": "Ahlaki realizm: Ahlaki önermeler, bağlamdan bağımsız nesnel doğruluk değerine sahiptir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ahlaki görecilik (kültürel/bağlamsal): Ahlaki doğrular, koşullara ve bağlama göre değişebilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Emotivizm: Ahlaki yargılar, doğruluk değeri olmayan duygu ifadeleridir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Hedonizm: Ahlaki iyi, yalnızca haz ile özdeştir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ahlak Felsefesi",
+    "difficulty": "Hard",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Bir etik kurul, “Bir eylemin ahlaki değeri, eylemin sonucundan değil; eylemi yöneten ilkenin evrensel bir yasa olarak istenebilir olup olmamasından anlaşılır” ilkesini benimser. Kurulun bu ölçütü uygulaması, aşağıdaki değerlendirmelerden hangisini en tutarlı biçimde gerektirir?",
+    "explanation": "Verilen ölçüt, Kant’ın ödev etiğindeki “kategorik imperatif”in evrenselleştirme formülüne dayanır: Bir eylemin ahlaki olup olmadığı, onu yöneten maksimin (ilkenin) herkes için evrensel yasa olarak istenip istenemeyeceğiyle sınanır. Evrenselleştirildiğinde çelişki doğuran bir ilke (ör. “İşim düşünce yalan söylerim”) ahlaken geçersizdir; çünkü böyle bir ilke evrensel olursa güven ve söz verme gibi pratiklerin zemini çöker ve ilke kendi kendini boşa düşürür. Bu nedenle sonuçlar iyi görünse bile (ör. kısa vadede birini kurtarmak), ilke evrenselleştirme testini geçmiyorsa eylem ahlaken yanlış sayılır.\n\nSeçeneklerin analizi:\n- A, faydacılığın (sonuççuluğun) ölçütüdür; verilen ilke sonuçtan bağımsızdır.\n- B, “iyi niyet” vurgusu Kant’ta önemlidir; ancak Kant’ta ahlaki değerlendirme keyfi iyi niyet beyanına değil, maksimin evrenselleştirilebilirliğine bağlanır. Bu yüzden evrenselleştirme testini gereksiz saymak tutarsızdır.\n- D, kültürel görecilik/gelenekçilik yönelimidir; verilen ölçüt evrensellik iddiası taşır ve kültüre indirgenmez.",
+    "options": [
+      {
+        "text": "Eylem, toplam mutluluğu artırıyorsa ahlaken doğrudur; ilkenin evrenselleştirilebilir olması ikincildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Eylem, iyi niyetle yapılmışsa sonuçları ne olursa olsun doğrudur; evrenselleştirme testi gereksizdir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Eylemin arkasındaki ilke evrensel yasa olarak düşünüldüğünde çelişki doğuruyorsa, eylem sonuçları iyi olsa bile ahlaken yanlıştır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Eylem, toplumun geleneklerine uygunsa doğrudur; evrensel yasa fikri kültüre göre değişir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ahlak Felsefesi",
+    "difficulty": "Hard",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdaki argüman, bilgi felsefesinde hangi yaklaşımın temel iddiasını en iyi örnekler?\n\nÖncül 1: Duyularımız bizi zaman zaman yanıltır.\nÖncül 2: Yanıltıcı olabilen bir kaynağa dayanarak kesin bilgiye ulaşılamaz.\nSonuç: O hâlde kesin bilgi, duyulardan değil, akıldan (a priori ilkelerden) temellendirilmelidir.",
+    "explanation": "Argüman, duyuların yanıltıcılığından hareketle kesin bilginin duyusal deneyimden (a posteriori) değil, aklın zorunlu ve evrensel ilkelerinden (a priori) temellendirilmesi gerektiğini savunur. Bu, rasyonalizmin ayırt edici tezidir: Bilginin güvenilir ve zorunlu kısmı akıldan gelir; duyular ise değişken ve hataya açıktır. Empirizm ise bilginin kaynağını temelde deneyime dayandırır; pragmatizm doğruluğu işe yararlılıkla, pozitivizm ise doğrulanabilir olgularla ilişkilendirir. Bu nedenle argümanın yönelimi rasyonalizmdir.",
+    "options": [
+      {
+        "text": "Rasyonalizm (akılcılık)",
+        "isCorrect": true
+      },
+      {
+        "text": "Empirizm (deneycilik)",
+        "isCorrect": false
+      },
+      {
+        "text": "Pragmatizm (faydacılık)",
+        "isCorrect": false
+      },
+      {
+        "text": "Pozitivizm (olguculuk)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bilgi Felsefesi",
+    "difficulty": "Hard",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdaki düşünce deneyi, bilgi felsefesinde hangi problem alanını doğrudan hedefler?\n\nBir kişinin, dış dünyaya ilişkin tüm inançları (ör. 'Şu an bir masayı görüyorum', 'Dışarıda ağaçlar var') aslında çok gelişmiş bir simülasyon tarafından üretiliyor olsun. Bu kişi, simülasyonda yaşadığını asla ayırt edemiyor ve deneyimleri normal yaşamdakiyle tamamen aynı görünüyor.",
+    "explanation": "Simülasyon senaryosu, kişinin deneyimlerinin dış dünyaya gerçekten karşılık gelip gelmediğini sorgular. Buradaki temel mesele, 'Dış dünya var mı?'dan çok 'Dış dünyanın varlığına dair bilgiyi nasıl temellendiririz?' sorusudur. Duyusal yaşantılar simülasyonda da aynı olabildiğine göre, duyulara dayanarak dış dünyanın varlığına ilişkin kesin bilgiye ulaşıp ulaşılamayacağı tartışmaya açılır. Bu, epistemolojide şüphecilik ve bilginin imkânı (özellikle dış dünyanın bilgisi) problemidir. Diğer seçenekler farklı felsefe alanlarına ya da epistemolojinin başka alt sorunlarına yönelir ve senaryonun hedeflediği çekirdek sorunu karşılamaz.",
+    "options": [
+      {
+        "text": "Bilginin imkânı ve şüphecilik (dış dünyanın bilgisi problemi)",
+        "isCorrect": true
+      },
+      {
+        "text": "Bilginin değeri problemi (bilginin faydası/erdem boyutu)",
+        "isCorrect": false
+      },
+      {
+        "text": "Dil felsefesinde anlamın kaynağı (gönderim ve anlam problemi)",
+        "isCorrect": false
+      },
+      {
+        "text": "Ahlak felsefesinde eylemin doğruluğu (normatif etik)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bilgi Felsefesi",
+    "difficulty": "Hard",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdaki senaryoda bilimsel yönteme ilişkin hangi felsefi ilke en iyi biçimde uygulanmaktadır?\n\nBir araştırmacı, “Tüm kuğular beyazdır” genellemesini test etmek için yalnızca çok sayıda beyaz kuğu gözlemlemekle yetinmez; özellikle farklı coğrafyalarda, farklı koşullarda beyaz olmayan kuğu bulma olasılığını artıracak gözlemler planlar. Siyah bir kuğu gözlemlendiğinde genellemeyi terk eder ya da yeniden formüle eder.",
+    "explanation": "Senaryoda araştırmacı, genellemeyi destekleyen örnekleri biriktirmek yerine onu çürütebilecek (karşı-örnek) koşulları özellikle aramaktadır. Bu yaklaşım Karl Popper’ın bilimsel kuramları bilim-dışı söylemlerden ayırmak için önerdiği “yanlışlanabilirlik” ölçütüyle uyumludur: Bilimsel bir iddia, ilkece onu yanlışlayabilecek gözlemlerle risk almalıdır. “Tüm kuğular beyazdır” önermesi, tek bir siyah kuğu gözlemiyle yanlışlanabildiği için yanlışlanabilir bir iddiadır. Doğrulamacılık ise çok sayıda doğrulayıcı örnekle kesinlik arar; ancak evrensel genellemeler mantıksal olarak sonlu sayıda gözlemle kesin doğrulanamaz. Tümevarımcılık, gözlemlerden evrensel yasaya geçişin gerekçelendirilmesi sorununu (Hume’un tümevarım problemi) göz ardı edebilir. Araçsalcılık ise burada vurgulanan “çürütme denemesi” mantığını açıklamaz.",
+    "options": [
+      {
+        "text": "Doğrulamacılık (verifikasyon): Bir önermeyi çok sayıda olumlu örnekle kesinleştirme",
+        "isCorrect": false
+      },
+      {
+        "text": "Yanlışlanabilirlik (falsifikasyon): Kuramı çürütebilecek gözlemleri özellikle arama",
+        "isCorrect": true
+      },
+      {
+        "text": "Tümevarımcılık: Geçmiş gözlemlerden zorunlu olarak evrensel yasa çıkarma",
+        "isCorrect": false
+      },
+      {
+        "text": "Araçsalcılık: Kuramların doğruluğundan bağımsız olarak yalnızca işe yararlılığına odaklanma",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bilim Felsefesi",
+    "difficulty": "Hard",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi, Thomas Kuhn’un bilim anlayışına göre “paradigma değişimi (bilimsel devrim)”nin gerçekleştiğini en iyi gösteren durumdur?",
+    "explanation": "Kuhn’a göre bilim çoğu zaman “normal bilim” olarak işler: Bilim insanları paylaşılan bir paradigma (örnek problem çözümleri, yöntem standartları, kavramsal çerçeve) içinde bulmaca çözer. Ancak zamanla açıklanamayan anomaliler birikebilir. Anomaliler belirli bir eşiği aşıp güveni zedelediğinde “kriz” doğar; kriz, yeni bir paradigmanın ortaya çıkmasına ve eski paradigmanın yerini almasına yol açabilir. Bu geçiş “bilimsel devrim”dir ve yalnızca yeni verilerin eklenmesi değil, aynı zamanda sorunların ne olduğunun, hangi yöntemlerin meşru sayıldığının ve hangi ölçütlerle ‘başarı’nın değerlendirileceğinin değişmesidir. Bu nedenle C seçeneği paradigma değişiminin ayırt edici yönlerini (anomaliler → kriz → yeni paradigma; ölçüt ve kavramların dönüşümü) içerir. A ve B normal bilimin tipik durumlarını anlatır. D ise Kuhn’un vurguladığı tarihsel-sosyolojik boyutu ve paradigmanın bütüncül yapısını göz ardı eden, daha çok doğrulamacı bir bilim tasarımına yakındır.",
+    "options": [
+      {
+        "text": "Mevcut kuramın öngörülerini daha hassas ölçüm araçlarıyla doğrulayan yeni deneylerin yapılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Normal bilim döneminde, kabul edilmiş kuramsal çerçeve içinde bulmaca çözme etkinliğinin sürdürülmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Biriken anomalilerin, mevcut paradigmanın temel kavramlarını ve standartlarını sarsacak ölçüde kriz yaratması ve yeni bir çerçevenin sorunları farklı ölçütlerle yeniden tanımlayıp çözmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Bilim insanlarının, tek tek hipotezleri izole biçimde test ederek kuramı parça parça doğrulaması ve böylece kesinliğe ulaşması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bilim Felsefesi",
+    "difficulty": "Hard",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdaki argümanlardan hangisi, din felsefesinde “kötülük problemi”nin özellikle “mantıksal kötülük problemi” biçimini en iyi ifade eder?",
+    "explanation": "Mantıksal kötülük problemi, Tanrı’nın klasik nitelikleri (her şeye gücü yeten, her şeyi bilen, mutlak iyi) ile “kötülüğün varlığı” arasında mantıksal bir çelişki bulunduğunu iddia eder. Doğru seçenek, bu çelişkiyi biçimsel olarak kurar: (1) Böyle bir Tanrı varsa kötülük olmamalı, (2) kötülük var, (3) öyleyse böyle bir Tanrı yok. B seçeneği mantıksal değil, olasılıksal/kanıtsal (evidential) kötülük problemine yakındır. C seçeneği özgür irade savunmasıyla teodise/karşı-argüman sunar; problem formülasyonu değildir. D seçeneği kötülüğü inkâr eden (ör. bazı idealist yaklaşımlara yakın) bir yorumdur; mantıksal çelişki argümanını kurmaz.",
+    "options": [
+      {
+        "text": "Eğer her şeye gücü yeten, her şeyi bilen ve mutlak iyi bir Tanrı varsa, kötülük var olmamalıdır; oysa kötülük vardır; öyleyse böyle bir Tanrı yoktur.",
+        "isCorrect": true
+      },
+      {
+        "text": "Kötülüklerin çokluğu, Tanrı’nın varlığını olasılıksal olarak zayıflatır; bu nedenle Tanrı’nın varlığı düşük ihtimaldir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kötülük, insanın özgür iradesinin zorunlu bir sonucudur; bu nedenle Tanrı ile kötülük birbiriyle çelişmez.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kötülük, insanın sınırlı bakış açısından kaynaklanan bir yanılsamadır; gerçekte kötülük yoktur.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Din Felsefesi",
+    "difficulty": "Hard",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Din felsefesinde “dini dil” tartışmalarında, aşağıdaki yaklaşımlardan hangisi “Tanrı hakkında kurulan önermelerin doğrulanabilir/yanlışlanabilir olmadığı için bilişsel (cognitive) anlam taşımadığı” sonucuna en doğrudan biçimde ulaşır?",
+    "explanation": "Mantıkçı pozitivizm, bir önermenin bilişsel anlam taşıması için ilke olarak deneyimle doğrulanabilir (veya bazı yorumlarda yanlışlanabilir) olması gerektiğini savunur. Tanrı, metafizik ve aşkın bir varlık olarak duyusal deneyimle doğrulanamadığı için “Tanrı vardır” gibi önermeler bu ölçüte göre bilişsel anlamdan yoksun (anlamsız) sayılır. Aquinas’ın analoji yaklaşımı (B) dini dili anlamsız saymak yerine, Tanrı hakkında konuşmanın özel bir anlamlandırma biçimi olduğunu savunur. Tillich’in sembol anlayışı (C) dini ifadeleri bilişsel doğrulama ölçütüne indirgemez; sembollerin işaret edici/katılımcı işlevini vurgular. Wittgenstein’ın dil oyunları (D) ise anlamı doğrulanabilirlikten değil, kullanım ve pratik bağlamdan türetir; bu nedenle “anlamsızlık” sonucuna doğrudan gitmez.",
+    "options": [
+      {
+        "text": "Mantıkçı pozitivizm (doğrulanabilirlik ilkesi) ve buna bağlı olarak dini önermelerin anlamsız sayılması",
+        "isCorrect": true
+      },
+      {
+        "text": "Analojik dil anlayışı (Aquinas): Tanrı hakkında konuşmanın ne tamamen tek anlamlı ne de tamamen çok anlamlı olduğu görüşü",
+        "isCorrect": false
+      },
+      {
+        "text": "Sembolik/mitik yorum (Tillich): Dini ifadelerin sembolik olarak aşkın olana işaret ettiği görüşü",
+        "isCorrect": false
+      },
+      {
+        "text": "Wittgenstein’ın dil oyunları yaklaşımı: Dini ifadelerin kendi yaşam biçimi içinde anlam kazandığı görüşü",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Din Felsefesi",
+    "difficulty": "Hard",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdaki araştırma sorularından hangisi, felsefenin alanını belirleyen temel özelliklerden biri olan “kavramsal çözümleme ve temellendirme”ye en uygun örnektir?",
+    "explanation": "Felsefe, olguları ölçmekten çok kavramları (adalet, hak, meşruiyet gibi) açıklığa kavuşturur, bu kavramların dayandığı varsayımları görünür kılar ve normatif iddiaları gerekçelendirir. A seçeneği “adalet” kavramını tanımlama ve adil düzenin hangi gerekçelerle savunulabileceğini temellendirme talep eder; bu, felsefenin kavramsal çözümleme ve gerekçelendirme yönüne doğrudan uygundur. B ve C seçenekleri sosyal bilimlerin (istatistik, sosyoloji) ampirik yöntemlerine; D seçeneği ise nörobilimin deneysel açıklamalarına dayanır. Bu seçenekler felsefi tartışmaya konu olabilir; ancak sorunun kendisi felsefenin tipik yöntemini (kavramsal analiz/temellendirme) doğrudan ölçmez.",
+    "options": [
+      {
+        "text": "“Adalet nedir ve adil bir düzeni meşrulaştıran ölçütler hangi gerekçelere dayanır?”",
+        "isCorrect": true
+      },
+      {
+        "text": "“Türkiye’de son 10 yılda gelir dağılımı adaletsizliği hangi istatistiksel göstergelerle ölçülür?”",
+        "isCorrect": false
+      },
+      {
+        "text": "“Bir toplumda adalet algısı ile suç oranı arasındaki korelasyon nedir?”",
+        "isCorrect": false
+      },
+      {
+        "text": "“Adalet duygusu beyinde hangi bölgelerin etkinleşmesiyle ilişkilidir?”",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Felsefe’nin Alanı",
+    "difficulty": "Hard",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi, felsefenin alanları ile tipik soruları arasındaki ilişkiyi en doğru biçimde kurar?",
+    "explanation": "Epistemoloji (bilgi felsefesi) bilginin tanımı, kaynağı, doğruluk ve gerekçelendirme gibi sorunları inceler; bu nedenle A seçeneğindeki soru epistemolojinin tipik problemidir. Ontoloji varlık ve var olanın temel yapısı (ör. “Varlık nedir?”, “Töz nedir?”) ile ilgilenir; B’deki soru ise etik alanına aittir. Etik, doğru-yanlış ve iyi-kötü gibi normatif değerlendirmeleri konu edinir; C’deki soru estetiğin (güzellik, sanat, beğeni) alanıdır. Estetik sanat ve güzellik üzerine düşünür; D’deki soru ise mantığın (akıl yürütme, geçerlilik, çıkarım kuralları) alanına girer. Doğru eşleştirme, felsefenin alanlarını soruların türüne göre ayırt etmeyi gerektirir.",
+    "options": [
+      {
+        "text": "Epistemoloji: “Bilgi nedir ve doğru inançtan farkı hangi ölçütlerle temellendirilir?”",
+        "isCorrect": true
+      },
+      {
+        "text": "Ontoloji: “Hangi eylemler ahlaken doğrudur ve neden?”",
+        "isCorrect": false
+      },
+      {
+        "text": "Etik: “Güzel olanın ölçütü nedir ve sanat eserini sanat yapan nedir?”",
+        "isCorrect": false
+      },
+      {
+        "text": "Estetik: “Geçerli akıl yürütmenin biçimsel kuralları nelerdir?”",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Felsefe’nin Alanı",
+    "difficulty": "Hard",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdaki yargılardan hangisi, Kant’ın estetik yargı anlayışını (özellikle “çıkar gözetmeyen haz” ve “amaçsız amaçlılık” ilkelerini) en iyi ifade eder?",
+    "explanation": "Kant’a göre estetik yargı (güzellik yargısı) “çıkar gözetmeyen haz” ile ilişkilidir: Bir şeyi güzel bulmak, ondan yarar sağlama, sahip olma, kullanma gibi pratik çıkarlara dayanmaz. Ayrıca bu yargı kavramsal bilgiye (nesnenin ne olduğuna dair belirleyici bir kavrama) indirgenemez; buna rağmen “evrensellik iddiası” taşır: Kişi, kendi beğenisinin başkaları tarafından da paylaşılmasını bekler. Kant’ın “amaçsız amaçlılık” ifadesi de, nesnenin sanki bir amaca göre düzenlenmiş gibi görünmesine karşın bu amacın belirli bir faydaya bağlanmamasını anlatır. A seçeneği faydacılığa, B seçeneği kavram temelli bilgiye, D seçeneği ise estetik yargıyı doğrudan ahlaki buyruğa indirgemeye kaydığı için Kant’ın estetik anlayışını doğru yansıtmaz.",
+    "options": [
+      {
+        "text": "Bir nesne güzeldir; çünkü onu beğenmek, nesnenin bize sağladığı faydayı ve pratik yararını artırır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir nesne güzeldir; çünkü onu beğenmek, nesnenin kavramsal olarak ne olduğuna dair kesin bir bilgiye dayanır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir nesne güzeldir; çünkü onu beğenmek, herhangi bir çıkar ya da kullanım amacı gütmeden duyulan hazza dayanır ve yine de başkalarının da aynı yargıya katılmasını bekleme iddiası taşır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bir nesne güzeldir; çünkü onu beğenmek, ahlaki olarak iyi olanı zorunlu biçimde temsil eder ve bu nedenle evrensel bir buyruk niteliği taşır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Sanat Felsefesi",
+    "difficulty": "Hard",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdaki durumların hangisi, Danto’nun “sanat dünyası (artworld)” ve “ayırt edilemezler” (indiscernibles) tartışmasıyla en iyi açıklanır?",
+    "explanation": "Danto, özellikle “ayırt edilemezler” örnekleriyle (ör. Brillo Boxes) şunu vurgular: Fiziksel olarak ayırt edilemeyen iki şeyden biri sanat eseri olabilirken diğeri olmayabilir. Bu durumda belirleyici olan, salt duyusal/biçimsel özellikler değil; nesnenin sanat dünyası içinde (kuramlar, eleştiri, tarihsel bağlam, niyet ve yorum ağlarıyla) kazandığı anlamdır. A seçeneği aşırı öznelci bir duygu ölçütüne indirger; C seçeneği mimesis/temsil zorunluluğu iddiasıyla Danto’nun modern sanat analizine ters düşer; D seçeneği ise estetik hazcılığa kayarak bağlamın rolünü yok sayar. Doğru yaklaşım, sanat statüsünün yorumlayıcı ve kurumsal/kuramsal çerçeveyle ilişkili olduğunu kavramaktır.",
+    "options": [
+      {
+        "text": "Bir resmin sanat sayılması, yalnızca sanatçının onu üretirken duyduğu duygunun şiddetine bağlıdır; izleyici ve kurumlar belirleyici değildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Görünüşçe aynı olan iki nesneden biri (ör. galeride sergilenen Brillo Kutusu) sanat sayılabilirken diğeri (market rafındaki Brillo kutusu) sanat sayılmayabilir; farkı yaratan şey, nesnenin sanat kuramları, yorum ve kurumsal bağlam içinde anlam kazanmasıdır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bir nesnenin sanat olması için zorunlu koşul, doğayı taklit etmesi ve temsil gücünün yüksek olmasıdır; temsil yoksa sanat da yoktur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir nesnenin sanat olması, yalnızca estetik haz vermesine bağlıdır; bağlam ve yorum ikincil ve gereksizdir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Sanat Felsefesi",
+    "difficulty": "Hard",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdaki düşünür–kavram eşleştirmelerinden hangisi siyaset felsefesi açısından en tutarlı biçimde doğrudur?",
+    "explanation": "Doğru seçenek Machiavelli’dir. Machiavelli, özellikle \"Prens\"te siyasal iktidarın elde edilmesi ve korunmasını merkeze alır; siyaseti çoğu zaman geleneksel ahlaki ölçütlerden bağımsız değerlendirmesiyle tanınır (amaç–araç ilişkisi, devletin bekası, iktidarın sürekliliği). Diğer seçenekler kavramları yanlış düşünürlere atfeder: Genel irade ve doğrudan demokrasi Rousseau ile ilişkilidir, doğal haklar ve sınırlı devlet Locke’un çizgisidir, Hobbes ise güvenlik için güçlü egemenliği savunur; kuvvetler ayrılığı daha çok Montesquieu ile anılır.",
+    "options": [
+      {
+        "text": "Machiavelli — Siyasetin ahlaktan bağımsız ele alınması ve iktidarın korunmasının öncelenmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "John Locke — Genel iradenin yanılmazlığı ve doğrudan demokrasi savunusu",
+        "isCorrect": false
+      },
+      {
+        "text": "Jean-Jacques Rousseau — Doğal hakların devredilemezliği ve sınırlı devlet fikri",
+        "isCorrect": false
+      },
+      {
+        "text": "Thomas Hobbes — Kuvvetler ayrılığı ve hukukun üstünlüğü ilkesinin kurucu savunusu",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Siyaset Felsefesi",
+    "difficulty": "Hard",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdaki senaryolardan hangisi, Rawls’un \"adalet olarak hakkaniyet\" yaklaşımına (özellikle \"cehalet perdesi\" ve iki adalet ilkesi) en uygun anayasal ilke tercihidir?",
+    "explanation": "Doğru seçenek Rawls’un iki adalet ilkesini birlikte yansıtan ifadedir: (1) Herkes için eşit temel özgürlükler (özgürlüklerin önceliği), (2) Sosyal ve ekonomik eşitsizliklerin ancak (a) adil fırsat eşitliği koşuluyla ve (b) en dezavantajlıların durumunu en çok iyileştirecek şekilde (fark ilkesi) düzenlenmesi. Cehalet perdesi altında bireyler, toplumdaki konumlarını bilmedikleri için temel özgürlükleri güvenceye almayı ve en kötü durumda olanların durumunu koruyacak ilkeleri seçmeye yönelir. A seçeneği faydacılığa yakın olup özgürlükleri kolayca feda edebilir; C seçeneği çoğunlukçuluğu hakların önüne koyar; D seçeneği ise daha çok Nozickçi minimal devlet ve güçlü mülkiyet hakları vurgusuna yakındır.",
+    "options": [
+      {
+        "text": "Temel özgürlükler, ekonomik büyüme hedefiyle gerektiğinde kolayca kısıtlanabilir; eşitsizlikler toplam refahı artırdığı sürece meşrudur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Siyasal haklar ve ifade özgürlüğü gibi temel özgürlükler herkes için eşit güvence altına alınır; ekonomik-sosyal eşitsizlikler ancak en dezavantajlıların durumunu iyileştiriyorsa ve fırsat eşitliği sağlanmışsa kabul edilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Toplum sözleşmesi, çoğunluğun değerlerini azınlığa dayatmasını meşrulaştırır; ortak iyilik adına bireysel haklar ikincildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Devlet, bireylerin doğal haklarını korumakla sınırlıdır; yeniden dağıtım adaletsizdir çünkü mülkiyet hakları mutlak ve dokunulmazdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Siyaset Felsefesi",
+    "difficulty": "Hard",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi, varlık felsefesinde “töz (substance)” anlayışları bakımından en tutarlı biçimde doğrudur?",
+    "explanation": "Soru, üç filozofun “töz” kavrayışını karşılaştırmalı olarak değerlendirmeyi gerektirir. Aristoteles’te töz (ousia) öncelikle tek tek bireysel varlıklardır; bu varlıklar madde (hyle) ve formun (morphe) bileşimidir. Descartes’ta Tanrı “sonsuz töz”dür; yaratılmış tözler ise iki türdür: düşünen töz (res cogitans) ve uzamlı töz (res extensa). Spinoza ise töz monizmini savunur: Tek töz vardır; o da Tanrı-doğa (Deus sive Natura) olup sıfatlar (ör. düşünce ve uzam) bu tek tözün farklı görünüşleridir. Bu nedenle yalnızca B seçeneği, her üç yaklaşımı da doğru ve tutarlı biçimde bir araya getirir. Diğer seçeneklerde filozofların görüşleri birbirine karıştırılmış veya anakronik/yanlış iddialar eklenmiştir (ör. Aristoteles’e idealar dünyası atfetmek Platoncudur; Spinoza’yı atomculukla ilişkilendirmek yanlıştır).",
+    "options": [
+      {
+        "text": "Descartes: tek töz (Tanrı) — Spinoza: iki töz (düşünen ve uzamlı) — Aristoteles: töz yoktur, yalnızca idealar vardır",
+        "isCorrect": false
+      },
+      {
+        "text": "Aristoteles: töz, bireysel varlık (ousia) olarak form-madde bileşimidir — Descartes: iki yaratılmış töz (res cogitans/res extensa) ve Tanrı — Spinoza: tek töz (Tanrı-doğa) ve onun sıfatları",
+        "isCorrect": true
+      },
+      {
+        "text": "Aristoteles: töz, yalnızca duyusal niteliklerin toplamıdır — Descartes: töz, yalnızca uzamdır — Spinoza: töz, yalnızca düşüncedir",
+        "isCorrect": false
+      },
+      {
+        "text": "Aristoteles: töz, değişmeyen idealar dünyasıdır — Descartes: töz, deneyle doğrulanabilen olgulardır — Spinoza: töz, atomlardan oluşur",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Varlık Felsefesi",
+    "difficulty": "Hard",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Bir filozof şu savı ileri sürüyor: “Varlık hakkında anlamlı konuşmak, ancak dilin mantıksal yapısının izin verdiği ölçüde mümkündür; bu nedenle ‘Varlık vardır’ gibi tümel ontolojik önermeler, doğrulanabilir bir olgu bildirmediği için sahte-problemler üretir.” Bu yaklaşım, varlık felsefesinde aşağıdaki tutumlardan hangisine en yakındır?",
+    "explanation": "Verilen sav, ontolojik sorunların önemli bir kısmını “dil ve anlam” düzlemine taşıyan bir tutumu ifade eder: ‘Varlık vardır’ türü tümel metafizik önermelerin, doğrulanabilir bir olguya karşılık gelmediği için bilişsel anlam taşımadığı iddiası, mantıkçı pozitivizm ve genel olarak analitik felsefedeki metafizik eleştirileriyle uyumludur. Bu çizgide (özellikle doğrulanabilirlik ilkesi ve dilin mantıksal çözümlemesi vurgusuyla) metafizik/ontoloji, çoğu zaman sahte-problem üretmekle suçlanır. A seçeneği tam tersine metafiziği güçlendiren realizm yönelimidir. C seçeneği idealizmi anlatır; ancak sorudaki belirleyici unsur idealar değil, dilin mantıksal sınırları ve doğrulanabilirliktir. D seçeneği ise Aristoteles’in varlık anlayışını (madde-form) dile getirir; fakat sorudaki yaklaşım ontolojik içerikten çok, ontolojik önermelerin anlamlılık koşullarını tartışmaktadır. Bu nedenle doğru yanıt B’dir.",
+    "options": [
+      {
+        "text": "Ontolojik realizm: Varlık, zihinden bağımsız olarak aynı biçimde vardır ve metafizik önermeler zorunlu olarak doğrudur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Mantıkçı pozitivist/analitik eleştiri: Metafizik ontoloji iddiaları, doğrulanabilirlik ve dil çözümlemesi ölçütleriyle anlamsız sayılabilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Klasik idealizm: Varlık, yalnızca ideaların alanında bulunur; dilin yapısı ikincil önemdedir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Aristotelesçi hylomorfizm: Varlık, madde ve form bileşimidir; ontolojik önermeler deneyden bağımsız olarak kanıtlanır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Varlık Felsefesi",
+    "difficulty": "Hard",
+    "subject": "FELSEFE"
+  }
+]

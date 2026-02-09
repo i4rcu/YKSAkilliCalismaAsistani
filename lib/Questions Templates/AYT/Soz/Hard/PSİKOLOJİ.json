@@ -1,0 +1,218 @@
+[
+  {
+    "text": "Bir araştırmacı, katılımcılara 20 kelimelik bir listeyi 3 kez okutuyor. Ardından iki farklı test uyguluyor: (1) Serbest hatırlama (katılımcıların aklına gelen kelimeleri yazması), (2) Tanıma (listede olan kelimelerle benzer sayıda yeni kelimenin karışık verilip “vardı/yoktu” diye işaretlenmesi). Sonuçlar: Serbest hatırlamada performans düşük, tanımada belirgin biçimde yüksek. Araştırmacı ayrıca katılımcıların listeyi öğrenirken kelimeleri anlamlarına göre grupladığını (anlamsal örgütleme) raporluyor. Bu bulgular birlikte değerlendirildiğinde aşağıdaki yorumlardan hangisi en tutarlıdır?",
+    "explanation": "Serbest hatırlama ve tanıma, bellek performansını farklı geri getirme talepleriyle ölçer. Serbest hatırlama, kişinin uygun ipuçlarını kendi üretmesini gerektirir; bu nedenle geri getirme (retrieval) açısından daha zordur. Tanıma ise dışsal ipuçları (seçenekler) sunduğu için geri getirme yükünü azaltır ve çoğu durumda daha yüksek performans verir. Katılımcıların kelimeleri anlamlarına göre gruplaması, derin/anlamsal kodlamaya ve örgütlemeye işaret eder; bu da bilginin uzun süreli bellekte daha iyi temsil edilmesini destekler. Buna rağmen serbest hatırlamanın düşük kalması, temel sorunun “kodlama yokluğu”ndan ziyade “geri getirme ipuçlarının yetersizliği/geri getirme güçlüğü” olabileceğini düşündürür. Dolayısıyla en tutarlı yorum, kodlamanın görece iyi olduğu ancak serbest hatırlamanın ipucu bağımlılığı nedeniyle daha zor olduğudur.",
+    "options": [
+      {
+        "text": "Kodlama zayıf olduğu için hem serbest hatırlama hem tanıma düşük olmalıydı; bu nedenle sonuçlar ölçüm hatasına işaret eder.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bilgi uzun süreli belleğe aktarılmamıştır; tanıma testindeki yüksek performans yalnızca kısa süreli belleğin kapasitesiyle açıklanır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kodlama (anlamsal örgütleme) görece güçlüdür; ancak serbest hatırlama, geri getirme ipuçlarına daha çok bağımlı olduğundan geri getirme süreçleri tanımaya göre daha zorlayıcıdır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Tanıma testinde geri getirme süreçleri serbest hatırlamaya göre daha karmaşıktır; bu nedenle tanımanın daha düşük olması beklenirdi.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Psikolojinin Temel Süreçleri",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Bir klinisyen, danışanının sınav kaygısını azaltmak için iki farklı müdahale planını değerlendiriyor. Plan 1: Danışana, sınavla ilgili felaketleştirme düşüncelerini (\"Kesin başarısız olacağım\") yakalayıp kanıtlarla sorgulama ve daha dengeli alternatif düşünceler üretme çalışması yaptırmak. Plan 2: Danışana, sınavla ilgili kaygı uyandıran ipuçlarına (sınav salonu, süre baskısı) kademeli olarak maruz kalma ve kaçınma davranışlarını azaltma çalışması yaptırmak. Klinik hedef, kaygının sürdürülmesinde rol oynayan temel süreçleri (bilişsel değerlendirme, öğrenme/koşullanma, dikkat) birlikte ele alarak kalıcı değişim sağlamaktır. Aşağıdaki ifadelerden hangisi bu iki planın psikolojinin temel süreçleri açısından en doğru bütünleştirici değerlendirmesidir?",
+    "explanation": "Plan 1, bilişsel yeniden yapılandırma mantığıyla kişinin otomatik düşüncelerini ve bilişsel çarpıtmalarını (felaketleştirme gibi) belirleyip kanıt temelli sorgulamasını sağlar. Bu, duygunun ortaya çıkışında kritik olan bilişsel değerlendirme süreçlerini hedefler ve dikkat odağını (tehdit ipuçlarına seçici dikkat) daha işlevsel biçimde düzenlemeye yardımcı olabilir. Plan 2 ise maruz bırakma yoluyla koşullanmış kaygı tepkisinin sönmesini (extinction) destekler ve kaçınma davranışlarının olumsuz pekiştirme ile kaygıyı sürdürmesini engeller. Böylece öğrenme/koşullanma süreçleri üzerinden daha otomatik tepkiler zayıflar. İki plan birlikte ele alındığında, hem üst düzey bilişsel süreçler (değerlendirme, dikkat kontrolü) hem de temel öğrenme süreçleri (sönme, kaçınmanın azaltılması) hedeflenerek daha bütüncül ve kalıcı değişim olasılığı artar. Diğer seçenekler, planların dayandığı süreçleri yanlış sınıflandırır veya bilimsel olarak hatalı çıkarımlar yapar.",
+    "options": [
+      {
+        "text": "Plan 1 yalnızca duyusal algıyı değiştirir; Plan 2 ise yalnızca kısa süreli belleği güçlendirir; bu nedenle kaygı üzerinde etkileri sınırlıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Plan 1 bilişsel değerlendirme ve dikkat süreçlerini yeniden yapılandırmayı hedeflerken; Plan 2 öğrenme süreçleri (özellikle sönme ve kaçınmanın azaltılması) üzerinden koşullanmış kaygı tepkisini zayıflatır; birlikte kullanıldıklarında hem üstten-aşağı (bilişsel) hem alttan-yukarı (öğrenme temelli) mekanizmaları kapsarlar.",
+        "isCorrect": true
+      },
+      {
+        "text": "Plan 1 ve Plan 2 aynı mekanizmaya dayanır: klasik koşullanma; bu nedenle ikisini birlikte uygulamak gereksiz tekrar yaratır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Plan 2, kaygıyı artırarak pekiştirme yoluyla kalıcı hale getirir; Plan 1 ise yalnızca duyguları bastırmayı öğretir; bu nedenle her ikisi de kaçınılmalıdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Psikolojinin Temel Süreçleri",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Bir psikolog, “akıllı telefon bildirimlerinin” öğrencilerin derse odaklanmasını nasıl etkilediğini incelemek istiyor. Araştırmada, bir gruba ders sırasında bildirimler açık bırakılırken diğer gruba bildirimler kapatılıyor; her iki grubun ders sonunda aynı dikkat testi puanları karşılaştırılıyor. Aşağıdaki seçeneklerden hangisi bu çalışmanın bilimsel yöntem açısından en doğru değerlendirmesidir?",
+    "explanation": "Senaryoda araştırmacı bir değişkeni (bildirimlerin açık/kapalı olması) bilinçli olarak manipüle ediyor ve bunun sonucunda ortaya çıkan performansı (dikkat testi puanı) ölçüyor. Bu, deneysel araştırmanın temel ölçütüdür: bağımsız değişkenin kontrol edilmesi/manipülasyonu ve bağımlı değişken üzerindeki etkisinin incelenmesi. Korelasyonel çalışmada manipülasyon yoktur; değişkenler doğal halleriyle ölçülür ve ilişki düzeyi (örn. korelasyon katsayısı) hesaplanır. Doğal gözlemde müdahale edilmez; vaka çalışması ise genellikle tek bir birey/olgunun derinlemesine incelenmesidir. Bu nedenle en doğru değerlendirme deneysel desen ve nedensellik sınamasıdır.",
+    "options": [
+      {
+        "text": "Bu çalışma deneysel bir desendir; bağımsız değişken bildirimlerin açık/kapalı olması, bağımlı değişken dikkat testi puanıdır ve amaç nedensel ilişkiyi sınamaktır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bu çalışma korelasyoneldir; çünkü iki değişken birlikte ölçülmüş ve aralarındaki ilişki katsayısı hesaplanmıştır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bu çalışma doğal gözlemdir; çünkü araştırmacı sınıf ortamına müdahale etmeden öğrencileri izlemektedir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bu çalışma vaka çalışmasıdır; çünkü tek bir öğrencinin dikkat performansı ayrıntılı olarak incelenmektedir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Psikoloji Bilimini Tanıyalım",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Bir araştırmacı, “sınav kaygısı” ile “akademik başarı” arasındaki ilişkiyi inceleyen bir ölçek geliştirmiştir. Ölçeğin bazı maddeleri “Sınavdan önce kalbim hızlı çarpar” gibi bedensel belirtileri, bazıları “Başarısız olacağım” gibi düşünceleri, bazıları da “Sınavdan kaçınırım” gibi davranışları ölçmektedir. Araştırmacı, ölçeğin geçerliğini artırmak için aşağıdaki adımlardan hangisini öncelikle ve en doğrudan şekilde uygulamalıdır?",
+    "explanation": "Senaryoda araştırmacı, sınav kaygısının farklı bileşenlerini (bedensel/duyuşsal, bilişsel, davranışsal) ölçen maddeler yazmıştır. Bu aşamada en kritik ve doğrudan adım, maddelerin hedeflenen yapının kapsamını yeterince temsil edip etmediğini değerlendirmektir; bu da kapsam (içerik) geçerliğidir. Kapsam geçerliği genellikle alan uzmanı değerlendirmeleriyle sağlanır (maddelerin ilgili yapıyı ne ölçüde temsil ettiği, eksik/uygunsuz içerik olup olmadığı). \nDiğer seçenekler kavramları karıştırmaktadır: (B) Madde sayısını azaltmak her zaman güvenirliği artırmaz; ayrıca güvenirlik geçerlikten farklıdır. (C) Aynı anda ölçülen korelasyon, daha çok ölçütle ilişkili (eşzamanlı) geçerlikle ilgilidir; tek başına “yeterli görmek” de hatalıdır. (D) Test-tekrar test korelasyonu güvenirlik (zamana karşı tutarlılık) kanıtıdır; yapı geçerliği için faktör analizi, yakınsak/ıraksak kanıtlar gibi yöntemler daha uygundur. Bu nedenle doğru adım kapsam geçerliğini uzman görüşüyle değerlendirmektir.",
+    "options": [
+      {
+        "text": "Ölçeğin kapsam geçerliğini değerlendirmek için alan uzmanlarından maddelerin sınav kaygısı yapısını (bilişsel-duyuşsal-davranışsal bileşenler) temsil edip etmediğine dair görüş almak.",
+        "isCorrect": true
+      },
+      {
+        "text": "Ölçeğin güvenirliğini artırmak için maddelerin sayısını mümkün olduğunca azaltmak ve tek bir boyuta indirgemek.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ölçeğin yordama geçerliğini kanıtlamak için aynı anda ölçülen kaygı puanları ile başarı puanları arasındaki korelasyonu hesaplamak ve bunu yeterli görmek.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ölçeğin yapı geçerliğini kanıtlamak için katılımcılara ölçeği iki kez uygulayıp test-tekrar test korelasyonunu hesaplamak.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Psikoloji Bilimini Tanıyalım",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Bir psikolojik danışman, ruh sağlığını yalnızca “belirti yokluğu” olarak değil, bireyin yaşamını sürdürebilme ve geliştirebilme kapasitesi olarak değerlendirmek istemektedir. Aşağıdaki değerlendirmelerden hangisi bu yaklaşımı en iyi yansıtır?",
+    "explanation": "Ruh sağlığının temelleri, yalnızca psikopatoloji belirtilerinin yokluğuna indirgenemez; aynı zamanda olumlu işlevsellik (iyi oluş), psikolojik esneklik, başa çıkma, anlam/amaç, sosyal ilişkiler ve günlük yaşam rollerini sürdürebilme gibi boyutları içerir. B seçeneği, ruh sağlığını çok boyutlu ve işlevsellik temelli ele alır. A seçeneği “hastalık yokluğu = sağlık” indirgemeciliğine düşer. C seçeneği normlara koşulsuz uyumu sağlıklı kabul ederek eleştirel düşünme, özerklik ve bağlamsal farklılıkları göz ardı eder. D seçeneği ise tek bir öz-bildirim değişkenini (benlik saygısı) ruh sağlığının yerine koyarak kapsam hatası yapar.",
+    "options": [
+      {
+        "text": "Bireyin kaygı ve depresyon belirtilerinin hiç olmaması ruh sağlığının yeterli göstergesidir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bireyin stresörler karşısında esneklik gösterebilmesi, anlamlı ilişkiler kurabilmesi ve işlevselliğini sürdürebilmesi ruh sağlığının temel göstergelerindendir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bireyin toplum normlarına her koşulda uyum göstermesi ruh sağlığının en güçlü kanıtıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bireyin yüksek benlik saygısı bildirmesi tek başına ruh sağlığını açıklamak için yeterlidir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Ruh Sağlığının Temelleri",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Bir araştırmacı, ruh sağlığını değerlendirirken “risk etmenleri” ile “koruyucu etmenleri” birlikte ele alan bir çerçeve kullanmaktadır. Aşağıdaki çıkarımlardan hangisi bu çerçeveye göre en tutarlı değerlendirmedir?",
+    "explanation": "Risk-koruyucu etmen yaklaşımı, ruh sağlığının tek bir nedene indirgenemeyeceğini; biyolojik, psikolojik ve sosyal düzeylerde risklerin ve koruyucuların etkileşimiyle şekillendiğini vurgular. B seçeneği, koruyucu etmenlerin (sosyal destek, güvenli bağlanma, problem çözme/başa çıkma) risklerin olumsuz etkisini tamponlayabileceğini (buffering) doğru biçimde ifade eder. A seçeneği deterministtir; oysa risk, olasılığı artırır ama sonucu zorunlu kılmaz. C seçeneği koruyucuları yalnızca biyolojiye indirger; çevresel ve ilişkisel koruyucuların güçlü kanıtları vardır. D seçeneği ise riskleri yalnızca bireysel düzeye indirger; aile işlevselliği, sosyoekonomik koşullar, ayrımcılık, toplumsal destek ağları gibi çok düzeyli etmenler ruh sağlığında kritik rol oynar.",
+    "options": [
+      {
+        "text": "Çocuklukta olumsuz yaşantılar (ACE) bulunan bireylerde ruh sağlığı sorunları kaçınılmazdır; koruyucu etmenler sonucu değiştirmez.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yüksek sosyal destek, etkili başa çıkma becerileri ve güvenli bağlanma gibi koruyucu etmenler, yüksek stres ve travma gibi risk etmenlerinin ruh sağlığı üzerindeki etkisini azaltabilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Koruyucu etmenler yalnızca biyolojik kökenlidir; çevresel etmenlerin ruh sağlığına etkisi ikincildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Risk etmenleri yalnızca bireysel özelliklerden oluşur; aile ve toplum düzeyi değişkenler ruh sağlığıyla ilişkili değildir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Ruh Sağlığının Temelleri",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Bir öğrenci, sınavdan önce aynı gün içinde art arda 40 kavramı ezberlemeye çalıştığında (kısa süreli yoğun tekrar), sınavda kavramları karıştırdığını fark ediyor. Ertesi hafta ise aynı 40 kavramı 5 güne yayarak (günde 8 kavram) çalışıyor; her günün sonunda önceki günlerin kavramlarını kısa bir testle geri çağırıyor ve sınavda daha iyi performans gösteriyor. Bu performans farkını en iyi açıklayan bilişsel süreç ve ilke aşağıdakilerden hangisidir?",
+    "explanation": "Senaryoda iki kritik etki birlikte vardır: (1) Dağıtılmış tekrar (spaced practice), öğrenmeyi zamana yayarak her oturumda yeniden kodlama ve pekiştirme fırsatı yaratır; bu, unutma eğrisine karşı daha dayanıklı izler oluşturur. (2) Geri getirme uygulaması (retrieval practice), bilgiyi sadece yeniden okumak yerine aktif olarak hatırlamayı gerektirir; bu süreç, geri çağırma yollarını güçlendirir ve sınav koşullarına benzer bir performans pratiği sağlar. Yoğun tekrar (cramming) kısa vadede tanıma hissi yaratabilse de, benzer kavramlar arasında karışma ve yüzeysel kodlama riskini artırır. B seçeneği duyusal belleği yanlış konumlandırır; duyusal bellek çok kısa süreli ve kapasite/aktarım açısından bu tür öğrenmeyi açıklamaz. C seçeneği çalışma belleğinin kalıcı olarak genişlediğini iddia eder; kapasite sınırlıdır ve kısa süreli yoğun tekrarın kalıcı kapasite artışı sağladığı kabul edilmez. D seçeneği proaktif inhibisyonu yanlış açıklar; proaktif inhibisyon önce öğrenilenlerin yeniyi bozmasıdır ve yoğun, ardışık öğrenmede de karışma/ket vurma görülebilir; ayrıca dağıtılmış çalışmanın tek başına proaktif inhibisyonu zorunlu olarak artırdığı söylenemez.",
+    "options": [
+      {
+        "text": "Dağıtılmış tekrar + geri getirme uygulaması (retrieval practice), kodlamayı derinleştirir ve ipuçlarına bağlı geri çağırmayı güçlendirir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Duyusal bellek kapasitesi arttığı için, yoğun tekrar daha fazla bilginin doğrudan uzun süreli belleğe geçmesini sağlar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Çalışma belleği kapasitesi sabit olmadığından, aynı gün yapılan yoğun tekrar çalışma belleğini kalıcı olarak genişletir.",
+        "isCorrect": false
+      },
+      {
+        "text": "İleriye ket vurma (proaktif inhibisyon) yalnızca dağıtılmış çalışmada ortaya çıktığı için, yoğun tekrar karıştırmayı azaltır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Öğrenme Bellek Düşünme",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "PSİKOLOJİ"
+  },
+  {
+    "text": "Bir araştırmacı, tanıkların olay anındaki stres düzeyinin (yüksek/düşük) ve sorgulama biçiminin (yönlendirici soru/nötr soru) hatırlama doğruluğu üzerindeki etkisini inceliyor. Bulgular: Yüksek stres + yönlendirici soru koşulunda doğruluk en düşük; düşük stres + nötr soru koşulunda doğruluk en yüksek. Araştırmacı, bu sonucu bellek süreçleri açısından yorumlamak istiyor. Aşağıdaki yorumlardan hangisi en uygun ve bütüncül açıklamayı sunar?",
+    "explanation": "Tanık belleği çoğu zaman yeniden yapılandırıcıdır: kişi, olayı hatırlarken mevcut şemalar, beklentiler ve sonradan verilen bilgilerle anıyı yeniden kurabilir. Yüksek stres, özellikle olayın çevresel ayrıntılarına yönelik dikkati azaltıp odağı daraltabilir (ör. merkezî uyarana odaklanma), bu da kodlama aşamasında ayrıntı kaybına ve daha kırılgan bellek izlerine yol açabilir. Buna ek olarak yönlendirici sorular, olaydan sonra verilen yanlış/yanlı bilgiyle belleğin içeriğini değiştirebilir; bu, yanlış bilgi etkisi (misinformation effect) olarak bilinir ve geri çağırma sırasında kaynak izleme hatalarını (bilginin kaynağını karıştırma) artırabilir. Bu iki etki birleştiğinde (zayıf kodlama + bozucu/yanlı sorgulama), doğruluğun en düşük olması beklenir. B seçeneği stresin her zaman hipokampüsü güçlendirdiğini iddia ederek aşırı genelleme yapar; stresin düzeyi ve bağlamına göre bellek üzerinde hem artırıcı hem bozucu etkiler görülebilir. C seçeneği yönlendirici soruların sadece duyusal belleği etkilediğini söyler; oysa etki, olay sonrası bilgi ve yeniden yapılandırma üzerinden uzun süreli bellek raporlarını etkiler. D seçeneği düşük stresin otomatik işlemlemeyi tamamen ortadan kaldırdığı gibi hatalı bir varsayım içerir ve bulguyu açıklamaz.",
+    "options": [
+      {
+        "text": "Yüksek stres, dikkat odağını daraltarak kodlamada ayrıntı kaybına yol açabilir; yönlendirici sorular ise yanlış bilgi etkisiyle (misinformation effect) yeniden yapılandırıcı hatırlamayı bozarak hatalı geri çağırmayı artırır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Yüksek stres, hipokampüsü her zaman güçlendirir; bu nedenle düşük doğruluk yalnızca nötr soruların motivasyonu düşürmesinden kaynaklanır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yönlendirici sorular, yalnızca duyusal belleği etkiler; bu yüzden stres düzeyi ne olursa olsun uzun süreli bellek doğruluğu değişmez.",
+        "isCorrect": false
+      },
+      {
+        "text": "Düşük stres, otomatik işlemlemeyi tamamen ortadan kaldırır; bu nedenle nötr sorularla doğruluk artışı beklenmez, sonuç tesadüfidir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Öğrenme Bellek Düşünme",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "PSİKOLOJİ"
+  }
+]

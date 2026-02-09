@@ -1,0 +1,29 @@
+[
+  {
+    "text": "Kur'an-ı Kerim'de Hz. Muhammed'in (s.a.v.) hangi özelliği 'Biz seni ancak âlemlere rahmet olarak gönderdik.' (Enbiyâ Suresi, 107. ayet) ayetiyle vurgulanmaktadır?",
+    "explanation": "Bu ayet, Hz. Muhammed'in (s.a.v.) gönderiliş amacının tüm insanlık ve âlemler için bir rahmet, merhamet ve iyilik kaynağı olduğunu açıkça ifade etmektedir.",
+    "options": [
+      {
+        "text": "Son peygamber oluşu",
+        "isCorrect": false
+      },
+      {
+        "text": "Âlemlere rahmet oluşu",
+        "isCorrect": true
+      },
+      {
+        "text": "Ümmi (okuma-yazma bilmeyen) oluşu",
+        "isCorrect": false
+      },
+      {
+        "text": "Güvenilir (el-Emin) bir insan oluşu",
+        "isCorrect": false
+      }
+    ],
+    "topic": "Kur'an'a Göre Hz. Muhammed",
+    "exam": "AYT",
+    "section": "Soz",
+    "difficulty": "Kolay",
+    "subject": "Din Kültürü"
+  }
+]

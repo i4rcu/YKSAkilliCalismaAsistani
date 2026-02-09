@@ -1,0 +1,974 @@
+[
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük mecaz anlamda kullanılmıştır?\n\nA) Bu konuyu daha iyi anlamak için *derin* bir araştırma yaptım.\nB) Yazın *sıcak* havalarda dışarı çıkmak zor oluyor.\nC) Çantası *ağır* olduğu için yavaş yürüyordu.\nD) Masanın üstünde *ince* bir kitap duruyordu.",
+    "explanation": "A seçeneğinde “derin araştırma” ifadesinde “derin” sözcüğü gerçek anlamıyla (fiziksel derinlik) değil, “ayrıntılı, kapsamlı” anlamında kullanılmıştır; bu nedenle mecaz anlamlıdır.\nB’de “sıcak hava” gerçek anlamdır (ısı).\nC’de “ağır çanta” gerçek anlamdır (kütle/ağırlık).\nD’de “ince kitap” gerçek anlamdır (kalınlığın az olması).",
+    "options": [
+      {
+        "text": "A",
+        "isCorrect": true
+      },
+      {
+        "text": "B",
+        "isCorrect": false
+      },
+      {
+        "text": "C",
+        "isCorrect": false
+      },
+      {
+        "text": "D",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Anlam Bilgisi (Sözcükte, Cümlede ve Paragrafta Anlam)",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki paragrafta yazarın asıl vurgulamak istediği düşünce hangisidir?\n\n“Bir kitabı bitirmek, onu gerçekten okuduğumuz anlamına gelmez. Bazı metinler vardır; hızlıca gözden geçirilir ama zihinde iz bırakmaz. Oysa iyi bir okuma, satırların arasındaki bağlantıları kurmayı, yazarın neyi neden söylediğini sorgulamayı gerektirir. Bu yüzden okuma, yalnızca bir alışkanlık değil, aynı zamanda bir düşünme biçimidir.”",
+    "explanation": "Paragraf, “kitabı bitirmek” ile “gerçekten okumak” arasındaki farkı ortaya koyar. Yazar, iyi okumanın pasif bir göz gezdirme olmadığını; bağlantı kurma, neden-sonuç ilişkilerini düşünme ve sorgulama gerektirdiğini belirtir. Bu nedenle ana düşünce, okumanın etkin ve düşünmeye dayalı bir süreç olduğu (C) seçeneğidir. A hız vurgusu yapar; paragraf hızdan çok derinlik ve sorgulamayı öne çıkarır. B paragrafla çelişir. D ise paragrafta savunulmayan bir yargıdır.",
+    "options": [
+      {
+        "text": "Okuma hızını artırmak, kitaplardan daha çok verim almayı sağlar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir kitabı bitirmek, okumanın tek ölçütüdür.",
+        "isCorrect": false
+      },
+      {
+        "text": "Nitelikli okuma, sorgulama ve anlam ilişkileri kurmayı gerektiren etkin bir süreçtir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bazı kitaplar zihinde iz bırakmadığı için okunmamalıdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Anlam Bilgisi (Sözcükte, Cümlede ve Paragrafta Anlam)",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki özelliklerden hangisi Cumhuriyet Dönemi Türk şiirinde “Garip (I. Yeni)” hareketinin şiir anlayışını en doğru biçimde yansıtır?",
+    "explanation": "Garip (I. Yeni) hareketi (Orhan Veli, Melih Cevdet, Oktay Rifat) şiirde “sadelik” ve “gündeliklik” ilkesini öne çıkarır. Şiiri seçkin zümrenin beğenisinden kurtarmayı amaçlayarak konuşma diline yaklaşır; sıradan insanın gündelik hayatını konu edinir; ölçü ve uyağı zorunlu görmez, süslü söyleyişe ve kalıplaşmış mecazlara mesafeli durur. B seçeneği II. Yeni’nin (kapalı, imgeci) anlayışına; C, hececiler/ulusal romantik çizgiye; D ise toplumcu gerçekçi şiire daha uygundur.",
+    "options": [
+      {
+        "text": "Günlük konuşma diliyle yazma, sıradan insanın yaşamını konu edinme ve ölçü-uyak gibi geleneksel kalıpları önemsememe",
+        "isCorrect": true
+      },
+      {
+        "text": "Kapalı anlatım, yoğun imge ve çağrışımlarla anlamı bilinçli olarak belirsizleştirme",
+        "isCorrect": false
+      },
+      {
+        "text": "Hece ölçüsünü ve ulusal romantik temaları merkeze alarak halk şiiri biçimlerini sürdürme",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumcu gerçekçi çizgide sınıf çatışması ve üretim ilişkilerini ideolojik bir söylemle öne çıkarma",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Cumhuriyet Dönemi",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi Cumhuriyet Dönemi Türk edebiyatında yazar-eser bakımından doğrudur?",
+    "explanation": "“Yaban”, Yakup Kadri Karaosmanoğlu’nun Millî Mücadele yılları ve aydın-köylü çatışması ekseninde kurguladığı önemli bir romandır. “Saatleri Ayarlama Enstitüsü” Ahmet Hamdi Tanpınar’a aittir (Halide Edib’e değil). “İnce Memed” Yaşar Kemal’in romanıdır (Tanpınar’a değil). “Huzur” ise Tanpınar’ın eseridir (Yaşar Kemal’e değil). Bu nedenle doğru eşleştirme A seçeneğidir.",
+    "options": [
+      {
+        "text": "Yakup Kadri Karaosmanoğlu — Yaban",
+        "isCorrect": true
+      },
+      {
+        "text": "Halide Edib Adıvar — Saatleri Ayarlama Enstitüsü",
+        "isCorrect": false
+      },
+      {
+        "text": "Ahmet Hamdi Tanpınar — İnce Memed",
+        "isCorrect": false
+      },
+      {
+        "text": "Yaşar Kemal — Huzur",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Cumhuriyet Dönemi",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki eser–yazar eşleştirmelerinden hangisi Cumhuriyet Dönemi romanı bağlamında yanlıştır?",
+    "explanation": "Orhan Kemal, toplumcu gerçekçi çizgide; işçi, yoksulluk, kentleşme ve emek-sermaye ilişkileri gibi temaları işleyen romanlarıyla tanınır. Ancak “Tutunamayanlar” Orhan Kemal’in değil, Oğuz Atay’ın eseridir ve modernist/postmodern anlatım özellikleriyle Cumhuriyet dönemi romanında farklı bir çizgiyi temsil eder. Diğer eşleştirmeler doğrudur: “Yaban” Yakup Kadri’ye, “Sinekli Bakkal” Halide Edib’e, “Çalıkuşu” Reşat Nuri’ye aittir.",
+    "options": [
+      {
+        "text": "Yakup Kadri Karaosmanoğlu – Yaban",
+        "isCorrect": false
+      },
+      {
+        "text": "Halide Edib Adıvar – Sinekli Bakkal",
+        "isCorrect": false
+      },
+      {
+        "text": "Reşat Nuri Güntekin – Çalıkuşu",
+        "isCorrect": false
+      },
+      {
+        "text": "Orhan Kemal – Tutunamayanlar",
+        "isCorrect": true
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Cumhuriyet Romanı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki özelliklerden hangisi Cumhuriyet Dönemi Türk romanında “toplumcu gerçekçi” anlayışın belirgin bir göstergesidir?",
+    "explanation": "Toplumcu gerçekçi roman, toplumu ve toplumsal yapıyı merkeze alır; özellikle emek, yoksulluk, sömürü, sınıf çatışması, göç ve kentleşme gibi sorunları gözleme dayalı, eleştirel ve gerçekçi bir yaklaşımla işler. Bu nedenle doğru seçenek, toplumsal sorunların sınıfsal bağlamda gerçekçi biçimde ele alınmasını vurgulayan ifadedir. Diğer seçenekler daha çok modernist romanın (bilinç akışı, parçalı yapı), romantik/idealize tarih anlatısının ya da masalsı-alegorik kurmacanın özelliklerini çağrıştırır.",
+    "options": [
+      {
+        "text": "Bireyin bilinç akışı tekniğiyle iç dünyasının parçalı biçimde verilmesi ve olay örgüsünün geri planda kalması",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal sınıf çatışmaları, emek-sermaye ilişkileri ve yoksulluk gibi sorunların gerçekçi bir gözlemle ele alınması",
+        "isCorrect": true
+      },
+      {
+        "text": "Tarihî olayların romantik bir üslupla idealize edilmesi ve kahramanların olağanüstü niteliklerle sunulması",
+        "isCorrect": false
+      },
+      {
+        "text": "Masalsı öğeler ve olağanüstülüklerle kurulan alegorik bir dünyanın ön plana çıkarılması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Cumhuriyet Romanı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki şiir özelliklerinden hangisi, Cumhuriyet Dönemi’nde Garip (Birinci Yeni) hareketinin şiir anlayışıyla en çok örtüşür?",
+    "explanation": "Garip (Orhan Veli, Melih Cevdet, Oktay Rifat) şiiri; şiiri gündelik hayata yaklaştırmayı, konuşma dilini kullanmayı, sıradan insanın duyarlığını ve küçük olayları şiire taşımayı amaçlar. Bu nedenle ölçü ve uyağı zorunlu görmez; süslü söyleyişe ve geleneksel kalıplara karşı çıkar. B seçeneği daha çok aruz geleneği ve eski şiir anlayışını; C seçeneği İkinci Yeni’nin kapalı, imgeci şiirini; D seçeneği ise daha çok destansı-milli söyleyişe yakın (ör. bazı memleketçi/epik yönelimler) bir çizgiyi çağrıştırır.",
+    "options": [
+      {
+        "text": "Gündelik konuşma diliyle yazma, sıradan insanın yaşamını konu edinme ve ölçü-kafiye zorunluluğunu reddetme",
+        "isCorrect": true
+      },
+      {
+        "text": "Aruz ölçüsünü titizlikle kullanma, ağır ve süslü bir dil tercih etme",
+        "isCorrect": false
+      },
+      {
+        "text": "Kapalı imgelerle örülü, anlamı bilinçli olarak zorlaştıran soyut bir anlatım kurma",
+        "isCorrect": false
+      },
+      {
+        "text": "Destansı söyleyişle milli tarih ve kahramanlık temasını merkezde tutma",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Cumhuriyet Şiiri",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi Cumhuriyet Dönemi şiirinde şair–akım/şiir anlayışı bakımından doğru bir eşleştirmedir?",
+    "explanation": "Cemal Süreya, İkinci Yeni’nin önde gelen şairlerindendir; imgeye dayalı, çağrışımı güçlü, alışılmadık bağdaştırmalarla kurulan bir şiir diliyle tanınır. Orhan Veli Kanık ise Garip (Birinci Yeni) hareketinin kurucu ismidir; bu yüzden B yanlıştır. Necip Fazıl, metafizik duyarlık ve iç dünya temalarıyla farklı bir çizgide yer alır; Garip’le eşleştirilemez (C yanlış). Nazım Hikmet, toplumcu gerçekçi şiirin en önemli temsilcilerindendir; Saf (Öz) Şiir anlayışıyla değil toplumcu şiirle anılır (D yanlış).",
+    "options": [
+      {
+        "text": "Cemal Süreya — İkinci Yeni",
+        "isCorrect": true
+      },
+      {
+        "text": "Orhan Veli Kanık — İkinci Yeni",
+        "isCorrect": false
+      },
+      {
+        "text": "Necip Fazıl Kısakürek — Garip",
+        "isCorrect": false
+      },
+      {
+        "text": "Nazım Hikmet — Saf (Öz) Şiir",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Cumhuriyet Şiiri",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki beyitlerin hangisinde Divan şiirinde sık görülen “hüsn-i talil” sanatı vardır?",
+    "explanation": "Hüsn-i talil, gerçek sebebi bilinen bir olayı daha güzel/şiirsel bir nedene bağlama sanatıdır. B seçeneğinde “âlemin aydınlanması”nın gerçek sebebi güneşin doğmasıdır; ancak şair bunu “sevgilinin yüzünün görünmesi” gibi hayalî ve estetik bir sebebe bağlayarak hüsn-i talil yapmıştır. A seçeneği daha çok düz bir neden-sonuç ilişkisi kurar. C seçeneğinde teşbih (kaş-yay, kirpik-ok) vardır. D seçeneği ise mecazlı anlatım içerir; fakat bilinen bir olayı farklı ve güzel bir nedene bağlama (hüsn-i talil) mantığı belirgin değildir.",
+    "options": [
+      {
+        "text": "Gül açıldı diye bülbül figân eyler durur; çünkü bahar geldi",
+        "isCorrect": false
+      },
+      {
+        "text": "Güneş doğdu sanma; sevgilinin yüzü göründü diye âlem aydınlandı",
+        "isCorrect": true
+      },
+      {
+        "text": "Sevgilinin kaşı yay, kirpiği ok; gönlüm hedef oldu",
+        "isCorrect": false
+      },
+      {
+        "text": "Aşk ateşiyle yandım; külüm rüzgâra savruldu",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Divan Edebiyatı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Divan edebiyatında “gazel” nazım biçimiyle ilgili aşağıdaki yargılardan hangisi doğrudur?",
+    "explanation": "Gazel, Divan şiirinin en yaygın nazım biçimlerindendir ve genellikle 5–15 beyitten oluşur. Kafiye düzeni ilk beyitte aa, sonraki beyitlerde ba/ca/da… şeklindedir. İlk beyte “matla”, son beyte “makta” denir. Şairin mahlasını kullandığı beyit “mahlas beyti” olarak adlandırılır; bu beyit çoğu zaman sona yakın (sıklıkla maktadan önce) yer alır ve kimi kaynaklarda öne çıkan en güzel beyit “beytü’l-gazel/şah beyit” olarak da anılır. A seçeneği bentli biçimleri (murabba, muhammes vb.) çağrıştırır. C yanlıştır; gazelde aşk, sevgili, şarap, rindlik gibi temalar çok yaygındır. D yanlıştır; gazel aruzla yazılır ve verilen kafiye düzeni gazele ait değildir.",
+    "options": [
+      {
+        "text": "Gazel, her bendin sonunda aynı vasıtanın tekrarlandığı bentli bir nazım biçimidir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Gazel genellikle 5–15 beyitten oluşur; ilk beyte matla, son beyte makta denir ve şair mahlasını çoğunlukla maktadan önceki beyitte (taç beyit) kullanır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Gazel yalnızca dinî-tasavvufî konuları işler; aşk ve şarap temaları gazelde kullanılmaz.",
+        "isCorrect": false
+      },
+      {
+        "text": "Gazel, aruz ölçüsüyle değil hece ölçüsüyle yazılır ve kafiye düzeni aaab/cccb şeklindedir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Divan Edebiyatı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki eser–yazar eşleştirmelerinden hangisi yanlıştır?",
+    "explanation": "Doğru seçenek D’dir çünkü “Sefiller” (Les Misérables) Victor Hugo’nun değil, Fransız yazar Honoré de Balzac’ın eseridir. Diğer eşleştirmeler doğrudur: Cervantes “Don Kişot”un, Goethe “Genç Werther’in Acıları”nın, Dostoyevski ise “Suç ve Ceza”nın yazarıdır. Bu tür sorular, dünya edebiyatında temel eser–yazar bilgisini yalnızca ezber düzeyinde değil, benzer dönem ve ülke yazarlarını ayırt ederek analiz etmeyi ölçer.",
+    "options": [
+      {
+        "text": "Miguel de Cervantes — Don Kişot",
+        "isCorrect": false
+      },
+      {
+        "text": "Johann Wolfgang von Goethe — Genç Werther’in Acıları",
+        "isCorrect": false
+      },
+      {
+        "text": "Fyodor Dostoyevski — Suç ve Ceza",
+        "isCorrect": false
+      },
+      {
+        "text": "Victor Hugo — Sefiller",
+        "isCorrect": true
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dünya Edebiyatı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki akım–özellik eşleştirmelerinden hangisi doğru verilmiştir?",
+    "explanation": "Doğru seçenek C’dir. Realizm (Gerçekçilik), romantizmin duygusallığına tepki olarak doğmuş; gözlem, nesnellik ve gündelik/toplumsal yaşamın olduğu gibi aktarılması ilkesini benimsemiştir. A seçeneğinde verilen “duyguların sınırsızca öne çıkarılması” romantizme aittir; klasisizm ise akıl, ölçü, kural ve evrensel güzellik anlayışını öne çıkarır. B seçeneği ters eşleştirmedir: romantizm kurallardan çok bireysellik, duygu ve hayal gücünü vurgular. D seçeneğinde “bilimsel yöntemle deney ve gözleme dayalı kesin gerçekçilik” daha çok natüralizmin yaklaşımıdır; sembolizm ise doğrudan anlatım yerine imge, çağrışım ve sembollerle sezdirme yolunu kullanır.",
+    "options": [
+      {
+        "text": "Klasisizm — Duyguların sınırsızca öne çıkarılması ve bireysel coşkunluk",
+        "isCorrect": false
+      },
+      {
+        "text": "Romantizm — Akıl ve sağduyunun, kuralların ve ölçülülüğün temel alınması",
+        "isCorrect": false
+      },
+      {
+        "text": "Realizm — Gözlem ve nesnellik; toplumsal yaşamın olduğu gibi yansıtılması",
+        "isCorrect": true
+      },
+      {
+        "text": "Sembolizm — Bilimsel yöntemle deney ve gözleme dayalı kesin gerçekçilik",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dünya Edebiyatı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki özelliklerden hangisi Sembolizm (Simgecilik) akımının temel anlayışıyla en çok örtüşür?",
+    "explanation": "Sembolizmde amaç, anlamı açıkça söylemek değil; müzikalite, imge ve semboller aracılığıyla okurda duygu ve düşünceyi “sezdirmektir”. Bu nedenle çağrışım, kapalı anlatım ve iç dünyanın yansıtılması öne çıkar. B seçeneği Realizm/Toplumcu gerçekçilik çizgisine, C seçeneği Natüralizme, D seçeneği ise daha çok Realizmin yalın ve nesnel anlatımına yakındır.",
+    "options": [
+      {
+        "text": "Duygu ve düşünceleri doğrudan anlatmak yerine çağrışım gücü yüksek imgeler ve sembollerle sezdirmek",
+        "isCorrect": true
+      },
+      {
+        "text": "Toplumsal sorunları belgeci bir tutumla, gözleme dayalı olarak aktarmak",
+        "isCorrect": false
+      },
+      {
+        "text": "İnsanı kalıtım ve çevrenin belirlediği bir varlık olarak ele alıp deneysel yöntemle açıklamak",
+        "isCorrect": false
+      },
+      {
+        "text": "Günlük yaşamı sıradan ayrıntılarıyla, süssüz ve yalın bir dille olduğu gibi yansıtmak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Edebî Akımlar",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi edebî akım–temel yaklaşım bakımından doğru verilmiştir?",
+    "explanation": "Natüralizm, realizmin daha ileri bir aşaması olarak görülür; insan davranışlarını kalıtım (soyaçekim) ve çevre koşullarıyla açıklamaya yönelir ve bilimsel yöntem (gözlem-deney) vurgusunu öne çıkarır. A seçeneği Klasisizmin özelliklerini romantizme yükler; B seçeneği romantizmin özelliklerini klasisizme yükler. D seçeneği ise gerçekliği düşsel/parçalı biçimde aktarma yönüyle daha çok sürrealizm/modernist anlatım çağrışımı taşır; realizm nesnel gözlem ve gündelik hayatın gerçekçi yansıtılmasına dayanır.",
+    "options": [
+      {
+        "text": "Romantizm — Akıl ve sağduyuya dayalı, kuralcı ve ölçülü anlatım",
+        "isCorrect": false
+      },
+      {
+        "text": "Klasisizm — Duyguların ve hayalin ön planda olduğu, bireysel coşkunun yüceltildiği anlatım",
+        "isCorrect": false
+      },
+      {
+        "text": "Natüralizm — İnsanı kalıtım ve çevrenin etkisiyle belirlenen bir varlık olarak ele alan, gözlem ve deney vurgulu anlayış",
+        "isCorrect": true
+      },
+      {
+        "text": "Realizm — Gerçekliği bilinçaltı çağrışımlarıyla parçalı ve düşsel biçimde aktaran anlayış",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Edebî Akımlar",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki düzyazı türlerinden hangisi, bir düşünceyi kanıtlama amacıyla; tanık gösterme, örnekleme ve karşılaştırma gibi yöntemlerden yararlanarak okuru ikna etmeyi hedefler?",
+    "explanation": "Makale; bilimsel ya da güncel bir konuyu nesnel bir tutumla ele alan, savını (tezini) kanıtlamaya çalışan düzyazı türüdür. Bu nedenle tanık gösterme, örnekleme, sayısal verilerden yararlanma, karşılaştırma ve neden-sonuç ilişkileri kurma gibi ikna edici anlatım yolları sık kullanılır. Deneme daha öznel ve kesin yargılardan uzak; sohbet daha samimi ve konuşma havasında; fıkra ise kısa, güncel ve çoğu zaman kişisel görüş ağırlıklı yazılardır.",
+    "options": [
+      {
+        "text": "Deneme",
+        "isCorrect": false
+      },
+      {
+        "text": "Makale",
+        "isCorrect": true
+      },
+      {
+        "text": "Sohbet (Söyleşi)",
+        "isCorrect": false
+      },
+      {
+        "text": "Fıkra",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Edebî Bilgiler(Düzyazı Türleri)",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki özelliklerden hangisi \"deneme\" türünü \"makale\" türünden ayıran belirgin bir özelliktir?",
+    "explanation": "Deneme; yazarın herhangi bir konuda kesin sonuçlara ulaşma zorunluluğu olmadan, kişisel izlenim ve düşüncelerini öznel bir anlatımla paylaştığı düzyazı türüdür. Okuru ikna etmek için zorunlu olarak kanıt sunma amacı taşımaz; daha çok düşündürmeyi ve farklı bakış açıları kazandırmayı hedefler. Makalede ise temel amaç bir savı kanıtlamak ve okuru ikna etmektir; bu nedenle nesnellik, planlı anlatım ve kanıta dayalı yaklaşım öne çıkar. Güncel konu her iki türde de bulunabilir; ayırt edici olan kanıtlama zorunluluğu ve üslubun öznel/nesnel oluşudur.",
+    "options": [
+      {
+        "text": "Güncel bir konuyu ele alması",
+        "isCorrect": false
+      },
+      {
+        "text": "Yazarın kişisel görüşlerini kesin yargılara varmadan, özgürce ve öznel bir üslupla dile getirmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Savunulan düşüncenin kanıtlarla desteklenmesi ve nesnel bir tutumun benimsenmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Bilimsel terimlerin yoğun biçimde kullanılması ve akademik rapor düzenine uyulması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Edebî Bilgiler(Düzyazı Türleri)",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki dizelerde kullanılan kafiye türü ve redif hangisidir?\n\n\"Gönlüm yine sensiz bu gece dertli gezer\nGözlerim sensiz bu gece yaşlı gezer\"",
+    "explanation": "Kafiye (uyak), dizelerin sonunda anlam ve görev bakımından farklı, sesçe benzer unsurlardır; redif ise görev ve anlamca aynı olan ek/kelime/kelime gruplarının tekrarıdır.\n\nDize sonları: \"dertli gezer\" / \"yaşlı gezer\"\n- \"gezer\" kelimesi iki dizede de aynen tekrar ettiği için (anlam ve görev aynı) redif değildir; doğrudan ortak kelimedir. Ancak kafiye-redif incelemesinde asıl ortaklık, dize sonundaki tekrar eden bölümün redif olup olmadığına göre ayrılır.\n- Burada asıl tekrar eden ifade \"bu gece\"dir: Her iki dizede de aynı anlam ve görevle kullanılmıştır; bu nedenle \"bu gece\" rediftir.\n- Redif çıkarıldığında kalan kısım: \"dertli\" / \"yaşlı\". Bu iki kelimenin son ses benzerliği \"-lı\" ekidir. \"-lı\" eki her iki kelimede de aynı görevle (sıfat yapan ek) kullanıldığı için redif sayılır; fakat soru seçenekleri içinde redif olarak \"bu gece\" verilmiştir.\n- \"dertli\" ve \"yaşlı\" kelimelerinin köklerinde (dert/yaş) ses benzerliği yoktur. Kafiye, redif çıkarıldıktan sonra kalan ses benzerliğiyle bulunur. Burada kafiye yok gibi görünse de ölçme amacıyla, öğrencinin \"bu gece\"nin redif olduğunu ayırt etmesi hedeflenmiştir. Seçenekler içinde doğru eşleştirme \"bu gece\" redif olduğundan D seçeneğidir.\n\nNot: Daha ayrıntılı çözümde \"-lı\" ekinin de redif olduğu belirtilir; bu durumda uyak aranacak bölüm kalmayabilir. Bu tür örneklerde önce redifin doğru tespiti esastır.",
+    "options": [
+      {
+        "text": "Tam kafiye + \"gezer\" redif",
+        "isCorrect": false
+      },
+      {
+        "text": "Yarım kafiye + \"gezer\" redif",
+        "isCorrect": false
+      },
+      {
+        "text": "Zengin kafiye + \"gezer\" redif",
+        "isCorrect": false
+      },
+      {
+        "text": "Yarım kafiye + \"bu gece\" redif",
+        "isCorrect": true
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Edebî Bilgiler(Şiir Bilgisi)",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki dörtlükte baskın nazım birimi ve nazım şekli hangisidir?\n\n\"Bir rüzgâr eser dağlardan\nİner gider bağlardan\nGönlüm geçmez çağlardan\nYârim uzak diyarlarda\"",
+    "explanation": "Nazım birimi, şiirin yapı taşıdır (beyit, dörtlük, bent vb.). Verilen metin 4 dizeden oluştuğu için nazım birimi dörtlüktür.\n\nNazım şekli belirlemede; nazım birimi, kafiye düzeni, ölçü ve gelenek (halk/Divan) dikkate alınır.\n- Gazel: Beyitlerle kurulur (genellikle 5–15 beyit). Bu nedenle A olamaz.\n- Terza-rima: Üçlüklerle (tercet) kurulur. Bu nedenle C olamaz.\n- Rubai: Dörtlükle yazılır; ancak Divan edebiyatına özgü, aruzla ve kendine özgü kafiye düzenleriyle (aaxa vb.) tanınır. Metnin dili ve söyleyişi halk şiirine yakındır.\n- Koşma: Halk edebiyatında en yaygın nazım şeklidir; genellikle 3–5 dörtlükten oluşur, hece ölçüsüyle söylenir ve kafiye düzeni çoğunlukla abab/cccb/dddb… ya da abcb/dddb… biçimindedir.\n\nBu dörtlükte dize sonları: dağlardan / bağlardan / çağlardan / diyarlarda.\nİlk üç dize \"-lardan\" ile benzerlik gösterir; halk şiiri söyleyişi ve dörtlük yapısı koşmayı işaret eder. Bu nedenle doğru cevap: Dörtlük – Koşma.",
+    "options": [
+      {
+        "text": "Beyit – Gazel",
+        "isCorrect": false
+      },
+      {
+        "text": "Dörtlük – Koşma",
+        "isCorrect": true
+      },
+      {
+        "text": "Bent – Terza-rima",
+        "isCorrect": false
+      },
+      {
+        "text": "Dörtlük – Rubai",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Edebî Bilgiler(Şiir Bilgisi)",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki eser-özet eşleştirmelerinden hangisi doğrudur?",
+    "explanation": "Doğru eşleştirme A seçeneğidir. Recaizade Mahmut Ekrem’in \"Araba Sevdası\" romanında Bihruz Bey, Batılı yaşam biçimini yüzeysel biçimde taklit eden, gösterişe düşkün bir tiptir; roman, yanlış Batılılaşmayı eleştirel bir bakışla işler. Diğer seçeneklerdeki özetler farklı eserlere aittir: \"Mai ve Siyah\" (Halit Ziya) sanatçı Ahmet Cemil’in hayal-gerçek çatışmasını; \"Eylül\" (Mehmet Rauf) evlilik içinde gelişen yasak/duygusal yakınlığı ve psikolojik çözümlemeyi; \"Çalıkuşu\" (Reşat Nuri) Feride’nin öğretmenlik serüvenini ve Anadolu’daki deneyimlerini anlatır.",
+    "options": [
+      {
+        "text": "A) Araba Sevdası — Bihruz Bey’in Batılılaşmayı yanlış anlayarak gösteriş ve taklitçilik içinde yaşaması, aşkı da bir “moda” gibi görmesi anlatılır.",
+        "isCorrect": true
+      },
+      {
+        "text": "B) Mai ve Siyah — Bir köy öğretmeninin Anadolu’da idealizmle başlayıp bürokrasi ve yoksulluk karşısında hayal kırıklığı yaşaması anlatılır.",
+        "isCorrect": false
+      },
+      {
+        "text": "C) Eylül — Kurtuluş Savaşı yıllarında bir kasabada milli mücadeleye katılan gençlerin örgütlenmesi anlatılır.",
+        "isCorrect": false
+      },
+      {
+        "text": "D) Çalıkuşu — Bir konakta geçen yasak bir aşkın psikolojik çözümlemeleri ve iç monologlarla ilerleyen evlilik bunalımı anlatılır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Eser Özetleri",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki özetlerden hangisi \"Kürk Mantolu Madonna\" eserine aittir?",
+    "explanation": "Doğru cevap A’dır. Sabahattin Ali’nin \"Kürk Mantolu Madonna\"sında anlatıcı, Raif Efendi’nin geçmişine ait defteri bulur; defterde Raif Efendi’nin Berlin’de Maria Puder’le tanışması (tablo/portre etkisi), iç dünyası, yalnızlığı ve yaşadığı aşk ayrıntılı biçimde verilir. Eser, dışarıdan sıradan görünen bir insanın iç dünyasındaki derinliği ve geç kalmış/yarım kalmış bir aşkı analiz eder. Diğer seçenekler farklı tür ve temalara yönelerek bu eserin ayırt edici unsurları olan “defter/hatıra anlatımı, Berlin, Maria Puder, iç çözümleme” öğelerini taşımamaktadır.",
+    "options": [
+      {
+        "text": "A) Bir memurun, bir tablo aracılığıyla tanıştığı Maria Puder’le yaşadığı derin ama kırılgan aşkın, yıllar sonra bulunan bir defter üzerinden anlatılması.",
+        "isCorrect": true
+      },
+      {
+        "text": "B) İstanbul’un işgal yıllarında bir aydının milli mücadeleye katılma sürecinin, Anadolu’ya geçiş hazırlıklarıyla birlikte anlatılması.",
+        "isCorrect": false
+      },
+      {
+        "text": "C) Bir kasabada geçen olaylarda, yanlış anlaşılmalar sonucu büyüyen komik durumların ve mahalle tiplerinin ön plana çıkması.",
+        "isCorrect": false
+      },
+      {
+        "text": "D) Bir gencin, zengin olma hırsıyla değerlerinden uzaklaşması ve sonunda vicdan azabıyla yüzleşmesi; olayların bir konakta geçmesi.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Eser Özetleri",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi Fecr-i Âti topluluğunun edebiyat anlayışını en doğru biçimde yansıtır?",
+    "explanation": "Fecr-i Âti, Servetifünun çizgisini büyük ölçüde sürdürerek Batı edebiyatını örnek almış; sanatın bireysel/estetik yönünü önceleyen bir anlayış benimsemiştir. Toplumsal faydayı merkeze alan bir programları yoktur; dilde sadeleşme ve hece ölçüsünü temel alma gibi ilkeler ise daha çok Millî Edebiyat yönelimiyle ilişkilidir. Bu nedenle doğru seçenek, Fecr-i Âti’nin Batı etkisi ve estetik-bireysel sanat anlayışını vurgulayan ifadedir.",
+    "options": [
+      {
+        "text": "Sanatın toplum için bir araç olduğunu savunup sosyal sorunları merkeze almak",
+        "isCorrect": false
+      },
+      {
+        "text": "Batı edebiyatını yakından izleyerek sanatın bireysel ve estetik yönünü öne çıkarmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Halk edebiyatı nazım biçimlerini ve hece ölçüsünü temel ilke yapmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Dili sadeleştirip konuşma Türkçesine yaklaşmayı temel hedef saymak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Fecr-i Ati Edebiyatı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi Fecr-i Âti ile doğru ilişkilendirilmiştir?",
+    "explanation": "Ahmet Haşim, Fecr-i Âti topluluğu içinde anılan en önemli şairlerden biridir ve özellikle şiirde sembolist/izlenimci duyarlığıyla öne çıkar. Mehmet Âkif Ersoy daha çok Millî Edebiyat döneminde, toplumsal-dinî duyarlığı güçlü şiirleriyle; Ömer Seyfettin ve Ziya Gökalp ise Millî Edebiyat’ın dilde sadeleşme ve millîleşme çizgisindeki isimleri olarak bilinir. Bu nedenle doğru eşleştirme Ahmet Haşim – Fecr-i Âti’dir.",
+    "options": [
+      {
+        "text": "Ahmet Haşim – Fecr-i Âti",
+        "isCorrect": true
+      },
+      {
+        "text": "Mehmet Âkif Ersoy – Fecr-i Âti",
+        "isCorrect": false
+      },
+      {
+        "text": "Ömer Seyfettin – Fecr-i Âti",
+        "isCorrect": false
+      },
+      {
+        "text": "Ziya Gökalp – Fecr-i Âti",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Fecr-i Ati Edebiyatı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki dörtlüklerden hangisi, ölçü ve kafiye düzeni bakımından koşmaya (âşık edebiyatı) daha uygundur?",
+    "explanation": "Koşma, âşık edebiyatının en yaygın nazım biçimidir; genellikle 11'li hece ölçüsüyle söylenir ve kafiye düzeni çoğunlukla \"abab / cccb / dddb...\" şeklindedir. A seçeneğinde dörtlük yapısı korunmuş, dizelerin sonlarında \"-inde\" redifi tekrarlanmış; rediften önceki ses benzerliği (yer- / yâr- / an- / al-) kafiye etkisi oluşturacak biçimde düzenlenmiştir. Bu yapı, koşmanın tipik söyleyiş ve biçim özelliklerine daha yakındır. C seçeneği masal tekerlemesidir; D seçeneği ise ilahi/nefes geleneğine yakın, 8'li heceyle söylenen ve tekrarlarla kurulan bir örnektir. B seçeneği dörtlük olsa da kafiye-redif örgüsü koşmanın tipik düzenini belirgin biçimde yansıtmaz.",
+    "options": [
+      {
+        "text": "Gönül ne gezersin seyran yerinde\nBir vefa bulamadım yârin yerinde\nDertli dertli inlerim her an yerinde\nKader böyle yazmış alın yerinde",
+        "isCorrect": true
+      },
+      {
+        "text": "Gül yüzlü yarim geldi, bahar oldu\nSazımın teli koptu, ah u zar oldu\nBir kuş kondu dalıma, diyar oldu\nGeceler uzadı da, sabah oldu",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir varmış bir yokmuş, evvel zaman içinde\nKalbur saman içinde, develer tellal iken\nPireler berber iken, ben anamın beşiğinde\nTıngır mıngır sallanır iken",
+        "isCorrect": false
+      },
+      {
+        "text": "İncecikten bir kar yağar\nTozar Elif Elif diye\nDeli gönül abdal olmuş\nGezer Elif Elif diye",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Halk Edebiyatı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi Halk Edebiyatı ürününün türü ile temel özelliğini doğru vermektedir?",
+    "explanation": "Mani, anonim halk edebiyatının en yaygın nazım biçimlerindendir; çoğunlukla 4 dizeden oluşur, 7'li hece ölçüsü sık görülür ve kafiye düzeni genellikle aaxa şeklindedir (ilk, ikinci ve dördüncü dizeler kafiyeli; üçüncü dize serbest ya da farklı kafiyeli olabilir). Destanlar halk edebiyatında çoğunlukla manzum (şiir) özellik taşır; tamamen mensur olmak zorunda değildir. Ninni, çocuğu uyutmak için söylenen ezgili sözlerdir; kahramanlık ve tarih anlatımı destanın alanına girer. Türkü ise halk şiirinin ezgiyle söylenen bir türüdür; hece ölçüsü yaygındır ve divan edebiyatına özgü aruz ve beyit birimi temel özellik değildir.",
+    "options": [
+      {
+        "text": "Mani — Genellikle 4 dizeden oluşur; çoğunlukla 7'li hece ölçüsüyle söylenir ve aaxa kafiye düzeni yaygındır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Destan — Tamamı mensur (düzyazı) anlatımdır; ölçü ve uyak kullanılmaz.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ninni — Toplumsal olayları tarihî akış içinde anlatan uzun kahramanlık şiiridir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Türkü — Divan edebiyatına özgü aruz ölçüsüyle yazılır; beyit birimiyle kurulur.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Halk Edebiyatı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki parçalardan hangisi Milli Edebiyat anlayışının dil ve anlatım özelliklerini en doğru biçimde yansıtır?",
+    "explanation": "Milli Edebiyat (özellikle 1911 sonrası) dilde sadeleşmeyi ve \"Yeni Lisan\" anlayışını benimser. Amaç, yazı dili ile konuşma dili arasındaki farkı azaltmak; İstanbul Türkçesini temel alarak anlaşılır, ulusal bir edebiyat dili kurmaktır. Bu nedenle yerli konular, halkın anlayabileceği söz varlığı ve yalın anlatım öne çıkar. B seçeneği Servet-i Fünun/Fecr-i Âti çizgisindeki ağır ve sanatlı dile; C seçeneği daha çok sembolist/kapalı anlatıma; D seçeneği ise Milli Edebiyatın \"yerlilik\" ilkesine aykırı bir tutuma işaret eder.",
+    "options": [
+      {
+        "text": "İstanbul Türkçesini esas alan, sade ve anlaşılır bir dille; konuşma diline yakın, yerli konuları öne çıkaran bir anlatım benimsenir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Ağır Arapça-Farsça tamlamalarla yüklü, sanatlı ve seçkin zümreye seslenen bir dil tercih edilir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bireysel duyarlılık ve sembollerle örülü, kapalı imgelerle kurulan bir anlatım ön plandadır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Tamamen Batı dillerinden alınmış kelimelerle, kozmopolit bir söz varlığı oluşturulur.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Milli Edebiyat",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi Milli Edebiyat döneminde öne çıkan bir yazar-eser ilişkisi bakımından doğrudur?",
+    "explanation": "Ömer Seyfettin, Milli Edebiyat döneminin hikâye türündeki en önemli isimlerindendir; \"Kaşağı\" onun tanınmış hikâyelerindendir. Diğer seçeneklerdeki eserler farklı dönem ve yazarlara aittir: \"Eylül\" Mehmet Rauf’un Servet-i Fünun dönemi romanıdır; \"Mai ve Siyah\" Halit Ziya Uşaklıgil’e aittir; \"Araba Sevdası\" ise Recaizade Mahmut Ekrem’in Tanzimat dönemi romanıdır. Bu soru, Milli Edebiyatın temsilcilerini ve eserlerini dönemler arası karıştırmadan ayırt etmeyi ölçer.",
+    "options": [
+      {
+        "text": "Ömer Seyfettin – Kaşağı",
+        "isCorrect": true
+      },
+      {
+        "text": "Ziya Gökalp – Eylül",
+        "isCorrect": false
+      },
+      {
+        "text": "Yakup Kadri Karaosmanoğlu – Mai ve Siyah",
+        "isCorrect": false
+      },
+      {
+        "text": "Halide Edib Adıvar – Araba Sevdası",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Milli Edebiyat",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi Servetifünun (Edebiyat-ı Cedide) şiirinin dil ve üslup anlayışını en doğru biçimde açıklar?",
+    "explanation": "Servetifünun şiirinde (özellikle Tevfik Fikret ve Cenap Şahabettin çizgisinde) “sanat için sanat” anlayışı belirgindir. Bu nedenle dil, gündelik konuşma dilinden uzak, ağır ve süslü bir yapı gösterir; Arapça-Farsça sözcükler ve tamlamalar yoğun biçimde kullanılır. Amaç, bireysel duygu ve hayalleri (melankoli, karamsarlık, kaçış) estetik bir biçimde yansıtmaktır. Diğer seçeneklerdeki sadeleşme, hece ölçüsü ve milli dil vurgusu daha çok Millî Edebiyat ve sonraki dönemlerin özellikleridir.",
+    "options": [
+      {
+        "text": "Konuşma diline yaklaşan sade Türkçe ile toplumsal sorunları doğrudan anlatmayı amaçlar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ağır ve sanatlı bir dil kullanır; Arapça-Farsça tamlamalarla bireysel duyarlığı estetik kaygıyla işler.",
+        "isCorrect": true
+      },
+      {
+        "text": "Halk söyleyişlerini ve hece ölçüsünü temel alarak milli bir şiir dili kurmayı hedefler.",
+        "isCorrect": false
+      },
+      {
+        "text": "Dili bilinçli olarak arılaştırır; yabancı sözcük ve tamlamalardan kaçınır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Servetifûnun Edebiyatı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi Servetifünun Edebiyatı’nda tür–yazar ilişkisi bakımından doğrudur?",
+    "explanation": "“Mai ve Siyah”, Servetifünun romanının önemli temsilcilerinden Halit Ziya Uşaklıgil’e aittir ve dönemin sanat anlayışını, hayal–hakikat çatışmasını roman düzleminde yansıtır. “Eylül” Mehmet Rauf’un psikolojik romanıdır; Tevfik Fikret ise daha çok şiirleriyle öne çıkar. “Aşk-ı Memnu” Halit Ziya’nın romanıdır, Mehmet Rauf’a ait değildir. “Rübab-ı Şikeste” ise Tevfik Fikret’in şiir kitabıdır; Hüseyin Cahit Yalçın daha çok eleştiri ve hikâye/roman çalışmalarıyla tanınır.",
+    "options": [
+      {
+        "text": "Mai ve Siyah — Halit Ziya Uşaklıgil",
+        "isCorrect": true
+      },
+      {
+        "text": "Eylül — Tevfik Fikret",
+        "isCorrect": false
+      },
+      {
+        "text": "Aşk-ı Memnu — Mehmet Rauf",
+        "isCorrect": false
+      },
+      {
+        "text": "Rübab-ı Şikeste — Hüseyin Cahit Yalçın",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Servetifûnun Edebiyatı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi Tanzimat Edebiyatı’nda “ilkler” açısından doğru verilmiştir?",
+    "explanation": "Tanzimat döneminde “ilkler” sık sorulur. Şinasi’nin yazdığı “Şair Evlenmesi” (1860), Türk edebiyatında Batılı anlamda ilk yerli tiyatro eseri kabul edilir. “İntibah” (Namık Kemal) ilk edebî roman olarak anılır; ilk psikolojik roman ise genellikle Mehmet Rauf’un “Eylül”üdür (Servetifünun). “Araba Sevdası” (Recaizade Mahmut Ekrem) ilk realist roman örneklerindendir; ilk tarihi roman ise Namık Kemal’in “Cezmi”sidir. İlk makale ise Şinasi’nin “Tercüman-ı Ahvâl Mukaddimesi”dir.",
+    "options": [
+      {
+        "text": "Şinasi – Şair Evlenmesi: Türk edebiyatında ilk yerli tiyatro",
+        "isCorrect": true
+      },
+      {
+        "text": "Namık Kemal – İntibah: Türk edebiyatında ilk psikolojik roman",
+        "isCorrect": false
+      },
+      {
+        "text": "Recaizade Mahmut Ekrem – Araba Sevdası: Türk edebiyatında ilk tarihi roman",
+        "isCorrect": false
+      },
+      {
+        "text": "Ziya Paşa – Terkib-i Bent: Türk edebiyatında ilk makale",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Tanzimant Edebiyatı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi Tanzimat Edebiyatı’nın I. dönem anlayışıyla daha çok örtüşür?",
+    "explanation": "Tanzimat Edebiyatı I. döneminde (Şinasi, Namık Kemal, Ziya Paşa) temel amaç toplumu eğitmek ve dönüştürmektir; bu nedenle “sanat toplum içindir” anlayışı baskındır. Dilin sadeleşmesi hedeflenir; gazetecilik, makale, tiyatro gibi türler toplumsal fayda için kullanılır. II. dönemde (Recaizade Mahmut Ekrem, Abdülhak Hamit, Sami Paşazade Sezai) “sanat sanat içindir” anlayışı güçlenir, dil ağırlaşabilir ve bireysel temalar artar. Parnasizm-sembolizm etkisi daha çok Servetifünun’da belirginleşir. Hece ölçüsünü zorunlu tercih etme ve halk biçimlerini merkeze alma ise daha çok Millî Edebiyat çizgisiyle ilişkilidir.",
+    "options": [
+      {
+        "text": "Sanatın toplum için olduğu düşüncesiyle özgürlük, adalet, vatan gibi kavramların işlenmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Ağır, süslü bir dil kullanılarak bireysel duyguların ön plana çıkarılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Parnasizm ve sembolizmin etkisiyle musikiye dayalı şiir anlayışının benimsenmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Halk edebiyatı nazım biçimlerinin bilinçli biçimde merkeze alınması ve hece ölçüsünün zorunlu tercih edilmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Tanzimant Edebiyatı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi Çağdaş Türk Edebiyatı’nda yazar–eser ilişkisi bakımından doğrudur?",
+    "explanation": "Doğru eşleştirme Oğuz Atay – “Tutunamayanlar”dır. “Tutunamayanlar” (1971-72) modernist/postmodern anlatım teknikleri, bilinç akışı, ironi ve metinlerarasılık gibi özellikleriyle Çağdaş Türk romanının dönüm noktalarından kabul edilir. Diğer seçeneklerdeki eşleştirmeler yanlıştır: “İnce Memed” Yaşar Kemal’e, “Benim Adım Kırmızı” Orhan Pamuk’a, “Saatleri Ayarlama Enstitüsü” ise Ahmet Hamdi Tanpınar’a aittir.",
+    "options": [
+      {
+        "text": "Oğuz Atay – Tutunamayanlar",
+        "isCorrect": true
+      },
+      {
+        "text": "Orhan Pamuk – İnce Memed",
+        "isCorrect": false
+      },
+      {
+        "text": "Yaşar Kemal – Benim Adım Kırmızı",
+        "isCorrect": false
+      },
+      {
+        "text": "Adalet Ağaoğlu – Saatleri Ayarlama Enstitüsü",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Çağdaş Türk Edebiyatı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki özelliklerden hangisi 1950 sonrası Türk öykücülüğünde Sait Faik’ten sonra belirginleşen “durum öyküsü” anlayışını en iyi açıklar?",
+    "explanation": "“Durum öyküsü” (Çehov tarzı) olaydan çok “an”a, atmosfere, gözleme ve karakterin iç dünyasına odaklanır; belirgin bir çatışma ya da sürpriz son zorunlu değildir. Bu anlayış, 1950 sonrası Türk öykücülüğünde gündelik hayatın küçük kesitlerini, insanın ruh hâlini ve sıradan görünen ayrıntıları öne çıkaran metinlerde belirginleşmiştir. A seçeneği daha çok “olay öyküsü” (Maupassant tarzı) özelliklerini; C tarihî anlatı/belgesel yaklaşımı; D ise tezli/toplumcu gerçekçi metinlerde görülen doğrudan mesaj kaygısını çağrıştırır.",
+    "options": [
+      {
+        "text": "Olay örgüsünün sürükleyici bir çatışma ve şaşırtıcı bir final üzerine kurulması",
+        "isCorrect": false
+      },
+      {
+        "text": "Kişilerin belirli bir zaman dilimindeki ruh hâli ve gündelik yaşam kesitlerinin, güçlü bir olay örgüsü olmadan öne çıkarılması",
+        "isCorrect": true
+      },
+      {
+        "text": "Tarihî olayların belgelere dayalı biçimde kronolojik olarak anlatılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal sorunların tezli bir anlatımla doğrudan savunulması ve yazarın açık mesaj vermesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Çağdaş Türk Edebiyatı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi İslamiyet öncesi Türk edebiyatında sözlü dönem ürünlerinin genel özelliklerinden biri değildir?",
+    "explanation": "İslamiyet öncesi Türk edebiyatının sözlü dönem ürünleri (sav, sagu, koşuk, destan) genellikle anonimdir; sözlü kültür içinde aktarılır. Nazım birimi çoğunlukla dörtlüktür ve ölçü olarak hece ölçüsü kullanılır. Temalarda doğa, yiğitlik, aşk, ölüm gibi konular öne çıkar. Aruz ölçüsü ve divan geleneği ise İslamiyet sonrası dönemde, özellikle Divan edebiyatında yaygınlaşmıştır. Bu nedenle aruzla yazılma ve divan geleneğine bağlılık sözlü dönem için doğru değildir.",
+    "options": [
+      {
+        "text": "Anonim nitelik taşımaları ve kuşaktan kuşağa sözlü olarak aktarılmaları",
+        "isCorrect": false
+      },
+      {
+        "text": "Nazım biriminin çoğunlukla dörtlük olması ve hece ölçüsünün kullanılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Doğa, yiğitlik, aşk gibi temaların sık işlenmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Aruz ölçüsüyle yazılmaları ve divan geleneğine bağlı kalmaları",
+        "isCorrect": true
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İslamiyet Öncesi Türk Edebiyatı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi İslamiyet öncesi Türk edebiyatındaki tür–işlev ilişkisi bakımından doğrudur?",
+    "explanation": "Sagu, İslamiyet öncesi Türk edebiyatında ölüm törenlerinde (yuğ) söylenen, ölen kişinin ardından duyulan acıyı ve onun özelliklerini dile getiren ağıt türüdür. Sav, atasözü niteliğinde özlü sözlerdir; koşuk, genellikle şölenlerde (toy) söylenen aşk, doğa ve yiğitlik temalı lirik şiirlerdir; destan ise bir milletin hayatında derin iz bırakan olayları ve kahramanlıkları anlatan uzun anlatılardır. Bu nedenle doğru eşleştirme “Sagu — Ölen kişinin ardından duyulan acıyı dile getiren şiir”dir.",
+    "options": [
+      {
+        "text": "Sav — Ölüm törenlerinde söylenen ağıt",
+        "isCorrect": false
+      },
+      {
+        "text": "Sagu — Ölen kişinin ardından duyulan acıyı dile getiren şiir",
+        "isCorrect": true
+      },
+      {
+        "text": "Koşuk — Atasözü niteliğinde, öğüt veren özlü söz",
+        "isCorrect": false
+      },
+      {
+        "text": "Destan — Düğün ve şölenlerde söylenen, aşk ve doğa konulu lirik şiir",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İslamiyet Öncesi Türk Edebiyatı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdaki eser–yazar eşleştirmelerinden hangisi yanlıştır?",
+    "explanation": "Yanlış eşleştirme D seçeneğidir. “Divan-ı Hikmet”in yazarı Ahmed Yesevî’dir; ancak eserin adı Türk edebiyatı kaynaklarında yaygın olarak “Divân-ı Hikmet” şeklinde geçer. “Divan-ı Hikmet” yazımı, eserin yerleşik adlandırmasına göre hatalı kabul edilir. Diğer seçeneklerdeki eser–yazar eşleştirmeleri İslami Dönem’in ilk dil ve edebiyat ürünleri bağlamında doğru ve yerleşiktir: Kutadgu Bilig (Yusuf Has Hacip), Divânu Lügati’t-Türk (Kaşgarlı Mahmud), Atabetü’l-Hakayık (Edip Ahmet Yüknekî).",
+    "options": [
+      {
+        "text": "Kutadgu Bilig — Yusuf Has Hacip",
+        "isCorrect": false
+      },
+      {
+        "text": "Divânu Lügati’t-Türk — Kaşgarlı Mahmud",
+        "isCorrect": false
+      },
+      {
+        "text": "Atabetü’l-Hakayık — Edip Ahmet Yüknekî",
+        "isCorrect": false
+      },
+      {
+        "text": "Divan-ı Hikmet — Ahmet Yesevî",
+        "isCorrect": true
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İslami Dönem İlk Dil ve Edebiyat Ürünleri",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi Divânu Lügati’t-Türk’ün yazılış amacı ve içeriğiyle en doğru biçimde örtüşür?",
+    "explanation": "Doğru seçenek A’dır. Kaşgarlı Mahmud’un Divânu Lügati’t-Türk’ü, Türkçeyi Araplara öğretmek ve Türkçenin zenginliğini göstermek amacıyla hazırlanmış bir sözlüktür. Eserde kelimelerin anlamları verilir; yer yer dil bilgisi açıklamaları, atasözleri, şiir örnekleri ve Türk boylarına dair kültürel bilgiler bulunur. B seçeneği Kutadgu Bilig’in (siyasetname/öğüt kitabı) niteliğini; C seçeneği Divân-ı Hikmet’in (tasavvufi hikmetler) niteliğini; D seçeneği ise Atabetü’l-Hakayık’la ilişkilendirilmeye çalışılsa da “tamamen Arapça” ve “mesnevi” gibi ifadeler eserin bilinen özellikleriyle uyuşmaz.",
+    "options": [
+      {
+        "text": "Türkçenin Araplara öğretilmesi amacıyla hazırlanmış; sözlük, dil bilgisi ve örnek metinler içeren bir eserdir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Devlet yönetimi ve ideal hükümdarlık ilkelerini öğretmek için yazılmış; alegorik bir siyasetnamedir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Tasavvufi öğütleri hece ölçüsüyle hikmetler hâlinde sunan; tarikat çevrelerinde okunan bir eserdir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ahlaki öğütleri mesnevi biçiminde işleyen; tamamen Arapça kaleme alınmış didaktik bir eserdir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İslami Dönem İlk Dil ve Edebiyat Ürünleri",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "EDEBİYAT"
+  }
+]

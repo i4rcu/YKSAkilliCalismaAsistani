@@ -1,0 +1,542 @@
+[
+  {
+    "text": "Anadolu’da İslam’ın yayılmasında aşağıdakilerden hangisi tasavvuf anlayışıyla halkın dini hayatını etkileyen kişi ve topluluklara örnektir?",
+    "explanation": "Anadolu’da İslam’ın yayılmasında tasavvuf büyük rol oynamıştır. Ahmet Yesevî’nin temsil ettiği Yesevîlik geleneği, dervişler aracılığıyla sevgi, hoşgörü, ahlak ve irşat (doğruya yönlendirme) anlayışını yaymış; halkın İslam’ı benimsemesini kolaylaştırmıştır. Diğer seçenekler İslam’ın Anadolu’daki yayılışını tasavvuf yoluyla açıklayan örnekler değildir.",
+    "options": [
+      {
+        "text": "Ahmet Yesevî ve Yesevîlik geleneği",
+        "isCorrect": true
+      },
+      {
+        "text": "Roma İmparatorluğu ve Senato",
+        "isCorrect": false
+      },
+      {
+        "text": "Haçlı orduları ve şövalyeler",
+        "isCorrect": false
+      },
+      {
+        "text": "Bizans patrikleri ve konsiller",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Anadolu’da İslam",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi Anadolu’da İslam kültürünün oluşmasında etkili olan kurum ve faaliyetlerden biridir?",
+    "explanation": "Medreseler, Anadolu’da İslam kültürünün yerleşmesinde önemli eğitim kurumlarıdır. Kur’an, hadis, fıkıh gibi dinî ilimler medreselerde öğretilmiş; böylece dinî bilgi sistemli biçimde aktarılmış ve toplumun dinî hayatı güçlenmiştir. Diğer seçenekler İslam kültürüyle ilişkili olmayan uygulamalardır.",
+    "options": [
+      {
+        "text": "Medreselerde dinî ilimlerin öğretilmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Gladyatör dövüşlerinin düzenlenmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Putlara adak adama törenlerinin yaygınlaştırılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Antik Yunan tanrılarına tapınak yapılması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Anadolu’da İslam",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "İslam inancına göre aşağıdakilerden hangisi “ahiret” kavramını en doğru şekilde ifade eder?",
+    "explanation": "Ahiret, İslam inancında ölümden sonra başlayan ve sonsuz (ebedî) olarak devam eden hayattır. Bu hayatta insanlar dünya hayatındaki iman, ibadet, ahlak ve davranışlarının karşılığını görürler. Dünya hayatı ise geçici bir imtihan sürecidir; ahiret ise bu imtihanın sonucunun ortaya çıktığı asıl yurt olarak kabul edilir.",
+    "options": [
+      {
+        "text": "İnsanın dünya hayatında yaptığı işlerin karşılığını göreceği, ölümden sonra başlayan ebedî hayat",
+        "isCorrect": true
+      },
+      {
+        "text": "Sadece dünya hayatında elde edilen maddî kazançların toplamı",
+        "isCorrect": false
+      },
+      {
+        "text": "İnsanın doğumdan ölüme kadar yaşadığı geçici hayat",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece rüyalarda görülen ve gerçekliği olmayan bir âlem",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dünya ve Ahiret",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi dünya hayatının İslam’a göre temel özelliklerinden biridir?",
+    "explanation": "İslam’a göre dünya hayatı geçicidir ve insanın iman, ibadet, ahlak ve davranışlarıyla sınandığı bir imtihan alanıdır. Bu nedenle dünya, amaç değil; ahirete hazırlık için bir fırsat olarak görülür. Dünya hayatının sonsuz olduğu veya davranışların karşılıksız kaldığı düşüncesi İslam inancıyla bağdaşmaz; ayrıca ahlak da ibadetler kadar önemlidir.",
+    "options": [
+      {
+        "text": "Geçici olması ve insan için bir imtihan (sınanma) yeri olması",
+        "isCorrect": true
+      },
+      {
+        "text": "Sonsuz olması ve hiçbir şekilde sona ermemesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Yapılan davranışların hiçbir karşılığının olmaması",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece ibadetlerin önemli olup ahlaki davranışların önemsiz sayılması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dünya ve Ahiret",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi İslam’da “israf” kavramına en uygun örnektir?",
+    "explanation": "İsraf; Allah’ın verdiği nimetleri gereksiz yere harcamak, ölçüyü kaçırmak ve kaynakları amaçsız tüketmektir. Gösteriş için ihtiyaç dışı ve aşırı harcama yapmak israfın tipik bir örneğidir. Diğer seçenekler ise ölçülü tüketim, paylaşma ve planlı harcama gibi israfın zıddı olan tutumları ifade eder. Güncel dini meseleler bağlamında israf; tüketim kültürü, çevre sorunları ve kaynakların adil kullanımıyla doğrudan ilişkilidir.",
+    "options": [
+      {
+        "text": "İhtiyaç kadar su kullanıp artanı kapatmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Kullanılabilir durumdaki eşyaları ihtiyaç sahipleriyle paylaşmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Sırf gösteriş için gereğinden fazla ve pahalı ürünler satın almak",
+        "isCorrect": true
+      },
+      {
+        "text": "Bütçeye uygun alışveriş listesi hazırlayıp ona uymak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Güncel Dini Meseleler",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "Organ bağışıyla ilgili aşağıdaki ifadelerden hangisi dinî açıdan en uygun yaklaşımdır?",
+    "explanation": "İslam’da insan hayatını korumak temel amaçlardandır. Bir kişinin hayatını kurtarmaya veya sağlığını ciddi biçimde iyileştirmeye vesile olan organ bağışı, şartlar ve hukuki/etik kurallar gözetildiğinde dinî açıdan olumlu değerlendirilebilir ve sürekli sevap kazandıran bir iyilik (sadaka-i cariye) kapsamında düşünülebilir. “Her durumda kesin yasaktır” ifadesi genelleyici ve yanlıştır; “maddi kazanç için yapılmalıdır” ifadesi ise insan onuru ve etik ilkelerle bağdaşmaz. “Önemsizdir” ifadesi de dinin yardımlaşma ve hayatı koruma ilkelerine aykırıdır.",
+    "options": [
+      {
+        "text": "Organ bağışı, bir insanın hayatını kurtarmaya katkı sağladığı için sadaka-i cariye niteliği taşıyabilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Organ bağışı her durumda dinen kesin olarak yasaktır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Organ bağışı yalnızca maddi kazanç elde etmek için yapılmalıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Organ bağışı, başkalarının hayatıyla ilgilenmeyi gerektirmediği için dinî açıdan önemsizdir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Güncel Dini Meseleler",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "Kur’an’a göre Hz. Muhammed’in (s.a.v.) temel görevi aşağıdakilerden hangisidir?",
+    "explanation": "Kur’an’da Hz. Muhammed’in (s.a.v.) görevi, kendisine indirilen vahyi insanlara iletmek (tebliğ) ve onu açıklamaktır. Peygamber, Allah’ın mesajını duyurur; bağışlama yetkisi Allah’a aittir. Ayrıca peygamberin gaybı kendi başına bilmesi söz konusu değildir; gayb bilgisi Allah’ın bildirmesiyle olur. Kur’an, dinde zorlama olmadığını vurguladığı için insanları zorla iman ettirmek de peygamberin görevi değildir.",
+    "options": [
+      {
+        "text": "Allah’tan aldığı vahyi insanlara tebliğ etmek ve açıklamak",
+        "isCorrect": true
+      },
+      {
+        "text": "İnsanların günahlarını bağışlamak",
+        "isCorrect": false
+      },
+      {
+        "text": "Gaybı (geleceği ve bilinmeyeni) kendi başına bilmek",
+        "isCorrect": false
+      },
+      {
+        "text": "İnsanları zorla iman ettirmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kur’an’a Göre Hz. Muhammed",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "Kur’an’a göre Hz. Muhammed (s.a.v.) ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "Kur’an, Hz. Muhammed’in (s.a.v.) bir beşer olduğunu, Allah’ın kulu ve elçisi olarak görev yaptığını bildirir. Bu, onun yüceliğini azaltmaz; aksine peygamberliğinin mahiyetini doğru anlamayı sağlar. Kur’an’a göre ilahlık, dua ve ibadet yalnızca Allah’a yapılır; peygamber Allah’ın ortağı değildir ve dinin hükümlerini kendi başına belirlemez. Peygamber, Allah’ın bildirdiği vahye uyar ve onu insanlara örnekliğiyle açıklar.",
+    "options": [
+      {
+        "text": "O, Allah’ın kulu ve elçisidir; insanüstü bir varlık değildir.",
+        "isCorrect": true
+      },
+      {
+        "text": "O, ilahî özelliklere sahiptir ve dua edilmesi gereken bir varlıktır.",
+        "isCorrect": false
+      },
+      {
+        "text": "O, Allah’ın ortağıdır ve hüküm koyma yetkisi Allah’la eşittir.",
+        "isCorrect": false
+      },
+      {
+        "text": "O, vahiy almadan da dinin hükümlerini kendi başına belirler.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kur’an’a Göre Hz. Muhammed",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "Kur’an-ı Kerim’de sıkça vurgulanan “tevhid” inancı aşağıdakilerden hangisini ifade eder?",
+    "explanation": "Tevhid, Kur’an’ın temel mesajlarından biridir ve Allah’ın birliğini (tek, eşsiz ve ortağı olmayan) kabul etmeyi ifade eder. Bu inanç, ibadetin yalnız Allah’a yapılmasını ve O’na hiçbir şeyi ortak koşmamayı (şirkten kaçınmayı) gerektirir. Diğer seçenekler tevhidin doğrudan anlamı değildir.",
+    "options": [
+      {
+        "text": "Allah’ın tek ve eşsiz olduğunu, ibadetin yalnız O’na yapılması gerektiğini",
+        "isCorrect": true
+      },
+      {
+        "text": "Peygamberlerin günahsız olduğunu",
+        "isCorrect": false
+      },
+      {
+        "text": "Meleklerin insanlardan üstün olduğunu",
+        "isCorrect": false
+      },
+      {
+        "text": "Dünyadaki tüm dinlerin aynı olduğunu",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kur’an’dan Mesajlar",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi Kur’an’ın “adaletli olma” mesajına uygun bir davranıştır?",
+    "explanation": "Kur’an’dan mesajlar arasında adalet, doğruluk ve hakkaniyet önemli bir yer tutar. Adaletli olmak; akrabalık, çıkar veya öfke gibi duygulara göre değil, hak ve doğruya göre karar vermeyi gerektirir. Bu nedenle yakınını kayırmadan haklı olanın yanında durmak adalet mesajıyla uyumludur. Diğer seçenekler adaleti zedeleyen tutum ve davranışlardır.",
+    "options": [
+      {
+        "text": "Bir anlaşmazlıkta yakınını kayırmadan, haklı olanın yanında durmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Kendi çıkarı için gerçeği gizlemek",
+        "isCorrect": false
+      },
+      {
+        "text": "Birini hatası yüzünden sürekli küçük düşürmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Haksızlık karşısında sessiz kalmak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kur’an’dan Mesajlar",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "Kur’an’da geçen “takvâ” kavramı aşağıdakilerden hangisini en doğru şekilde ifade eder?",
+    "explanation": "“Takvâ”, Kur’an’da Allah’a karşı bilinçli bir saygı ve sorumluluk duygusuyla yaşamak; O’nun emirlerine uymaya çalışıp yasaklarından sakınmak anlamında kullanılır. Bu kavram yalnızca ibadetlerle sınırlı değildir; dürüstlük, adalet, kul hakkından kaçınma gibi davranışlara da yansır. Diğer seçenekler takvâyı ya gösteriş (riya) ile karıştırmakta ya da onu sadece şekilsel ibadete indirgemekte veya aşırı bir dünya terk edişi gibi yanlış bir anlam yüklemektedir.",
+    "options": [
+      {
+        "text": "Allah’a karşı sorumluluk bilinciyle hareket edip günahlardan sakınma duyarlılığı",
+        "isCorrect": true
+      },
+      {
+        "text": "Sadece ibadetleri yerine getirip günlük hayatta davranışlara yansıtmama",
+        "isCorrect": false
+      },
+      {
+        "text": "İnsanlardan övgü almak için iyi görünmeye çalışma",
+        "isCorrect": false
+      },
+      {
+        "text": "Dünya nimetlerinden tamamen uzak durma ve toplumdan kopma",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kur’an’da Bazı Kavramlar",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "Kur’an’da “infak” kavramı aşağıdakilerden hangisiyle en iyi açıklanır?",
+    "explanation": "“İnfak”, Kur’an’da kişinin sahip olduğu imkânlardan Allah’ın rızasını gözeterek harcama yapmasıdır. Bu harcama; yoksullara yardım, ihtiyaç sahiplerini gözetme ve hayırlı işlere destek olma gibi alanları kapsar. İnfak sadece belirli bir aya veya tek bir zorunlu ibadete indirgenemez; imkân ölçüsünde süreklilik taşıyan bir paylaşma bilincidir. Gösteriş için yapılan bağış ise “riya” ile ilişkilidir ve infakın ruhuna aykırıdır.",
+    "options": [
+      {
+        "text": "Allah rızası için ihtiyaç sahiplerine ve hayırlı işlere maldan harcama yapmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Sadece Ramazan ayında verilen zorunlu bir yardım türü",
+        "isCorrect": false
+      },
+      {
+        "text": "Yalnızca kişinin ailesine harcama yapması ve başkasına yardım etmemesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Gösteriş amacıyla yapılan ve insanların takdirini hedefleyen bağış",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kur’an’da Bazı Kavramlar",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi Hinduizm’de yaygın olarak kabul edilen temel inançlardan biridir?",
+    "explanation": "Hinduizm’de karma (eylemlerin sonuç doğurması) ve samsara/reenkarnasyon (ruhun yeniden doğuş döngüsü) temel inançlar arasında yer alır. Teslis Hristiyanlıkla ilişkilidir. Hz. Muhammed’in son peygamber olduğuna iman İslam’ın temel inançlarındandır. Sekiz Aşamalı Asil Yol ise Budizm’in temel öğretisidir.",
+    "options": [
+      {
+        "text": "Karma ve yeniden doğuş (reenkarnasyon) inancı",
+        "isCorrect": true
+      },
+      {
+        "text": "Teslis (Üçleme) inancı",
+        "isCorrect": false
+      },
+      {
+        "text": "Hz. Muhammed’in son peygamber olduğuna iman",
+        "isCorrect": false
+      },
+      {
+        "text": "Sekiz Aşamalı Asil Yol öğretisi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Yaşayan Dinler",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "Yahudilikte ibadet ve toplu dini hayat açısından önemli bir yere sahip olan ibadethane aşağıdakilerden hangisidir?",
+    "explanation": "Yahudilikte ibadet, eğitim ve cemaatin bir araya gelmesi açısından sinagog önemli bir kurumdur. Kilise Hristiyanların, cami Müslümanların ibadethanesidir. Pagoda ise daha çok Budizm ile ilişkilendirilen bir tapınak/ibadet yapısıdır. Bu soru, yaşayan dinlerde temel kavram ve kurumları doğru eşleştirmeyi ölçer.",
+    "options": [
+      {
+        "text": "Sinagog",
+        "isCorrect": true
+      },
+      {
+        "text": "Kilise",
+        "isCorrect": false
+      },
+      {
+        "text": "Cami",
+        "isCorrect": false
+      },
+      {
+        "text": "Pagoda",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Yaşayan Dinler",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi İslam inancında “iman” kavramını en doğru şekilde açıklar?",
+    "explanation": "İman; İslam’da inanç esaslarını (Allah’a, meleklere, kitaplara, peygamberlere, ahirete ve kadere) kalp ile tasdik etmek ve dil ile ikrar etmektir. İbadet ve güzel ahlak imanın sonucu ve göstergesi olabilir; ancak iman kavramının kendisi yalnızca davranışlardan ibaret değildir. Ayrıca sadece Allah’ın varlığını kabul edip diğer iman esaslarını reddetmek, İslam inancındaki iman tanımını karşılamaz.",
+    "options": [
+      {
+        "text": "Allah’ın varlığına ve birliğine, peygamberlerine, kitaplarına, meleklerine, ahiret gününe ve kadere kalben inanıp bunu dil ile ifade etmektir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Sadece ibadetleri düzenli yapmak ve iyi davranışlarda bulunmaktır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumun geleneklerine uymak ve dini törenlere katılmaktır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece Allah’ın varlığını kabul etmek, diğer inanç esaslarını önemsememektir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İnançla İlgili Meseleler",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi “kader” kavramını doğru açıklar?",
+    "explanation": "Kader; Allah’ın her şeyi kuşatan ezelî ilmiyle olacakları bilmesi ve her şeyi bir ölçü ve düzen içinde takdir etmesidir. Bu, insanın iradesini yok saymak anlamına gelmez; insanın tercihleri ve sorumluluğu vardır. “İnsanın hiç seçme hakkı yoktur” ifadesi kaderi cebir (zorunluluk) gibi yorumlar ve yanlıştır. “Allah’ın bilgisi dâhil değildir” ifadesi ise Allah’ın ilminin kuşatıcılığına aykırıdır. İyi-kötü ayrımını tek taraflı yapmak da İslam inancındaki dengeyi yansıtmaz; insanın niyeti ve tercihi sorumluluk doğurur.",
+    "options": [
+      {
+        "text": "Allah’ın, evrende olacak her şeyi ezelî ilmiyle bilmesi ve bir ölçüye göre takdir etmesidir.",
+        "isCorrect": true
+      },
+      {
+        "text": "İnsanın hiçbir seçme hakkı olmadan tüm davranışlarının zorla yaptırılmasıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "İnsanın geleceği tamamen kendi gücüyle belirlemesi, Allah’ın bilgisinin buna dâhil olmamasıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece iyi olayların Allah’tan, kötü olayların ise tamamen insandan olmasıdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İnançla İlgili Meseleler",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "Tasavvufta “ihsan” anlayışı en doğru şekilde aşağıdakilerden hangisiyle ifade edilir?",
+    "explanation": "Tasavvufi yorumlarda “ihsan”, kişinin ibadet ve davranışlarında Allah’ın huzurunda olduğu bilinciyle hareket etmesidir. Bu, Cibril Hadisi’nde geçen tanıma dayanır: “İhsan, Allah’ı görüyormuş gibi O’na kulluk etmendir; sen O’nu görmesen de O seni görür.” Tasavvuf, bu bilinci (murakabe/Allah’ın gözetimi) güçlendirerek samimiyet (ihlas) ve güzel ahlakı hedefler. Diğer seçenekler ihsanın özünü yansıtmaz; özellikle gösteriş (riya) ihsanın zıddıdır.",
+    "options": [
+      {
+        "text": "Allah’ı görüyormuşçasına O’na kulluk etmek; O’nu görmesek de O’nun bizi gördüğünü bilmek",
+        "isCorrect": true
+      },
+      {
+        "text": "Sadece farz ibadetleri yerine getirip nafileleri terk etmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Dini bilgiyi yalnızca kitaplardan öğrenip manevi eğitimi gereksiz görmek",
+        "isCorrect": false
+      },
+      {
+        "text": "İbadetleri toplum içinde gösteriş amacıyla yapmak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İslam Düşüncesinde Tasavvufi Yorumlar ve",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "Tasavvufta “nefs terbiyesi” (tezkiye) ile ulaşılmak istenen temel amaç aşağıdakilerden hangisidir?",
+    "explanation": "Tasavvufi düşüncede nefs terbiyesi (tezkiye), kişinin benlik, bencillik, kibir, haset gibi olumsuz eğilimlerini kontrol altına alıp sabır, tevazu, merhamet ve doğruluk gibi erdemleri güçlendirmesidir. Amaç, davranışların Kur’an ve sünnetle uyumlu hale gelmesi ve kalbin arınmasıyla Allah’a yakınlık (manevi olgunluk) bilincinin artmasıdır. Diğer seçenekler tasavvufun temel hedefleriyle çelişir: Kuralları kaldırmak, davranışı önemsememek veya ibadetleri terk etmek tasavvufun özüne uygun değildir.",
+    "options": [
+      {
+        "text": "Kişinin kötü huylarını azaltıp güzel ahlakı geliştirmesi ve Allah’a yakınlık bilinci kazanması",
+        "isCorrect": true
+      },
+      {
+        "text": "Dini kuralları tamamen kaldırarak sınırsız bir özgürlük anlayışı oluşturmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece teorik bilgi biriktirip davranışları değiştirmemek",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumdan tamamen koparak ibadetleri terk etmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İslam Düşüncesinde Tasavvufi Yorumlar ve",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "İslam’da bilime verilen önemi en doğrudan ifade eden yaklaşım aşağıdakilerden hangisidir?",
+    "explanation": "İslam düşüncesinde ilim (bilgi) değerli görülür ve öğrenme teşvik edilir. Kur’an’da akletme, düşünme ve ibret alma vurguları; insanın hem kendisini hem de evreni anlamaya yönelmesini destekler. Bu yaklaşım, bilimi bütünüyle reddetmek ya da dinle ilişkisiz görmek yerine, bilgi edinmeyi sorumluluk ve gelişim aracı olarak değerlendirmeyi ifade eder.",
+    "options": [
+      {
+        "text": "Bilgi edinmek ve öğrenmek teşvik edilir; ilim, insanın kendini ve evreni anlamasına yardımcı olur.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bilimsel araştırmalar gereksizdir; yalnızca geleneksel bilgiler yeterlidir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bilim sadece dünyevi konularla ilgilidir; din ile hiçbir ilişkisi yoktur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bilimsel bilgi değiştiği için güvenilmez; bu nedenle öğrenilmemelidir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İslam ve Bilim",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi İslam medeniyetinde bilimin gelişmesine katkı sağlayan kurumlardan biridir?",
+    "explanation": "Beytü’l-Hikme, özellikle Abbâsîler döneminde Bağdat’ta kurulan; tercüme faaliyetleri, bilimsel çalışmalar ve araştırmalarla öne çıkan önemli bir ilim merkezidir. Antik Roma’ya ait Kolezyum, Antik Yunan’a ait Akropolis ve tarih öncesi bir anıt olan Stonehenge ise İslam medeniyetinin bilim kurumları değildir. Bu nedenle doğru seçenek Beytü’l-Hikme’dir.",
+    "options": [
+      {
+        "text": "Beytü’l-Hikme (Bilgelik Evi)",
+        "isCorrect": true
+      },
+      {
+        "text": "Kolezyum",
+        "isCorrect": false
+      },
+      {
+        "text": "Akropolis",
+        "isCorrect": false
+      },
+      {
+        "text": "Stonehenge",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İslam ve Bilim",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "Din"
+  }
+]

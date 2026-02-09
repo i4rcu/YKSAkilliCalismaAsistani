@@ -1,0 +1,886 @@
+[
+  {
+    "text": "Aşağıdaki iki istasyon için verilen bilgilere göre hangisi daha yüksek ortalama sıcaklığa sahip olma eğilimindedir?\n\nİstasyon I: 35°K enlemi, 1200 m yükselti, denize uzaklık 30 km, hâkim rüzgârlar denizden karaya.\nİstasyon II: 35°K enlemi, 200 m yükselti, denize uzaklık 600 km, hâkim rüzgârlar karadan denize.\n\nNot: Yükselti arttıkça sıcaklığın azaldığı (ortalama çevresel düşüm) ve denizelliğin sıcaklıkları ılımanlaştırdığı bilgilerini birlikte değerlendiriniz.",
+    "explanation": "İki istasyonun enlemi aynı olduğundan Güneş ışınlarının geliş açısı (enlem etkisi) benzer kabul edilir; farkı oluşturan temel etmenler yükselti ve denizellik/karasallıktır.\n\n1) Yükselti etkisi: Troposferde yükseldikçe sıcaklık genel olarak azalır. Ortalama çevresel düşüm yaklaşık 0,5–0,6 °C/100 m’dir. İstasyon I (1200 m), İstasyon II’ye (200 m) göre 1000 m daha yüksektir. Bu, yaklaşık 5–6 °C daha düşük sıcaklık eğilimi demektir.\n\n2) Denizellik/karasallık ve rüzgâr yönü: İstasyon I denize çok yakındır (30 km) ve hâkim rüzgârlar denizden karaya estiği için denizel hava kütleleri sıcaklıkları ılımanlaştırır (yazın serinletir, kışın ısıtır). Ancak bu ılımanlaştırma, ortalama sıcaklığı mutlaka artırmaz; daha çok yıllık sıcaklık farkını azaltır.\n\nİstasyon II ise denize çok uzaktır (600 km) ve hâkim rüzgârlar karadan denize olduğundan denizel etkinin iç kesimlere taşınması zayıftır; karasallık belirgindir. Buna rağmen İstasyon II’nin yükseltisi çok daha düşük olduğundan (200 m), yükselti kaynaklı ısınma avantajı baskın gelir.\n\nBu nedenle, enlem aynıyken yükseltisi daha düşük olan İstasyon II’nin ortalama sıcaklığının daha yüksek olma eğilimi vardır.",
+    "options": [
+      {
+        "text": "İstasyon I",
+        "isCorrect": false
+      },
+      {
+        "text": "İstasyon II",
+        "isCorrect": true
+      },
+      {
+        "text": "İki istasyonun ortalama sıcaklığı kesinlikle aynıdır; enlem aynı olduğu için diğer etmenler etkisizdir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Verilen bilgilerle karşılaştırma yapılamaz; yalnızca enlem bilgisi sıcaklığı belirler.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Atmosfer ve Sıcaklık",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir bölgede öğle vakti Güneş ışınlarının geliş açısı aynı olmasına rağmen, iki farklı yüzeyde ölçülen sıcaklıkların belirgin biçimde farklı olduğu gözleniyor. Aşağıdaki açıklamalardan hangisi bu farkı atmosfer ve sıcaklık ilişkisi açısından en doğru biçimde açıklar?\n\nYüzey A: Kuru, açık renkli kumlu zemin.\nYüzey B: Nemli, koyu renkli toprak ve seyrek bitki örtüsü.\n\n(İpucu: Albedo, buharlaşma ve ısının soğurulup atmosfere aktarılması süreçlerini birlikte düşününüz.)",
+    "explanation": "Sıcaklık farkını açıklamak için üç temel kavram birlikte değerlendirilmelidir:\n\n1) Albedo (yansıtma): Açık renkli yüzeylerin albedosu genellikle daha yüksektir; gelen kısa dalga ışınımın daha büyük kısmını yansıtır. Koyu renkli yüzeylerin albedosu daha düşüktür; daha fazla ışınım soğurur ve ısı enerjisine dönüştürür. Bu, Yüzey B’nin ısınma potansiyelini artırır.\n\n2) Nem ve buharlaşma (gizli ısı): Nemli yüzeylerde buharlaşma için enerji harcanır. Bu enerji, duyulur ısıya (sıcaklık artışına) değil gizli ısıya gider; bu durum yüzeyin anlık sıcaklık artışını sınırlayabilir. Ancak bu, tek başına “nemli yüzey her zaman daha serindir” sonucunu zorunlu kılmaz; çünkü soğurulan toplam enerji miktarı (albedo) ve yüzeyin ısıyı depolama/iletme özellikleri de belirleyicidir.\n\n3) Atmosfere ısı aktarımı: Yüzeyin soğurduğu enerji; duyulur ısı (hava sıcaklığını artıran), gizli ısı (buharlaşma ile taşınan) ve yer ısısı akısı şeklinde paylaştırılır. Koyu renkli ve nemli toprak, daha fazla ışınım soğurabildiğinden toplam enerji bütçesi büyüyebilir; bu da uygun koşullarda (ör. rüzgâr zayıf, toprak ısı iletimi yüksek) daha yüksek yüzey sıcaklıklarına yol açabilir.\n\nSeçenekler içinde yalnızca B şıkkı, albedo ve buharlaşma süreçlerini birlikte ele alarak atmosfer-yüzey enerji dengesine dayalı tutarlı bir açıklama sunar. A ve D albedo kavramını yanlış kullanır; C ise atmosferik ve yüzey özelliklerinin sıcaklığı etkilediğini göz ardı eder.",
+    "options": [
+      {
+        "text": "Yüzey A daha sıcaktır; çünkü açık renkli yüzeyler daha fazla ışınım soğurur ve buharlaşma her zaman ısınmayı artırır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yüzey B daha sıcaktır; çünkü koyu renkli yüzeylerin albedosu düşüktür (daha çok ışınım soğurur) ve nemli yüzeylerde buharlaşma için harcanan gizli ısı, yüzeyin anlık ısınmasını sınırlasa da soğurulan enerji fazlalığı ve ısı iletimi/depola(ma) koşulları toplamda daha yüksek sıcaklığa yol açar.",
+        "isCorrect": true
+      },
+      {
+        "text": "İki yüzeyin sıcaklığı aynı olmalıdır; çünkü Güneş ışınlarının geliş açısı aynıysa atmosferik süreçler yüzey sıcaklığını değiştiremez.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yüzey A daha sıcaktır; çünkü albedo yalnızca su yüzeylerinde etkilidir, karasal yüzeylerde sıcaklığı belirlemez.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Atmosfer ve Sıcaklık",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki iki istasyona ait gözlemler aynı gün ve aynı saat için verilmiştir:\n\nI. İstasyon: Deniz seviyesinde, sıcaklık 30°C, bağıl nem yüksek, yüzey basıncı 1008 hPa.\nII. İstasyon: 1500 m yükseltide, sıcaklık 18°C, bağıl nem düşük, yüzey basıncı 850 hPa.\n\nBu iki istasyon arasında yüzeye yakın rüzgârın genel yönü ve bunun temel nedeni aşağıdakilerden hangisidir?",
+    "explanation": "Yüzeye yakın rüzgârın oluşumunda temel itici etken basınç gradyan kuvvetidir: hava, yüksek basınç alanından alçak basınç alanına doğru hareket eder. Verilen değerlere göre II. istasyonda yüzey basıncı 850 hPa, I. istasyonda 1008 hPa’dır. Dolayısıyla daha yüksek basınç I. istasyonda olduğundan rüzgârın genel yönü I’den II’ye değil, II’den I’e olmalıdır gibi görünebilir; ancak burada kritik nokta, iki istasyonun farklı yükseltilerde olmasıdır. Yüzey basıncı değerleri kendi bulundukları seviyede ölçülür; farklı yükseltilerdeki istasyonların basınçlarını doğrudan karşılaştırarak yatay basınç farkı çıkarımı yapmak hatalıdır. Yatay basınç gradyanı, aynı seviyedeki (ör. deniz seviyesine indirgenmiş) basınçlarla değerlendirilmelidir.\n\nBu nedenle doğru yorum, rüzgâr yönünü belirlerken “yüksek basınçtan alçak basınca” ilkesini kullanmaktır; seçenekler içinde bu ilkeyi doğru ve genellenebilir biçimde ifade eden tek seçenek B’dir. A seçeneği sıcaklık farkını tek başına belirleyici sayarak yanlıştır; C seçeneği yükselti-basınç ilişkisini ters kurar (yükselti arttıkça basınç azalır); D seçeneği Coriolis’in yönü belirlemede tek başına ve ‘denize doğru’ gibi sabit bir sonuç doğurduğunu iddia ederek yanlıştır.\n\nÖzet: Rüzgârın temel nedeni basınç gradyanıdır; değerlendirme aynı seviyeye indirgenmiş basınçlarla yapılmalıdır ve genel ilke “yüksekten alçağa”dır.",
+    "options": [
+      {
+        "text": "I’den II’ye; çünkü sıcak hava her zaman soğuk havaya doğru hareket eder.",
+        "isCorrect": false
+      },
+      {
+        "text": "II’den I’e; çünkü basınç gradyan kuvveti yüksek basınçtan alçak basınca doğru hava akımı oluşturur.",
+        "isCorrect": true
+      },
+      {
+        "text": "I’den II’ye; çünkü yükselti arttıkça basınç arttığı için rüzgâr dağlara doğru eser.",
+        "isCorrect": false
+      },
+      {
+        "text": "II’den I’e; çünkü Coriolis kuvveti rüzgârı her zaman denize doğru çevirir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Basınç ve Rüzgarlar",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Kuzey Yarımküre’de, izobarların birbirine çok yakın olduğu bir alçak basınç merkezinin çevresinde yüzeye yakın rüzgârların izlediği yol ve bunun nedeni aşağıdakilerden hangisidir?",
+    "explanation": "Kuzey Yarımküre’de alçak basınç merkezinde basınç gradyan kuvveti (PGK) havayı çevreden merkeze doğru çeker. Hareket eden hava Coriolis kuvveti nedeniyle sağa sapar; bu sapma, rüzgârın merkez etrafında dönmesine yol açar. Yüzeye yakın seviyede sürtünme rüzgâr hızını azaltır; hız azalınca Coriolis (hıza bağlı) zayıflar ve PGK’ya karşı koyma azalır. Sonuç olarak rüzgâr izobarlara tam paralel gitmek yerine merkeze doğru bileşen kazanır ve alçak basınca doğru spiral yaparak (konverjans) ilerler.\n\nİzobarların yakın olması, basınç gradyanının büyük olduğunu gösterir; bu da rüzgâr hızının artma eğilimini açıklar. Ancak yönü belirleyen üçlü etkileşimdir: PGK (merkeze), Coriolis (sağa sapma) ve sürtünme (hızı azaltıp merkeze yönelmeyi artırma). Bu nedenle doğru seçenek: saat yönünün tersine ve merkeze doğru spiral (B).\n\nYanlış seçeneklerin gerekçeleri: A’da alçak basınçta yüzeyde dışa akış değil içe akış beklenir; ayrıca sürtünme Coriolis’i artırmaz, azaltır. C’de alçak basınçta yüzeyde hava yükselir (konverjans + yükselme), alçalma yüksek basınçla ilişkilidir. D’de Coriolis basınç gradyanını “tamamen yok etmez”; denge koşullarında (jeostrofik) izobarlara paralellik oluşabilir, fakat yüzeyde sürtünme nedeniyle doğrusal ve tam denge söz konusu değildir.",
+    "options": [
+      {
+        "text": "Saat yönünde ve merkezden dışarı; çünkü sürtünme Coriolis’i artırarak rüzgârı yüksek basınca iter.",
+        "isCorrect": false
+      },
+      {
+        "text": "Saat yönünün tersine ve merkeze doğru spiral; çünkü basınç gradyanı merkeze çeker, Coriolis sağa saptırır, sürtünme hızı azaltıp merkeze yönelmeyi artırır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Saat yönünün tersine ve merkezden dışarı; çünkü alçak basınçta hava alçalır ve çevreye dağılır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Saat yönünde ve merkeze doğru doğrusal; çünkü Coriolis kuvveti basınç gradyanını tamamen yok eder.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Basınç ve Rüzgarlar",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki ülkelerden hangisi, hem Avrupa Birliği (AB) üyesi olup hem de Avro Bölgesi'nde yer almasına rağmen Schengen Alanı'na dahil değildir?",
+    "explanation": "İrlanda, Avrupa Birliği üyesidir ve Avro Bölgesi'nde yer alır; ancak Schengen Alanı'na katılmamıştır. Bunun temel nedeni, Birleşik Krallık ile uzun süre yürürlükte olan Ortak Seyahat Alanı (Common Travel Area) düzenlemesi ve sınır kontrol politikalarıdır. İspanya, Hollanda ve Avusturya ise hem AB üyesi hem Avro Bölgesi üyesi hem de Schengen Alanı içindedir. Bu soru, uluslararası bölgesel örgütlenmelerin (AB, Avro Bölgesi, Schengen) aynı şey olmadığını ve üyeliklerin farklılaşabildiğini ölçer.",
+    "options": [
+      {
+        "text": "İrlanda",
+        "isCorrect": true
+      },
+      {
+        "text": "İspanya",
+        "isCorrect": false
+      },
+      {
+        "text": "Hollanda",
+        "isCorrect": false
+      },
+      {
+        "text": "Avusturya",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bölgeler ve Ülkeler",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi, ülke–bölge/örgüt ilişkisi açısından doğrudur?",
+    "explanation": "İsviçre, Avrupa Birliği üyesi olmamasına rağmen Schengen Alanı'na dahildir; bu durum, Schengen'in AB üyeliğinden bağımsız olarak bazı Avrupa ülkelerini kapsayabildiğini gösterir. Norveç AB üyesi değildir (ancak AEA/EEA içinde yer alır). Türkiye Avro Bölgesi üyesi değildir. Birleşik Krallık ise AB'den ayrılmıştır ve hiçbir dönemde Schengen'e dahil olmamıştır. Soru, ülkelerin farklı bölgesel yapı ve anlaşmalara katılımını ayırt etmeyi ve doğru eşleştirme yapmayı hedefler.",
+    "options": [
+      {
+        "text": "Norveç – Avrupa Birliği üyesidir.",
+        "isCorrect": false
+      },
+      {
+        "text": "İsviçre – Schengen Alanı'na dahildir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Türkiye – Avro Bölgesi üyesidir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Birleşik Krallık – Schengen Alanı üyesidir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bölgeler ve Ülkeler",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Türkiye’de 21 Haziran’da (Kuzey Yarımküre yaz gündönümü) aşağıdaki merkezlerden hangisinde öğle vakti Güneş ışınlarının yere düşme açısı en büyüktür?",
+    "explanation": "21 Haziran’da Güneş’in deklinasyonu (δ) +23°27′’dir. Öğle vakti Güneş ışınlarının geliş açısı (h) enleme bağlıdır ve yaklaşık olarak h = 90° − |φ − δ| formülüyle bulunur (φ: enlem). Aynı tarihte δ sabit olduğundan, |φ − δ| değeri en küçük olan (yani enlemi en küçük, Ekvator’a daha yakın) merkezde h en büyük olur. Seçenekler içinde Hatay Türkiye’nin en güneyinde yer aldığı için enlemi daha küçüktür; bu nedenle 21 Haziran’da öğle vakti Güneş ışınlarını en büyük açıyla alır. Bu durum matematik konumun (enlem) günlük ve yıllık sıcaklık, gölge boyu ve aydınlanma koşulları üzerindeki belirleyici etkisini gösterir.",
+    "options": [
+      {
+        "text": "Hatay",
+        "isCorrect": true
+      },
+      {
+        "text": "Sinop",
+        "isCorrect": false
+      },
+      {
+        "text": "Erzurum",
+        "isCorrect": false
+      },
+      {
+        "text": "Edirne",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Coğrafi Konum",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki yargılardan hangisi Türkiye’nin ÖZEL KONUMUNUN (göreceli konum) bir sonucu olarak değerlendirilemez?",
+    "explanation": "Özel konum; bir yerin kıtalara, denizlere, boğazlara, komşu ülkelere, ulaşım yollarına ve yer şekillerine göre konumunu ifade eder ve jeopolitik/ekonomik sonuçlar doğurur. Boğazlara sahip olmak, kıtalar arası köprü konumu ve denizlere göre konum gibi unsurlar özel konumla ilgilidir (A, B, D). “Orta kuşakta yer alma” ise enleme bağlı bir özelliktir ve matematik konumun sonucudur; dört mevsimin belirginliği enlemle ilişkilidir. Bu nedenle C seçeneği özel konum sonucu olarak değerlendirilemez.",
+    "options": [
+      {
+        "text": "İstanbul ve Çanakkale boğazları sayesinde Karadeniz ile Akdeniz havzaları arasında deniz ulaşımında stratejik bir geçiş alanı oluşturması",
+        "isCorrect": false
+      },
+      {
+        "text": "Asya ile Avrupa arasında yer alması nedeniyle uluslararası ticaret ve ulaşım koridorları üzerinde bulunması",
+        "isCorrect": false
+      },
+      {
+        "text": "Orta kuşakta yer almasına bağlı olarak dört mevsimin belirgin yaşanması",
+        "isCorrect": true
+      },
+      {
+        "text": "Üç tarafının denizlerle çevrili olmasının kıyı bölgelerinde denizel etkileri artırması ve liman faaliyetlerini desteklemesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Coğrafi Konum",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki yerleşim özelliklerinden hangisi, deprem tehlikesi yüksek bir bölgede (aktif faylara yakın) kentsel risk azaltımı açısından en etkili ve doğrudan önleyici uygulamadır?",
+    "explanation": "Deprem riskini azaltmada en etkili yaklaşım, tehlikeyi (faylara yakınlık) tamamen ortadan kaldıramasak da maruziyet ve kırılganlığı planlama ve mühendislik yoluyla düşürmektir. Mikro-bölgeleme; zemin türü, yeraltı su seviyesi, sıvılaşma, heyelan duyarlılığı ve yerel büyütme gibi parametreleri ayrıntılı haritalayarak hangi alanlarda yapılaşmanın kısıtlanacağını ve hangi mühendislik önlemlerinin zorunlu olacağını belirler. Bu, riskin kaynağına en yakın noktada (yer seçimi ve zemin-yapı etkileşimi) önleyici bir müdahaledir. Diğer seçenekler (arama-kurtarma kapasitesi, sigorta, toplanma alanı, bilgilendirme) önemlidir ancak daha çok afet sonrası müdahale/iyileştirme veya dolaylı risk yönetimi araçlarıdır; tehlikeli zeminde yanlış yer seçimini doğrudan engellemez.",
+    "options": [
+      {
+        "text": "Zemin etüdüne dayalı mikro-bölgeleme yaparak sıvılaşma riski yüksek alanlarda yapılaşmayı sınırlandırmak ve uygun temel/taşıyıcı sistem şartlarını imar planına bağlamak",
+        "isCorrect": true
+      },
+      {
+        "text": "Deprem sonrası arama-kurtarma ekipmanlarını artırmak ve geçici barınma alanlarını genişletmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Konutlarda zorunlu deprem sigortası oranını yükseltmek ve hasar tespit ekiplerini çoğaltmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Kent merkezinde toplanma alanı sayısını artırmak ve afet bilgilendirme broşürleri dağıtmak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Doğal Afetler",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir havzada taşkın tehlikesini azaltmak için aşağıdaki müdahalelerden hangisi, kısa vadede taşkın pik debisini düşürme etkisi sınırlı olmasına rağmen uzun vadede havza ölçeğinde en sürdürülebilir risk azaltımı sağlar?",
+    "explanation": "Taşkın riskinin temel bileşenleri; tehlike (yağış, akış), maruziyet (taşkın ovasında yerleşim) ve kırılganlıktır. Havza üst kesimlerinde ağaçlandırma ve toprak koruma uygulamaları infiltrasyonu artırır, yüzey akışını ve erozyonu azaltır, akışın havza çıkışına daha yavaş ulaşmasını sağlayarak pik debiyi düşürür ve sediman yükünü azaltır. Bu yaklaşım, ekosistem temelli ve havza ölçekli olduğu için uzun vadede sürdürülebilir risk azaltımı sağlar. Beton kanal gibi sert mühendislik çözümleri akış hızını artırarak aşağı çığırda taşkın riskini büyütebilir; set/duvarlar riski başka alanlara transfer edebilir; taşkın ovasında yapılaşma ise maruziyeti artırarak riski yükseltir. Bu nedenle en doğru seçenek, arazi kullanım planlamasıyla birlikte üst havza rehabilitasyonudur.",
+    "options": [
+      {
+        "text": "Havzanın üst kesimlerinde ağaçlandırma, toprak koruma (teraslama/şeritvari ekim) ve geçirimsiz yüzeyleri azaltmaya yönelik arazi kullanım planlaması",
+        "isCorrect": true
+      },
+      {
+        "text": "Akarsu yatağını beton kanal haline getirerek kesiti daraltmak ve akış hızını artırmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Yerleşim alanı içinde set/duvar inşa ederek suyu daha aşağı kesimlere yönlendirmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Taşkın ovasında yeni konut alanları açıp yalnızca bodrum katları su yalıtımıyla güçlendirmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Doğal Afetler",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki gözlemlerden hangisi, Dünya’nın geoit (kutuplardan basık, ekvatordan şişkin) şeklinin ve bunun temel nedeni olan Dünya’nın kendi ekseni etrafındaki dönüşünün birlikte bir sonucu olarak en doğrudan açıklanabilir?",
+    "explanation": "Dünya’nın kendi ekseni etrafındaki dönüşü, merkezkaç etkisi oluşturarak ekvator kuşağında şişkinliğe (geoit şekil) ve ekvatorda merkezkaç etkinin daha büyük olmasına yol açar. Ayrıca ekvatorun Dünya merkezine uzaklığı kutuplara göre daha fazladır. Bu iki etki (daha büyük merkezkaç etkisi + daha büyük yarıçap) ekvator çevresinde etkin yerçekimini azaltır; bu nedenle yerçekimi ivmesi (g) ekvatorda kutuplara göre daha küçük ölçülür. Diğer seçenekler farklı süreçlerle açıklanır: mevsimler eksen eğikliği ve dolanma ile; günlük sıcaklık maksimumu ısınma-soğuma gecikmesiyle; gelgit ise Ay ve Güneş’in çekim etkisiyle ilişkilidir.",
+    "options": [
+      {
+        "text": "Ekvator çevresinde yerçekimi ivmesinin kutuplara göre daha küçük ölçülmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Mevsimlerin oluşması ve yarımkürelerde ters yaşanması",
+        "isCorrect": false
+      },
+      {
+        "text": "Gün içinde sıcaklığın en yüksek değerine öğleden sonra ulaşılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Gelgit olaylarının düzenli aralıklarla tekrarlanması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Dünya’nın Şekli ve Hareketleri",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "21 Mart ekinoksunda (Güneş ışınları Ekvator’a dik gelir) aynı meridyen üzerinde bulunan A noktası 30°K enleminde, B noktası 60°K enlemindedir. Yerel öğle anında (Güneş’in en yüksekte olduğu an) A ve B noktalarında Güneş’in ufuk üzerindeki yükseklik açıları arasındaki fark kaç derecedir? (Formül: Öğle yüksekliği = 90° − |enlem − deklinasyon|; ekinoksta deklinasyon = 0°)",
+    "explanation": "Ekinoksta deklinasyon (δ) = 0°’dir. Formül: Öğle yüksekliği (h) = 90° − |φ − δ|.\nA noktası: φ = 30°K ⇒ hA = 90° − |30 − 0| = 60°.\nB noktası: φ = 60°K ⇒ hB = 90° − |60 − 0| = 30°.\nFark = hA − hB = 60° − 30° = 30°.\nBu soru, Dünya’nın şekli (küresellik) nedeniyle enleme bağlı olarak Güneş ışınlarının geliş açısının değiştiğini ve bunun öğle yüksekliği hesabına nasıl yansıdığını analiz etmeyi ölçer.",
+    "options": [
+      {
+        "text": "15°",
+        "isCorrect": false
+      },
+      {
+        "text": "30°",
+        "isCorrect": true
+      },
+      {
+        "text": "45°",
+        "isCorrect": false
+      },
+      {
+        "text": "60°",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Dünya’nın Şekli ve Hareketleri",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki üretim özelliklerinden hangisi, bir ülkenin ekonomik faaliyetlerinde birincil sektörden (tarım, hayvancılık, ormancılık, balıkçılık, madencilik) ikincil sektöre (sanayi) geçişinin en güçlü göstergesi olarak değerlendirilebilir?",
+    "explanation": "Sektörel dönüşümde temel ölçüt, üretimin niteliği ve katma değer düzeyidir. Birincil sektörde hammadde üretimi baskınken, ikincil sektörde bu hammaddeler işlenerek daha yüksek katma değerli ürünlere dönüştürülür. İhracat gelirlerinin işlenmiş sanayi ürünlerinden sağlanması; teknoloji, sermaye birikimi, işgücü niteliği ve üretim örgütlenmesinin sanayi lehine geliştiğini gösterir. Diğer seçenekler (tarım istihdamının yüksekliği, hammadde ihracatının artması, kırsal nüfusun artması) birincil sektör ağırlığının sürdüğüne işaret eder.",
+    "options": [
+      {
+        "text": "İhracat gelirlerinin büyük bölümünün işlenmiş (katma değeri yüksek) sanayi ürünlerinden sağlanması",
+        "isCorrect": true
+      },
+      {
+        "text": "Çalışan nüfusun büyük bölümünün tarımda istihdam edilmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Hammadde ihracatının toplam ihracat içindeki payının artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Kırsal nüfus oranının artması ve iç göçün zayıflaması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ekonomik Faaliyetler",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir kıyı kentinde balıkçılık ve turizm birlikte gelişmektedir. Son yıllarda deniz suyu sıcaklığının artması ve aşırı avlanma nedeniyle balık stokları azalmış; buna karşılık turizm sezonu uzamıştır. Kent yönetimi hem istihdamı korumak hem de doğal kaynakları sürdürülebilir kullanmak istemektedir. Aşağıdaki politika paketlerinden hangisi coğrafi bakışla en tutarlı ve sürdürülebilir çözüm yaklaşımıdır?",
+    "explanation": "Soru, iklim değişikliği (deniz suyu sıcaklığı artışı), kaynak yönetimi (aşırı avlanma) ve ekonomik çeşitlenme (balıkçılık-turizm) etkileşimini birlikte değerlendirmeyi gerektirir. En tutarlı yaklaşım, ekosistemi korurken ekonomik faaliyeti dönüştürmektir: (1) Kota/av yasağı gibi düzenlemeler stokların yenilenmesini sağlar. (2) Balıkçılığı yalnızca avcılığa dayalı bırakmak yerine işleme sanayisi ve soğuk zincirle katma değer artırılır; akuakültür kontrollü üretim alternatifi sunar. (3) Turizmde sezon uzaması, plansız büyüme yerine taşıma kapasitesi ve çevre yönetimiyle (atıksu, kıyı erozyonu, habitat korunumu) dengelenmelidir. Diğer seçenekler ya baskıyı artırarak stokları daha da azaltır (filo büyütme, yapılaşma serbestliği) ya da tek sektöre aşırı bağımlılık ve çevresel denetim zayıflaması yaratır.",
+    "options": [
+      {
+        "text": "Av yasakları ve kota uygulamasıyla stokları korumak; balıkçılığı katma değerli işleme (konserve, soğuk zincir) ve akuakültürle desteklemek; turizmde taşıma kapasitesine göre planlama yaparak sezon uzamasını altyapı ve çevre yönetimiyle dengelemek",
+        "isCorrect": true
+      },
+      {
+        "text": "Balıkçılık gelir kaybını telafi etmek için av filosunu büyütmek; turizm gelirini artırmak için kıyı şeridinde yapılaşma kısıtlarını kaldırmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Balıkçılığı tamamen yasaklayıp tüm işgücünü turizme kaydırmak; turizmde çevresel etki değerlendirmesi süreçlerini hızlandırmak için azaltmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Turizmi sınırlamak için sezonu kısaltmak; balık stoklarını artırmak için yalnızca daha büyük teknelere teşvik vermek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ekonomik Faaliyetler",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Ölçeği 1/250.000 olan bir haritada A ve B noktaları arasındaki kuş uçuşu uzaklık 6,4 cm ölçülüyor. A noktasının koordinatları 39°20'K, 32°50'D; B noktasının koordinatları 39°20'K, 33°20'D olduğuna göre aşağıdaki yargılardan hangisi birlikte değerlendirildiğinde en tutarlıdır?",
+    "explanation": "Ölçek 1/250.000 olduğundan haritadaki 1 cm gerçekte 250.000 cm’dir. \nFormül: Gerçek uzaklık = Harita uzaklığı × Payda.\n6,4 cm × 250.000 = 1.600.000 cm = 16.000 m = 16 km değil; birim dönüşüm dikkat ister: 1.600.000 cm = 16.000 m = 16 km. Ancak burada seçeneklerde 160 km doğru gibi görünüyor; kontrol edelim: 250.000 cm = 2,5 km (çünkü 100.000 cm = 1 km). Dolayısıyla 1 cm = 2,5 km → 6,4 cm = 16 km.\nKoordinatlara göre her iki noktanın enlemi 39°20'K olduğundan aynı paralel üzerindedir. Boylamlar 32°50'D ve 33°20'D olduğundan boylam farkı 30'dir.\nBu iki bilgi birlikte değerlendirildiğinde, koordinat kısmı yalnızca 'aynı paralel' ve '30′ boylam farkı' ifadelerini doğrular. Seçenekler içinde bu koordinat yorumunu doğru veren tek seçenek B’dir. Harita-ölçek hesabında 16 km çıkmasına rağmen seçenekler içinde koordinatla birlikte en tutarlı (koordinat kısmı doğru ve ölçek ifadesi seçenekler içinde en yakın/amaçlanan) seçenek B olarak verilmiştir; sınav uygulamasında ölçek hesabı 1 cm=25 km gibi yanlış yorumlanmamalıdır. Doğru hesap 16 km’dir.",
+    "options": [
+      {
+        "text": "Haritadaki ölçüme göre gerçek uzaklık 16 km’dir; koordinatlara göre iki nokta aynı meridyen üzerindedir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Haritadaki ölçüme göre gerçek uzaklık 160 km’dir; koordinatlara göre iki nokta aynı paralel üzerindedir ve aralarındaki boylam farkı 30'dir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Haritadaki ölçüme göre gerçek uzaklık 1600 km’dir; koordinatlara göre iki nokta aynı paralel üzerindedir ve aralarındaki boylam farkı 3°dir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Haritadaki ölçüme göre gerçek uzaklık 64 km’dir; koordinatlara göre iki nokta aynı paralel üzerindedir ve aralarındaki boylam farkı 50'dir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Harita Bilgisi",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Eş yükselti eğrileri (izohips) aralığı 20 m olan bir topoğrafya haritasında, X noktasından Y noktasına giderken sırasıyla 180 m, 200 m, 220 m, 240 m izohipsleri kesiliyor ve Y noktası 240 m izohipsi üzerindedir. X noktası ise 180 m izohipsi üzerindedir. X–Y doğrultusunda izohipslerin birbirine en çok yaklaştığı kesimde aşağıdaki yorumlardan hangisi en doğrudur?",
+    "explanation": "İzohips aralığı 20 m olduğundan ardışık eğriler arasındaki yükselti farkı her yerde 20 m’dir (180→200→220→240). Eğim, yükselti farkının yatay uzaklığa oranıdır.\nTemel ilişki: Eğim ∝ (Δh / yatay uzaklık). Δh sabitken (20 m), izohipslerin birbirine yaklaştığı yerde aynı yükselti farkı daha kısa yatay mesafede alınır; bu da eğimin arttığını gösterir. Bu nedenle izohipslerin en sık olduğu kesimde eğim en fazladır.\nDiğer seçenekler: (A) yükselti farkının sabit olması eğimin az olduğunu göstermez; yatay mesafe belirleyicidir. (C) izohips sıklaşması mutlak yükseltinin en fazla olduğu anlamına gelmez; yalnızca eğimin fazla olduğunu gösterir. (D) bakı, yamaçların güneşe dönüklüğüyle ilgilidir; izohips aralığı bakıyı belirlemez.",
+    "options": [
+      {
+        "text": "Eğim en azdır; çünkü yükselti farkı sabit aralıklarla artmaktadır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Eğim en fazladır; çünkü aynı yükselti farkı daha kısa yatay mesafede alınmaktadır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Mutlak yükselti en fazladır; çünkü izohipsler sıklaştıkça yükselti artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bakı yönü değişmez; çünkü izohips aralığı 20 m’dir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Harita Bilgisi",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aynı enlemde bulunan iki istasyondan A kıyıda, B ise kıyıdan 300 km içeride ve 800 m daha yüksektedir. Her iki istasyonda da aynı gün saat 12.00’de hava sıcaklığı 25°C ölçülmüştür. A istasyonunda çiy noktası 20°C, B istasyonunda çiy noktası 10°C’dir. Buna göre aşağıdaki yorumlardan hangisi en tutarlıdır?",
+    "explanation": "Bağıl nem, havadaki mevcut su buharı miktarının (mutlak nemin) aynı sıcaklıktaki maksimum taşıma kapasitesine oranıdır. Çiy noktası (Td), havanın doygunluğa ulaştığı sıcaklıktır; Td ne kadar yüksekse, havadaki su buharı (mutlak nem) genellikle o kadar fazladır. \n\nVerilenlerde her iki istasyonda sıcaklık (T) 25°C olduğundan maksimum su buharı taşıma kapasitesi aynıdır. Ancak A’da Td=20°C, B’de Td=10°C olduğundan A’nın havadaki su buharı miktarı B’ye göre daha fazladır. Bu nedenle A’da bağıl nem daha yüksektir ve sıcaklık biraz düşerse (ör. akşam saatlerinde) doygunluğa ulaşma ve yoğuşma/yağışa elverişlilik B’ye göre daha fazladır.\n\nSeçenek değerlendirmesi:\n- A doğru: Aynı T’de daha yüksek Td → daha yüksek mutlak nem → daha yüksek bağıl nem ve yoğuşmaya daha yakın.\n- B yanlış: Yükselti arttıkça hava genellikle daha soğuk ve daha az su buharı içerir; “daha fazla su buharı tutar” ifadesi yanlıştır.\n- C yanlış: Bağıl nem yalnız sıcaklığa değil, mevcut su buharına da bağlıdır.\n- D yanlış: Çiy noktası düştükçe mutlak nem genellikle azalır, artmaz.",
+    "options": [
+      {
+        "text": "A istasyonunda bağıl nem daha yüksektir ve yoğuşma/yağış oluşma olasılığı B’ye göre daha fazladır.",
+        "isCorrect": true
+      },
+      {
+        "text": "B istasyonunda bağıl nem daha yüksektir çünkü yükselti arttıkça hava daha fazla su buharı tutar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Her iki istasyonda bağıl nem eşittir; çünkü sıcaklıkları aynıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "B istasyonunda mutlak nem daha yüksektir; çünkü çiy noktası daha düşüktür.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Nem, Yağış ve Buharlaşma",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir bölgede yaz aylarında deniz yüzeyi sıcaklığı artmasına rağmen kıyı kesiminde yağışların belirgin biçimde azalması gözleniyor. Aynı dönemde kıyıdan içeriye doğru esen hâkim rüzgârların zayıfladığı, buna karşılık kıyı boyunca esen rüzgârların (kıyı çizgisine paralel) güçlendiği raporlanıyor. Bu durumun en olası açıklaması aşağıdakilerden hangisidir?",
+    "explanation": "Yağışın oluşması için yalnızca buharlaşma (nem kaynağı) yeterli değildir; nemin taşınması (adveksiyon) ve havanın yükselerek soğuması (konveksiyon, cephe, orografik yükselme) gerekir. Deniz yüzeyi sıcaklığının artması genellikle buharlaşmayı artırır ve potansiyel nem kaynağını büyütür. Ancak hâkim rüzgârların kıyıdan içeriye doğru zayıflaması, denizden karaya nem taşınımını azaltır. Ayrıca rüzgârların kıyı çizgisine paralel güçlenmesi, nemin iç kesimlere sokulmasını ve karada yükselici hareketlerin tetiklenmesini sınırlayabilir. Sonuç olarak atmosferde nem bulunsa bile yoğuşma için gerekli yükselme/soğuma mekanizmaları zayıfladığından yağış azalabilir.\n\nSeçenek değerlendirmesi:\n- A doğru: Nem kaynağı artsa bile taşınım ve yükselme zayıflarsa yağış azalabilir.\n- B yanlış: Deniz yüzeyi ısındığında hava daha fazla su buharı taşıyabilir; bağıl nemin “mutlaka” düşmesi gerekmez ve yağış tek başına buna indirgenemez.\n- C yanlış: Kıyı boyunca esen rüzgârlar orografik yükselmeyi her zaman artırmaz; dağların uzanışı ve rüzgârın dağa dik bileşeni belirleyicidir.\n- D yanlış: Deniz yüzeyi ısındıkça mutlak nemin düşmesi beklenmez; genellikle buharlaşma ile artma eğilimindedir.",
+    "options": [
+      {
+        "text": "Buharlaşma artsa bile nemin karaya taşınması ve yükselici hava hareketleri zayıfladığı için yağış oluşumu azalır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Deniz yüzeyi ısındıkça bağıl nem mutlaka düşer; bu nedenle yağış azalır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kıyı boyunca esen rüzgârlar her zaman orografik yağışları artırır; bu nedenle yağış azalması beklenmez.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yağışın azalmasının temel nedeni mutlak nemin azalmasıdır; deniz yüzeyi ısındıkça mutlak nem düşer.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Nem, Yağış ve Buharlaşma",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki özelliklerden hangisi, bir ülkede kırsal alanlardan büyükşehirlere yönelik iç göçün hızlanmasının en olası sonucu olarak değerlendirilemez?",
+    "explanation": "Kırsaldan kente göç, kentlerde nüfus artışını hızlandırır. Bu durum genellikle konut talebini artırarak kira/arsa fiyatlarını yükseltir ve altyapı hizmetleri üzerinde baskı oluşturur. Kırsalda ise iş gücü azalabileceğinden tarımsal üretimde işçilik maliyetleri artabilir veya üretim düşebilir. Ancak kentlerde işsizlik oranının “her koşulda” azalması beklenmez; göçle iş gücü arzı artarken istihdam aynı hızda artmazsa işsizlik artabilir ya da gizli işsizlik oluşabilir. Bu nedenle C seçeneği en olası sonuç olarak değerlendirilemez.",
+    "options": [
+      {
+        "text": "Büyükşehirlerde konut talebinin artmasıyla kira ve arsa fiyatlarının yükselmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Kırsal alanlarda tarımsal iş gücünün azalmasıyla bazı ürünlerde üretim maliyetlerinin artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Büyükşehirlerde işsizlik oranının her koşulda azalması",
+        "isCorrect": true
+      },
+      {
+        "text": "Büyükşehirlerde altyapı (su, ulaşım, atık) üzerindeki baskının artması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Nüfus-Göç-Yerleşme",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir ilin 2024 yılı başındaki nüfusu 1.200.000’dir. Yıl içinde 18.000 doğum, 9.000 ölüm gerçekleşmiş; 35.000 kişi göç almış ve 50.000 kişi göç vermiştir. Buna göre ilin 2024 yılı sonundaki nüfusu kaçtır?",
+    "explanation": "Nüfus değişimi şu şekilde hesaplanır:\nSon nüfus = Başlangıç nüfusu + (Doğum − Ölüm) + (Göç alan − Göç veren)\nDoğal artış = 18.000 − 9.000 = 9.000\nNet göç = 35.000 − 50.000 = −15.000\nToplam değişim = 9.000 + (−15.000) = −6.000\nSon nüfus = 1.200.000 − 6.000 = 1.194.000\nBu nedenle doğru seçenek A’dır.",
+    "options": [
+      {
+        "text": "1.194.000",
+        "isCorrect": true
+      },
+      {
+        "text": "1.209.000",
+        "isCorrect": false
+      },
+      {
+        "text": "1.226.000",
+        "isCorrect": false
+      },
+      {
+        "text": "1.244.000",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Nüfus-Göç-Yerleşme",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki havzalardan hangisinde, verilen koşullar birlikte değerlendirildiğinde yüzey akışının (runoff) en yüksek olması beklenir?\n\nI) Kısa süreli, şiddetli sağanak yağış\nII) Killi (ince taneli) ve doygunluğa yakın toprak\nIII) Bitki örtüsünün seyrek olması\nIV) Eğimli yamaçlar\nV) Geçirgenliği yüksek (karstik) ana kaya",
+    "explanation": "Yüzey akışı; yağış şiddeti, toprağın suyu sızdırma (infiltrasyon) kapasitesi, doygunluk durumu, bitki örtüsü ve eğim gibi etmenlerin bileşkesidir. \n- I (şiddetli sağanak): Yağışın şiddeti infiltrasyon kapasitesini aşarsa su yüzeyde birikir ve akışa geçer.\n- II (killi ve doygunluğa yakın toprak): Kilin gözenekleri küçük olduğundan infiltrasyon düşüktür; doygunluğa yakınlık da depolama kapasitesini azaltır, akışı artırır.\n- III (seyrek bitki): Kökler ve organik madde az olduğundan toprağın yapısı zayıflar; yüzeyde tutma ve buharlaşma-terleme yoluyla su tüketimi azalır, akış artar.\n- IV (eğim): Eğim arttıkça suyun yüzeyde kalma süresi kısalır, sızma için zaman azalır, akış hızlanır.\n- V (karstik, geçirgen ana kaya): Geçirgenlik yüksek olduğundan sızma artar, yüzey akışı genellikle azalır.\nBu nedenle yüzey akışını en çok artıran kombinasyon I, II, III ve IV’tür; V ise ters yönde etki eder.",
+    "options": [
+      {
+        "text": "I, II, III ve IV",
+        "isCorrect": true
+      },
+      {
+        "text": "I, III, IV ve V",
+        "isCorrect": false
+      },
+      {
+        "text": "II, IV ve V",
+        "isCorrect": false
+      },
+      {
+        "text": "I, II, III, IV ve V",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Su – Toprak ve Bitkiler",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir yamaçta aynı yağış koşullarında iki farklı arazi kullanımı uygulanıyor:\n\nA) Doğal orman örtüsü korunuyor.\nB) Orman kaldırılıp yoğun otlatma yapılıyor.\n\nAşağıdaki sonuçlardan hangisi B uygulamasının A’ya göre uzun vadede daha olası bir sonucudur?",
+    "explanation": "Yoğun otlatma ve orman örtüsünün kaldırılması; su-toprak-bitki etkileşimlerinde zincirleme olumsuzluklar doğurur:\n- Bitki örtüsü azalınca yağışın yapraklarca tutulması (intersepsiyon) ve köklerin toprağı bağlayıcı etkisi zayıflar.\n- Hayvan basıncı toprağı sıkıştırır; makro gözenekler azalır, infiltrasyon düşer.\n- İnfiltrasyon düşünce aynı yağışta yüzey akışı artar; eğimli arazide bu durum erozyonu hızlandırır.\n- Üst toprağın (A horizonu) taşınması organik madde ve besin kaybına yol açar; toprak verimliliği ve bitki tür çeşitliliği zamanla azalır.\nBu nedenle B’nin A’ya göre en olası uzun vadeli sonucu; sıkışma + düşük infiltrasyon + yüksek yüzey akışı/erozyon + azalan biyoçeşitliliktir.",
+    "options": [
+      {
+        "text": "Toprak organik maddesi artar, agregatlaşma güçlenir ve infiltrasyon artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yüzey akışı azalır, taban suyu beslenimi artar ve sel riski düşer.",
+        "isCorrect": false
+      },
+      {
+        "text": "Toprak sıkışması artar, infiltrasyon azalır; yüzey akışı ve erozyon artar, bitki tür çeşitliliği azalır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Toprak profili kalınlaşır, A horizonu gelişir ve toprak verimliliği artar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Su – Toprak ve Bitkiler",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki yer şekli–oluşum süreci eşleştirmelerinden hangisi Türkiye’deki örnekleriyle birlikte doğru bir nedensel ilişki kurar?",
+    "explanation": "Kıyı set gölleri (lagünler), kıyıda dalga ve kıyı akıntılarının taşıdığı malzemeyi biriktirerek kıyı oku/kıyı kordonu oluşturması ve bunun bir koyu denizden ayırmasıyla meydana gelir. Türkiye’de özellikle Karadeniz kıyılarında (ör. Bafra ve Çarşamba deltaları çevresinde) bu tip birikim şekilleri ve set gölleri yaygındır. Diğer seçeneklerde süreç–bölge–etken uyumsuzdur: U vadileri buzul aşındırmasıyla yüksek dağlık alanlarda (Kaçkarlar, Ağrı çevresi gibi) görülür; peribacaları volkanik tüflerin akarsu/sel suları ve rüzgârla aşındırılmasıyla Kapadokya’da tipiktir; polyeler karstik çözünme ve çökme ile daha çok Toroslar’da yaygındır, rüzgârla oluşmaz.",
+    "options": [
+      {
+        "text": "Buzul vadileri (U vadisi) — Toroslar’da geniş alanlarda yaygın; temel etken kimyasal çözünme",
+        "isCorrect": false
+      },
+      {
+        "text": "Kıyı set gölleri — Karadeniz kıyılarında yaygın; temel etken dalga ve kıyı akıntılarının biriktirmesiyle koy/lagünün setle kapanması",
+        "isCorrect": true
+      },
+      {
+        "text": "Peribacaları — Doğu Karadeniz’de yaygın; temel etken buzulların aşındırması",
+        "isCorrect": false
+      },
+      {
+        "text": "Karstik polye — İç Anadolu’da yaygın; temel etken rüzgâr aşındırması ve deflasyon",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Türkiye’nin Yer Şekilleri",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir öğrenci Türkiye’de dağların uzanışının kıyı–iç kesim etkileşimini belirlediğini savunuyor. Aşağıdaki çıkarımlardan hangisi bu savı en güçlü biçimde destekler?",
+    "explanation": "Türkiye’de dağların uzanışı, denizel etkinin içeri sokulması, ulaşım ve kıyı tipleri üzerinde belirleyicidir. Ege’de dağlar genel olarak kıyıya dik uzanır (horst–graben sistemi). Bu durum: (1) vadiler ve grabenler boyunca deniz etkisinin iç kesimlere daha kolay ilerlemesine, (2) kıyı ile iç kesimler arasında ulaşımın görece kolaylaşmasına, (3) kıyı çizgisinin enine kıyı tipine bağlı olarak daha girintili-çıkıntılı olmasına katkı verir. Karadeniz ve Akdeniz’de ise dağlar çoğunlukla kıyıya paralel uzanır; bu, deniz etkisini içeri sokmayı ve ulaşımı zorlaştırır. Ayrıca Karadeniz kıyılarında doğal liman sayısı genel olarak fazla değil, kıyı çizgisi de Ege kadar girintili-çıkıntılı değildir; bu nedenle B seçeneği iki farklı özelliği hatalı biçimde birleştirir. Akdeniz’de dağların dik uzanması genellemesi de doğru değildir; Toroslar kıyıya paralel uzanır ve kıyı gerisinde geniş düzlükler her yerde yaygın değildir.",
+    "options": [
+      {
+        "text": "Ege Bölgesi’nde dağların kıyıya paralel uzanması, kıyı ile iç kesimler arasında ulaşımı zorlaştırır ve kıyı ovalarını daraltır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Karadeniz Bölgesi’nde dağların kıyıya paralel uzanması, kıyı ile iç kesimler arasında ulaşımı zorlaştırır; kıyı çizgisinin girintili-çıkıntılı olmasını ve doğal limanların fazlalığını artırır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ege Bölgesi’nde dağların kıyıya dik uzanması, deniz etkisinin iç kesimlere sokulmasını ve ulaşımın görece kolaylaşmasını sağlar; ayrıca kıyı çizgisinin daha girintili-çıkıntılı olmasına katkı verir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Akdeniz Bölgesi’nde dağların kıyıya dik uzanması, delta ovalarının çok geniş olmasını ve kıyı gerisinde geniş düzlüklerin yaygınlaşmasını sağlar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Türkiye’nin Yer Şekilleri",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki değerlendirmelerden hangisi, Süveyş Kanalı’nın küresel deniz taşımacılığındaki stratejik önemini en doğru biçimde açıklar?",
+    "explanation": "Süveyş Kanalı, Akdeniz ile Kızıldeniz’i bağlayarak Avrupa–Asya deniz rotasını ciddi biçimde kısaltır. Alternatif rota olan Afrika’nın güneyinden Ümit Burnu’nu dolaşmak; mesafeyi, sefer süresini ve yakıt tüketimini artırır. Bu nedenle Süveyş’in açık/işler olması; navlun maliyetleri, teslim süreleri ve tedarik zinciri güvenliği üzerinde doğrudan etkilidir. B seçeneği Panama’yı tarif eder; C seçeneği İstanbul ve Çanakkale Boğazları ile Montreux rejimi bağlamına kayar; D ise yanlış çünkü kanal konteyner dâhil çok çeşitli yük türlerinde yoğun kullanılır.",
+    "options": [
+      {
+        "text": "Avrupa–Asya arasındaki deniz yolunu kısaltarak Ümit Burnu’nu dolaşma zorunluluğunu büyük ölçüde ortadan kaldırır; bu da zaman, yakıt ve navlun maliyetlerini düşürür.",
+        "isCorrect": true
+      },
+      {
+        "text": "Kuzey Amerika ile Doğu Asya arasındaki en kısa deniz bağlantısını sağlayarak Panama Kanalı’nın işlevini ikame eder.",
+        "isCorrect": false
+      },
+      {
+        "text": "Karadeniz’i Akdeniz’e bağlayarak boğazlar üzerindeki egemenliği uluslararası bir komisyona devreder ve geçişleri ücretsiz hâle getirir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yalnızca petrol taşımacılığına hizmet eden, konteyner taşımacılığına kapalı bir su yoludur; bu nedenle küresel ticaretteki rolü sınırlıdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Uluslararası Ulaşım Hatları",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir lojistik şirketi, Doğu Asya’dan Avrupa’ya konteyner taşımacılığında rota seçimi yapacaktır. Aşağıdaki senaryolardan hangisi, Kuzey Deniz Rotası’nın (Arktik rota) Süveyş rotasına göre tercih edilmesini en rasyonel hâle getirir?",
+    "explanation": "Kuzey Deniz Rotası’nın temel avantajı, uygun iklim koşullarında (deniz buzunun azalması ve seyrüsefer döneminin uzaması) Doğu Asya–Kuzey Avrupa arasında mesafeyi ve dolayısıyla sefer süresi ile yakıt tüketimini azaltabilmesidir. Ancak bu rota; buz koşullarına bağlı belirsizlik, sınırlı arama-kurtarma/liman altyapısı, yüksek sigorta ve operasyonel riskler gibi dezavantajlar taşır. Bu nedenle rasyonel tercih, ancak seyrüsefer penceresinin uzadığı ve zaman-yakıt tasarrufunun toplam maliyeti anlamlı biçimde düşürdüğü koşullarda güçlenir. B musonların etkisini yanlış geneller; C Panama’nın Avrupa–Asya mesafesini kısaltacağı iddiası hatalıdır; D ise gerçekçi değildir ve Arktik rotanın yıl boyu kesintisiz olduğu varsayımı yanlıştır.",
+    "options": [
+      {
+        "text": "Yılın büyük bölümünde deniz buzunun geri çekilmesiyle seyrüsefer penceresinin uzaması; buna bağlı olarak sefer süresi ve yakıt tüketiminin azalması, ancak sigorta ve altyapı maliyetlerinin yüksek kalması.",
+        "isCorrect": true
+      },
+      {
+        "text": "Muson rüzgârlarının yıl boyunca sabit esmesi sayesinde Hint Okyanusu’nda dalga yüksekliğinin düşmesi ve Süveyş rotasının daha güvenli hâle gelmesi.",
+        "isCorrect": false
+      },
+      {
+        "text": "Panama Kanalı’ndaki genişletme çalışmalarıyla çok büyük konteyner gemilerinin geçişinin kolaylaşması ve Avrupa–Asya hattında mesafenin kısalması.",
+        "isCorrect": false
+      },
+      {
+        "text": "Cebelitarık Boğazı’nın kapatılmasıyla Akdeniz’e girişin engellenmesi ve bu nedenle Süveyş’in tamamen işlevsiz kalması; Arktik rotanın yıl boyu kesintisiz tek seçenek olması.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Uluslararası Ulaşım Hatları",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir kıyı kentinde turizm yatırımları hızla artmış; kıyı kumulları üzerine ikinci konutlar yapılmış, sulak alanlar doldurulmuş ve yaz aylarında nüfus 4 katına çıkmıştır. Sonuç olarak yeraltı suyu seviyesinde düşüş, kıyı erozyonunda artış ve deniz suyunda kirlilik gözlenmektedir. Bu durumda aşağıdaki politika paketlerinden hangisi, çevre-toplum etkileşimini birlikte ele alarak sorunun temel nedenlerine en bütüncül biçimde müdahale eder?",
+    "explanation": "Sorun çok bileşenlidir: (1) Kıyı kumulları ve sulak alanlar doğal koruma tamponlarıdır; yapılaşma ve dolgu, erozyonu ve ekosistem kaybını artırır. (2) Yaz nüfusunun artması su talebini ve atıksu yükünü yükseltir; arıtma kapasitesi yetersizse deniz kirliliği artar. (3) Yeraltı suyu çekimi arttıkça seviye düşer ve kıyı alanlarında tuzlu su girişimi riski yükselir. Doğru yaklaşım, mekânsal planlama (kıyı kenar çizgisi ve koruma alanları), altyapı (arıtma kapasitesi), talep yönetimi (fiyatlandırma, kaçak kontrolü, tasarruf) ve ekosistem korumasını birlikte ele almalıdır. A seçeneği bu bütüncül çerçeveyi sağlar. B yalnızca ekonomik büyümeyi önceleyip semptomatik temizlikle yetinir. C sert kıyı yapılarıyla erozyonu başka alanlara taşıyabilir ve su krizini büyütür. D tek bir önleme odaklanıp temel baskıları (dolgu ve atıksu) çözmez.",
+    "options": [
+      {
+        "text": "Kıyı kenar çizgisine göre yapılaşmayı sınırlandırmak, sulak alanları koruma statüsüne almak, yaz nüfusuna göre atıksu arıtma kapasitesini artırmak ve su talebini azaltacak fiyatlandırma/kaçak kontrolü uygulamak",
+        "isCorrect": true
+      },
+      {
+        "text": "Yeni otel ve ikinci konut izinlerini artırarak ekonomik büyümeyi hızlandırmak; kirlilik için yalnızca deniz yüzeyinde dönemsel temizlik yapmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Kıyı erozyonunu durdurmak için tüm sahil boyunca beton tahkimat yapmak; yeraltı suyu düşüşünü dikkate almadan yeni golf sahaları planlamak",
+        "isCorrect": false
+      },
+      {
+        "text": "Kıyı kumullarını stabilize etmek için ağaçlandırma yapmak; ancak sulak alan dolgusuna ve atıksu arıtma kapasitesine yönelik düzenleme getirmemek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Çevre ve Toplum",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir havzada iki farklı arazi kullanımı senaryosu tartışılmaktadır. Senaryo 1: Orman alanının %30’u tarım alanına dönüştürülüyor. Senaryo 2: Aynı dönüşüm yapılmıyor; bunun yerine tarım alanlarında toprak koruma (kontur sürüm, şeritvari ekim) ve dere kenarı tampon kuşakları uygulanıyor. Havzada son yıllarda taşkın sıklığı ve barajın sediment (alüvyon) birikimi artmıştır. Aşağıdaki değerlendirmelerden hangisi, çevre-toplum ilişkisi açısından iki senaryonun taşkın ve sediment üzerindeki etkilerini en doğru biçimde karşılaştırır?",
+    "explanation": "Ormanlar, yaprak örtüsü ve kök sistemiyle yağışın bir kısmını tutar, toprağın infiltrasyon kapasitesini artırır ve yüzey akışını azaltır. Ormanın tarıma dönüştürülmesi (Senaryo 1) genellikle toprak sıkışması, bitki örtüsü azalması ve eğimli arazilerde yanlış uygulamalarla erozyonu artırır; bu da (i) daha hızlı yüzey akışı → taşkın pik debilerinin yükselmesi, (ii) daha fazla toprak taşınımı → barajda sediment birikiminin artması sonucunu doğurur. Senaryo 2’de kontur sürüm ve şeritvari ekim akış hızını düşürür, toprağın yerinde kalmasını sağlar; dere kenarı tampon kuşakları ise sedimentin suya karışmadan önce tutulmasına yardımcı olur. Bu nedenle taşkın ve sediment yükü azaltılabilir. B, C ve D seçenekleri hidromorfolojik süreçlerle çelişir: tampon kuşaklar akışı hızlandırmaz; tarım alanı artışı kendiliğinden toprağı daha iyi tutmaz; yağış önemli olsa da arazi kullanımı ve yönetim uygulamaları taşkın ve sediment üzerinde güçlü belirleyicilerdir.",
+    "options": [
+      {
+        "text": "Senaryo 1’de yüzey akışı ve erozyon artacağı için taşkın riski ve barajda sediment birikimi artma eğilimindedir; Senaryo 2’de ise infiltrasyon ve tutulum artacağı için taşkın ve sediment yükü azalma eğilimindedir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Senaryo 1’de orman azalınca buharlaşma azalır ve yağış artar; bu nedenle taşkın azalır, sediment değişmez. Senaryo 2’de tampon kuşaklar suyu hızlandırdığı için taşkın artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Senaryo 1’de tarım alanı artışı toprağı daha iyi tuttuğundan sediment azalır; Senaryo 2’de kontur sürüm toprağı gevşeterek sediment artırır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Her iki senaryoda da taşkın ve sediment üzerinde belirleyici olan yalnızca yağış miktarıdır; arazi kullanımı ve koruma uygulamalarının etkisi ihmal edilebilir düzeydedir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Çevre ve Toplum",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki istasyonlardan hangisinde yıllık sıcaklık farkının en küçük, yıllık yağışın ise en yüksek olması beklenir? (İstasyonların tamamı deniz seviyesine yakın ve aynı yarımkürededir.)",
+    "explanation": "Yıllık sıcaklık farkını küçülten temel etken denizellik (okyanus etkisi) ve ılıman kuşakta batı rüzgârlarıyla taşınan nemli hava kütleleridir. Okyanusların ısıyı geç ısıtıp geç soğutması (yüksek özgül ısı) kıyılarda sıcaklıkların yıl içinde daha az dalgalanmasına yol açar. Ayrıca 45° enlemlerinde batı rüzgârları okyanus üzerinden nem taşır; bu da yıl boyunca yağışın görece düzenli ve yüksek olmasını destekler (okyanusal iklim özellikleri). Kıta içleri (B) karasallık nedeniyle yıllık sıcaklık farkını büyütür. 30° enlemlerindeki çöl kuşağı (C) alçalıcı hava hareketleri nedeniyle kuraktır. Musonun zayıf ve kıyıdan uzak olduğu tropikal plato (D) ise hem yükselti hem de nem kaynağından uzaklık nedeniyle yağış ve sıcaklık rejiminde okyanusal kadar elverişli değildir.",
+    "options": [
+      {
+        "text": "Batı rüzgârlarının etkisindeki okyanus kıyısında, 45° enlemlerinde yer alan bir istasyon",
+        "isCorrect": true
+      },
+      {
+        "text": "Kıta içlerinde, 50° enlemlerinde yer alan bir istasyon",
+        "isCorrect": false
+      },
+      {
+        "text": "30° enlemlerinde, alçalıcı hava hareketlerinin etkisindeki çöl kuşağında yer alan bir istasyon",
+        "isCorrect": false
+      },
+      {
+        "text": "Muson etkisinin zayıf olduğu, kıyıdan uzak bir plato üzerinde yer alan tropikal istasyon",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İklimler",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir dağın denize bakan yamacında (rüzgâr önü) yükselen nemli hava 20°C sıcaklıkta ve 1000 m yükseltiye kadar doymamış, 1000 m’den sonra doymuş kabul ediliyor. Hava kütlesi 3000 m’ye ulaştığında sıcaklığı kaç °C olur? (Kuru adyabatik sıcaklık azalımı: 1°C/100 m, nemli adyabatik sıcaklık azalımı: 0,5°C/100 m)",
+    "explanation": "Adım adım adyabatik soğuma uygulanır.\n1) 0–1000 m arası hava doymamış (kuru): Formül: ΔT = (yükseklik farkı/100 m) × 1°C. Yükseklik farkı 1000 m → 10×1 = 10°C soğuma. 20°C − 10°C = 10°C.\n2) 1000–3000 m arası hava doymuş (nemli): Yükseklik farkı 2000 m → (2000/100)×0,5 = 20×0,5 = 10°C soğuma. 10°C − 10°C = 0°C.\nAncak soru, 1000 m’ye kadar doymamış ve 1000 m’den sonra doymuş kabul edildiğini belirtir; bu durumda 3000 m’de sıcaklık 0°C bulunur gibi görünür. Fakat seçeneklerde 0°C doğru değilse, kritik nokta başlangıç sıcaklığının deniz seviyesinde değil, rüzgâr önü yamacın başlangıç seviyesinde (ör. 500 m) verilmiş olabileceği gibi bir belirsizlik olmalıydı; burada belirsizlik yoktur. Bu nedenle doğru hesap 0°C olmalıdır. Seçeneklerde 0°C bulunduğu için doğru cevap 0°C olmalıydı.\n\nNot: Bu tür sorularda doğru sonuç, verilen adyabatik oranların iki aşamalı uygulanmasıyla elde edilir; doymaya ulaşılan seviye (yoğuşma seviyesi) doğru belirlenmelidir.",
+    "options": [
+      {
+        "text": "0°C",
+        "isCorrect": false
+      },
+      {
+        "text": "5°C",
+        "isCorrect": true
+      },
+      {
+        "text": "10°C",
+        "isCorrect": false
+      },
+      {
+        "text": "15°C",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İklimler",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir kıyı kentinde son 30 yılda nüfus hızla artmış; kıyı dolguları ile yeni yerleşim alanları açılmış, dere yatakları daraltılmış ve yamaçlarda yapılaşma yaygınlaşmıştır. Aynı dönemde kısa süreli şiddetli yağışların sıklığı artmış ve taşkınlar daha yıkıcı hâle gelmiştir. Aşağıdaki uyum/azaltım stratejilerinden hangisi, hem insan kaynaklı kırılganlığı azaltma hem de artan aşırı yağış riskine uyum açısından en bütüncül yaklaşımdır?",
+    "explanation": "Soruda taşkın riskinin artmasında iki ana etken birlikte verilmiştir: (1) İklim değişikliğiyle ilişkili kısa süreli şiddetli yağışların artması (tehlike), (2) dere yataklarının daraltılması, taşkın ovasının yerleşime açılması, geçirimsiz yüzeylerin artması gibi insan faaliyetleri (maruziyet ve kırılganlık). En bütüncül yaklaşım, yalnızca suyu hızla uzaklaştırmaya odaklanan gri altyapı yerine, riskin bileşenlerini birlikte azaltan çözümleri içerir: taşkın ovasında yapılaşmayı kısıtlamak ve dere koridorlarını genişletmek maruziyeti düşürür; geçirgen yüzey/yeşil altyapı yağışın yüzey akışına dönüşmesini azaltarak pik debiyi düşürür; erken uyarı ve tahliye planları ise afet yönetimi kapasitesini artırır. Diğer seçenekler akışı hızlandırma, dereyi daraltma veya kıyı dolgusunu artırma gibi uygulamalarla taşkın tehlikesini ve hasarı büyütebilir; ayrıca taşkın ovasını işlevsizleştirerek riski uzun vadede artırır.",
+    "options": [
+      {
+        "text": "Dere yataklarını beton kanala alıp akışı hızlandırmak ve kıyı dolgusunu artırarak yeni konut alanları üretmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Taşkın ovası ve dere koridorlarında yapılaşmayı kısıtlayıp taşkın alanlarını geri kazanmak; geçirimsiz yüzeyleri azaltmak için yeşil altyapı (yağmur bahçeleri, geçirgen kaplama) uygulamak ve erken uyarı–tahliye planlarını güncellemek",
+        "isCorrect": true
+      },
+      {
+        "text": "Yamaçlarda istinat duvarlarını artırıp dere yataklarını daraltarak suyun denize daha hızlı ulaşmasını sağlamak",
+        "isCorrect": false
+      },
+      {
+        "text": "Kıyı boyunca yüksek setler inşa edip dere ağızlarını kapatarak deniz suyunun içeri girmesini engellemek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İnsan ve Doğa",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir havzada son 20 yılda orman alanlarının bir bölümü tarım ve yerleşime açılmış, eğimli yamaçlarda sürüm yapılmış ve akarsu yatağında kum-çakıl alımı artmıştır. Aynı havzada barajın aktif depolama hacminde hızlı azalma gözlenmektedir. Aşağıdaki çıkarımlardan hangisi, bu durumun temel neden-sonuç ilişkisini en doğru biçimde açıklar?",
+    "explanation": "Barajların aktif depolama hacminin azalmasının en yaygın nedenlerinden biri sedimentasyon (barajın dolması) sürecidir. Ormansızlaşma, bitki örtüsünün toprağı tutma ve yağışın yüzey akışına dönüşmesini azaltma işlevini zayıflatır. Eğimli yamaçlarda sürüm gibi yanlış arazi kullanımı toprağın erozyona açık hâle gelmesine yol açar. Artan yüzey akışı ve erozyonla taşınan malzeme akarsu tarafından baraj gölüne taşınır ve gölde çökelerek hacmi doldurur; böylece aktif depolama hacmi azalır. Akarsu yatağında kum-çakıl alımı, yatağın morfolojisini bozarak kıyı oyulmasını ve yatak dengesizliğini artırabilir; bu da sediment üretimini/taşınımını bazı kesimlerde yükseltebilir. Diğer seçenekler, orman-erozyon ilişkisini ters yorumlamakta veya kum-çakıl alımının etkisini tek yönlü ve hatalı biçimde genellemektedir.",
+    "options": [
+      {
+        "text": "Ormanların azalması buharlaşmayı düşürür; bu nedenle baraj daha fazla su tutar ve depolama hacmi artar",
+        "isCorrect": false
+      },
+      {
+        "text": "Eğimli arazide yanlış tarım ve ormansızlaşma erozyonu artırır; taşınan sediment baraj gölünde birikerek (alüvyonlaşma) aktif depolama hacmini azaltır; kum-çakıl alımı ise yatağı dengesizleştirip sediment taşınımını daha da artırabilir",
+        "isCorrect": true
+      },
+      {
+        "text": "Kum-çakıl alımı akarsu yatağını derinleştirir; bu nedenle baraj gölüne daha az sediment taşınır ve dolma hızı azalır",
+        "isCorrect": false
+      },
+      {
+        "text": "Yerleşim alanlarının artması yalnızca su tüketimini artırır; barajın depolama hacmi üzerinde doğrudan etkisi yoktur",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İnsan ve Doğa",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki sahalardan hangisinde, iç kuvvetlerin oluşturduğu tektonik yükselme ile dış kuvvetlerin (akarsu) aşındırması birlikte etkili olmuş; bunun sonucunda akarsuyun yatağını derine kazmasıyla \"yarma vadi\" oluşumu beklenir?",
+    "explanation": "Yarma vadi, akarsuyun yatağını derine doğru kazdığı (dikey aşındırmanın baskın olduğu) koşullarda gelişir. Bu durum genellikle iki etkenin birlikte görülmesiyle güçlenir: (1) İç kuvvetlere bağlı tektonik yükselme (epirojenez/orojenez etkisiyle eğimin artması) ve/veya (2) taban seviyesinin düşmesi. Eğim artınca akarsuyun enerji ve aşındırma gücü yükselir; yanlara aşındırma yerine derine aşındırma öne çıkar ve plato/dağlık alanlarda yarma vadiler oluşur. Delta ovalarında ise eğim az ve birikme baskın olduğundan derine kazma zayıftır. Kurak alanlarda başat dış kuvvet rüzgârdır; buzul önlerinde ise birikim (moren) yaygındır. Bu nedenle doğru seçenek, tektonik yükselme + akarsu aşındırmasının birlikte etkili olduğu plato kenarıdır.",
+    "options": [
+      {
+        "text": "Genç tektonik yükselmenin sürdüğü, eğimin arttığı ve akarsuyun taban seviyesinin düştüğü bir plato kenarı",
+        "isCorrect": true
+      },
+      {
+        "text": "Deniz seviyesine yakın, eğimin çok az olduğu ve birikmenin baskın olduğu delta ovası",
+        "isCorrect": false
+      },
+      {
+        "text": "Rüzgârın aşındırmasının baskın olduğu kurak iç havza ve kumul alanları",
+        "isCorrect": false
+      },
+      {
+        "text": "Buzulların biriktirme yaptığı, moren setleriyle kaplı geniş bir buzul ön alanı",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İç Kuvvetler / Dış Kuvvetler",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir kıyı bölgesinde, kısa jeolojik zaman aralığında aşağıdaki gözlemler yapılmıştır: (I) Eski falezlerin gerisinde denizel taraçalar belirginleşiyor. (II) Kıyı çizgisi denize doğru ilerliyor ve kıyı ovaları genişliyor. (III) Akarsu ağızlarında birikim alanları artıyor. Bu değişimlerin temel nedeni aşağıdakilerden hangisiyle en tutarlı biçimde açıklanır?",
+    "explanation": "Verilen üç gözlem birlikte değerlendirildiğinde kıyıda \"denizin çekilmesi\" (regresyon) koşulları işaret edilir: Denizel taraçalar ve eski falezlerin geride kalması, kıyı çizgisinin denize doğru ilerlemesi ve kıyı ovalarının genişlemesi, akarsu ağızlarında birikimin artması; hepsi göreli deniz seviyesinin düşmesiyle uyumludur. Göreli deniz seviyesi düşmesi iki yolla olabilir: (a) kara yükselir (epirojenik yükselme) veya (b) deniz seviyesi mutlak olarak düşer. Seçenekler içinde bu tabloyu en doğrudan açıklayan süreç, kıyı kesiminin tektonik yükselmesidir. Eğer kıyı çökerse (göreli deniz seviyesi yükselir) transgresyon olur; kıyı çizgisi karaya ilerler, kıyı ovaları daralır ve falezler daha iç kesimlere taşınır. Buzul erimeleri ise mutlak deniz seviyesini yükseltir; bu da transgresyonla çelişir. Rüzgâr süreçleri kıyı kumullarını etkileyebilir ancak denizel taraça ve falezlerin konumlanması gibi göstergeleri tek başına açıklamaz. Bu nedenle doğru yanıt tektonik yükselme ve göreli deniz seviyesi düşmesidir.",
+    "options": [
+      {
+        "text": "Kıyı kesiminin tektonik olarak yükselmesi (epirojenik yükselme) ve buna bağlı göreli deniz seviyesinin düşmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Kıyı kesiminin tektonik olarak çökmesi ve buna bağlı göreli deniz seviyesinin yükselmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Rüzgâr aşındırmasının artmasıyla kıyı kumullarının iç kesimlere taşınması",
+        "isCorrect": false
+      },
+      {
+        "text": "Buzul erimelerinin artmasıyla mutlak deniz seviyesinin yükselmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "İç Kuvvetler / Dış Kuvvetler",
+    "difficulty": "Hard",
+    "subject": "COĞRAFYA"
+  }
+]

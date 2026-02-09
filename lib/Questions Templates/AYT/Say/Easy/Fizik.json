@@ -1,0 +1,1136 @@
+[
+  {
+    "text": "Thomson atom modeline göre atomun yapısı aşağıdakilerden hangisiyle en iyi açıklanır?",
+    "explanation": "Thomson modeli, atomu \"üzümlü kek\" (plum pudding) benzetmesiyle açıklar: Atomun pozitif yükü tüm hacme yayılmış bir küre gibidir ve negatif yüklü elektronlar bu pozitif ortamın içine gömülü/düzensiz dağılmış durumdadır. Bu modelde çekirdek kavramı yoktur. \n- B seçeneği Bohr modelini anlatır.\n- C seçeneği Rutherford’un çekirdekli atom modelinin temel sonucudur.\n- D seçeneği Dalton’un atom modelidir.",
+    "options": [
+      {
+        "text": "Pozitif yüklü bir küre içinde dağılmış negatif yüklü elektronlar bulunur.",
+        "isCorrect": true
+      },
+      {
+        "text": "Elektronlar belirli enerji düzeylerinde çekirdek etrafında dairesel yörüngelerde dolanır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Atomun kütlesinin ve pozitif yükünün tamamı çok küçük bir çekirdekte toplanmıştır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Atom bölünemez, iç yapısı olmayan katı bir küredir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Atom Modelleri",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Rutherford’un altın yaprak deneyi sonucunda atomla ilgili aşağıdaki çıkarımlardan hangisine ulaşılmıştır?",
+    "explanation": "Rutherford’un altın yaprak deneyinde alfa taneciklerinin çok büyük bir kısmı yapraktan sapmadan geçmiştir; bu, atom hacminin büyük bölümünün boşluk olduğunu gösterir. Çok az taneciğin büyük açılarla sapması veya geri dönmesi ise pozitif yükün ve kütlenin çok küçük bir bölgede (çekirdekte) toplandığını kanıtlar. \n- B seçeneği Bohr modelinin (kuantalanmış yörüngeler/enerji düzeyleri) sonucudur.\n- C seçeneği Thomson modelidir.\n- D seçeneği Dalton modelidir.",
+    "options": [
+      {
+        "text": "Atomun büyük kısmı boşluktur ve pozitif yük ile kütlenin çoğu küçük bir çekirdekte toplanmıştır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Elektronlar çekirdek etrafında yalnızca belirli yarıçaplı kararlı yörüngelerde bulunur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Atom, pozitif yüklü bir küre olup elektronlar bu küre içinde homojen dağılmıştır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Atomlar birbirinin aynısı, bölünemez ve iç yapısız taneciklerdir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Atom Modelleri",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Hava direncinin ihmal edildiği bir ortamda, aynı noktadan aynı büyüklükte ilk hızla farklı açılarla yapılan eğik atışlarda menzil (yatayda alınan toplam yol) hangi atış açısında en büyük olur?",
+    "explanation": "Eğik atışta (hava direnci yok, atış ve düşüş aynı seviyede) menzil formülü:\nR = (v0^2 * sin(2θ)) / g\nBurada v0 ve g sabit olduğunda R’yi en büyük yapan ifade sin(2θ)’dir. sin(2θ) en büyük değerini 1 ile alır ve bu, 2θ = 90° olduğunda gerçekleşir. Dolayısıyla θ = 45° iken menzil maksimum olur. 90° ise dikey atıştır; yatay bileşen sıfır olduğundan menzil sıfırdır.",
+    "options": [
+      {
+        "text": "45°",
+        "isCorrect": true
+      },
+      {
+        "text": "30°",
+        "isCorrect": false
+      },
+      {
+        "text": "60°",
+        "isCorrect": false
+      },
+      {
+        "text": "90°",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Atışlar",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Hava direncinin ihmal edildiği bir ortamda, yerden yukarı doğru 20 m/s ilk hızla dikey atılan bir cismin çıkabileceği maksimum yükseklik kaç metredir? (g = 10 m/s²)",
+    "explanation": "Dikey atışta en üst noktada hız sıfır olur (v = 0). Kinematik bağıntı:\nv^2 = v0^2 - 2gh\nEn üstte v = 0 olduğundan:\n0 = (20)^2 - 2*(10)*h\n0 = 400 - 20h\nh = 400/20 = 20 m\nBu nedenle cismin maksimum yüksekliği 20 metredir.",
+    "options": [
+      {
+        "text": "10 m",
+        "isCorrect": false
+      },
+      {
+        "text": "20 m",
+        "isCorrect": true
+      },
+      {
+        "text": "30 m",
+        "isCorrect": false
+      },
+      {
+        "text": "40 m",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Atışlar",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Bir yay-sarkaç sisteminde kütle 0,50 kg ve yayın yay sabiti 200 N/m’dir. Sürtünme ihmal edildiğine göre sistemin basit harmonik hareket periyodu yaklaşık kaç saniyedir? (π ≈ 3,14)",
+    "explanation": "Yay-kütle sisteminde periyot formülü: T = 2π√(m/k).\nVerilenler: m = 0,50 kg, k = 200 N/m.\nÖnce kök içi: m/k = 0,50/200 = 0,0025.\n√0,0025 = 0,05.\nT = 2π·0,05 = 0,10π ≈ 0,10·3,14 = 0,314 s.\nYaklaşık 0,31 s bulunur. Periyot genliğe bağlı değildir; yalnızca m ve k’ya bağlıdır.",
+    "options": [
+      {
+        "text": "0,31 s",
+        "isCorrect": true
+      },
+      {
+        "text": "0,50 s",
+        "isCorrect": false
+      },
+      {
+        "text": "1,00 s",
+        "isCorrect": false
+      },
+      {
+        "text": "3,14 s",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Basit Harmonik Hareket",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Basit harmonik hareket yapan bir cismin uzanımı x(t) = A·cos(ωt) şeklindedir. Buna göre cismin ivmesi a(t) ile uzanımı x(t) arasındaki ilişki aşağıdakilerden hangisidir?",
+    "explanation": "Basit harmonik harekette uzanım x(t) = A·cos(ωt) ise hız v(t) = dx/dt = −Aω·sin(ωt) olur.\nİvme a(t) = dv/dt = d²x/dt² = −Aω²·cos(ωt).\nBurada A·cos(ωt) = x(t) olduğundan a(t) = −ω²x(t) elde edilir.\nEksi işareti, ivmenin her an denge konumuna doğru (uzanıma zıt yönde) olduğunu gösterir.",
+    "options": [
+      {
+        "text": "a = −ω²x",
+        "isCorrect": true
+      },
+      {
+        "text": "a = +ω²x",
+        "isCorrect": false
+      },
+      {
+        "text": "a = −ωx",
+        "isCorrect": false
+      },
+      {
+        "text": "a = −(1/ω²)x",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Basit Harmonik Hareket",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Sürtünmesiz bir sabit makarada 60 N ağırlığındaki bir yükü dengede tutmak için ipin serbest ucuna uygulanması gereken kuvvet kaç N’dur?",
+    "explanation": "Sabit makara kuvvetin yönünü değiştirir, büyüklüğünü değiştirmez. Sürtünmesiz ve ideal kabul edildiğinde mekanik avantaj (MA) = 1’dir. Bu nedenle uygulanan kuvvet yük ağırlığına eşittir.\nFormül: MA = Yük / Kuvvet. Sabit makarada MA = 1 olduğundan Kuvvet = Yük = 60 N.",
+    "options": [
+      {
+        "text": "60 N",
+        "isCorrect": true
+      },
+      {
+        "text": "30 N",
+        "isCorrect": false
+      },
+      {
+        "text": "120 N",
+        "isCorrect": false
+      },
+      {
+        "text": "15 N",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Basit Makineler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Sürtünmesiz bir eğik düzlemde, 100 N ağırlığındaki bir cisim 5 m uzunluğundaki eğik düzlem boyunca 1 m yüksekliğe çıkarılıyor. Cismi sabit hızla çekmek için gereken kuvvet kaç N’dur?",
+    "explanation": "İdeal (sürtünmesiz) eğik düzlemde işten kazanç olmaz: Kuvvet × yol = ağırlık × yükseklik.\nFormül: F × L = G × h\nVerilenler: G = 100 N, L = 5 m, h = 1 m\nF = (G × h) / L = (100 × 1) / 5 = 20 N.\nBu sonuç, eğik düzlemin kuvvetten kazanç sağladığını (daha küçük kuvvetle daha uzun yolda iş yapıldığını) gösterir.",
+    "options": [
+      {
+        "text": "20 N",
+        "isCorrect": true
+      },
+      {
+        "text": "50 N",
+        "isCorrect": false
+      },
+      {
+        "text": "100 N",
+        "isCorrect": false
+      },
+      {
+        "text": "500 N",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Basit Makineler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Büyük Patlama (Big Bang) kuramına göre evrenin erken dönemine ilişkin aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "Büyük Patlama kuramına göre evren, çok sıcak ve çok yoğun bir başlangıç durumundan itibaren genişlemiştir. Genişleme ile birlikte evrenin ortalama sıcaklığı düşer (soğuma) ve madde/enerji yoğunluğu azalır. Ayrıca Büyük Patlama, uzayın içinde bir noktada gerçekleşen sıradan bir patlama gibi değil; uzayın kendisinin genişlemesi olarak anlaşılır. Bu nedenle doğru ifade, evrenin başlangıçta sıcak-yoğun olup zamanla genişleyip soğuduğudur.",
+    "options": [
+      {
+        "text": "Evren başlangıçta çok sıcak ve çok yoğundu; zamanla genişleyip soğudu.",
+        "isCorrect": true
+      },
+      {
+        "text": "Evren başlangıçtan beri aynı sıcaklıkta ve aynı yoğunluktadır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Evren genişledikçe sıcaklığı artar ve yoğunluğu artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Büyük Patlama, uzayın içinde gerçekleşen tek bir noktadaki klasik bir patlamadır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Büyük Patlama ve Radyoaktivite",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Radyoaktif bozunma ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "Yarı ömür (T1/2), radyoaktif bir örnekte başlangıçtaki radyoaktif çekirdeklerin yarısının bozunması için geçen zamandır. Temel düzeyde, yarı ömür bir izotopun karakteristik özelliğidir ve günlük koşullarda (sıcaklık, basınç gibi) belirgin biçimde değişmez. Ayrıca yarı ömür, örneğin miktarına bağlı değildir; çok ya da az örnek için aynı izotopun yarı ömrü aynıdır. Bozunma üstel olarak devam ettiğinden kütle teorik olarak “tamamen sıfır” olmaz; zamanla azalır. İlişki örneği: N(t) = N0 * (1/2)^(t/T1/2).",
+    "options": [
+      {
+        "text": "Yarı ömür, bir radyoaktif örnekteki çekirdeklerin yarısının bozunması için geçen süredir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Yarı ömür, sıcaklık arttıkça belirgin şekilde artan bir süredir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yarı ömür, örnekteki çekirdek sayısı arttıkça otomatik olarak kısalan bir süredir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yarı ömür, radyoaktif maddenin kütlesinin her zaman tamamen sıfıra inmesi için geçen süredir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Büyük Patlama ve Radyoaktivite",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Bir elektromanyetik dalganın boşluktaki hızı yaklaşık kaçtır?",
+    "explanation": "Elektromanyetik dalgalar (ışık, radyo dalgaları vb.) boşlukta ışık hızıyla yayılır. Bu hızın değeri yaklaşık c = 3,0 × 10^8 m/s’tir. Diğer seçenekler ışık hızının mertebesinden belirgin şekilde farklıdır.",
+    "options": [
+      {
+        "text": "3,0 × 10^8 m/s",
+        "isCorrect": true
+      },
+      {
+        "text": "3,0 × 10^6 m/s",
+        "isCorrect": false
+      },
+      {
+        "text": "1,5 × 10^8 m/s",
+        "isCorrect": false
+      },
+      {
+        "text": "3,0 × 10^5 m/s",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dalga Mekaniği ve Elektromanyetik Dalgalar",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Bir elektromanyetik dalganın frekansı 6,0 × 10^14 Hz ise boşluktaki dalga boyu yaklaşık kaç metredir? (c = 3,0 × 10^8 m/s)",
+    "explanation": "Elektromanyetik dalgalar için boşlukta ilişki: c = λ·f. Buradan λ = c / f.\nλ = (3,0 × 10^8) / (6,0 × 10^14) = (3,0/6,0) × 10^(8-14) = 0,5 × 10^-6 = 5,0 × 10^-7 m.\nBu değer görünür ışık dalga boyu mertebesiyle de uyumludur.",
+    "options": [
+      {
+        "text": "5,0 × 10^-7 m",
+        "isCorrect": true
+      },
+      {
+        "text": "2,0 × 10^-6 m",
+        "isCorrect": false
+      },
+      {
+        "text": "5,0 × 10^7 m",
+        "isCorrect": false
+      },
+      {
+        "text": "2,0 × 10^6 m",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dalga Mekaniği ve Elektromanyetik Dalgalar",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Bir noktadaki elektrik alanın yönü aşağıdakilerden hangisiyle tanımlanır?",
+    "explanation": "Elektrik alan, bir noktada birim pozitif deneme yüküne etki eden kuvvet olarak tanımlanır: E = F/q. Bu nedenle elektrik alanın yönü, o noktaya konulan pozitif deneme yüküne etki eden kuvvetin yönüdür. Negatif deneme yükü kullanılırsa kuvvet yönü ters olur; bu yüzden elektrik alan yönünü tanımlamak için pozitif deneme yükü esas alınır. Ayrıca elektrik alan, potansiyelin azaldığı yöne doğrudur (yüksek potansiyelden düşük potansiyele).",
+    "options": [
+      {
+        "text": "O noktaya konulan pozitif deneme yüküne etki eden elektriksel kuvvetin yönü",
+        "isCorrect": true
+      },
+      {
+        "text": "O noktaya konulan negatif deneme yüküne etki eden elektriksel kuvvetin yönü",
+        "isCorrect": false
+      },
+      {
+        "text": "Elektrik potansiyelinin en büyük olduğu yöne doğru",
+        "isCorrect": false
+      },
+      {
+        "text": "Elektrik alan çizgilerinin her zaman dairesel olduğu yön",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Elektrik Alan ve Potansiyel",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Bir noktasal yükün oluşturduğu elektrik potansiyeli V = k·q/r bağıntısıyla veriliyor. q = +2 μC olan bir noktasal yükten r = 0,50 m uzaklıktaki bir noktadaki potansiyel yaklaşık kaç volttur? (k = 9×10^9 N·m²/C²)",
+    "explanation": "Noktasal yükün potansiyeli: V = k·q/r.\nq = 2 μC = 2×10^-6 C, r = 0,50 m.\nV = (9×10^9)·(2×10^-6) / 0,50 = (18×10^3) / 0,50 = 36×10^3 = 3,6×10^4 V.\nYük pozitif olduğu için potansiyel de pozitiftir.",
+    "options": [
+      {
+        "text": "3,6×10^4 V",
+        "isCorrect": true
+      },
+      {
+        "text": "9,0×10^3 V",
+        "isCorrect": false
+      },
+      {
+        "text": "1,8×10^4 V",
+        "isCorrect": false
+      },
+      {
+        "text": "7,2×10^4 V",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Elektrik Alan ve Potansiyel",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Bir araç 5 saniyede 100 metre yol alıyor. Aracın ortalama hızı kaç m/s'dir?",
+    "explanation": "Ortalama hız, alınan yolun geçen zamana oranıdır.\nFormül: v_ort = x / t\nVerilenler: x = 100 m, t = 5 s\nHesap: v_ort = 100 / 5 = 20 m/s\nBu nedenle doğru cevap 20 m/s'dir.",
+    "options": [
+      {
+        "text": "20",
+        "isCorrect": true
+      },
+      {
+        "text": "5",
+        "isCorrect": false
+      },
+      {
+        "text": "50",
+        "isCorrect": false
+      },
+      {
+        "text": "500",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Hareket",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi vektörel bir büyüklüktür?",
+    "explanation": "Vektörel büyüklükler hem büyüklük hem yön bilgisi içerir. Yer değiştirme, başlangıç konumundan bitiş konumuna doğru yönlü bir büyüklüktür ve yönü vardır. Sürat, alınan yol ve zaman ise yalnızca büyüklük ifade eden skaler büyüklüklerdir.",
+    "options": [
+      {
+        "text": "Sürat",
+        "isCorrect": false
+      },
+      {
+        "text": "Yer değiştirme",
+        "isCorrect": true
+      },
+      {
+        "text": "Alınan yol",
+        "isCorrect": false
+      },
+      {
+        "text": "Zaman",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Hareket",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Bir kapı menteşe ekseni etrafında dönmektedir. Kapının kolu menteşeden 0,80 m uzaklıktadır. Kapıyı açmak için kola, kapı düzlemine dik olacak şekilde 25 N büyüklüğünde bir kuvvet uygulanıyor. Menteşe eksenine göre oluşan tork kaç N·m’dir?",
+    "explanation": "Tork (moment) büyüklüğü, kuvvetin dönme eksenine olan dik uzaklığı ile kuvvetin çarpımına eşittir.\nFormül: τ = r · F · sin(θ)\nBurada kuvvet kapı düzlemine (ve dolayısıyla r koluna) dik uygulandığı için θ = 90° ve sin(90°)=1 alınır.\nτ = 0,80 m · 25 N · 1 = 20 N·m.\nBu nedenle doğru cevap 20 N·m’dir.",
+    "options": [
+      {
+        "text": "20 N·m",
+        "isCorrect": true
+      },
+      {
+        "text": "31,25 N·m",
+        "isCorrect": false
+      },
+      {
+        "text": "2,5 N·m",
+        "isCorrect": false
+      },
+      {
+        "text": "0,032 N·m",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kuvvet, Tork ve Denge",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Ağırlığı ihmal edilen bir kaldıraçta destek noktası (dayanak) ortadadır. Dayanağın solunda 0,40 m uzaklıkta 30 N’luk bir yük asılıdır. Kaldıraç dengede kalacaksa dayanağın sağında 0,60 m uzaklıkta uygulanması gereken kuvvet kaç N olmalıdır?",
+    "explanation": "Denge şartı: Dayanak noktasına göre saat yönü ve saat yönünün tersindeki torkların büyüklükleri eşit olmalıdır.\nFormül: F1·d1 = F2·d2\nSol tarafta: F1 = 30 N, d1 = 0,40 m\nSağ tarafta: F2 = ?, d2 = 0,60 m\n30 · 0,40 = F2 · 0,60\n12 = 0,60·F2\nF2 = 12 / 0,60 = 20 N\nBu nedenle denge için sağ tarafta 20 N uygulanmalıdır.",
+    "options": [
+      {
+        "text": "20 N",
+        "isCorrect": true
+      },
+      {
+        "text": "45 N",
+        "isCorrect": false
+      },
+      {
+        "text": "30 N",
+        "isCorrect": false
+      },
+      {
+        "text": "12 N",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kuvvet, Tork ve Denge",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Aynı doğru üzerinde bulunan iki noktasal kütle: m1 = 2 kg, x1 = 0 m ve m2 = 3 kg, x2 = 4 m. Bu sistemin kütle merkezinin x-koordinatı kaç metredir?",
+    "explanation": "Doğrusal bir sistemde kütle merkezi formülü: x_KM = (m1·x1 + m2·x2) / (m1 + m2).\nVerilenler: m1=2 kg, x1=0 m; m2=3 kg, x2=4 m.\nHesap: x_KM = (2·0 + 3·4) / (2+3) = 12/5 = 2,4 m.\nSonuç: Kütle merkezi x = 2,4 m konumundadır.",
+    "options": [
+      {
+        "text": "2,4 m",
+        "isCorrect": true
+      },
+      {
+        "text": "1,6 m",
+        "isCorrect": false
+      },
+      {
+        "text": "2,0 m",
+        "isCorrect": false
+      },
+      {
+        "text": "3,2 m",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kütle Merkezi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Homojen (her yerde eş yoğunluklu) ve düzgün bir dikdörtgen levhanın kütle merkezi nerededir?",
+    "explanation": "Homojen ve düzgün şekillerde kütle merkezi, simetri nedeniyle şeklin geometrik merkezindedir. Dikdörtgenin hem yatay hem düşey simetri ekseni vardır; bu eksenlerin kesişimi (köşegenlerin kesiştiği nokta) geometrik merkezdir. Bu nedenle homojen dikdörtgen levhanın kütle merkezi köşegenlerin kesiştiği noktadadır.",
+    "options": [
+      {
+        "text": "Dikdörtgenin köşegenlerinin kesiştiği noktada",
+        "isCorrect": true
+      },
+      {
+        "text": "Dikdörtgenin herhangi bir köşesinde",
+        "isCorrect": false
+      },
+      {
+        "text": "Uzun kenarın tam ortasında (kenar üzerinde)",
+        "isCorrect": false
+      },
+      {
+        "text": "Kısa kenarın tam ortasında (kenar üzerinde)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kütle Merkezi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Kepler’in 2. yasasına göre bir gezegen Güneş’e daha yakınken hareketiyle ilgili aşağıdakilerden hangisi doğrudur?",
+    "explanation": "Kepler’in 2. yasası (Alanlar Yasası): Gezegen ile Güneş’i birleştiren yarıçap vektörü eşit zaman aralıklarında eşit alanlar tarar. Gezegen Güneş’e yaklaştığında (perihel) aynı sürede aynı alanı tarayabilmesi için daha büyük yay (daha fazla yol) alması gerekir; bu da yörünge hızının artması demektir. Uzaklaştığında (afel) ise hızı azalır. Dolayısıyla doğru ifade: Güneş’e yakınken hız artar ve eşit zamanlarda süpürülen alanlar eşittir.",
+    "options": [
+      {
+        "text": "Yörünge hızı artar ve eşit zaman aralıklarında süpürülen alanlar eşittir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Yörünge hızı azalır ve eşit zaman aralıklarında süpürülen alanlar artar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yörünge hızı sabittir ve süpürülen alanlar zamana bağlı değildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yörünge hızı artar ve eşit zaman aralıklarında süpürülen alanlar farklıdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kütle Çekim ve Kepler Yasaları",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Bir gezegenin Güneş etrafındaki dolanım süresi 1 yıl iken, Güneş’e ortalama uzaklığı R olsun. Aynı yıldız etrafında ortalama uzaklığı 4R olan başka bir gezegenin dolanım süresi yaklaşık kaç yıldır? (Kepler’in 3. yasası: T^2 ∝ r^3)",
+    "explanation": "Kepler’in 3. yasası: T^2 ∝ r^3. Aynı merkez cisim için oran yazılır:\n(T2/T1)^2 = (r2/r1)^3.\nVerilenler: T1 = 1 yıl, r1 = R, r2 = 4R.\n(T2/1)^2 = (4R/R)^3 = 4^3 = 64.\nT2^2 = 64 ⇒ T2 = 8 yıl.\nBu nedenle dolanım süresi yaklaşık 8 yıldır.",
+    "options": [
+      {
+        "text": "2 yıl",
+        "isCorrect": false
+      },
+      {
+        "text": "4 yıl",
+        "isCorrect": false
+      },
+      {
+        "text": "8 yıl",
+        "isCorrect": true
+      },
+      {
+        "text": "16 yıl",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Kütle Çekim ve Kepler Yasaları",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Düz bir iletkenden geçen akımın oluşturduğu manyetik alan çizgilerinin yönü aşağıdakilerden hangisiyle belirlenir?",
+    "explanation": "Düz bir iletkenden geçen akım, iletkenin etrafında dairesel manyetik alan çizgileri oluşturur. Bu alanın yönü sağ el kuralı ile bulunur: Sağ elin başparmağı akımın yönünü gösterecek şekilde tutulduğunda, diğer dört parmağın kıvrılma yönü manyetik alan çizgilerinin yönünü verir. Sol el kuralı genellikle motor etkisi gibi kuvvet-yön ilişkilerinde kullanılır; Coulomb yasası elektriksel kuvvetle, Pascal prensibi ise akışkan basıncıyla ilgilidir.",
+    "options": [
+      {
+        "text": "Sağ el kuralı (başparmak akım yönünde, kıvrılan parmaklar manyetik alan yönünde)",
+        "isCorrect": true
+      },
+      {
+        "text": "Sol el kuralı (başparmak manyetik alan yönünde, parmaklar akım yönünde)",
+        "isCorrect": false
+      },
+      {
+        "text": "Coulomb yasası",
+        "isCorrect": false
+      },
+      {
+        "text": "Pascal prensibi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Manyetik Alan ve Manyetik Kuvvet",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Manyetik alan içinde bulunan akım taşıyan düz bir iletkene etki eden manyetik kuvvetin büyüklüğü hangi bağıntı ile verilir? (B: manyetik alan şiddeti, I: akım, L: iletkenin alan içindeki uzunluğu, θ: akım yönü ile manyetik alan arasındaki açı)",
+    "explanation": "Manyetik alan içinde akım taşıyan iletkene etki eden kuvvetin büyüklüğü, iletkenin manyetik alana dik bileşenine bağlıdır. Bu nedenle formül F = B · I · L · sinθ şeklindedir. Burada sinθ, akım doğrultusu ile manyetik alan doğrultusu arasındaki açının sinüsüdür. Örneğin θ = 90° ise sin90° = 1 olur ve kuvvet maksimumdur; θ = 0° ise sin0° = 0 olur ve kuvvet sıfırdır. Diğer seçenekler sırasıyla yanlış trigonometrik bağıntı, elektriksel kuvvet (Coulomb) ve Newton’un ikinci yasasıdır.",
+    "options": [
+      {
+        "text": "F = B · I · L · sinθ",
+        "isCorrect": true
+      },
+      {
+        "text": "F = B · I · L · cosθ",
+        "isCorrect": false
+      },
+      {
+        "text": "F = k · q1 · q2 / r^2",
+        "isCorrect": false
+      },
+      {
+        "text": "F = m · a",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Manyetik Alan ve Manyetik Kuvvet",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Fotoelektrik olayında, metal yüzeye düşen ışığın frekansı artırıldığında (ışık şiddeti sabit tutulursa) aşağıdakilerden hangisi kesin olarak artar?",
+    "explanation": "Fotoelektrik olayında bir fotonun enerjisi E = h·f bağıntısıyla verilir. Metalden elektron kopması için f ≥ f0 (eşik frekansı) olmalıdır. Kopan elektronların maksimum kinetik enerjisi Einstein fotoelektrik denklemiyle bulunur:\nK_max = h·f − φ\nBurada φ metalın iş fonksiyonudur ve metalin cinsine bağlı sabit bir büyüklüktür; eşik frekansı f0 = φ/h olup yine metal için sabittir. Işık şiddeti sabitken frekans artırılırsa foton başına enerji artar, dolayısıyla K_max artar. Fotoakım (kopan elektron sayısı) ise daha çok ışık şiddetine bağlıdır; frekans artışı tek başına fotoakımı kesin olarak artırmaz.",
+    "options": [
+      {
+        "text": "Kopan elektronların maksimum kinetik enerjisi",
+        "isCorrect": true
+      },
+      {
+        "text": "Kopan elektron sayısı (fotoakım)",
+        "isCorrect": false
+      },
+      {
+        "text": "Eşik frekansı",
+        "isCorrect": false
+      },
+      {
+        "text": "Metalın iş fonksiyonu",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Modern Fizik",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Bir elektronun de Broglie dalga boyu hangi büyüklükle ters orantılıdır?",
+    "explanation": "de Broglie hipotezine göre hareket eden bir parçacığın dalga boyu\nλ = h / p\nbağıntısıyla verilir. Burada h Planck sabiti, p ise parçacığın momentumu (p = m·v)dur. Bu nedenle de Broglie dalga boyu momentum ile ters orantılıdır: momentum arttıkça dalga boyu azalır. Kinetik enerji ile ilişki dolaylıdır (örneğin klasik durumda p = √(2mK)), ancak temel ters orantı doğrudan momentumladır.",
+    "options": [
+      {
+        "text": "Momentum",
+        "isCorrect": true
+      },
+      {
+        "text": "Kinetik enerji",
+        "isCorrect": false
+      },
+      {
+        "text": "Elektrik yükü",
+        "isCorrect": false
+      },
+      {
+        "text": "Sıcaklık",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Modern Fizik",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Aşağıdaki teknolojilerden hangisi doğrudan fotoelektrik olayına dayanarak çalışır?",
+    "explanation": "Fotoelektrik olayında, yeterli frekansta (enerjide) ışık bir metal/yarıiletken yüzeye düştüğünde elektronlar koparılabilir ve elektrik akımı oluşabilir. Güneş pilleri (fotovoltaik hücreler) ışık enerjisini yarıiletken yapıda elektrik enerjisine dönüştürür; bu dönüşüm modern fiziğin kuantum temelli açıklamalarına (foton enerjisi) dayanır. Transformatör elektromanyetik indüksiyonla, hidrolik fren basınç iletimiyle, cıvalı termometre ise genleşme ile çalışır; fotoelektrik olayla doğrudan ilişkili değildir.",
+    "options": [
+      {
+        "text": "Güneş pili (fotovoltaik hücre)",
+        "isCorrect": true
+      },
+      {
+        "text": "Transformatör",
+        "isCorrect": false
+      },
+      {
+        "text": "Hidrolik fren sistemi",
+        "isCorrect": false
+      },
+      {
+        "text": "Termometre (cıvalı)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Modern Fiziğin Teknolojideki Uygulamaları",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Lazer ışığının (LASER) teknolojide tercih edilmesinin temel nedeni aşağıdakilerden hangisidir?",
+    "explanation": "Lazerler uyarılmış ışıma (stimulated emission) ilkesine dayanır ve bu sayede çok dar bir dalga boyu aralığında (monokromatik) ve çok az saçılmayla belirli bir doğrultuda (kolime/yönlü) ilerleyen ışık üretir. Bu özellikler; fiber optik haberleşme, barkod okuyucular, lazer kesim ve tıbbi uygulamalar gibi alanlarda yüksek hassasiyet ve verim sağlar. Lazer ışığı her zaman görünür olmak zorunda değildir (kızılötesi/ultraviyole olabilir) ve her yöne eşit dağılmaz; tersine oldukça yönlüdür.",
+    "options": [
+      {
+        "text": "Tek renkli (monokromatik) ve yönlü (kolime) bir ışın üretmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Her zaman görünür bölgede ışık yayması",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece ısıtma amaçlı kullanılabilmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Işığının her yöne eşit dağılması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Modern Fiziğin Teknolojideki Uygulamaları",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Sürtünmesiz yatay bir düzlemde duran 2 kg kütleli bir cisme yatay doğrultuda 6 N büyüklüğünde net kuvvet uygulanıyor. Cismin ivmesi kaç m/s² olur?",
+    "explanation": "Newton’un 2. Hareket Yasası’na göre net kuvvet, kütle ve ivme arasındaki ilişki F_net = m·a şeklindedir.\nVerilenler: F_net = 6 N, m = 2 kg.\nİvme: a = F_net / m = 6 / 2 = 3 m/s².\nSürtünme olmadığı için uygulanan net kuvvet doğrudan ivmeyi belirler.",
+    "options": [
+      {
+        "text": "1 m/s²",
+        "isCorrect": false
+      },
+      {
+        "text": "2 m/s²",
+        "isCorrect": false
+      },
+      {
+        "text": "3 m/s²",
+        "isCorrect": true
+      },
+      {
+        "text": "6 m/s²",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Newton’un Hareket Yasaları",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Newton’un 3. Hareket Yasası’na göre aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "Newton’un 3. Hareket Yasası, kuvvetlerin çiftler halinde ortaya çıktığını söyler: Bir cisim başka bir cisme kuvvet uyguladığında, ikinci cisim de birinci cisme eşit büyüklükte ve zıt yönde bir kuvvet uygular. Bu iki kuvvet farklı cisimler üzerinde etki ettiği için birbirini yok etmez. Örneğin, duvara itme kuvveti uyguladığınızda duvar da size aynı büyüklükte ters yönde kuvvet uygular.",
+    "options": [
+      {
+        "text": "Etki ve tepki kuvvetleri aynı cisim üzerinde etki eder ve birbirini yok eder.",
+        "isCorrect": false
+      },
+      {
+        "text": "Etki ve tepki kuvvetleri farklı cisimler üzerinde, eşit büyüklükte ve zıt yönde etki eder.",
+        "isCorrect": true
+      },
+      {
+        "text": "Tepki kuvveti her zaman etki kuvvetinden daha küçüktür.",
+        "isCorrect": false
+      },
+      {
+        "text": "Etki-tepki kuvvetleri yalnızca cisimler hareket ediyorsa ortaya çıkar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Newton’un Hareket Yasaları",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Hava aralıklı paralel levhalı bir sığacın levha alanı A ve levhalar arası uzaklığı d’dir. Levha alanı 2A yapılırsa (d ve dielektrik değişmiyor), sığa C nasıl değişir?",
+    "explanation": "Paralel levhalı sığaç için sığa formülü: C = ε·A / d (hava için ε ≈ ε0). Burada C, alan A ile doğru orantılıdır. A → 2A olduğunda C → 2C olur. Bu nedenle sığa 2 katına çıkar.",
+    "options": [
+      {
+        "text": "2 katına çıkar",
+        "isCorrect": true
+      },
+      {
+        "text": "Yarıya iner",
+        "isCorrect": false
+      },
+      {
+        "text": "4 katına çıkar",
+        "isCorrect": false
+      },
+      {
+        "text": "Değişmez",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Paralel Levhalar ve Sığa",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Paralel levhalı bir sığacın sığası 6 μF’tır. Uçlarına 12 V gerilim uygulanırsa sığaçta depolanan yük Q kaç μC olur?",
+    "explanation": "Sığaçta depolanan yük formülü: Q = C·V. C = 6 μF ve V = 12 V olduğundan Q = 6×12 = 72 μC bulunur. (Birim kontrolü: μF·V = μC).",
+    "options": [
+      {
+        "text": "72 μC",
+        "isCorrect": true
+      },
+      {
+        "text": "18 μC",
+        "isCorrect": false
+      },
+      {
+        "text": "2 μC",
+        "isCorrect": false
+      },
+      {
+        "text": "0,5 μC",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Paralel Levhalar ve Sığa",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Büyüklüğü 5 N olan bir kuvvet vektörü doğu yönünde etki ediyor. Bu vektörün x ve y bileşenleri (Fx, Fy) aşağıdakilerden hangisidir? (Doğu: +x, Kuzey: +y)",
+    "explanation": "Doğu yönü +x eksenine karşılık gelir. Vektör tamamen x doğrultusunda olduğundan y bileşeni sıfırdır.\nBileşenler için temel ilişki: Fx = F·cosθ, Fy = F·sinθ.\nBurada θ = 0° (doğu yönü +x ile aynı doğrultu) olduğundan:\nFx = 5·cos0° = 5 N, Fy = 5·sin0° = 0 N.",
+    "options": [
+      {
+        "text": "Fx = 5 N, Fy = 0 N",
+        "isCorrect": true
+      },
+      {
+        "text": "Fx = 0 N, Fy = 5 N",
+        "isCorrect": false
+      },
+      {
+        "text": "Fx = -5 N, Fy = 0 N",
+        "isCorrect": false
+      },
+      {
+        "text": "Fx = 0 N, Fy = -5 N",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Vektörler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "A vektörünün büyüklüğü 3 birim ve yönü kuzeydir. B vektörünün büyüklüğü 4 birim ve yönü doğudur. A ve B vektörlerinin bileşke vektörünün büyüklüğü kaç birimdir? (A ⟂ B)",
+    "explanation": "Kuzey ve doğu yönleri birbirine diktir (A ⟂ B). Dik iki vektörün bileşke büyüklüğü Pisagor bağıntısıyla bulunur.\nFormül: |R| = √(A^2 + B^2)\n|R| = √(3^2 + 4^2) = √(9 + 16) = √25 = 5 birim.\nBu, 3-4-5 dik üçgeninden de bilinen temel bir sonuçtur.",
+    "options": [
+      {
+        "text": "5",
+        "isCorrect": true
+      },
+      {
+        "text": "1",
+        "isCorrect": false
+      },
+      {
+        "text": "7",
+        "isCorrect": false
+      },
+      {
+        "text": "12",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Vektörler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Yarıçapı 2 m olan bir çember üzerinde düzgün çembersel hareket yapan bir cismin sürati 4 m/s ise merkezcil ivmesi kaç m/s² olur?",
+    "explanation": "Düzgün çembersel harekette merkezcil ivme formülü: a_m = v² / r.\nVerilenler: v = 4 m/s, r = 2 m.\nHesap: a_m = (4)² / 2 = 16 / 2 = 8 m/s².\nMerkezcil ivme her zaman merkeze doğrudur ve sürat arttıkça v² ile artar, yarıçap arttıkça azalır.",
+    "options": [
+      {
+        "text": "8",
+        "isCorrect": true
+      },
+      {
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "text": "16",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Çembersel Hareket",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Düzgün çembersel hareket yapan bir cismin hız vektörü ile merkezcil ivme vektörü arasındaki açı kaç derecedir?",
+    "explanation": "Düzgün çembersel harekette hız vektörü yörüngeye teğettir (anlık hareket yönünü gösterir). Merkezcil ivme ise her an merkeze doğrudur (yarıçap doğrultusunda içe). Teğet doğrultu ile yarıçap doğrultusu birbirine diktir. Bu nedenle hız ile merkezcil ivme arasındaki açı 90°’dir.",
+    "options": [
+      {
+        "text": "0°",
+        "isCorrect": false
+      },
+      {
+        "text": "45°",
+        "isCorrect": false
+      },
+      {
+        "text": "90°",
+        "isCorrect": true
+      },
+      {
+        "text": "180°",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Çembersel Hareket",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Bir iletken halka içinden geçen manyetik akı (Φ) zamanla artıyorsa, halkada indüklenen akımın yönü aşağıdakilerden hangisine göre belirlenir?",
+    "explanation": "Manyetik akıdaki değişim, iletken halkada bir indüksiyon emk’si oluşturur. Faraday yasası büyüklüğü verir: ε = - dΦ/dt. Eksi işareti Lenz yasasını ifade eder: indüklenen akımın oluşturduğu manyetik alan, akıdaki değişime (artışa ya da azalışa) karşı koyacak yöndedir. Bu nedenle akım yönü Lenz yasasına göre belirlenir; Ohm yasası ise ancak devrenin direnci biliniyorsa akımın büyüklüğünü (I = ε/R) bulmada kullanılır.",
+    "options": [
+      {
+        "text": "Lenz yasası (akıdaki değişime karşı koyacak yönde)",
+        "isCorrect": true
+      },
+      {
+        "text": "Ohm yasası (V = I·R)",
+        "isCorrect": false
+      },
+      {
+        "text": "Coulomb yasası (elektriksel kuvvet)",
+        "isCorrect": false
+      },
+      {
+        "text": "Newton’un ikinci yasası (F = m·a)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İndüksiyon, Alternatif Akım ve Transformatörler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "İdeal bir transformatörde primer sargı sayısı Np = 200, sekonder sargı sayısı Ns = 50’dir. Primer gerilimi Vp = 220 V olduğuna göre sekonder gerilimi kaç volttur?",
+    "explanation": "İdeal transformatörde gerilim-sargı sayısı oranı: Vs/Vp = Ns/Np. Verilenler: Ns/Np = 50/200 = 1/4. Bu durumda Vs = Vp · (Ns/Np) = 220 · (1/4) = 55 V. Ns < Np olduğu için transformatör düşürücüdür (sekonder gerilimi daha küçüktür).",
+    "options": [
+      {
+        "text": "55 V",
+        "isCorrect": true
+      },
+      {
+        "text": "110 V",
+        "isCorrect": false
+      },
+      {
+        "text": "440 V",
+        "isCorrect": false
+      },
+      {
+        "text": "880 V",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İndüksiyon, Alternatif Akım ve Transformatörler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "2 kg kütleli bir cisim, sürtünmesiz yatay düzlemde 3 m/s hızla giderken 4 N büyüklüğünde sabit bir kuvvet, hareket yönüyle aynı doğrultuda 2 s boyunca uygulanıyor. Cismin hızındaki değişim kaç m/s olur?",
+    "explanation": "İtme-momentum bağıntısı: J = F·Δt = Δp. \nVerilenler: F = 4 N, Δt = 2 s, m = 2 kg.\nİtme: J = 4·2 = 8 N·s.\nMomentum değişimi: Δp = 8 kg·m/s.\nΔp = m·Δv olduğundan: Δv = Δp / m = 8 / 2 = 4 m/s.\nKuvvet hareket yönüyle aynı olduğundan hız artar; hız değişimi 4 m/s bulunur.",
+    "options": [
+      {
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "text": "4",
+        "isCorrect": true
+      },
+      {
+        "text": "6",
+        "isCorrect": false
+      },
+      {
+        "text": "8",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İtme ve Momentum",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "İtme (J), kuvvetin belirli bir süre boyunca etkisinin ölçüsüdür ve J = F·Δt ile tanımlanır. İtme-momentum teoremine göre J = Δp, yani itme cismin momentumundaki değişime eşittir.\nDiğer seçenekler neden yanlış?\n- Momentum p = m·v olduğundan vektöreldir; yönü hız yönündedir.\n- İtmenin birimi N·s (Newton-saniye) veya eşdeğer olarak kg·m/s’dir.\n- Momentum hem kütleye (m) hem hıza (v) bağlıdır.",
+    "options": [
+      {
+        "text": "İtme, cismin momentumundaki değişime eşittir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Momentum skaler bir büyüklüktür; yönü yoktur.",
+        "isCorrect": false
+      },
+      {
+        "text": "İtme birimi Newton (N) olup zamanla çarpılmaz.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir cismin momentumu yalnızca hızına bağlıdır, kütlesine bağlı değildir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İtme ve Momentum",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Bir öğrenci, 50 N büyüklüğünde sabit bir kuvveti yatay doğrultuda uygulayarak bir kutuyu sürtünmesiz zeminde 4 m ilerletiyor. Bu kuvvetin yaptığı iş kaç joule’dür?",
+    "explanation": "İş, kuvvet ile yer değiştirme çarpımına eşittir ve kuvvet ile yer değiştirme aynı doğrultudaysa cos(0)=1 alınır.\nFormül: W = F · d · cosθ\nVerilenler: F = 50 N, d = 4 m, θ = 0°\nHesap: W = 50 · 4 · 1 = 200 J\nBu nedenle yapılan iş 200 joule’dür.",
+    "options": [
+      {
+        "text": "200 J",
+        "isCorrect": true
+      },
+      {
+        "text": "12,5 J",
+        "isCorrect": false
+      },
+      {
+        "text": "54 J",
+        "isCorrect": false
+      },
+      {
+        "text": "0 J",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İş, Güç ve Enerji II",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  },
+  {
+    "text": "Bir motor, 600 J’lük işi 3 saniyede yapıyor. Motorun ortalama gücü kaç watt’tır?",
+    "explanation": "Güç, birim zamanda yapılan iştir.\nFormül: P = W / t\nVerilenler: W = 600 J, t = 3 s\nHesap: P = 600 / 3 = 200 W\nDolayısıyla motorun ortalama gücü 200 watt’tır.",
+    "options": [
+      {
+        "text": "200 W",
+        "isCorrect": true
+      },
+      {
+        "text": "1800 W",
+        "isCorrect": false
+      },
+      {
+        "text": "2 W",
+        "isCorrect": false
+      },
+      {
+        "text": "603 W",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "İş, Güç ve Enerji II",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Fizik"
+  }
+]

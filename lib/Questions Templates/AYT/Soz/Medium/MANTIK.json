@@ -1,0 +1,218 @@
+[
+  {
+    "text": "Aşağıdaki kıyaslardan hangisi klasik mantıkta geçerli (valid) bir kıyastır?",
+    "explanation": "A seçeneği klasik kıyasın en bilinen geçerli biçimlerinden biridir (Barbara: AAA-1). Büyük önerme: “Bütün insanlar ölümlüdür” (Tümel olumlu). Küçük önerme: “Sokrates insandır” (Tekil önerme, klasik mantıkta çoğu zaman tümel gibi ele alınır: Sokrates ∈ İnsan). Sonuç: “Sokrates ölümlüdür” zorunlu olarak çıkar.\n\nB seçeneğinde “Bazı öğrenciler çalışkandır” önermesi Ali hakkında bilgi vermez; Ali’nin çalışkan olması zorunlu sonuç değildir (hatalı tikelden tekile geçiş).\nC seçeneğinde öncüller doğru olsa bile sonuç öncüllerle çelişir; “bazı hayvanlar memelidir” öncüllerden çıkmaz.\nD seçeneğinde “Bazı hayvanlar siyahtır” ifadesi bu siyah hayvanların kedi olduğunu garanti etmez; sonuç geçersizdir (dağıtılmamış orta terim/ilgisiz tikel).",
+    "options": [
+      {
+        "text": "Bütün insanlar ölümlüdür. Sokrates insandır. O hâlde Sokrates ölümlüdür.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bazı öğrenciler çalışkandır. Ali öğrencidir. O hâlde Ali çalışkandır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Hiçbir kuş memeli değildir. Bazı hayvanlar kuştur. O hâlde bazı hayvanlar memelidir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bütün kediler hayvandır. Bazı hayvanlar siyahtır. O hâlde bazı kediler siyahtır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Klasik Mantık",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Aşağıdaki önermelerden hangisi “Bazı S’ler P değildir.” biçimindeki O türü (tikel olumsuz) önermeye örnektir?",
+    "explanation": "Klasik kategorik önermeler dört temel tipe ayrılır: A (tümel olumlu): “Bütün S’ler P’dir.”, E (tümel olumsuz): “Hiçbir S P değildir.”, I (tikel olumlu): “Bazı S’ler P’dir.”, O (tikel olumsuz): “Bazı S’ler P değildir.”\n\nA seçeneği “Bazı öğrenciler çalışkan değildir.” ifadesiyle tam olarak O türünü verir: nicelik tikel (“bazı”), nitelik olumsuz (“değildir”).\nB seçeneği E türüdür (tümel olumsuz).\nC seçeneği I türüdür (tikel olumlu).\nD seçeneği A türüdür (tümel olumlu).",
+    "options": [
+      {
+        "text": "Bazı öğrenciler çalışkan değildir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Hiçbir öğrenci çalışkan değildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bazı öğrenciler çalışkandır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bütün öğrenciler çalışkandır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Klasik Mantık",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Aşağıdaki cümlelerden hangisi mantık açısından \"önerme\" değildir?",
+    "explanation": "Önerme, doğru ya da yanlış olduğu belirlenebilen (doğruluk değeri taşıyan) bildirme cümlesidir. \"Ankara Türkiye'nin başkentidir.\", \"Bazı kuşlar uçamaz.\" ve \"Her asal sayı 1'den büyüktür.\" gibi cümleler doğrulanabilir/yanlışlanabilir olduğu için önermedir. \"Kapıyı kapat!\" ise emir cümlesidir; bir durumu bildirmez ve doğru/yanlış değeri almaz. Bu nedenle mantıkta önerme sayılmaz.",
+    "options": [
+      {
+        "text": "Ankara Türkiye'nin başkentidir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bazı kuşlar uçamaz.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kapıyı kapat!",
+        "isCorrect": true
+      },
+      {
+        "text": "Her asal sayı 1'den büyüktür.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Mantık ve Dil",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi \"tümel olumlu\" (A tipi) kategorik önermeye örnektir?",
+    "explanation": "Kategorik önermeler nicelik ve nitelik bakımından sınıflanır: \n- Tümel olumlu (A): \"Bütün S'ler P'dir.\" \n- Tümel olumsuz (E): \"Hiçbir S P değildir.\" \n- Tikel olumlu (I): \"Bazı S'ler P'dir.\" \n- Tikel olumsuz (O): \"Bazı S'ler P değildir.\" \nSeçenekler incelendiğinde \"Bütün memeliler sıcakkanlıdır.\" ifadesi \"Bütün S'ler P'dir\" biçiminde olduğundan tümel olumlu (A tipi) önermedir. Diğerleri sırasıyla I, E ve O tipine örnektir.",
+    "options": [
+      {
+        "text": "Bazı öğrenciler çalışkandır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Hiçbir kedi sürüngen değildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bütün memeliler sıcakkanlıdır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bazı kitaplar roman değildir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Mantık ve Dil",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Aşağıdaki argümanlardan hangisi biçim (geçerlilik) açısından geçerlidir?",
+    "explanation": "Geçerlilik, öncüller doğru kabul edildiğinde sonucun zorunlu olarak doğru çıkmasıdır; içerikten bağımsız olarak argümanın biçimine bakılır.\n\nB seçeneği şu biçimdedir: Eğer P ise Q. P. O hâlde Q. Bu, \"Modus Ponens\" adı verilen geçerli çıkarım kuralıdır.\n\nA ve D seçenekleri \"sonucu onaylama\" (affirming the consequent) hatasıdır: Eğer P ise Q; Q; o hâlde P. Bu biçim geçerli değildir; çünkü Q, P dışında başka nedenlerle de doğru olabilir.\n\nC seçeneğinde \"Bazı kuşlar uçar\" öncülünden belirli bir kuşun (serçenin) uçtuğu zorunlu olarak çıkmaz; çünkü \"bazı\" ifadesi tüm kuşları kapsamaz. Bu nedenle biçimsel olarak geçerli bir çıkarım değildir.",
+    "options": [
+      {
+        "text": "Eğer yağmur yağıyorsa yollar ıslaktır. Yollar ıslaktır. O hâlde yağmur yağıyordur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Eğer sınav zorsa öğrenciler zorlanır. Sınav zordur. O hâlde öğrenciler zorlanır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bazı kuşlar uçar. Serçe bir kuştur. O hâlde serçe uçar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Eğer ders çalışırsam başarılı olurum. Başarılıyım. O hâlde ders çalışmışımdır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Mantığa Giriş",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Aşağıdaki ifadelerden hangisi \"bileşik önerme\"dir?",
+    "explanation": "Bileşik önerme, en az iki basit önermenin mantıksal bağlaçlarla (ve, veya, değilse, ise, ancak ve ancak vb.) birleştirilmesiyle oluşur.\n\nC seçeneğinde \"ya ... ya da ...\" yapısı bir ayrılma (disjunction) bağlacıdır ve iki basit önerme içerir: \"Ali gelir\" ve \"Ayşe gelir\". Bu nedenle bileşik önermedir.\n\nA, B ve D seçenekleri tek bir yargı bildirir; mantıksal bağlaçla iki önerme birleştirilmediği için basit (atomik) önerme olarak değerlendirilir. B seçeneğinde \"bazı\" ifadesi nicelik bildirir; ancak tek bir yargı olduğu için bileşik önerme yapmaz.",
+    "options": [
+      {
+        "text": "Ankara Türkiye'nin başkentidir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bazı öğrenciler kütüphanededir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ya Ali gelir ya da Ayşe gelir.",
+        "isCorrect": true
+      },
+      {
+        "text": "İnsanlar ölümlüdür.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Mantığa Giriş",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Aşağıdaki önermelerden hangisi “p → q” önermesiyle mantıksal olarak eşdeğerdir?",
+    "explanation": "Koşullu önerme için temel eşdeğerlik şudur: p → q ≡ ¬p ∨ q. Gerekçe: p → q yalnızca p doğru ve q yanlış iken yanlıştır; ¬p ∨ q ifadesi de yalnızca p doğru (dolayısıyla ¬p yanlış) ve q yanlış iken yanlış olur. Diğer seçenekler farklı doğruluk tablolarına sahiptir: p ∧ q yalnızca ikisi de doğruyken doğru olur; ¬(p ∨ q) ancak ikisi de yanlışken doğru olur; p ∨ ¬q ise p doğruyken veya q yanlışken doğru olur ve p → q ile aynı koşullarda yanlışlanmaz.",
+    "options": [
+      {
+        "text": "¬p ∨ q",
+        "isCorrect": true
+      },
+      {
+        "text": "p ∧ q",
+        "isCorrect": false
+      },
+      {
+        "text": "¬(p ∨ q)",
+        "isCorrect": false
+      },
+      {
+        "text": "p ∨ ¬q",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sembolik Mantık",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "MANTIK"
+  },
+  {
+    "text": "Aşağıdaki argüman biçimlerinden hangisi geçerlidir?\n\n1) p → q\n2) ¬q\nSonuç: ¬p",
+    "explanation": "Verilen biçim: p → q, ¬q ⟹ ¬p. Bu, Modus Tollens’tir ve geçerli bir çıkarım kuralıdır. Mantık yürütme: Eğer p doğru olsaydı q doğru olmak zorunda olurdu (p → q). Ancak q’nun yanlış olduğu verilmiş (¬q). O hâlde p’nin doğru olması imkânsızdır; dolayısıyla ¬p çıkar. Diğerleriyle karışmaması için: Modus Ponens p → q, p ⟹ q biçimindedir. “Sonucu doğrulama” p → q, q ⟹ p (geçersiz) ve “öncülü yadsıma” p → q, ¬p ⟹ ¬q (geçersiz) biçimleridir.",
+    "options": [
+      {
+        "text": "Modus Tollens",
+        "isCorrect": true
+      },
+      {
+        "text": "Modus Ponens",
+        "isCorrect": false
+      },
+      {
+        "text": "Sonucu Doğrulama (Affirming the consequent)",
+        "isCorrect": false
+      },
+      {
+        "text": "Öncülü Yadsıma (Denying the antecedent)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sembolik Mantık",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "MANTIK"
+  }
+]

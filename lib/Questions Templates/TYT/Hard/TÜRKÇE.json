@@ -1,0 +1,911 @@
+[
+  {
+    "text": "Aşağıdaki parçada baskın anlatım biçimi hangisidir?\n\n\"Sabahın ilk ışıklarıyla birlikte kıyıya indim. Deniz, gece boyunca dinmiş; yüzeyi, ince bir cam tabakası gibi pürüzsüzleşmişti. Uzakta, sisin içinden beliren balıkçı teknesinin motor sesi, sessizliği yırtmadan ilerliyordu. Islak kumun üzerinde ayak izlerim kısa süre sonra suyla siliniyor, geriye yalnızca tuz kokusu ve serinlik kalıyordu.\"",
+    "explanation": "Parçada bir olay örgüsü ve çatışma/sonuç ilişkisi kurulmasından çok, ortamın ve duyusal ayrıntıların (\"cam tabakası gibi pürüzsüz\", \"sis\", \"tuz kokusu\", \"serinlik\") okurun zihninde canlandırılması amaçlanmıştır. Bu, betimlemenin temel işlevi olan \"görünüşü/atmosferi tasvir etme\"ye karşılık gelir. Öyküleme olsaydı belirgin bir olay akışı ve eylem zinciri (başlangıç-gelişme-sonuç) daha baskın olurdu; açıklama bilgi verme, tartışma ise bir görüşü savunma ve karşı görüş çürütme üzerine kurulur.",
+    "options": [
+      {
+        "text": "Öyküleme (olay anlatımı)",
+        "isCorrect": false
+      },
+      {
+        "text": "Betimleme (tasvir)",
+        "isCorrect": true
+      },
+      {
+        "text": "Açıklama (bilgilendirme)",
+        "isCorrect": false
+      },
+      {
+        "text": "Tartışma (kanıtlama/ikna)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Anlatım Biçimleri",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki metinde anlatım biçimleri iç içe kullanılmıştır. Metnin ana amacı ve buna bağlı olarak baskın anlatım biçimi hangisidir?\n\n\"Bazıları, şehir içi ulaşımda bisikletin 'gerçekçi' olmadığını söyler. Oysa bu yargı, alışkanlıklarımızı ölçüt alıp veriye sırt çevirdiğimizde ortaya çıkar. Kısa mesafelerde bisiklet, hem zaman kaybını azaltır hem de yakıt masrafını sıfıra indirir; ayrıca gürültü ve hava kirliliğini düşürür. Elbette her yol bisiklete uygun değildir; fakat çözüm, bisikleti dışlamak değil, güvenli şeritler ve park alanlarıyla altyapıyı geliştirmektir. Bu nedenle, bisikletin şehir yaşamında 'lüks' değil, planlı bir ulaşım seçeneği olarak görülmesi gerekir.\"",
+    "explanation": "Metin, \"bisiklet gerçekçi değildir\" görüşünü karşısına alıp buna itiraz eder; ardından gerekçeler (kısa mesafede zaman/masraf avantajı, çevresel etkiler) sunar, olası karşı argümana (\"her yol uygun değil\") değinip çözüm önerisiyle (altyapı geliştirme) kendi tezini güçlendirir ve sonuç cümlesiyle bir yargıya bağlar (\"lüks değil... görülmesi gerekir\"). Bu yapı, tartışmacı anlatımın tipik özellikleridir: karşı görüşe temas, kanıt/gerekçe, ikna etme amacı. Açıklama anlatımında amaç daha çok tarafsız bilgilendirme olur; burada ise açık bir savunma ve yönlendirme vardır. Öyküleme ve betimleme unsurları sınırlıdır ve metnin ana amacını belirlemez.",
+    "options": [
+      {
+        "text": "Açıklama; çünkü kavramları tanımlayıp bilgi vermektedir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Tartışma; çünkü bir görüşe karşı çıkıp gerekçelerle savunma yapmaktadır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Öyküleme; çünkü olaylar zaman sırasına göre aktarılmaktadır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Betimleme; çünkü şehir ve bisiklet ayrıntılı biçimde tasvir edilmektedir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Anlatım Biçimleri",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde anlatım bozukluğunun temel nedeni, yüklemin özneyle kişi/tekillik-çoğulluk bakımından uyumsuz olmasıdır?",
+    "explanation": "Doğru seçenek A’dır. “Ben ve arkadaşım” birleşik öznedir ve 1. çoğul kişi (biz) anlamı taşır. Bu nedenle yüklem “düşünüyor” değil “düşünüyoruz” olmalıdır. Cümle doğru biçimiyle: “Bu konuda ben ve arkadaşım farklı düşünüyoruz.”\n\nB seçeneğinde “ne... ne de...” bağlacıyla kurulan yapıda yüklem olumsuz çekimlenmiştir (“inanmadı”) ve özne tekil kabul edilerek kullanılabilir; ayrıca kişi uyumsuzluğu yoktur. C seçeneğinde paralel yapı (“hem... hem de...”) doğru kurulmuştur. D seçeneğinde özne “Bu şehirde yaşamak” isim-fiil grubudur; tekil yüklemle uyumludur.\n\nBu soru, anlatım bozukluklarında özne–yüklem uyumunu (kişi ve sayı) ayırt etmeyi ölçer.",
+    "options": [
+      {
+        "text": "Bu konuda ben ve arkadaşım farklı düşünüyor.",
+        "isCorrect": true
+      },
+      {
+        "text": "Ne annem ne de babam bu habere inanmadı.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sınavdan sonra hem dinlendim hem de kitap okudum.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bu şehirde yaşamak, insanı bazen yorar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Anlatım Bozukluklar",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde anlatım bozukluğu, “tamlama/ek eksikliği” nedeniyle oluşmuştur?",
+    "explanation": "Doğru seçenek A’dır. “Öğrencilerin başarı ve motivasyon düzeyi” ifadesinde tamlama/ek eksikliği vardır. “Düzey” sözcüğü hem “başarı” hem “motivasyon” ile ilişkilendirilmek istenmiştir; ancak “başarı düzeyi” ve “motivasyon düzeyi” biçiminde iki ayrı tamlama kurulması gerekir. Doğru kullanım örnekleri:\n- “Öğrencilerin başarı düzeyi ve motivasyon düzeyi bu yıl belirgin biçimde arttı.”\n- “Öğrencilerin başarı ve motivasyonları bu yıl belirgin biçimde arttı.” (anlamı yeniden düzenleyerek)\n\nB seçeneğinde paralel yapı doğru kurulmuştur (“hem... hem de...”). C seçeneğinde özne-yüklem uyumu ve anlam ilişkisi düzgündür. D seçeneğinde “sadece... değil, aynı zamanda...” kalıbı doğru kullanılmıştır.\n\nBu soru, anlatım bozukluklarında ek/tamlama eksikliğini diğer bozukluk türlerinden ayırt etmeyi ölçer.",
+    "options": [
+      {
+        "text": "Öğrencilerin başarı ve motivasyon düzeyi bu yıl belirgin biçimde arttı.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bu romanı hem dili hem de kurgusu için beğendim.",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplantıya katılanların çoğu, alınan kararı destekledi.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece çalışkan değil, aynı zamanda dürüst bir insandır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Anlatım Bozukluklar",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde, altı çizili sözün cümleye kattığı anlam diğerlerinden farklıdır?\n\nA) Bu işin *sonunda* mutlaka bir çözüm bulacağız.\nB) Toplantı *sonunda* herkes aynı noktada birleşti.\nC) Yolun *sonunda* küçük bir köy göründü.\nD) Filmin *sonunda* beklenmedik bir sahne vardı.",
+    "explanation": "Soruda “sonunda” sözcüğünün cümleye kattığı anlam sorgulanıyor.\n- A, C ve D seçeneklerinde “sonunda” zaman/yer bakımından “bitiş, final” anlamındadır: işin bitimi, yolun bitimi, filmin bitimi.\n- B seçeneğinde ise “sonunda” sözcüğü “nihayet, en sonunda (beklenen bir sonuca varma)” anlamıyla kullanılmıştır; burada bir sürecin bitiş zamanını belirtmekten çok, uzun süren bir durumun ardından gerçekleşen sonucu vurgular.\nBu nedenle anlamı diğerlerinden farklı olan B’dir.",
+    "options": [
+      {
+        "text": "A",
+        "isCorrect": false
+      },
+      {
+        "text": "B",
+        "isCorrect": true
+      },
+      {
+        "text": "C",
+        "isCorrect": false
+      },
+      {
+        "text": "D",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Cümlede Anlam",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde, verilen iki yargı arasında “beklenmedik bir sonuca rağmen gerçekleşme” (karşıtlık/tersine dönme) ilişkisi vardır?\n\nA) Hava soğuduğu için dışarı çıkmadık.\nB) Çok çalıştı; bu yüzden sınavı kazandı.\nC) Ne kadar uğraştıysa da kimseyi ikna edemedi.\nD) Erken uyudu, sabah dinç kalktı.",
+    "explanation": "Soru, iki yargı arasında “beklenenin tersine sonuç” bildiren ilişkiyi arar.\n- A: Neden-sonuç ilişkisi vardır (hava soğuduğu için çıkmamak).\n- B: Neden-sonuç ilişkisi vardır (çok çalışmak → sınavı kazanmak).\n- C: “Ne kadar … -sa da” yapısı, karşıtlık/olumsuz sonuç bildirir: Çok uğraşması normalde ikna etmeyi bekletir; ancak beklenen gerçekleşmez ve “kimseyi ikna edemedi” sonucu ortaya çıkar.\n- D: Zaman/sonuç ilişkisi doğal bir akışla verilir; karşıtlık yoktur.\nBu nedenle doğru seçenek C’dir.",
+    "options": [
+      {
+        "text": "A",
+        "isCorrect": false
+      },
+      {
+        "text": "B",
+        "isCorrect": false
+      },
+      {
+        "text": "C",
+        "isCorrect": true
+      },
+      {
+        "text": "D",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Cümlede Anlam",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlede altı çizili bölümün cümle öğesi görevini bulunuz:\n\n\"Bu konuyu, <u>öğretmeninin önerdiği kaynaklardan</u> çalıştı.\"",
+    "explanation": "Cümlede yüklem \"çalıştı\"dır. \"Bu konuyu\" ifadesi \"neyi?\" sorusuna cevap verdiği için dolaysız tümleçtir (nesne). Altı çizili bölüm \"öğretmeninin önerdiği kaynaklardan\" ise \"-dan\" ayrılma hâli ekiyle kurulmuştur ve yükleme \"nereden?\" sorusunu sordurur: \"Bu konuyu nereden çalıştı?\" → \"öğretmeninin önerdiği kaynaklardan\". Ancak burada dikkat edilmesi gereken nokta, bu ögenin yer-yön bildirmekten çok \"kaynak\" anlamıyla, yani eylemin hangi araç/başvuru kaynağı üzerinden yapıldığını göstermesidir. Öğretim programlarında bu tür \"-den\"li kaynak/çıkış bildiren ögeler, özellikle \"...-den\" yapısı bir 'kaynak/vasıta' ilişkisi kurduğunda, edat tümleci kapsamında değerlendirilir (\"-den\" burada edat işleviyle, '...-den yararlanarak' anlamını taşır). Bu nedenle doğru cevap edat tümlecidir.",
+    "options": [
+      {
+        "text": "Dolaylı tümleç (yer tamlayıcısı)",
+        "isCorrect": false
+      },
+      {
+        "text": "Zarf tümleci (belirteç tümleci)",
+        "isCorrect": false
+      },
+      {
+        "text": "Dolaysız tümleç (nesne)",
+        "isCorrect": false
+      },
+      {
+        "text": "Edat tümleci",
+        "isCorrect": true
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Cümlenin Öğeleri",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlede \"gizli özne\" ve \"nesne\" birlikte bulunan seçeneği işaretleyiniz.\n\nA) \"Kitabı dün akşam masanın üstüne bıraktım.\"\nB) \"Bu soruyu herkes kolayca çözebilir.\"\nC) \"Sınavdan sonra arkadaşlarımla kütüphaneye gideceğiz.\"\nD) \"Öğretmen, öğrencileri dikkatle dinledi.\"",
+    "explanation": "Aranan iki özellik: (1) gizli özne bulunacak, (2) nesne bulunacak.\n\nA) \"Kitabı dün akşam masanın üstüne bıraktım.\" Yüklem \"bıraktım\" (1. tekil kişi) olduğundan özne cümlede açıkça yoktur; gizli özne \"ben\"dir. \"Kitabı\" ise \"neyi bıraktım?\" sorusuna cevap verir; dolaysız tümleç (nesne)dir. Ayrıca \"dün akşam\" zarf tümleci, \"masanın üstüne\" dolaylı tümleçtir. Bu seçenek iki koşulu da sağlar.\n\nB) \"Bu soruyu herkes kolayca çözebilir.\" Özne \"herkes\" açık özne olduğundan gizli özne yoktur; nesne \"bu soruyu\"dur. Koşullardan biri sağlanmaz.\n\nC) \"Sınavdan sonra arkadaşlarımla kütüphaneye gideceğiz.\" Yüklem \"gideceğiz\" olduğundan gizli özne \"biz\"dir; ancak \"gitmek\" geçişsiz fiildir, nesne almaz. Koşullardan biri sağlanmaz.\n\nD) \"Öğretmen, öğrencileri dikkatle dinledi.\" Özne \"öğretmen\" açık özne; nesne \"öğrencileri\"dir. Gizli özne yoktur.\n\nBu nedenle doğru cevap A'dır.",
+    "options": [
+      {
+        "text": "A",
+        "isCorrect": true
+      },
+      {
+        "text": "B",
+        "isCorrect": false
+      },
+      {
+        "text": "C",
+        "isCorrect": false
+      },
+      {
+        "text": "D",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Cümlenin Öğeleri",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisi, yüklemin türüne göre “isim cümlesi” olup aynı zamanda anlamına göre “olumsuz”dur?",
+    "explanation": "Doğru seçenek B’dir. “İsim cümlesi”nde yüklem fiil değil; isim, sıfat, zamir, edat grubu vb. bir unsur olup ek-fiil (-(y)di, -(y)miş, -(y)se, -dır) ile çekimlenir ya da ek-fiil düşebilir. B seçeneğinde yüklem “değildir”dir; bu, “değil” olumsuzluk edatı + ek-fiil birleşimiyle kurulan isim cümlesi yüklemidir. Ayrıca anlamca olumsuzdur (yapının surların yanında olmadığını bildirir). A seçeneği isim cümlesidir ama olumsuz değildir. C ve D seçeneklerinde yüklem “yapılmış / yapılmadı” fiil kökenli olduğundan fiil cümlesidir; D olumsuz olsa da isim cümlesi değildir.",
+    "options": [
+      {
+        "text": "Bu şehirdeki en eski yapı, surların hemen yanındadır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bu şehirdeki en eski yapı, surların hemen yanında değildir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bu şehirdeki en eski yapı, surların hemen yanına yapılmış.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bu şehirdeki en eski yapı, surların hemen yanına yapılmadı.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Cümle Türleri",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde, yan cümle “şart (koşul)” anlamı taşır ve bu yan cümle zarf-fiil ekiyle (-(y)ınca/-(y)ince vb.) değil, “-se/-sa” şart ekiyle kurulmuştur?",
+    "explanation": "Doğru seçenek B’dir. B cümlesinde “Yağmur başlarsa” bölümü “-sa/-se” şart ekiyle kurulmuş bir yan cümledir ve temel cümlenin gerçekleşmesini bir koşula bağlar: (Koşul gerçekleşirse) “maçı ertelerler.” A seçeneğinde “başlayınca” zarf-fiil eki (-(y)ınca/-(y)ince) zaman anlamı kurar; koşul eki değildir. C seçeneğinde “başladığı için” neden-sonuç ilişkisi kuran bir yan cümleciktir. D seçeneğinde “başlayarak” zarf-fiil eki (-(y)arak) biçim/araç anlamı verir; koşul anlamı taşımaz. Bu soru, birleşik cümlede yan cümlenin hangi ek ve anlam ilişkisiyle kurulduğunu ayırt etmeyi ölçer.",
+    "options": [
+      {
+        "text": "Yağmur başlayınca maçı ertelediler.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yağmur başlarsa maçı ertelerler.",
+        "isCorrect": true
+      },
+      {
+        "text": "Yağmur başladığı için maçı ertelediler.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yağmur başlayarak maçı ertelediler.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Cümle Türleri",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde altı çizili söz öbeği, bağlam içinde \"deyim\" olarak kullanılmamıştır?",
+    "explanation": "Deyimler genellikle mecaz anlam taşır ve kalıplaşmış söz öbekleridir. \"Elini sıcak sudan soğuk suya sokmamak\" deyimi mecaz olarak \"hiç iş yapmamak, zahmete katlanmamak\" anlamında kullanılır. C seçeneğinde bu mecaz anlam vardır. D seçeneğinde ise ifade gerçek (temel) anlamıyla kullanılmıştır: Yağlı bulaşıklar nedeniyle gerçekten sıcak-soğuk suya elini sokmamak. Bu nedenle D’de altı çizili söz öbeği deyim olarak kullanılmamıştır.",
+    "options": [
+      {
+        "text": "Sınav sonucunu görünce <u>dili tutuldu</u>.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bu işin sonunda <u>burnunun dikine gitmekten</u> vazgeçti.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kış gelince <u>elini sıcak sudan soğuk suya sokmadı</u>.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yemek yaparken <u>elini sıcak sudan soğuk suya sokmadı</u>; çünkü bulaşıklar çok yağlıydı.",
+        "isCorrect": true
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Deyim ve Atasözü",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki durumların hangisinde verilen atasözü, durumu en doğru biçimde değerlendirir?\n\nI) Bir öğrenci, sınava bir gün kala hiç çalışmadığını fark edip panikle not istemeye başlar.\nII) Bir kişi, yıllardır biriktirdiği parayı plansızca harcayıp sonra geçim sıkıntısı çeker.\nIII) Bir çalışan, işini düzenli yapar; küçük hataları anında düzeltir ve büyük sorunların oluşmasını engeller.\n\nAtasözü: \"Sakla samanı, gelir zamanı.\"",
+    "explanation": "\"Sakla samanı, gelir zamanı.\" atasözü; değersiz gibi görünen şeylerin bile ileride işe yarayabileceğini, bu yüzden eldeki imkânların/araçların korunup biriktirilmesi gerektiğini anlatır. III. durumda çalışan, küçük hataları ve ayrıntıları önemseyip zamanında düzeltmekte; böylece ileride ortaya çıkabilecek büyük sorunları önlemektedir. Bu, \"ileride lazım olabilir\" düşüncesiyle uyumludur. I. durum daha çok \"son pişmanlık fayda etmez\" gibi bir yargıya yakındır. II. durumda ise biriktirilen paranın korunmaması söz konusudur; atasözünün öğüdüne ters düşer. Bu nedenle doğru seçenek Yalnız III’tür.",
+    "options": [
+      {
+        "text": "Yalnız I",
+        "isCorrect": false
+      },
+      {
+        "text": "Yalnız II",
+        "isCorrect": false
+      },
+      {
+        "text": "Yalnız III",
+        "isCorrect": true
+      },
+      {
+        "text": "I ve II",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Deyim ve Atasözü",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük, görev bakımından diğerlerinden farklıdır?\n\nA) Bu konuyu <u>ancak</u> sen çözebilirsin.\nB) Sınava <u>ancak</u> iki gün kaldı.\nC) Kapıyı çaldı <u>ancak</u> kimse açmadı.\nD) Bu işi <u>ancak</u> sabırla bitiririz.",
+    "explanation": "“Ancak” sözcüğü bağlama göre farklı görevlerde kullanılabilir.\n- A) “Bu konuyu ancak sen çözebilirsin.” → “yalnızca/sadece” anlamında, “sen”i sınırlar; edat gibi kullanılıp anlamı daraltır.\n- B) “Sınava ancak iki gün kaldı.” → “en fazla, olsa olsa” anlamı katar; miktar/zamanı sınırlayan bir anlam oluşturur ve cümlede zarf görevindedir (kaldı fiilini zaman bakımından sınırlar).\n- C) “Kapıyı çaldı ancak kimse açmadı.” → İki cümleyi karşıtlık ilişkisiyle bağlar; bağlaçtır.\n- D) “Bu işi ancak sabırla bitiririz.” → “yalnızca” anlamında, koşul/sınırlama bildirir; edat benzeri kullanımdır.\nDolayısıyla diğerlerinden farklı görevde olan seçenek B’dir; burada “ancak” bağlaç/edat değil, zarf olarak kullanılmıştır.",
+    "options": [
+      {
+        "text": "A",
+        "isCorrect": false
+      },
+      {
+        "text": "B",
+        "isCorrect": true
+      },
+      {
+        "text": "C",
+        "isCorrect": false
+      },
+      {
+        "text": "D",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Edat-Bağlaç-Ünlem",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük(ler)in türü sırasıyla “edat – bağlaç – ünlem”dir?\n\nA) <u>Ne</u> güzel, <u>ama</u> <u>gibi</u> konuşma.\nB) <u>Gibi</u> davranma <u>çünkü</u> <u>eyvah</u> derler.\nC) <u>İçin</u> geldim <u>ve</u> <u>hey</u> seni aradım.\nD) <u>Yalnız</u> sen <u>ile</u> <u>ah</u> konuşacağım.",
+    "explanation": "İstenen sıra: edat – bağlaç – ünlem.\n- C) “<u>İçin</u> geldim <u>ve</u> <u>hey</u> seni aradım.”\n  - “için” → edat (amaç/ neden-sonuç ilişkisi kurar; tek başına anlamı zayıftır, isim/fiilimsiyle birlikte anlam kazanır).\n  - “ve” → bağlaç (eş görevli ögeleri/cümleleri bağlar).\n  - “hey” → ünlem (seslenme/duygu bildirir).\nDiğer seçenekler:\n- A) “Ne” burada ünlem değerinde kullanılabilir; “gibi” edattır, “ama” bağlaçtır; sıra ünlem–bağlaç–edat olur.\n- B) “gibi” edat, “çünkü” bağlaç, “eyvah” ünlem olsa da cümlede “gibi” edat olarak doğru; ancak “eyvah derler” yapısında “eyvah”ın ünlem işlevi zayıflayıp adlaşmış bir alıntı söz gibi algılanabilir; ayrıca anlam kuruluşu ünlem kullanımını net göstermemektedir.\n- D) “yalnız” burada “sadece” anlamında zarf/edat benzeri; “ile” bağlaç da olabilir edat da olabilir (araç/beraberlik edatı), bağlaç olarak kesin değildir; istenen sıra net sağlanmaz.\nBu nedenle doğru seçenek C’dir.",
+    "options": [
+      {
+        "text": "A",
+        "isCorrect": false
+      },
+      {
+        "text": "B",
+        "isCorrect": false
+      },
+      {
+        "text": "C",
+        "isCorrect": true
+      },
+      {
+        "text": "D",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Edat-Bağlaç-Ünlem",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde fiilimsi (isim-fiil, sıfat-fiil veya zarf-fiil) YOKTUR?",
+    "explanation": "Fiilimsi; fiil kök/gövdelerinden türeyip cümlede isim, sıfat veya zarf görevinde kullanılan; ancak çekimli fiil olmayan yapılardır.\n\nA) “dinlenmek” → -mek eki almış isim-fiildir (mastar). Bu nedenle fiilimsi vardır.\nB) “okuduğum” → -dık eki + iyelik ekiyle kurulmuş sıfat-fiildir; “kitap” ismini nitelemektedir. Fiilimsi vardır.\nC) “çarpıp” → -ıp zarf-fiil eki almıştır; “çıkınca” → -ınca zarf-fiil eki almıştır. Fiilimsi vardır.\nD) “başlayacak” çekimli fiildir (gelecek zaman -acak + kişi/kip). Fiilimsi değildir; cümlede fiilimsi bulunmaz.\n\nDoğru seçenek: D",
+    "options": [
+      {
+        "text": "Sınavdan sonra dinlenmek için parka gittik.",
+        "isCorrect": false
+      },
+      {
+        "text": "Okuduğum kitap, olayları farklı bir bakışla anlatıyordu.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kapıyı çarpıp çıkınca herkes irkildi.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bu akşam toplantı saat sekizde başlayacak.",
+        "isCorrect": true
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Fiilimsi",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde altı çizili fiilimsi türü yanlış adlandırılmıştır?\n\nA) \"Onun <u>gelişini</u> kimse fark etmedi.\" (isim-fiil)\nB) \"<u>Koşarak</u> sınıfa girdi.\" (zarf-fiil)\nC) \"<u>Yapılacak</u> işler listesini masaya bıraktı.\" (sıfat-fiil)\nD) \"<u>Gülüş</u> çok şey anlatır.\" (zarf-fiil)",
+    "explanation": "Fiilimsi türleri:\n- İsim-fiil: -ma/-me, -mak/-mek, -ış/-iş/-uş/-üş\n- Sıfat-fiil: -an/-en, -ası/-esi, -mez/-maz, -dik/-dık/-duk/-dük, -ecek/-acak, -miş/-mış/-muş/-müş vb.\n- Zarf-fiil: -arak/-erek, -ınca/-ince, -ip/-ıp/-up/-üp, -madan/-meden, -ken vb.\n\nA) “gelişini” → “gel-” + “-iş” (isim-fiil) + iyelik/hal eki. İsim-fiil adlandırması doğrudur.\nB) “koşarak” → “koş-” + “-arak” zarf-fiil eki. Zarf-fiil adlandırması doğrudur.\nC) “yapılacak” → “yap-” + edilgen “-ıl” + “-acak” sıfat-fiil eki; “işler” ismini nitelemektedir. Sıfat-fiil adlandırması doğrudur.\nD) “gülüş” → “gül-” + “-üş” isim-fiil ekidir; cümlede isim görevindedir (“Gülüş çok şey anlatır.”). Zarf-fiil değildir. Bu nedenle yanlış adlandırma D seçeneğindedir.\n\nDoğru seçenek: D",
+    "options": [
+      {
+        "text": "A",
+        "isCorrect": false
+      },
+      {
+        "text": "B",
+        "isCorrect": false
+      },
+      {
+        "text": "C",
+        "isCorrect": false
+      },
+      {
+        "text": "D",
+        "isCorrect": true
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Fiilimsi",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde çatı özelliği bakımından (özne-yüklem ilişkisi) diğerlerinden farklı bir kullanım vardır?",
+    "explanation": "A, B ve C seçeneklerinde yüklemler edilgen çatılıdır: “incelendi, açıklandı, hazırlandı” fiillerinde işi yapan belli değildir; yapan “tarafından/…-ce” ile belirtilse bile özne işi yapan değil, işten etkilenen (sözde özne) konumundadır. D seçeneğinde ise “besleniyor” fiili edilgen değildir; özne (roman) eylemi gerçekleştirir gibi görünür ve cümlede edilgenlik (-(I)l/-(I)n) ekiyle kurulan bir yapı yoktur. Bu nedenle çatı bakımından diğerlerinden farklı olan D’dir.",
+    "options": [
+      {
+        "text": "Bu rapor, komisyon tarafından ayrıntılı biçimde incelendi.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sınav sonuçları, okul yönetimince bugün açıklandı.",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplantı salonu, görevlilerce sabah erkenden hazırlandı.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bu roman, yazarın çocukluk anılarından besleniyor.",
+        "isCorrect": true
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Filde Çatı",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde yüklem, çatı bakımından 'dönüşlü' (öznenin yaptığı işten yine öznenin etkilenmesi) özellik gösterir?",
+    "explanation": "Dönüşlü çatıda özne hem işi yapan hem de yapılan işten etkilenen konumdadır; bu durum çoğunlukla “-n” ekiyle kurulur ve eylem öznenin kendisine yönelir. C seçeneğinde “yıkandı” fiilinde sporcu yıkama işini kendi üzerinde gerçekleştirir; yani özne yaptığı işten yine kendisi etkilenir (dönüşlü). A ve D etken çatılıdır; eylem başkasına yönelir (attı, uyardı). B’de “heyecanlandı” öznenin durum değişimini bildirir; dönüşlü çatıdan ziyade oluş/durum fiilidir ve öznenin kendisine yöneltilmiş bir iş (kendi kendini heyecanlandırma) anlamı taşımaz.",
+    "options": [
+      {
+        "text": "Çocuk, bahçede topu arkadaşına attı.",
+        "isCorrect": false
+      },
+      {
+        "text": "Yarışmacı, soruyu duyunca birden heyecanlandı.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sporcu, maçtan sonra soyunma odasında yıkandı.",
+        "isCorrect": true
+      },
+      {
+        "text": "Öğretmen, öğrencileri sessiz olmaları için uyardı.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Filde Çatı",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde ek fiil, isim soylu bir sözcüğü yüklem yapmanın yanında cümleye geçmiş zaman anlamı da katmıştır?",
+    "explanation": "Ek fiil (imek), isim soylu sözcükleri yüklem yapar ve bazı çekimlerle zaman anlamı da katar. B seçeneğinde \"sakindi\" sözcüğü \"sakin\" (isim/ sıfat) + ek fiilin görülen geçmiş zaman biçimi \"-di\" ile kurulmuştur: sakin + i(di) → sakindi. Bu kullanım hem yüklemleştirme yapar hem de geçmiş zaman anlamı verir. A ve D’de ek fiil geniş zaman/şimdiki zaman değerinde (\"-dır\" ya da sıfır ek) yüklemleştirme vardır; belirgin geçmiş zaman yoktur. C’de yüklem isim-fiil grubudur; ek fiille geçmiş zaman çekimi yapılmamıştır.",
+    "options": [
+      {
+        "text": "Bu şehir, çocukluğumun en güzel anılarıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sınavdan önce oldukça sakindi.",
+        "isCorrect": true
+      },
+      {
+        "text": "Onun amacı, insanlara yardım etmek.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bugün hava çok güzel.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Fill-Ek Fiil",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde ek fiil, fiilimsiyi (isim-fiil/sıfat-fiil/zarf-fiil) yüklemleştirerek birleşik zamanlı bir yapı oluşturmuştur?",
+    "explanation": "Ek fiil, isim soylu unsurları (isim, sıfat, zamir ve fiilimsiler) yüklem yapabilir. C seçeneğinde \"doğruydu\" yüklemi \"doğru\" (sıfat) + ek fiilin görülen geçmiş zamanı \"-ydu\" ile kurulmuştur; ayrıca özne konumundaki \"söylediklerin\" sözcüğü sıfat-fiil eki almış bir fiilimsi yapıdır (söyle-dik-lerin). Bu cümlede fiilimsiyle kurulan bir adlaşmış yapı, ek fiille çekimlenmiş isim cümlesinde yükleme bağlanır ve ek fiil geçmiş zaman anlamı katar. A’da \"yoktu\" isim cümlesidir ancak fiilimsi yüklemleştirme yoktur. B’de \"konuşmuştu\" fiil çekimidir; ek fiil değil, birleşik zaman (hikâye) yardımcı unsuru fiil çekimi içinde değerlendirilir. D’de gelecek zamanlı fiil çekimi vardır; ek fiil yoktur.",
+    "options": [
+      {
+        "text": "Onu aradığımda evde yoktu.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bu konuyu daha önce konuşmuştu.",
+        "isCorrect": false
+      },
+      {
+        "text": "Söylediklerin doğruydu.",
+        "isCorrect": true
+      },
+      {
+        "text": "Yarın erkenden yola çıkacağız.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Fill-Ek Fiil",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlede parantez ( ) ve iki nokta (:) kullanımına ilişkin hangi seçenek doğrudur?\n\n\"Toplantıda şu konular ele alındı: bütçe (2026 taslağı), personel planlaması ve yeni proje takvimi.\"",
+    "explanation": "Cümlede \"Toplantıda şu konular ele alındı:\" ifadesinden sonra bir liste geleceği için iki nokta (:) kullanımı doğrudur. İki nokta; açıklama, örnek veya sıralama yapılacağını bildirir. \"bütçe (2026 taslağı)\" bölümünde ise parantez, \"bütçe\" sözcüğünü açıklayan/ara bilgi veren bir ek bilgi sunar. Parantez içindeki ifade cümlenin temel akışına zorunlu olmayan açıklama niteliğindedir. Diğer seçeneklerde iki nokta ve parantezin işlevleri yanlış tanımlanmıştır.",
+    "options": [
+      {
+        "text": "İki nokta, kendisinden sonra örneklerin/sıralamanın geleceğini bildirmek için; parantez ise ara bilgi/açıklama vermek için kullanılmıştır.",
+        "isCorrect": true
+      },
+      {
+        "text": "İki nokta, cümleyi bitirmek için; parantez ise özel adları belirtmek için kullanılmıştır.",
+        "isCorrect": false
+      },
+      {
+        "text": "İki nokta, alıntı cümleyi başlatmak için; parantez ise konuşma çizgisi yerine kullanılmıştır.",
+        "isCorrect": false
+      },
+      {
+        "text": "İki nokta, virgülün yerine kullanılmıştır; parantez ise eş görevli sözcükleri ayırmak için kullanılmıştır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Noktalama İşaretleri",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki metinde numaralanmış yerlere sırasıyla hangi noktalama işaretleri getirilmelidir?\n\n\"Sana tek bir şey söyleyeceğim(1) bu işi ertelemeyelim(2) Çünkü yarın(3) yani 23 Nisan(4) şehir dışına çıkacağım(5)\"\n\n(1) (2) (3) (4) (5)",
+    "explanation": "Doğru sıralama \": . , , .\" olmalıdır:\n(1) \"Sana tek bir şey söyleyeceğim:\" ifadesinden sonra açıklama geleceği için iki nokta kullanılır.\n(2) \"bu işi ertelemeyelim.\" cümlesi tamamlandığından nokta gerekir.\n(3) \"Çünkü yarın, yani 23 Nisan, şehir dışına çıkacağım.\" cümlesinde \"yarın\"dan sonra gelen \"yani 23 Nisan\" ara açıklama (açıklayıcı ara söz) olduğundan virgülle ayrılır.\n(4) Ara söz bittiğinde ana cümleye dönüldüğü için ikinci virgül kullanılır.\n(5) Son cümle bittiği için nokta konur.\nYanlış seçeneklerde iki noktanın yerine noktalı virgül getirilmesi, ara sözün parantezle zorunluymuş gibi gösterilmesi ya da cümle sonlarının yanlış işaretlenmesi gibi hatalar vardır.",
+    "options": [
+      {
+        "text": "(1) :  (2) .  (3) ,  (4) —  (5) .",
+        "isCorrect": false
+      },
+      {
+        "text": "(1) ;  (2) .  (3) ,  (4) ( )  (5) .",
+        "isCorrect": false
+      },
+      {
+        "text": "(1) :  (2) .  (3) ,  (4) ,  (5) .",
+        "isCorrect": true
+      },
+      {
+        "text": "(1) ,  (2) ;  (3) .  (4) ,  (5) !",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Noktalama İşaretleri",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki paragrafta yazarın asıl vurgulamak istediği düşünce hangisidir?\n\n“Bir metni ‘hızlıca bitirmek’ çoğu zaman okuma sayılmaz; çünkü okur, cümlelerin arasındaki bağları kurmadan ilerlediğinde metin yalnızca kelime yığınına dönüşür. Oysa iyi okuma, metnin ritmini yakalamayı, yazarın hangi bilgiyi neden öne çıkardığını sezebilmeyi gerektirir. Bu yüzden bazı kitaplar kısa sürede bitirilse bile okurda iz bırakmazken, bazıları yavaş okunsa da uzun süre zihinde kalır. Okuma eylemi, sayfa sayısıyla değil, anlam kurma derinliğiyle ölçülmelidir.”",
+    "explanation": "Paragrafta yazar, “hızlıca bitirmek” ile “iyi okuma”yı karşılaştırır ve iyi okumanın; cümleler arası bağ kurma, metnin ritmini yakalama, yazarın vurgusunu sezme gibi anlam kurma süreçlerini içerdiğini belirtir. Son cümlede de ölçütün sayfa sayısı değil “anlam kurma derinliği” olduğunu açıkça söyler. Bu nedenle ana düşünce, okumanın niteliğinin hız ya da sayfa sayısıyla değil, anlamı derinlemesine kurmakla ilgili olduğudur. Doğru seçenek C’dir; diğer seçenekler paragrafın savunduğu görüşe ters genellemeler içerir.",
+    "options": [
+      {
+        "text": "Okuma hızını artırmak, metnin anlaşılmasını her zaman kolaylaştırır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir metnin değerini belirleyen temel ölçüt, kaç sayfadan oluştuğudur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Okumanın niteliği, metinle kurulan anlam ilişkilerinin derinliğiyle belirlenir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Kalıcı etki bırakan kitaplar, yalnızca uzun ve zor metinlerdir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Paragrafta Anlam",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki paragrafta numaralanmış cümlelerden hangisi çıkarılırsa paragrafın anlam akışı ve savı belirgin biçimde zayıflar?\n\n(I) “Kent yaşamında ‘sessizlik’ çoğu kişinin sandığı gibi yalnızca gürültünün azalması değildir; bazen en büyük gürültü, zihnin durmadan konuşmasıdır. (II) Bu nedenle bazı insanlar kalabalıktan uzaklaştıklarında bile dinlenemez, çünkü iç sesleri aynı hızla sürer. (III) Oysa sessizliği bir beceri gibi düşünmek gerekir: dikkati tek bir noktada toplayabilmek, gereksiz uyaranları elemek ve düşünceyi yavaşlatmak. (IV) Nitekim meditasyon ya da nefes çalışmaları, dış koşullar değişmese bile kişinin iç dünyasında bir ‘alan’ açmasına yardımcı olur. (V) Bu bakımdan sessizlik, mekânla değil, zihnin yönetimiyle ilgilidir.”",
+    "explanation": "Paragrafın temel savı, sessizliğin dış koşullardan çok zihnin yönetimiyle ilgili olduğudur (I’de tanım genişletilir, II’de gerekçe/örnek durum verilir, V’de sonuç yargısı kurulur). (III) numaralı cümle ise bu savı taşıyan kilit köprüdür: “sessizliği bir beceri gibi düşünmek” gerektiğini söyleyerek hem II’deki sorunu (kalabalıktan uzaklaşsa da dinlenememe) açıklayan çerçeveyi kurar hem de IV’teki yöntem örneklerine (meditasyon, nefes) zemin hazırlar. (III) çıkarılırsa II’den IV’e geçiş gerekçesiz kalır; IV’teki uygulamalar neden anıldığı belirsizleşir ve V’deki sonuca giden mantık zinciri kopar. Bu yüzden doğru cevap III’tür.",
+    "options": [
+      {
+        "text": "I",
+        "isCorrect": false
+      },
+      {
+        "text": "II",
+        "isCorrect": false
+      },
+      {
+        "text": "III",
+        "isCorrect": true
+      },
+      {
+        "text": "IV",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Paragrafta Anlam",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlede altı çizili sözcüklerde görülen ses olaylarının sıralaması hangi seçenekte doğru verilmiştir?\n\n\"Bu yılki <u>renkli</u> afişleri <u>yurtta</u> görünce <u>hissettim</u> ki <u>kitabım</u> çok <u>az</u> okunmuş.\"",
+    "explanation": "Doğru sıralama C seçeneğidir.\n\n- \"renkli\": Kök \"renk\" + \"-li\" ekinde, iki ünsüz yan yana geldiğinde söyleyişte kolaylık için araya yardımcı ünsüz gelebilir. \"renkli\" söylenişte çoğu zaman \"renkli\" biçiminde yazılsa da ses olayını kavramsal olarak \"ünsüz türemesi\" (yardımcı ses) kapsamında değerlendirilir.\n- \"yurtta\": \"yurt\" + \"-da\" ekinde, ekin başındaki /d/ sert ünsüzden sonra /t/’ye dönüşür: -da/-de → -ta/-te. Bu, ünsüz benzeşmesi (sertleşme) örneğidir: yurt + da → yurtta.\n- \"hissettim\": \"his\" + \"et-\" birleşmesinde yan yana gelen /s/ ve /e/ ile başlayan ek/fiil birleşirken söyleyişte çift /s/ oluşur: his + etmek → hissetmek. Bu, ünsüz benzeşmesi (ikizleşme) olarak değerlendirilir.\n- \"kitabım\": \"kitap\" + \"-ım\" ekinde, sözcük sonundaki sert ünsüz /p/ ünlüyle başlayan ek aldığında yumuşar: p → b. Bu, ünsüz yumuşaması (p-ç-t-k → b-c-d-ğ) örneğidir: kitap → kitabım.\n- \"az\": Bu sözcükte ek alma ya da birleşme sonucu oluşan bir ses olayı yoktur.\n\nÇeldiricilerdeki hatalar: \"hissettim\"de türeme/düşme değil benzeşme vardır; \"az\"da daralma/türeme gibi bir olay yoktur; \"yurtta\" yumuşama değil sertleşmedir.",
+    "options": [
+      {
+        "text": "renkli: ünsüz yumuşaması — yurtta: ünsüz benzeşmesi — hissettim: ünsüz türemesi — kitabım: ünlü düşmesi — az: ünsüz düşmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "renkli: ünsüz türemesi — yurtta: ünsüz benzeşmesi — hissettim: ünsüz düşmesi — kitabım: ünsüz yumuşaması — az: ünlü daralması",
+        "isCorrect": false
+      },
+      {
+        "text": "renkli: ünsüz türemesi — yurtta: ünsüz benzeşmesi — hissettim: ünsüz benzeşmesi — kitabım: ünsüz yumuşaması — az: ses olayı yok",
+        "isCorrect": true
+      },
+      {
+        "text": "renkli: ünlü düşmesi — yurtta: ünsüz yumuşaması — hissettim: ünsüz benzeşmesi — kitabım: ünlü daralması — az: ünsüz türemesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ses Bilgisi",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki seçeneklerin hangisinde, verilen iki sözcükte gerçekleşen ses olayları sırasıyla doğru adlandırılmıştır?\n\nI) \"ağız\" → \"ağzı\"\nII) \"his\" + \"etmek\" → \"hissetmek\"",
+    "explanation": "Doğru cevap B’dir.\n\nI) \"ağız\" → \"ağzı\": \"ağız\" sözcüğü ünlüyle başlayan bir ek aldığında (\"-ı\"), ikinci hecedeki dar ünlü (ı) düşer: ağız + ı → ağzı. Bu olay \"ünlü düşmesi\"dir. (Benzer: burun → burnu, omuz → omzu.)\n\nII) \"his\" + \"etmek\" → \"hissetmek\": Yan yana gelen sesler söyleyişte birbirine benzer ve çift ünsüz oluşur: his + etmek → hissetmek. Burada /s/ ünsüzü ikizleşir; bu durum \"ünsüz benzeşmesi (ikizleşme)\" olarak adlandırılır.\n\nÇeldiriciler:\n- Ünlü daralması genellikle \"a/e\" ünlülerinin \"ı/i/u/ü\"ye dönüşmesiyle (geliyor, başlıyor vb.) görülür; \"ağzı\" örneğinde daralma değil düşme vardır.\n- \"his\" + \"etmek\"te ünsüz düşmesi olmaz; aksine /s/ ikizleşir.\n- I. örnekte ünsüz yumuşaması (p-ç-t-k → b-c-d-ğ) söz konusu değildir.",
+    "options": [
+      {
+        "text": "I: ünlü daralması  II: ünsüz türemesi",
+        "isCorrect": false
+      },
+      {
+        "text": "I: ünlü düşmesi  II: ünsüz benzeşmesi (ikizleşme)",
+        "isCorrect": true
+      },
+      {
+        "text": "I: ünsüz yumuşaması  II: ünsüz düşmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "I: ünsüz benzeşmesi  II: ünlü düşmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ses Bilgisi",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük, diğerlerinden farklı bir anlam ilişkisiyle (mecaz anlam) kullanılmıştır?\n\nA) Bu işin *ucu* kaçtı.\nB) İğnenin *ucu* çok sivridir.\nC) Masanın *ucu* kırılmış.\nD) Halının *ucu* kıvrılmış.",
+    "explanation": "“Uç” sözcüğü B, C ve D seçeneklerinde somut bir nesnenin “son/kenar kısmı” anlamında, yani gerçek (temel) anlamına yakın biçimde kullanılmıştır: iğnenin ucu, masanın ucu, halının ucu.\nA seçeneğinde ise “Bu işin ucu kaçtı.” ifadesinde “uç” somut bir nesnenin ucu değildir; “işin kontrol edilemez hâle gelmesi, işin içinden çıkılamaması” anlamını taşır. Bu kullanım soyut bir durumu somut bir “uç” kavramıyla anlatan mecaz anlamdır. Bu nedenle doğru cevap A’dır.",
+    "options": [
+      {
+        "text": "A) Bu işin ucu kaçtı.",
+        "isCorrect": true
+      },
+      {
+        "text": "B) İğnenin ucu çok sivridir.",
+        "isCorrect": false
+      },
+      {
+        "text": "C) Masanın ucu kırılmış.",
+        "isCorrect": false
+      },
+      {
+        "text": "D) Halının ucu kıvrılmış.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Sözcükte Anlam",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük, cümleye “yaklaşık/az kalsın” anlamı katar?\n\nA) Sınavdan *hemen* sonra kütüphaneye gitti.\nB) Otobüs *neredeyse* tam zamanında geldi.\nC) Bu konuyu *özellikle* seninle konuşmak istiyorum.\nD) Toplantı *kesinlikle* iptal edilmedi.",
+    "explanation": "“Neredeyse” sözcüğü, bir durumun gerçekleşmesine çok az kaldığını ya da yaklaşık olduğunu bildirir; cümleye “az kalsın/yaklaşık” anlamı katar. B seçeneğinde “Otobüs neredeyse tam zamanında geldi.” ifadesi, otobüsün tam zamanında gelmeye çok yakın olduğunu (küçük bir gecikme/erkenlik olabileceğini) anlatır.\nA’daki “hemen” zaman bakımından “derhal” anlamı taşır; yaklaşık anlamı vermez. C’de “özellikle” vurgu/ayırt etme bildirir. D’de “kesinlikle” kesinlik bildirir. Bu nedenle doğru cevap B’dir.",
+    "options": [
+      {
+        "text": "A) Sınavdan hemen sonra kütüphaneye gitti.",
+        "isCorrect": false
+      },
+      {
+        "text": "B) Otobüs neredeyse tam zamanında geldi.",
+        "isCorrect": true
+      },
+      {
+        "text": "C) Bu konuyu özellikle seninle konuşmak istiyorum.",
+        "isCorrect": false
+      },
+      {
+        "text": "D) Toplantı kesinlikle iptal edilmedi.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Sözcükte Anlam",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlede altı çizili sözcüğün yapısı (kök + yapım/çekim ekleri) hangi seçenekte doğru verilmiştir?\n\n\"Bu konuyu arkadaşlarımla uzun uzun <u>tartışabilirdik</u>.\"",
+    "explanation": "\"Tartışabilirdik\" sözcüğünde kök \"tartış-\" fiil köküdür. \"-abil-\" ek-fiil değil, fiile yeterlilik/anlamı katan birleşik fiil eki (yeterlilik) olarak görev yapar. Ardından \"-ir\" geniş zaman eki gelir; bunun üzerine \"-di\" hikâye (geçmişte kalmışlık) eki eklenerek \"geniş zamanın hikâyesi\" yapılır. Son olarak \"-k\" 1. çoğul kişi ekidir. Bu nedenle doğru çözümleme: tartış- + -abil- + -ir + -di + -k şeklindedir. Diğer seçeneklerde ya eklerin türü yanlış adlandırılmış (ör. -di'yi doğrudan geçmiş zaman saymak), ya da \"-dik\" sıfat-fiil gibi farklı bir yapıyla karıştırılmıştır.",
+    "options": [
+      {
+        "text": "tartış- + -abil- (yeterlilik) + -ir (geniş zaman) + -di (geçmiş zaman) + -k (1. çoğul kişi)",
+        "isCorrect": false
+      },
+      {
+        "text": "tartış- (fiil kökü) + -abil- (yeterlilik) + -ir (geniş zaman) + -di (hikâye) + -k (1. çoğul kişi)",
+        "isCorrect": true
+      },
+      {
+        "text": "tartış- (fiil kökü) + -abil- (yapım eki) + -dik (sıfat-fiil) + -k (iyelik eki)",
+        "isCorrect": false
+      },
+      {
+        "text": "tartış- (isim kökü) + -abil- (yeterlilik) + -di (geçmiş zaman) + -k (çoğul eki)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Sözcükte Yapı",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki seçeneklerin hangisinde altı çizili sözcük, yapım eki alarak tür değiştirmiş (isimden fiil ya da fiilden isim vb.) bir sözcüktür?\n\nA) \"Bu işin <u>kolay</u> bir yolu var.\"\nB) \"Onunla uzun süre <u>konuşmadım</u>.\"\nC) \"Sınavdan sonra biraz <u>dinlenelim</u>.\"\nD) \"Bu davranışın <u>yanlışlığı</u> herkesçe biliniyor.\"",
+    "explanation": "D seçeneğindeki \"yanlışlığı\" sözcüğü \"yanlış\" köküne getirilen \"-lık\" yapım ekiyle türetilmiştir: yanlış + -lık → yanlışlık (isim). Ardından \"-ı\" (3. tekil kişi iyelik) eklenerek \"yanlışlığı\" biçimini alır. Burada \"-lık\" yapım eki, sözcüğün anlamını genişletip yeni bir sözcük oluşturur ve türü isimleştirir. A'daki \"kolay\" yalın hâlde sıfat olarak kullanılmıştır; yapım eki yoktur. B'deki \"konuşmadım\" fiil köküne olumsuzluk ve çekim ekleri (kip/kişi) almıştır; tür değiştiren yapım eki yoktur. C'deki \"dinlenelim\" fiil çekimi (istek/öneri anlamı veren kip + kişi) içerir; yapım ekiyle tür değiştirme söz konusu değildir.",
+    "options": [
+      {
+        "text": "A",
+        "isCorrect": false
+      },
+      {
+        "text": "B",
+        "isCorrect": false
+      },
+      {
+        "text": "C",
+        "isCorrect": false
+      },
+      {
+        "text": "D",
+        "isCorrect": true
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Sözcükte Yapı",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük tür bakımından diğerlerinden farklıdır?\n\nA) Bu konuyu <u>ancak</u> sen çözebilirsin.\nB) <u>Ancak</u> bugün gelebileceğini söyledi.\nC) Çok uğraştı, <u>ancak</u> başaramadı.\nD) <u>Ancak</u> iki gün sonra sonuçlar açıklandı.",
+    "explanation": "A seçeneğinde “ancak” sözcüğü “yalnız/sadece” anlamıyla kullanılmıştır ve “sen” zamirini sınırlandırarak cümlede zarf görevindedir (yalnızca sen çözebilirsin). B, C ve D seçeneklerinde ise “ancak” cümleler arasında ilişki kuran bağlaçtır: B’de “ama/fakat” anlamı, C’de açıkça karşıtlık (ama), D’de ise “ancak” zaman ifadesiyle birlikte “en erken/ancak o zaman” anlamında bağlaçlaşmış kullanım olarak cümleye bağlayıcılık katar. Dolayısıyla tür bakımından farklı olan A’dır (zarf), diğerleri bağlaçtır.",
+    "options": [
+      {
+        "text": "A",
+        "isCorrect": true
+      },
+      {
+        "text": "B",
+        "isCorrect": false
+      },
+      {
+        "text": "C",
+        "isCorrect": false
+      },
+      {
+        "text": "D",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Sözcük Türleri",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük “edat” (ilgeç) görevinde kullanılmıştır?\n\nA) Bu işi <u>gibi</u> yaparsan sorun çıkmaz.\nB) Onun <u>gibi</u> düşünmek istemiyorum.\nC) <u>Gibi</u> konuşup durma, açık söyle.\nD) Bu sözler <u>gibi</u> bir uyarı daha duymadım.",
+    "explanation": "Edatlar tek başına anlamı sınırlı olup kendinden önceki sözcükle birlikte anlam ve görev kazanan, cümlede genellikle benzetme/karşılaştırma ilişkisi kuran sözcüklerdir. A seçeneğinde “gibi” sözcüğü “bu işi” ifadesiyle birlikte benzetme/ölçüt ilişkisi kurar: “bu işi (şu şekilde) yaparsan” anlamını verir ve edat görevindedir. B’de “onun gibi” kalıplaşmış bir benzetme grubu gibi görünse de cümlede “düşünmek” eylemini niteleyen bir zarf tümleci oluşturur; burada ölçüt bildirse de kullanım, “onun gibi düşünmek” bütününde zarflaşmış bir yapı olarak değerlendirilir ve soru edat görevini aradığı için A daha doğrudur. C’de “gibi” sözcüğü tek başına kullanılıp ‘öyle’ anlamına yaklaşarak konuşma dilinde zarf/ünlem değeri kazanır; edat olabilmesi için bir sözcüğe bağlanması gerekir. D’de “gibi” benzetme kuruyor görünse de “bu sözler gibi bir uyarı” ifadesinde “gibi” sıfat tamlamasını niteleyen, kalıplaşmış benzetme yapısı içinde sıfatlaştırıcı bir görev üstlenir; edatın tipik işlevi olan bağımsız ilişki kurma yerine ad öbeği içinde sıfatlaştırma baskındır. Bu nedenle edat görevindeki en açık kullanım A’dır.",
+    "options": [
+      {
+        "text": "A",
+        "isCorrect": true
+      },
+      {
+        "text": "B",
+        "isCorrect": false
+      },
+      {
+        "text": "C",
+        "isCorrect": false
+      },
+      {
+        "text": "D",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Sözcük Türleri",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki cümlelerin hangisinde yazım yanlışı vardır?",
+    "explanation": "Doğru seçenek C'dir. \"Hiçbir\" sözcüğü, belgisiz zamir/sıfat olarak kullanıldığında bitişik yazılır: \"hiçbir\". Ayrı yazım (\"hiç bir\") ancak \"hiç\" zarfı ile \"bir\" sayısının gerçekten ayrı anlam taşıdığı özel bağlamlarda düşünülebilir; bu cümlede amaç \"hiçbir yere\" anlamıdır ve doğru yazım \"hiçbir yere\" olmalıdır. Diğer seçeneklerdeki yazımlar kurala uygundur: Saat yazımında kesme işareti kullanılabilir (15.30'da), özel ada gelen ek kesmeyle ayrılır (Kemal'in), \"geçen yıl\" ayrı yazılır.",
+    "options": [
+      {
+        "text": "Bu yılki sınav sonuçları, geçen yıla göre daha erken açıklandı.",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplantı, 15.30'da başlayacak; lütfen geç kalmayın.",
+        "isCorrect": false
+      },
+      {
+        "text": "Annem, \"Bugün hiç bir yere gitmiyoruz.\" dedi.",
+        "isCorrect": true
+      },
+      {
+        "text": "Edebiyat öğretmeni, Yahya Kemal'in şiirlerinden örnekler okuttu.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Yazım Kuralları",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki seçeneklerin hangisinde büyük harflerin kullanımı ve özel adlara gelen eklerin yazımı tamamen doğrudur?",
+    "explanation": "Doğru seçenek A'dır. Kurum adları özel addır ve her sözcüğü büyük harfle başlar: \"Türk Dil Kurumu\". Özel adlara getirilen ekler kesme işaretiyle ayrılır: \"Kurumu'nun\". Eser adları (kitap, kılavuz vb.) özel ad niteliği taşıdığında büyük harfle yazılır: \"Yazım Kılavuzu\"; ayrıca belirtme durumu eki alırken kesme işareti kullanılabilir: \"Kılavuzu'nu\". B seçeneğinde kurum adı ve eser adı küçük harfle yazıldığı için yanlıştır. C seçeneğinde kesme işareti yerine boşluk bırakılmıştır (\"Kurumu nun\") ve bu yanlıştır. D seçeneğinde eser adı küçük harfle yazılmıştır; eser adı özel ad olarak kullanıldığından büyük harfli olmalıdır.",
+    "options": [
+      {
+        "text": "Türk Dil Kurumu'nun yayımladığı Yazım Kılavuzu'nu dikkatle inceledim.",
+        "isCorrect": true
+      },
+      {
+        "text": "Türk dil kurumu'nun yayımladığı yazım kılavuzu'nu dikkatle inceledim.",
+        "isCorrect": false
+      },
+      {
+        "text": "Türk Dil Kurumu nun yayımladığı Yazım Kılavuzu'nu dikkatle inceledim.",
+        "isCorrect": false
+      },
+      {
+        "text": "Türk Dil Kurumu'nun yayımladığı yazım kılavuzunu dikkatle inceledim.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Yazım Kuralları",
+    "difficulty": "Hard",
+    "subject": "TÜRKÇE"
+  },
+  {
+    "text": "Aşağıdaki parçada sanatçının eserlerine ilişkin hangi yargıya varılabilir?\n\n“Sanatçı, resimlerinde genellikle kasvetli ve hüzünlü bir atmosfer yaratır. Kullandığı koyu renkler ve belirsiz formlar, izleyicide bir yalnızlık ve tedirginlik duygusu uyandırır. Ancak bu kasvetin içine, dikkatli bakıldığında fark edilen küçük bir ışık huzmesi ya da parlak bir renk lekesi gizlemiştir. Bu detay, sanatçının karamsarlığa teslim olmadığını, aksine en karanlık anlarda bile bir umut ışığının var olduğuna dair inancını simgeler.”",
+    "options": [
+      {
+        "text": "Sanatçı, izleyicileri tamamen karamsar bir ruh haline sürüklemeyi amaçlamaktadır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Eserler, teknik açıdan zayıf olduğu için belirsiz formlar ve koyu renkler kullanılmıştır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sanatçı, görünürdeki karamsarlığın ardına umut ve inanç mesajını yerleştirmektedir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Resimlerdeki ışık huzmeleri, sanatçının dikkatsizliğinin bir sonucudur.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Paragrafta Anlam",
+    "difficulty": "Zor",
+    "subject": "Türkçe"
+  }
+]

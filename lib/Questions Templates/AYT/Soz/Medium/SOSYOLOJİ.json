@@ -1,0 +1,326 @@
+[
+  {
+    "text": "Bir lise öğrencisi, arkadaş grubunda kabul görmek için normalde kullanmadığı argo ifadeleri kullanmaya başlıyor ve giyim tarzını grubun çoğunluğuna benzetiyor. Bu durum sosyolojide en iyi hangi kavramla açıklanır?",
+    "explanation": "Örnekte birey, grup tarafından kabul edilmek ve dışlanmamak için davranışlarını ve görünümünü grubun normlarına yaklaştırmaktadır. Bu, bireyin grup baskısı ya da kabul görme isteğiyle çoğunluğun tutum ve davranışlarına uyum göstermesi anlamına gelen \"uyma davranışı (konformite)\"dir. Toplumsallaşma daha geniş bir süreçtir ve bireyin toplumun değer-normlarını öğrenmesini kapsar; burada ise belirli bir akran grubuna uyum vurgusu öne çıkar. Toplumsal kontrol, normlara uymayı sağlayan yaptırım ve mekanizmaları; tabakalaşma ise toplumdaki hiyerarşik katmanlaşmayı ifade eder.",
+    "options": [
+      {
+        "text": "Toplumsal kontrol",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsallaşma",
+        "isCorrect": false
+      },
+      {
+        "text": "Uyma davranışı (konformite)",
+        "isCorrect": true
+      },
+      {
+        "text": "Toplumsal tabakalaşma",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Birey ve Toplum",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Bir çalışan, iş yerinde \"müdür\" karşısında daha resmi bir dil kullanırken, yakın arkadaşlarıyla konuşurken daha samimi bir dil kullanmaktadır. Bu farklılaşmayı açıklamada aşağıdaki kavram çiftlerinden hangisi en uygundur?",
+    "explanation": "Bireyler farklı sosyal konumlarda (statülerde) bulunur ve her statünün gerektirdiği beklenti ve davranış örüntüleri (roller) vardır. Çalışanın iş yerinde daha resmi konuşması, iş ortamındaki statü ilişkilerinin (ör. çalışan–müdür) gerektirdiği rol beklentilerine uygun davranmasıdır. Arkadaş ortamında samimi konuşması ise farklı bir statü bağlamında (arkadaş) farklı rol beklentilerinin devreye girmesidir. Sapma–yaptırım norm ihlali ve buna verilen tepkileri; kültür–medeniyet daha geniş toplumsal birikimi; hareketlilik–tabakalaşma ise sınıfsal/katmanlı yapı ve geçişleri açıklar.",
+    "options": [
+      {
+        "text": "Kültür – Medeniyet",
+        "isCorrect": false
+      },
+      {
+        "text": "Statü – Rol",
+        "isCorrect": true
+      },
+      {
+        "text": "Sapma – Yaptırım",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal hareketlilik – Tabakalaşma",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Birey ve Toplum",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Bir sosyolog, bir mahallede son yıllarda artan göçün komşuluk ilişkilerini nasıl etkilediğini araştırmak istiyor. Aşağıdaki araştırma sorularından hangisi sosyolojik bakış açısına en uygundur?",
+    "explanation": "Sosyoloji, bireysel beğeni ya da kişilikten çok toplumsal ilişkiler, kurumlar ve yapılar üzerindeki örüntüleri inceler. Bu nedenle göçün komşuluk ilişkilerine etkisini araştırırken en uygun soru; sosyal ağlar, dayanışma ve güven gibi toplumsal bağların ve etkileşim biçimlerinin nasıl değiştiğini sorgulayan seçenektir. Diğer seçenekler daha çok bireysel duygu (A), psikolojik özellik (B) ya da eğitim başarısı (D) gibi sosyolojinin temel odağının dışına kaymaktadır.",
+    "options": [
+      {
+        "text": "Göç eden bireyler bu mahalleyi ne kadar sevdiklerini düşünüyorlar mı?",
+        "isCorrect": false
+      },
+      {
+        "text": "Göç edenlerin kişilik özellikleri komşuluk ilişkilerini belirler mi?",
+        "isCorrect": false
+      },
+      {
+        "text": "Göçle birlikte mahalledeki sosyal ağlar, dayanışma ve güven düzeyi nasıl değişmiştir?",
+        "isCorrect": true
+      },
+      {
+        "text": "Göç edenlerin çocukları hangi derslerde daha başarılıdır?",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sosyolojiye Giriş",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi sosyolojide \"toplumsal olgu\" kavramına en iyi örnektir?",
+    "explanation": "Toplumsal olgu, bireylerin tek tek tercih ve duygularından bağımsız olarak toplum düzeyinde gözlenebilen, belirli bir düzenlilik gösteren ve bireyler üzerinde dışsal bir etkiye sahip olabilen olgulardır. Evlilik yaşının toplum genelinde yükselmesi, ölçülebilir bir toplumsal eğilimdir ve normlar, eğitim süresi, ekonomik koşullar gibi yapısal etkenlerle ilişkilidir. Kaygı (A) ve müzik tercihi (B) daha çok bireysel düzeydedir; genetik yatkınlık (D) ise biyolojik bir açıklamaya dayanır ve sosyolojinin temel inceleme birimi olan toplumsal örüntüyü doğrudan temsil etmez.",
+    "options": [
+      {
+        "text": "Bir öğrencinin sınavdan önce yaşadığı kişisel kaygı",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir kişinin en sevdiği müzik türünü seçmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumda evlilik yaşının son yıllarda yükselmesi eğilimi",
+        "isCorrect": true
+      },
+      {
+        "text": "Bir bireyin genetik yatkınlığı nedeniyle belirli bir hastalığa yakalanması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sosyolojiye Giriş",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Bir toplumda internetin yaygınlaşmasıyla birlikte bankacılık işlemlerinin şubeden mobil uygulamalara kayması, buna bağlı olarak şube çalışanı ihtiyacının azalması ve yeni dijital mesleklerin ortaya çıkması aşağıdaki toplumsal değişme özelliklerinden hangisine en iyi örnektir?",
+    "explanation": "Örnekteki değişim yalnızca teknoloji alanında kalmamaktadır: Ekonomi (bankacılık hizmetlerinin sunumu), istihdam (şube çalışanı ihtiyacının azalması), meslek yapısı (dijital mesleklerin artması) ve günlük yaşam pratikleri (işlemlerin mobil yapılması) birlikte dönüşmektedir. Bu durum, toplumsal kurumların birbirine bağlı olması nedeniyle değişmenin çok boyutlu ve zincirleme etkiler üreten bir süreç olduğunu gösterir. Diğer seçenekler yanlıştır çünkü değişim tek bir kurumla sınırlı değildir, her zaman olumlu/ doğrusal ilerlemez ve yalnızca kültürel unsurlarla açıklanamaz.",
+    "options": [
+      {
+        "text": "Toplumsal değişmenin tek bir kurumla sınırlı kalması",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal değişmenin doğrusal ve her zaman olumlu sonuçlar doğurması",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal değişmenin birbirine bağlı kurumları etkileyen çok boyutlu bir süreç olması",
+        "isCorrect": true
+      },
+      {
+        "text": "Toplumsal değişmenin yalnızca kültürel unsurlarda gerçekleşmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplumsal Değişme ve Gelişme",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Bir ülkede kadınların işgücüne katılım oranının artmasıyla birlikte aile içinde karar alma süreçlerinin daha eşitlikçi hale gelmesi ve çocuk bakımının daha fazla kurumsal hizmetlerle (kreş vb.) desteklenmesi gözleniyor. Bu durum aşağıdaki kavramlardan hangisiyle en iyi açıklanır?",
+    "explanation": "Kadınların işgücüne katılımının artması, aile içi rollerin yeniden düzenlenmesine ve çocuk bakımının kreş gibi kurumlar aracılığıyla daha fazla örgütlenmesine yol açabilir. Bu, toplumsal işlevlerin ve rollerin çeşitlenmesi/uzmanlaşması anlamına gelen \"toplumsal farklılaşma\" ile açıklanır. Kültürel gecikme, daha çok teknoloji gibi maddi kültür unsurlarının hızlı değişip değer ve normların geriden gelmesi durumudur; örnekte temel vurgu rol ve kurumların çeşitlenmesidir. Toplumsal çözülme normların tamamen ortadan kalkması değildir; ayrıca aile içi eşitlik artışı geleneksel otoritenin güçlenmesine ters düşer.",
+    "options": [
+      {
+        "text": "Kültürel gecikme (maddi kültürün manevi kültürden daha hızlı değişmesi)",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal farklılaşma (işlevlerin ve rollerin çeşitlenmesi ve uzmanlaşması)",
+        "isCorrect": true
+      },
+      {
+        "text": "Toplumsal çözülme (normların tamamen ortadan kalkması)",
+        "isCorrect": false
+      },
+      {
+        "text": "Geleneksel otoritenin güçlenmesi (aile içi hiyerarşinin artması)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplumsal Değişme ve Gelişme",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi, toplumsal kurumların \"toplumsal kontrol\" işlevine en iyi örnektir?",
+    "explanation": "Toplumsal kontrol, bireylerin toplumun norm ve değerlerine uygun davranmasını sağlayan mekanizmaları ifade eder. Ailenin çocuğa \"doğru-yanlış\", \"ayıp-günah\", \"yapılır-yapılmaz\" gibi normatif ölçütleri öğretmesi; ödül-ceza, onaylama-ayıplama gibi yollarla davranışı düzenlemesi toplumsal kontrol işlevinin tipik bir örneğidir. Diğer seçenekler sırasıyla ekonomik işlev (üretim/verimlilik), eğitimsel işlev (beceri kazandırma) ve dinin anlamlandırma/yorumlama işleviyle daha doğrudan ilişkilidir.",
+    "options": [
+      {
+        "text": "Ailenin, çocuğa temel değerleri ve davranış kalıplarını öğretmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Ekonomik kurumların, üretim araçlarını artırarak verimliliği yükseltmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Eğitim kurumunun, bireylere mesleki beceri kazandırması",
+        "isCorrect": false
+      },
+      {
+        "text": "Din kurumunun, bireylere varoluşsal sorulara anlam çerçevesi sunması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplumsal Kurumlar",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Bir toplumda evlilik, boşanma, miras ve velayet gibi alanlarda kuralların yazılı hukuk metinleriyle düzenlenmesi ve bu kurallara uymayanlara yaptırım uygulanması aşağıdaki kavramlardan hangisini en iyi açıklar?",
+    "explanation": "Resmî (formel) düzenlemeler, yazılı kurallara (kanun, yönetmelik, tüzük vb.) dayanır ve yaptırımları devlet gibi resmî otoriteler tarafından uygulanır. Evlilik, boşanma, miras ve velayet konularının hukuk metinleriyle düzenlenmesi bu nedenle kurumların formel yönünü gösterir. Gayriresmî (enformel) yön ise gelenek, görenek, ayıplama, dedikodu gibi yazısız normlara dayanır. Disfonksiyon, kurumun toplumsal düzeni desteklemek yerine sorun üretmesi; kültürel gecikme ise maddi kültürün (teknoloji vb.) değişim hızının manevi kültürden (değerler/normlar) daha hızlı olması durumudur; verilen örnek bunları doğrudan anlatmaz.",
+    "options": [
+      {
+        "text": "Toplumsal kurumların resmî (formel) yönü",
+        "isCorrect": true
+      },
+      {
+        "text": "Toplumsal kurumların gayriresmî (enformel) yönü",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal kurumların işlevsizleşmesi (disfonksiyon)",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal kurumların kültürel gecikmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplumsal Kurumlar",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Bir mahallede yeni açılan büyük bir alışveriş merkezi (AVM) sonrasında küçük esnafın gelirinin azalması, bazı dükkânların kapanması ve mahalle sakinlerinin alışveriş alışkanlıklarının değişmesi gözleniyor. Bu durum, toplumsal yapının hangi özelliğini en iyi örnekler?",
+    "explanation": "Toplumsal yapı; ekonomi, aile, eğitim, siyaset gibi kurumların ve bu kurumlar içindeki rollerin birbirini etkilediği bir ilişkiler bütünüdür. AVM’nin açılması ekonomik kurumu ve tüketim kalıplarını değiştirirken, bu değişim küçük esnafın konumunu (rol ve statülerini), mahalle içi etkileşim biçimlerini ve gündelik pratikleri de dönüştürür. Bu örnek, toplumsal yapının durağan değil; kurumlar arası karşılıklı bağımlılık üzerinden değişebilen bir sistem olduğunu gösterir. Diğer seçenekler ya toplumsal yapıyı değişmez sayar ya da toplumsal olguları tek bir nedene indirger.",
+    "options": [
+      {
+        "text": "Toplumsal yapının statik (değişmez) olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal yapının kurumlar arası karşılıklı bağımlılık ve değişim dinamikleri içermesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Toplumsal yapının yalnızca biyolojik faktörlerle belirlenmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal yapının bireysel tercihlerden tamamen bağımsız olması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplumsal Yapı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Bir şirkette “genel müdür”, “müdür”, “uzman” ve “stajyer” gibi konumlar bulunmakta; her konumun yetki, sorumluluk ve beklentileri farklıdır. Bu örnek, toplumsal yapıyı açıklamada aşağıdaki kavram çiftlerinden hangisini en doğru biçimde ilişkilendirir?",
+    "explanation": "Toplumsal yapıda “statü”, bireyin bir toplumsal sistem içindeki konumunu (ör. genel müdür, uzman) ifade eder. “Rol” ise bu statüye bağlı olarak bireyden beklenen davranışlar, görevler ve sorumluluklardır (ör. genel müdürün karar alma, temsil etme; stajyerin öğrenme, destek sağlama gibi). Sorudaki örnek, hiyerarşik konumların (statülerin) farklı beklentiler ve sorumluluklar (roller) doğurduğunu gösterir. Norm–sapma daha çok kurallara uyma/uyumsuzlukla; kültür–uygarlık değerler ve maddi/teknik birikim ayrımıyla; toplumsallaşma–yabancılaşma ise bireyin toplumla bütünleşmesi ya da kopuşu ile ilgilidir.",
+    "options": [
+      {
+        "text": "Norm – Sapma",
+        "isCorrect": false
+      },
+      {
+        "text": "Statü – Rol",
+        "isCorrect": true
+      },
+      {
+        "text": "Kültür – Uygarlık",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsallaşma – Yabancılaşma",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplumsal Yapı",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Bir lise öğrencisi, ailesinin evde konuştuğu yerel ağız yerine okulda “standart Türkçe” kullanmaya başlar; zamanla arkadaş grubunun giyim tarzını ve müzik tercihlerini de benimser. Bu durum aşağıdaki kavramlardan hangisiyle en iyi açıklanır?",
+    "explanation": "Verilen örnekte birey, okul ve akran grubu gibi toplumsal kurumlar aracılığıyla toplumun kabul ettiği dil kullanımını, davranış kalıplarını ve kültürel tercihleri öğrenip içselleştirmektedir. Bu süreç “toplumsallaşma”dır. Toplumsal tabakalaşma toplumdaki sınıf/katman farklılıklarını; anomi normların zayıflamasıyla ortaya çıkan kuralsızlık durumunu; etnosentrizm ise kendi kültürünü merkeze alıp diğer kültürleri onunla yargılamayı ifade eder. Örnekte temel mekanizma, kültürel norm ve değerlerin öğrenilmesi olduğundan doğru kavram toplumsallaşmadır.",
+    "options": [
+      {
+        "text": "Toplumsallaşma (sosyalleşme)",
+        "isCorrect": true
+      },
+      {
+        "text": "Toplumsal tabakalaşma",
+        "isCorrect": false
+      },
+      {
+        "text": "Anomi",
+        "isCorrect": false
+      },
+      {
+        "text": "Etnosentrizm",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplum ve Kültür",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Bir araştırmacı, farklı toplumlarda “yas tutma” davranışlarının biçimlerinin değiştiğini; ancak ölüm karşısında üzüntü yaşama ve kaybı anlamlandırma ihtiyacının her toplumda bulunduğunu gözlemler. Bu bulgu aşağıdaki sonuçlardan hangisini en iyi destekler?",
+    "explanation": "Örnekte iki düzey aynı anda görülür: (1) Ölüm karşısında üzüntü yaşama ve kaybı anlamlandırma ihtiyacı birçok toplumda ortak bir insanî deneyimdir; bu, “kültürel evrenseller” fikrini destekler. (2) Yasın nasıl tutulduğu (kıyafet, ritüel, süre, tören biçimi vb.) toplumdan topluma değişir; bu da kültürel pratiklerin kendi bağlamında anlaşılması gerektiğini vurgulayan “kültürel görecelilik” yaklaşımıyla uyumludur. Dolayısıyla bulgu, evrensel ihtiyaçların farklı kültürel biçimlerle ifade edilebileceğini; yani evrenseller ve göreceliliğin birlikte ele alınabileceğini gösterir. Diğer seçenekler ya kültürü biyolojiye indirger ya da genelleme yaparak sosyolojik çeşitliliği yanlış açıklar.",
+    "options": [
+      {
+        "text": "Kültürel evrenseller ile kültürel görecelilik birlikte değerlendirilebilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Kültür bütünüyle biyolojik içgüdüler tarafından belirlenir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kültürler arası etkileşim, tüm kültürleri tek tipe dönüştürür.",
+        "isCorrect": false
+      },
+      {
+        "text": "Alt kültürler, baskın kültürle her zaman çatışma içindedir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplum ve Kültür",
+    "section": "Soz",
+    "difficulty": "Medium",
+    "subject": "SOSYOLOJİ"
+  }
+]

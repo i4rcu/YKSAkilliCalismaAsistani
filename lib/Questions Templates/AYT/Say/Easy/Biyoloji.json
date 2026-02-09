@@ -1,0 +1,920 @@
+[
+  {
+    "text": "Fotosentezin ışığa bağımlı tepkimelerinde (ışık reaksiyonları) aşağıdaki olaylardan hangisi gerçekleşir?",
+    "explanation": "Fotosentez iki ana aşamada incelenir: ışığa bağımlı tepkimeler ve ışığa bağımsız tepkimeler (Calvin döngüsü). Işığa bağımlı tepkimeler kloroplastın tilakoit zarlarında gerçekleşir. Bu aşamada klorofil ışık enerjisini soğurur, su fotolizle parçalanır ve oksijen (O2) açığa çıkar. Elektron taşıma zinciri ve kemiozmoz sayesinde ATP sentezlenir; ayrıca NADP+ indirgenerek NADPH oluşur. CO2’nin bağlanması ve şeker sentezi ise Calvin döngüsünde gerçekleşir.",
+    "options": [
+      {
+        "text": "ATP ve NADPH sentezlenir.",
+        "isCorrect": true
+      },
+      {
+        "text": "CO2 kullanılarak glikoz sentezlenir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Glikoz parçalanarak ATP elde edilir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Oksijen tüketilerek su oluşur.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Bitki Biyolojisi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bitkilerde suyun kökten yapraklara taşınmasında görev alan iletim dokusu aşağıdakilerden hangisidir?",
+    "explanation": "Bitkilerde iletim demetleri iki ana dokudan oluşur: ksilem ve floem. Ksilem (odun boruları) kökten alınan su ve minerallerin çoğunlukla tek yönlü olarak (kökten gövde ve yapraklara) taşınmasını sağlar. Floem (soymuk boruları) ise fotosentez ürünleri olan organik maddeleri (özellikle sakkaroz) kaynak dokulardan (genellikle yaprak) ihtiyaç duyan bölgelere (kök, meyve, büyüme noktaları) taşır. Kambiyum, ikincil büyümeden sorumlu bölünür dokudur; epidermis ise koruyucu örtü dokusudur.",
+    "options": [
+      {
+        "text": "Ksilem (odun boruları)",
+        "isCorrect": true
+      },
+      {
+        "text": "Floem (soymuk boruları)",
+        "isCorrect": false
+      },
+      {
+        "text": "Kambiyum",
+        "isCorrect": false
+      },
+      {
+        "text": "Epidermis",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Bitki Biyolojisi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi ekosistemdeki abiyotik (cansız) faktörlerden biridir?",
+    "explanation": "Abiyotik faktörler ekosistemde canlı olmayan çevresel etmenlerdir (ışık, sıcaklık, su, pH, mineral miktarı gibi). Topraktaki mineral miktarı cansız bir çevre özelliğidir. Mantarlar, otçul hayvanlar ve bakteriler ise canlı oldukları için biyotik (canlı) faktörlerdir.",
+    "options": [
+      {
+        "text": "Topraktaki mineral miktarı",
+        "isCorrect": true
+      },
+      {
+        "text": "Mantarlar",
+        "isCorrect": false
+      },
+      {
+        "text": "Otçul hayvanlar",
+        "isCorrect": false
+      },
+      {
+        "text": "Bakteriler",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Canlılar ve Çevre",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir besin zincirinde üreticilerin (ör. yeşil bitkiler) temel görevi aşağıdakilerden hangisidir?",
+    "explanation": "Üreticiler, ekosisteme enerji girişini sağlayan canlılardır. Güneş enerjisini kullanarak fotosentez yapar ve inorganik maddelerden (CO2 ve H2O) organik besin üretirler. Ölü organizmaları parçalayarak minerallere dönüştürme görevi ayrıştırıcılara; diğer canlıları tüketerek enerji elde etme görevi tüketicilere aittir. Üreticiler de solunum yapar ancak temel rolleri besin üretmektir.",
+    "options": [
+      {
+        "text": "Güneş enerjisini kullanarak fotosentezle organik besin üretmek",
+        "isCorrect": true
+      },
+      {
+        "text": "Ölü organizmaları parçalayarak minerallere dönüştürmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Diğer canlıları tüketerek enerji elde etmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece oksijen tüketerek karbondioksit üretmek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Canlılar ve Çevre",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Hücrede ATP’nin temel görevi aşağıdakilerden hangisidir?",
+    "explanation": "ATP (Adenozin trifosfat), hücrede enerji gerektiren olaylarda (aktif taşıma, kas kasılması, biyosentez gibi) kullanılmak üzere enerjiyi kısa süreli olarak depolayan ve gerektiğinde aktarabilen temel enerji taşıyıcısıdır. Yapısal bir zar bileşeni değildir (zarın temel bileşenleri fosfolipitler ve proteinlerdir), kalıtsal bilgi DNA’da bulunur ve oksijen taşınması hemoglobinle ilişkilidir.",
+    "options": [
+      {
+        "text": "Hücrede kısa süreli enerji ihtiyacını karşılayan, enerji aktarımında kullanılan bir molekül olmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Hücre zarının ana yapısal bileşeni olmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Kalıtsal bilgiyi depolamak ve nesillere aktarmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Oksijenin kanda taşınmasını sağlamak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Canlılık ve Enerji",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Fotosentez yapan bir bitki hücresinde ışık enerjisinin kimyasal enerjiye dönüştürülmesiyle doğrudan ilişkili organel aşağıdakilerden hangisidir?",
+    "explanation": "Fotosentez, ışık enerjisinin kimyasal enerjiye (glikoz gibi organik moleküllerde depolanan enerjiye) dönüştürüldüğü bir süreçtir ve bitki hücrelerinde kloroplastlarda gerçekleşir. Mitokondri hücresel solunumla ATP üretiminde görev alır; ribozom protein sentezler; lizozom hücre içi sindirimde rol oynar.",
+    "options": [
+      {
+        "text": "Kloroplast",
+        "isCorrect": true
+      },
+      {
+        "text": "Mitokondri",
+        "isCorrect": false
+      },
+      {
+        "text": "Ribozom",
+        "isCorrect": false
+      },
+      {
+        "text": "Lizozom",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Canlılık ve Enerji",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "İnsanda uzun kemiklerin uç kısımlarında bulunan ve kemiklerin boyuna uzamasını sağlayan yapı aşağıdakilerden hangisidir?",
+    "explanation": "Uzun kemiklerin uç kısımlarında yer alan epifiz plağı (büyüme kıkırdağı), kıkırdak dokunun bölünmesi ve ardından kemik dokuya dönüşmesiyle kemiklerin boyuna uzamasını sağlar. Periost daha çok kemiğin enine kalınlaşmasında ve onarımında etkilidir. Kırmızı kemik iliği kan hücresi üretiminden, sarı kemik iliği ise yağ depolanmasından sorumludur.",
+    "options": [
+      {
+        "text": "Epifiz plağı (büyüme kıkırdağı)",
+        "isCorrect": true
+      },
+      {
+        "text": "Periost (kemik zarı)",
+        "isCorrect": false
+      },
+      {
+        "text": "Sarı kemik iliği",
+        "isCorrect": false
+      },
+      {
+        "text": "Kırmızı kemik iliği",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Destek ve Hareket Sistemi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "İskelet kasının kasılması sırasında kasın boyu kısalırken aşağıdaki yapılardan hangisinin boyu değişmez?",
+    "explanation": "Kayma iplikçik teorisine göre kasılma sırasında aktin ve miyozin iplikçikleri birbirinin üzerine kayar. Bu süreçte sarkomer kısalır; I bandı ve H bandı daralır (hatta H bandı kaybolabilir). A bandı ise miyozin iplikçiğinin uzunluğunu temsil ettiği için kasılma boyunca boyu değişmez.",
+    "options": [
+      {
+        "text": "Sarkomer",
+        "isCorrect": false
+      },
+      {
+        "text": "I bandı",
+        "isCorrect": false
+      },
+      {
+        "text": "H bandı",
+        "isCorrect": false
+      },
+      {
+        "text": "A bandı",
+        "isCorrect": true
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Destek ve Hareket Sistemi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi alyuvarların (eritrositlerin) temel görevidir?",
+    "explanation": "Alyuvarlar (eritrositler) hemoglobin içerir ve temel görevleri akciğerlerden dokulara oksijen (O2) taşımak, dokulardan akciğerlere karbondioksit (CO2) taşımaktır. Kan pıhtılaşması trombositlerin görevidir. Antikor üretimi B lenfositleri/plazma hücreleri ile ilişkilidir. Doku sıvısının lenf damarlarına alınması lenf sistemiyle ilgilidir.",
+    "options": [
+      {
+        "text": "Oksijen ve karbondioksit taşımak",
+        "isCorrect": true
+      },
+      {
+        "text": "Kan pıhtılaşmasını sağlamak",
+        "isCorrect": false
+      },
+      {
+        "text": "Mikroplara karşı antikor üretmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Doku sıvısını lenf damarlarına toplamak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dolaşım ve Bağışıklık Sistemi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi bağışıklık sisteminin özgül (kazanılmış) bağışıklık yanıtına örnektir?",
+    "explanation": "Özgül (kazanılmış) bağışıklık, belirli bir antijene karşı hedefe yönelik yanıt oluşturur ve bağışıklık hafızası gelişebilir. Aşı uygulaması, vücuda antijen sunarak B lenfositlerinin antikor üretmesini ve hafıza hücrelerinin oluşmasını sağlar; bu nedenle özgül bağışıklığa örnektir. Deri bariyeri ve mide asidi gibi savunmalar ile fagositoz ise doğuştan (özgül olmayan) bağışıklık kapsamında değerlendirilir.",
+    "options": [
+      {
+        "text": "Aşı sonrası belirli bir mikroba karşı antikor oluşması",
+        "isCorrect": true
+      },
+      {
+        "text": "Derinin fiziksel bariyer oluşturarak mikropların girişini engellemesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Mide asidinin birçok mikrobu öldürmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Fagositoz yapan akyuvarların mikropları yutması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Dolaşım ve Bağışıklık Sistemi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Gözde ışığın algılanmasını sağlayan ve sinir impulsu oluşturan fotoreseptör hücreler aşağıdaki yapılardan hangisinde bulunur?",
+    "explanation": "Işığa duyarlı fotoreseptör hücreler (çubuk ve koni hücreleri) retinada bulunur. Bu hücreler ışığı algılar ve uyarıyı sinir impulsuna dönüştürerek görme siniri aracılığıyla beyne iletilmesini sağlar. Kornea ve göz merceği ışığı kırarak odaklamada görev alır; iris ise göz bebeğinin çapını ayarlayarak göze giren ışık miktarını düzenler.",
+    "options": [
+      {
+        "text": "Kornea",
+        "isCorrect": false
+      },
+      {
+        "text": "Retina (ağ tabaka)",
+        "isCorrect": true
+      },
+      {
+        "text": "İris",
+        "isCorrect": false
+      },
+      {
+        "text": "Göz merceği",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Duyu Organları",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Kulakta denge ile ilgili uyarıların algılanmasında temel görevli yapı aşağıdakilerden hangisidir?",
+    "explanation": "Yarım daire kanalları iç kulakta yer alır ve başın dönme/ivmelenme hareketlerini algılayarak denge ile ilgili uyarıların oluşmasını sağlar. Koklea (salyangoz) işitme ile ilgilidir ve ses titreşimlerini sinir impulsuna dönüştürür. Kulak zarı ses titreşimlerini iletir; Östaki borusu ise orta kulak basıncını dış ortam basıncıyla dengelemeye yardımcı olur.",
+    "options": [
+      {
+        "text": "Salyangoz (koklea)",
+        "isCorrect": false
+      },
+      {
+        "text": "Yarım daire kanalları",
+        "isCorrect": true
+      },
+      {
+        "text": "Kulak zarı",
+        "isCorrect": false
+      },
+      {
+        "text": "Östaki borusu",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Duyu Organları",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdaki hormon–bez eşleştirmelerinden hangisi doğrudur?",
+    "explanation": "İnsülin, pankreasın Langerhans adacıklarındaki beta hücrelerinden salgılanır ve kan glikoz düzeyini düşürmeye yardımcı olur. Tiroksin (T4) tiroit bezinden salgılanır; adrenalin böbreküstü bezinin öz (medulla) kısmından salgılanır; melatonin ise epifiz (pineal) bezinden salgılanır. Bu nedenle doğru eşleştirme yalnızca “İnsülin — Pankreas”tır.",
+    "options": [
+      {
+        "text": "İnsülin — Pankreas",
+        "isCorrect": true
+      },
+      {
+        "text": "Tiroksin — Böbreküstü bezi",
+        "isCorrect": false
+      },
+      {
+        "text": "Adrenalin — Hipofiz bezi",
+        "isCorrect": false
+      },
+      {
+        "text": "Melatonin — Pankreas",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Endokrin Sistem",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Kan kalsiyum düzeyi düştüğünde bunu artırmaya yönelik hormon aşağıdakilerden hangisidir?",
+    "explanation": "Parathormon (PTH), paratiroit bezlerinden salgılanır ve kan kalsiyum düzeyi düştüğünde kalsiyumu artıracak mekanizmaları uyarır (kemikten kana kalsiyum geçişini artırma, böbrekten geri emilimi artırma ve D vitamini aktivasyonu üzerinden bağırsaktan emilimi destekleme). Kalsitonin ise tiroit bezinden salgılanır ve genellikle kan kalsiyumunu düşürmeye yardımcı olur. İnsülin ve glukagon kan glikoz düzeyiyle ilgilidir, kalsiyum düzenlenmesinin temel hormonları değildir.",
+    "options": [
+      {
+        "text": "Parathormon (PTH)",
+        "isCorrect": true
+      },
+      {
+        "text": "Kalsitonin",
+        "isCorrect": false
+      },
+      {
+        "text": "İnsülin",
+        "isCorrect": false
+      },
+      {
+        "text": "Glukagon",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Endokrin Sistem",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Fotosentezin ışığa bağımlı (ışık) reaksiyonlarında aşağıdaki olaylardan hangisi gerçekleşir?",
+    "explanation": "Işığa bağımlı reaksiyonlar kloroplastın tilakoit zarlarında gerçekleşir. Bu evrede ışık enerjisi klorofil tarafından soğurulur, su molekülleri fotolizle parçalanır ve bunun sonucunda oksijen (O2) açığa çıkar. Ayrıca ATP ve NADPH üretilir. CO2’nin organik maddeye bağlanması ise ışığa bağımsız reaksiyonlarda (Calvin döngüsü) stromada gerçekleşir. Diğer seçenekler hücresel solunum basamaklarıdır ve fotosentezin ışık reaksiyonlarına ait değildir.",
+    "options": [
+      {
+        "text": "Suyun fotolizi ile oksijen (O2) açığa çıkması",
+        "isCorrect": true
+      },
+      {
+        "text": "Karbondioksitin (CO2) glikoza bağlanarak organik madde oluşturması",
+        "isCorrect": false
+      },
+      {
+        "text": "Glikozun parçalanarak ATP üretilmesi (oksijenli solunum)",
+        "isCorrect": false
+      },
+      {
+        "text": "Asetil-KoA’nın Krebs döngüsünde oksitlenmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Fotosentez ve Kemosentez",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Kemosentez ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "Kemosentez, bazı bakteri ve arkelerin inorganik maddeleri (ör. NH3, H2S, Fe2+ gibi) oksitleyerek enerji elde etmesi ve bu enerjiyi CO2’yi organik maddeye dönüştürmekte kullanmasıdır. Fotosentezde enerji kaynağı ışıkken, kemosentezde enerji kaynağı kimyasal tepkimelerdir. Kemosentez yalnızca bitkilerde gerçekleşmez; çoğunlukla prokaryotlarda görülür. Ayrıca kemosentezde oksijenin mutlaka açığa çıkması gerekmez; bu, kullanılan yol ve organizmaya göre değişir.",
+    "options": [
+      {
+        "text": "Işık enerjisi kullanılarak CO2’den organik madde üretilir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Enerji, inorganik maddelerin oksidasyonu ile sağlanır ve CO2’den organik madde sentezlenir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Yalnızca bitkilerde gerçekleşen bir olaydır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Oksijen mutlaka açığa çıkar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Fotosentez ve Kemosentez",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Protein sentezinde DNA’daki genetik bilginin ribozoma taşınmasını sağlayan RNA çeşidi aşağıdakilerden hangisidir?",
+    "explanation": "Protein sentezinde DNA’daki genetik bilgi önce transkripsiyonla mRNA’ya kopyalanır. mRNA, bu bilgiyi çekirdekten (ökaryotlarda) sitoplazmaya taşır ve ribozomda okunacak “kodon” dizisini içerir. tRNA amino asitleri ribozoma getirir ve antikodon taşır; rRNA ribozomun yapısına katılır ve katalitik rol oynar. snRNA ise daha çok RNA işlenmesi (ör. intronların çıkarılması) ile ilişkilidir.",
+    "options": [
+      {
+        "text": "mRNA (mesajcı RNA)",
+        "isCorrect": true
+      },
+      {
+        "text": "tRNA (taşıyıcı RNA)",
+        "isCorrect": false
+      },
+      {
+        "text": "rRNA (ribozomal RNA)",
+        "isCorrect": false
+      },
+      {
+        "text": "snRNA (küçük çekirdek RNA)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Genetik Şifre ve Protein Sentezi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "mRNA üzerindeki “AUG” kodonunun protein sentezindeki temel anlamı aşağıdakilerden hangisidir?",
+    "explanation": "Genetik şifrede AUG kodonu genellikle protein sentezinin başladığı kodondur (start kodonu). Ribozom mRNA üzerinde AUG’yi tanıyarak çeviriyi başlatır ve bu kodon metiyonin (prokaryotlarda formil-metiyonin) amino asidini kodlar. Stop kodonları ise UAA, UAG ve UGA’dır. Kodon mRNA üzerinde bulunur; tRNA üzerinde ise kodona tamamlayıcı olan antikodon yer alır.",
+    "options": [
+      {
+        "text": "Başlangıç (start) kodonudur ve metiyonin amino asidini kodlar.",
+        "isCorrect": true
+      },
+      {
+        "text": "Durdurma (stop) kodonudur ve proteinin sentezini sonlandırır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Her zaman glisin amino asidini kodlar.",
+        "isCorrect": false
+      },
+      {
+        "text": "tRNA’nın antikodon dizisini ifade eder.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Genetik Şifre ve Protein Sentezi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Oksijenli hücresel solunumda ATP’nin büyük kısmının üretildiği evre aşağıdakilerden hangisidir?",
+    "explanation": "Oksijenli solunumda ATP’nin en büyük kısmı mitokondrinin iç zarında gerçekleşen elektron taşıma sistemi (ETS) ve buna bağlı kemiosmoz sırasında üretilir. NADH ve FADH2’nin taşıdığı yüksek enerjili elektronlar ETS’de aktarılırken protonlar (H+) zarlar arası boşluğa pompalanır. Oluşan proton gradyenti ATP sentaz enzimi aracılığıyla ATP üretimini sağlar (oksidatif fosforilasyon). Glikoliz ve Krebs döngüsü ATP üretir ancak miktar olarak ETS’ye göre daha azdır; fermantasyon ise oksijensiz koşullarda gerçekleşir ve ETS içermez.",
+    "options": [
+      {
+        "text": "Elektron taşıma sistemi (oksidatif fosforilasyon)",
+        "isCorrect": true
+      },
+      {
+        "text": "Glikoliz",
+        "isCorrect": false
+      },
+      {
+        "text": "Krebs (Sitrik asit) döngüsü",
+        "isCorrect": false
+      },
+      {
+        "text": "Fermantasyon",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Hücresel Solunum",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Glikoliz evresi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "Glikoliz, hücresel solunumun ilk basamağıdır ve sitoplazmada gerçekleşir. Bir glikoz molekülü (6C), bir dizi enzimatik reaksiyonla iki pirüvat molekülüne (3C + 3C) dönüştürülür. Glikolizde oksijen doğrudan kullanılmaz; bu nedenle oksijenli ve oksijensiz koşullarda başlayabilir. Karbondioksit çıkışı glikolizde olmaz; CO2, pirüvatın asetil-CoA’ya dönüşümü ve Krebs döngüsü sırasında açığa çıkar.",
+    "options": [
+      {
+        "text": "Sitoplazmada gerçekleşir ve glikoz 2 pirüvata parçalanır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Yalnızca mitokondri matriksinde gerçekleşir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Oksijen doğrudan glikolizde kullanılır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Glikolizin sonunda karbondioksit (CO2) açığa çıkar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Hücresel Solunum",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi popülasyonun tanımıdır?",
+    "explanation": "Popülasyon, aynı türden bireylerin belirli bir alanda ve belirli bir zamanda bir arada bulunmasıyla oluşur. Bu tanımda üç temel unsur vardır: (1) aynı tür, (2) belirli bir bölge, (3) belirli bir zaman. B seçeneği komüniteyi (bir alandaki tüm türler), C seçeneği ekosistem kavramını (canlı + cansız çevre), D seçeneği ise türün tüm bireylerini kapsayan daha geniş bir ifadeyi anlatır; popülasyon ise yerel ve zamana bağlı bir birimdir.",
+    "options": [
+      {
+        "text": "Belirli bir bölgede, aynı türden bireylerin belirli bir zamanda oluşturduğu topluluk",
+        "isCorrect": true
+      },
+      {
+        "text": "Belirli bir bölgede yaşayan tüm farklı türlerin oluşturduğu canlılar topluluğu",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir ekosistemdeki canlı ve cansız çevrenin tamamı",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir türün Dünya üzerindeki tüm bireylerinin oluşturduğu küresel grup",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Komünite ve Popülasyon Ekolojisi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir komünitede iki türün aynı besin kaynağını kullanması nedeniyle her iki türün de olumsuz etkilendiği etkileşim türü aşağıdakilerden hangisidir?",
+    "explanation": "Rekabet (kompetisyon), sınırlı bir kaynağı (besin, su, ışık, yaşam alanı gibi) paylaşan canlıların birbirinin kaynaklara erişimini azaltmasıdır. Bu durumda genellikle her iki taraf da olumsuz etkilenir (−/−). Mutualizmde iki tür de fayda görür (+/+), kommensalizmde biri fayda görür diğeri etkilenmez (+/0), parazitizmde ise biri fayda görür diğeri zarar görür (+/−).",
+    "options": [
+      {
+        "text": "Rekabet (kompetisyon)",
+        "isCorrect": true
+      },
+      {
+        "text": "Mutualizm",
+        "isCorrect": false
+      },
+      {
+        "text": "Kommensalizm",
+        "isCorrect": false
+      },
+      {
+        "text": "Parazitizm",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Komünite ve Popülasyon Ekolojisi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi bir nükleotidin temel bileşenlerinden biri değildir?",
+    "explanation": "Nükleik asitlerin yapı taşı olan nükleotit; 1) azotlu organik baz (A, G, C, T/U), 2) pentoz şeker (riboz veya deoksiriboz) ve 3) fosfat grubundan oluşur. Amino asitler ise proteinlerin yapı taşıdır; nükleotidin bileşeni değildir.",
+    "options": [
+      {
+        "text": "Azotlu organik baz",
+        "isCorrect": false
+      },
+      {
+        "text": "Pentoz şeker (riboz veya deoksiriboz)",
+        "isCorrect": false
+      },
+      {
+        "text": "Fosfat grubu",
+        "isCorrect": false
+      },
+      {
+        "text": "Amino asit",
+        "isCorrect": true
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Nükleik Asitler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "DNA ve RNA ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "DNA’da şeker deoksiribozdur ve bazlar A, T, G, C’dir. Baz eşleşmesi kuralına göre DNA’da adenin (A) timin (T) ile, guanin (G) sitozin (C) ile eşleşir. RNA’da şeker ribozdur ve timin yerine urasil (U) bulunur. RNA genellikle tek zincirlidir ve sitoplazmada (ör. ribozomlarda) da bulunabilir.",
+    "options": [
+      {
+        "text": "DNA’da riboz şekeri bulunur.",
+        "isCorrect": false
+      },
+      {
+        "text": "RNA’da timin bazı bulunur.",
+        "isCorrect": false
+      },
+      {
+        "text": "DNA’da adenin bazı, timin bazı ile eşleşir.",
+        "isCorrect": true
+      },
+      {
+        "text": "RNA çift sarmal yapıdadır ve her zaman çekirdekte bulunur.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Nükleik Asitler",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdaki enzim–etki ettiği besin eşleştirmelerinden hangisi doğrudur?",
+    "explanation": "Pepsin mide özsuyunda bulunan bir enzimdir ve proteinleri daha küçük polipeptitlere parçalayarak protein sindirimini başlatır. Amilaz karbonhidratları (özellikle nişastayı) parçalar; yağları parçalamaz. Lipaz yağların (trigliseritlerin) sindiriminde görev alır; nişastayı parçalamaz. Maltaz ise ince bağırsakta maltozu glikoza parçalar; protein sindirimi yapmaz.",
+    "options": [
+      {
+        "text": "Pepsin — Protein",
+        "isCorrect": true
+      },
+      {
+        "text": "Amilaz — Yağ",
+        "isCorrect": false
+      },
+      {
+        "text": "Lipaz — Nişasta",
+        "isCorrect": false
+      },
+      {
+        "text": "Maltaz — Protein",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sindirim Sistemi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "İnsanda besinlerin kimyasal sindiriminin büyük kısmının gerçekleştiği organ aşağıdakilerden hangisidir?",
+    "explanation": "Kimyasal sindirimin büyük kısmı ince bağırsakta gerçekleşir. Bunun nedeni pankreas enzimlerinin (amilaz, lipaz, proteazlar) ve ince bağırsak enzimlerinin burada etkili olmasıdır. Yemek borusunda sindirim olmaz; sadece iletim gerçekleşir. Kalın bağırsakta temel olarak su ve mineral emilimi ile bazı bakteriyel faaliyetler görülür, kimyasal sindirim ana süreç değildir. Safra kesesi ise safra üretmez; karaciğerde üretilen safrayı depolar ve gerektiğinde ince bağırsağa verir. Safra yağları kimyasal olarak parçalamaz, fiziksel olarak emülsifiye eder.",
+    "options": [
+      {
+        "text": "İnce bağırsak",
+        "isCorrect": true
+      },
+      {
+        "text": "Yemek borusu",
+        "isCorrect": false
+      },
+      {
+        "text": "Kalın bağırsak",
+        "isCorrect": false
+      },
+      {
+        "text": "Safra kesesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sindirim Sistemi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Bir nöronda uyarının hücre gövdesine (soma) doğru taşınmasını sağlayan yapı aşağıdakilerden hangisidir?",
+    "explanation": "Dendritler, diğer nöronlardan veya reseptörlerden gelen uyarıları alıp hücre gövdesine (soma) ileten kısa ve çok dallı uzantılardır. Akson ise uyarıyı hücre gövdesinden uzaklaştırarak başka nöronlara, kaslara veya bezlere taşır. Miyelin kılıf aksonu yalıtarak iletim hızını artırır; Ranvier boğumları ise miyelinli aksonlarda sıçrayıcı iletimin gerçekleştiği aralıklardır.",
+    "options": [
+      {
+        "text": "Dendrit",
+        "isCorrect": true
+      },
+      {
+        "text": "Akson",
+        "isCorrect": false
+      },
+      {
+        "text": "Miyelin kılıf",
+        "isCorrect": false
+      },
+      {
+        "text": "Ranvier boğumu",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sinir Sistemi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Miyelinli bir aksonda impuls iletiminin hızlanmasının temel nedeni aşağıdakilerden hangisidir?",
+    "explanation": "Miyelin kılıf, akson zarını elektriksel olarak yalıtır. Bu yalıtım sayesinde aksiyon potansiyeli her noktada yeniden oluşmak yerine, yalnızca Ranvier boğumlarında oluşur ve impuls boğumdan boğuma “sıçrayarak” ilerler. Bu olaya sıçrayıcı iletim (saltatory conduction) denir ve iletim hızını belirgin şekilde artırır. Dendrit sayısı, sinaps aralığı veya soma büyüklüğü iletim hızını bu temel mekanizma kadar doğrudan artırmaz.",
+    "options": [
+      {
+        "text": "İmpulsun Ranvier boğumları arasında sıçrayarak iletilmesi (sıçrayıcı iletim)",
+        "isCorrect": true
+      },
+      {
+        "text": "Dendrit sayısının artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Sinaps aralığının genişlemesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Hücre gövdesinin büyümesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sinir Sistemi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "İnsanda solunum sisteminde gaz alışverişinin (O2 ve CO2 değişimi) gerçekleştiği temel yapı aşağıdakilerden hangisidir?",
+    "explanation": "Gaz alışverişi, akciğerlerdeki alveollerde gerçekleşir. Alveoller çok ince (tek katlı) epitel yapıya sahiptir ve etrafları kılcal damarlarla çevrilidir. Bu sayede oksijen alveol havasından kana difüzyonla geçerken, karbondioksit kandan alveol boşluğuna geçerek dışarı atılır. Trakea, gırtlak ve bronşlar ise havanın iletilmesinde görev alır; temel gaz değişim yüzeyi değildir.",
+    "options": [
+      {
+        "text": "Alveoller",
+        "isCorrect": true
+      },
+      {
+        "text": "Trakea (soluk borusu)",
+        "isCorrect": false
+      },
+      {
+        "text": "Gırtlak (larinks)",
+        "isCorrect": false
+      },
+      {
+        "text": "Bronşlar",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Solunum Sistemi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Soluk alma (inspirasyon) sırasında aşağıdaki olaylardan hangisi gerçekleşir?",
+    "explanation": "Soluk alma sırasında diyafram kasılır ve düzleşerek aşağı iner; dış kaburga kasları da kasılarak kaburgaları yukarı ve dışa doğru kaldırır. Bu hareketler göğüs boşluğu hacmini artırır. Hacim artışıyla akciğer içi basınç atmosfer basıncının altına düşer ve hava akciğerlere doğru girer. Soluk verme sırasında ise genellikle diyafram gevşer, göğüs boşluğu hacmi azalır ve hava dışarı çıkar.",
+    "options": [
+      {
+        "text": "Diyafram kasılır ve aşağı doğru iner.",
+        "isCorrect": true
+      },
+      {
+        "text": "Göğüs boşluğu hacmi azalır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Akciğer içi basınç artar ve hava dışarı çıkar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kaburgalar aşağı ve içe doğru hareket eder.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Solunum Sistemi",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "İnsanda döllenme (fertilizasyon) en sık olarak dişi üreme sisteminin hangi bölümünde gerçekleşir?",
+    "explanation": "Döllenme, sperm hücresinin yumurta hücresiyle birleşerek zigotu oluşturmasıdır. İnsanda bu olay en sık fallop tüpünün (ovidukt) ampulla adı verilen genişlemiş kısmında gerçekleşir. Yumurtlama ile ovaryumdan atılan oosit fallop tüpüne alınır; sperm de rahim ağzından geçerek rahim ve fallop tüpüne ulaşır. Rahim (uterus) ise döllenmeden sonra oluşan embriyonun tutunacağı (implantasyon) ve gelişeceği yerdir; vajina ve ovaryum döllenmenin tipik gerçekleşme yeri değildir.",
+    "options": [
+      {
+        "text": "Yumurtalık (ovaryum)",
+        "isCorrect": false
+      },
+      {
+        "text": "Fallop tüpü (ovidukt) ampulla bölgesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Rahim (uterus) endometriyumu",
+        "isCorrect": false
+      },
+      {
+        "text": "Vajina",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Üreme Sistemi ve Embriyonik Gelişim",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Embriyonik gelişimde blastula evresinden sonra gerçekleşen ve embriyonun üç embriyonik tabakaya (ektoderm, mezoderm, endoderm) ayrıldığı süreç aşağıdakilerden hangisidir?",
+    "explanation": "Gelişim sırası temel olarak döllenme → zigot → segmentasyon (hızlı mitozlarla hücre sayısının artması) → morula → blastula/blastokist → gastrulasyon şeklindedir. Gastrulasyon sırasında hücre hareketleriyle embriyo yeniden düzenlenir ve üç embriyonik tabaka oluşur: ektoderm (ör. sinir sistemi ve epidermis), mezoderm (ör. kas, kemik, dolaşım sistemi) ve endoderm (ör. sindirim ve solunum sistemi epiteli). İmplantasyon ise blastokistin rahim duvarına tutunmasıdır; tabakaların oluşumunu ifade etmez.",
+    "options": [
+      {
+        "text": "Segmentasyon (cleavage)",
+        "isCorrect": false
+      },
+      {
+        "text": "Gastrulasyon",
+        "isCorrect": true
+      },
+      {
+        "text": "İmplantasyon",
+        "isCorrect": false
+      },
+      {
+        "text": "Fertilizasyon (döllenme)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Üreme Sistemi ve Embriyonik Gelişim",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Nefronda süzülme (filtrasyon) olayının gerçekleştiği yapı aşağıdakilerden hangisidir?",
+    "explanation": "Süzülme (filtrasyon), kanın glomerulus kılcallarındaki yüksek basınç etkisiyle Bowman kapsülüne doğru küçük moleküllerin (su, glikoz, amino asitler, üre, iyonlar gibi) geçmesiyle gerçekleşir. Bu olayın gerçekleştiği bölge glomerulus ve Bowman kapsülünden oluşan Malpighi cisimciğidir. Henle kulpu, distal tüp ve toplayıcı kanal ise daha çok geri emilim (reabsorpsiyon) ve salgılama (sekresyon) süreçlerinde rol alır.",
+    "options": [
+      {
+        "text": "Glomerulus (Bowman kapsülü ile birlikte Malpighi cisimciği)",
+        "isCorrect": true
+      },
+      {
+        "text": "Henle kulpu",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplayıcı kanal",
+        "isCorrect": false
+      },
+      {
+        "text": "Distal tüp",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Üriner Sistem",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi sağlıklı bir insanda normal koşullarda idrarda bulunması beklenen bir maddedir?",
+    "explanation": "Üre, proteinlerin yıkımı sonucu karaciğerde oluşan azotlu bir atık maddedir ve böbrekler tarafından idrarla uzaklaştırılması normaldir. Glikoz normalde süzülse bile proksimal tüpte geri emildiği için idrarda bulunması beklenmez; idrarda glikoz görülmesi diyabet gibi durumları düşündürebilir. Protein ve alyuvarlar ise normalde süzülme bariyerinden geçmez; idrarda görülmeleri böbrek hasarı veya idrar yolu sorunlarına işaret edebilir.",
+    "options": [
+      {
+        "text": "Üre",
+        "isCorrect": true
+      },
+      {
+        "text": "Glikoz",
+        "isCorrect": false
+      },
+      {
+        "text": "Protein",
+        "isCorrect": false
+      },
+      {
+        "text": "Alyuvar (eritrosit)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Üriner Sistem",
+    "section": "Say",
+    "difficulty": "Easy",
+    "subject": "Biyoloji"
+  }
+]

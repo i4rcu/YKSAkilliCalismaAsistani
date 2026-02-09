@@ -1,0 +1,418 @@
+[
+  {
+    "text": "Ahlak felsefesinin (etik) temel inceleme konusu aşağıdakilerden hangisidir?",
+    "explanation": "Ahlak felsefesi (etik), insan davranışlarını ve eylemlerini \"iyi-kötü\" ve \"doğru-yanlış\" gibi değer yargıları açısından inceler; bu yargıların hangi temellere dayandığını sorgular. Diğer seçenekler sırasıyla varlık felsefesinin (ontoloji), bilgi felsefesinin (epistemoloji) ve sanat felsefesinin (estetik) konularını ifade eder.",
+    "options": [
+      {
+        "text": "İnsan eylemlerinin iyi-kötü, doğru-yanlış açısından temellendirilmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Varlığın ilk nedeninin araştırılması",
+        "isCorrect": false
+      },
+      {
+        "text": "Bilginin kaynağı ve doğruluk ölçütlerinin belirlenmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Sanat eserinin güzellik ölçütlerinin saptanması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ahlak Felsefesi",
+    "difficulty": "Easy",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi ahlak felsefesinin temel sorularından biridir?",
+    "explanation": "Ahlak felsefesi, eylemlerin ahlaki değerini belirleyen ölçütleri sorgular: Bir davranışı \"ahlaki\" kılan şey niyet mi, sonuç mu, ödev mi, erdem mi gibi sorular etik alanına girer. \"Arkhe\" sorusu doğa/varlık felsefesine, \"bilgi kesin mümkün mü\" sorusu bilgi felsefesine, \"güzelin ölçütü\" sorusu ise estetiğe aittir.",
+    "options": [
+      {
+        "text": "Eylemleri ahlaki yapan ölçüt nedir?",
+        "isCorrect": true
+      },
+      {
+        "text": "Evrenin ana maddesi (arkhe) nedir?",
+        "isCorrect": false
+      },
+      {
+        "text": "Bilgi kesin olarak mümkün müdür?",
+        "isCorrect": false
+      },
+      {
+        "text": "Güzelin ölçütü nedir?",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Ahlak Felsefesi",
+    "difficulty": "Easy",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Bilgi felsefesinde “bilginin kaynağı” tartışmasında, bilginin temel kaynağının duyular ve deneyim olduğunu savunan görüş aşağıdakilerden hangisidir?",
+    "explanation": "Empirizm (deneycilik), bilginin kaynağının duyular ve deneyim olduğunu savunur; insan zihninin doğuştan bilgiyle gelmediğini, bilgilerin gözlem ve yaşantı yoluyla edinildiğini vurgular. Rasyonalizm aklı temel kaynak sayar; septisizm kesin bilginin mümkün olup olmadığını sorgular; dogmatizm ise bilginin mümkün olduğunu genellikle sorgulamadan kabul etme eğilimindedir.",
+    "options": [
+      {
+        "text": "Empirizm (Deneycilik)",
+        "isCorrect": true
+      },
+      {
+        "text": "Rasyonalizm (Akılcılık)",
+        "isCorrect": false
+      },
+      {
+        "text": "Septisizm (Kuşkuculuk)",
+        "isCorrect": false
+      },
+      {
+        "text": "Dogmatizm",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bilgi Felsefesi",
+    "difficulty": "Easy",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi bilgi felsefesinde bilginin doğruluğunu değerlendirmede kullanılan “uygunluk (correspondence) doğruluk” anlayışını en iyi ifade eder?",
+    "explanation": "Uygunluk (correspondence) doğruluk anlayışına göre doğruluk, düşünce/önermenin dış dünyadaki gerçeklikle uyuşmasıdır: Önerme olguyu doğru biçimde yansıtıyorsa doğrudur. “Çelişmiyorsa doğrudur” ifadesi tutarlılık (coherence) anlayışına; “işe yarıyorsa doğrudur” pragmatizme; “çoğunluk kabul ediyorsa doğrudur” ise doğruluğu uzlaşıya/çoğunluğa bağlayan yaklaşımlara daha yakındır ve uygunluk anlayışını vermez.",
+    "options": [
+      {
+        "text": "Bir önerme, gerçeklikle (olgu ile) örtüşüyorsa doğrudur.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bir önerme, başka önermelerle çelişmiyorsa doğrudur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir önerme, işe yarıyorsa ve pratik sonuç veriyorsa doğrudur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir önerme, çoğunluk tarafından kabul ediliyorsa doğrudur.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bilgi Felsefesi",
+    "difficulty": "Easy",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Bilim felsefesinde Karl Popper’a göre bir teoriyi bilimsel yapan temel ölçüt aşağıdakilerden hangisidir?",
+    "explanation": "Popper’a göre bilimsel teoriler kesin olarak doğrulanamaz; çünkü ne kadar çok gözlem yapılırsa yapılsın evrensel bir önermeyi (ör. “Bütün kuğular beyazdır”) kesin biçimde doğrulamak mümkün değildir. Buna karşılık bilimsel bir teori, ilkece onu yanlışlayabilecek bir gözlem ya da deney tasarlanabiliyorsa bilimsel sayılır. Bu nedenle Popper’ın bilim-demarkasyon ölçütü “yanlışlanabilirlik”tir. Yanlışlanabilir olmayan iddialar (ör. her durumu açıklayacak şekilde esnetilen iddialar) Popper’a göre bilimsel değildir.",
+    "options": [
+      {
+        "text": "Doğrulanabilir (verifikasyon) olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Yanlışlanabilir (falsifikasyon) olması",
+        "isCorrect": true
+      },
+      {
+        "text": "Herkes tarafından kabul edilmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Metafizik sorulara cevap vermesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bilim Felsefesi",
+    "difficulty": "Easy",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi bilimsel yöntemin temel özelliklerinden biri olarak en doğru biçimde ifade edilmiştir?",
+    "explanation": "Bilimsel yöntemin ayırt edici yönlerinden biri, ileri sürülen iddiaların (hipotez/teori) gözlem ve deney gibi ampirik yollarla sınanabilir olmasıdır. Bu sayede bilimsel bilgi, eleştiriye ve denetime açık hale gelir; yeni verilerle desteklenebilir ya da gerektiğinde değiştirilebilir. Otoriteye dayanma, yalnız sezgiye başvurma veya test edilemez açıklamaları güçlü sayma bilimsel yaklaşımın temel ilkeleriyle uyuşmaz.",
+    "options": [
+      {
+        "text": "Bilimsel bilgi, otoriteye dayanarak kesin doğrular üretir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bilimsel bilgi, gözlem ve deneyle sınanabilir iddialar ortaya koyar.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bilim, yalnızca kişisel sezgiyle elde edilen bilgileri kabul eder.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bilimsel açıklamalar, test edilemez olduklarında daha güçlü sayılır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Bilim Felsefesi",
+    "difficulty": "Easy",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Din felsefesinin temel amacı aşağıdakilerden hangisidir?",
+    "explanation": "Din felsefesi, dinin konusu olan Tanrı, vahiy, mucize, iman, ibadet, kötülük problemi gibi kavram ve iddiaları felsefi yöntemle (eleştirel düşünme, tutarlılık arayışı, gerekçelendirme) inceler. Amaç, dini hükümleri dogmatik biçimde öğretmek ya da ritüelleri düzenlemek değil; inançların anlamını, dayanaklarını ve akılla ilişkisini sorgulamaktır. Bu nedenle doğru seçenek, dini inanç ve kavramları akıl yürütme yoluyla sorgulamak ve temellendirmektir.",
+    "options": [
+      {
+        "text": "Dini inanç ve kavramları akıl yürütme yoluyla sorgulamak ve temellendirmek",
+        "isCorrect": true
+      },
+      {
+        "text": "Dini hükümleri değişmez kurallar olarak öğretmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Dini ritüellerin nasıl uygulanacağını belirlemek",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir dinin diğer dinlerden üstün olduğunu kanıtlamak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Din Felsefesi",
+    "difficulty": "Easy",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi din felsefesinde Tanrı'nın varlığını temellendirmeye yönelik klasik kanıtlardan biridir?",
+    "explanation": "Din felsefesinde Tanrı'nın varlığına ilişkin klasik kanıtlar arasında ontolojik, kozmolojik ve teleolojik (tasarım) kanıtlar sayılır. Ontolojik kanıt, Tanrı kavramının (en mükemmel varlık) analizinden hareketle Tanrı'nın varlığını temellendirmeye çalışır. Diğer seçenekler (evrim kuramı, toplumsal sözleşme, doğrulamacılık) farklı alanlara ait yaklaşımlar olup Tanrı'nın varlığını temellendirmeye yönelik klasik teistik kanıtlar değildir.",
+    "options": [
+      {
+        "text": "Ontolojik kanıt",
+        "isCorrect": true
+      },
+      {
+        "text": "Evrim kuramı",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal sözleşme kuramı",
+        "isCorrect": false
+      },
+      {
+        "text": "Bilgi kuramında doğrulamacılık",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Din Felsefesi",
+    "difficulty": "Easy",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi felsefenin temel sorularından biri olan “Varlık nedir?” sorusunu inceleyen felsefe alanıdır?",
+    "explanation": "“Varlık nedir?”, “Varlık var mıdır?”, “Varlığın temel türleri nelerdir?” gibi sorular ontolojinin (varlık felsefesinin) konusudur. Epistemoloji bilginin kaynağı ve doğruluğunu; etik iyi-kötü ve doğru-yanlışı; estetik ise güzellik ve sanatla ilgili yargıları inceler. Bu nedenle doğru seçenek ontolojidir.",
+    "options": [
+      {
+        "text": "Ontoloji (Varlık felsefesi)",
+        "isCorrect": true
+      },
+      {
+        "text": "Epistemoloji (Bilgi felsefesi)",
+        "isCorrect": false
+      },
+      {
+        "text": "Etik (Ahlak felsefesi)",
+        "isCorrect": false
+      },
+      {
+        "text": "Estetik (Sanat felsefesi)",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Felsefe’nin Alanı",
+    "difficulty": "Easy",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "“Bilgi nedir, doğru bilgi mümkün müdür, bilginin kaynağı nedir?” gibi sorular felsefenin hangi alanının kapsamına girer?",
+    "explanation": "Epistemoloji (bilgi felsefesi), bilginin ne olduğu, nasıl elde edildiği, doğruluk ölçütleri ve bilginin sınırları gibi konuları inceler. Etik, eylemlerin doğru-yanlış değerini; siyaset felsefesi devlet, adalet ve yönetimi; din felsefesi ise Tanrı, inanç ve dinî kavramları felsefi açıdan ele alır. Bu nedenle doğru cevap epistemolojidir.",
+    "options": [
+      {
+        "text": "Epistemoloji (Bilgi felsefesi)",
+        "isCorrect": true
+      },
+      {
+        "text": "Etik (Ahlak felsefesi)",
+        "isCorrect": false
+      },
+      {
+        "text": "Siyaset felsefesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Din felsefesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Felsefe’nin Alanı",
+    "difficulty": "Easy",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Sanat felsefesinde “mimesis (taklit)” anlayışı aşağıdaki düşünürlerden hangisiyle en çok ilişkilendirilir?",
+    "explanation": "Mimesis (taklit) anlayışı, sanatın gerçekliğin bir kopyası/temsili olduğu fikrini ifade eder. Platon’a göre sanat, ideaların değil duyular dünyasının taklididir; bu nedenle hakikatten “iki kez uzak” sayılabilir. Kant’ta estetik yargı ve çıkar gözetmeme, Hegel’de sanatın tinle ilişkisi, Nietzsche’de ise sanatın yaşamı olumlama ve trajik boyutu öne çıkar.",
+    "options": [
+      {
+        "text": "Platon",
+        "isCorrect": true
+      },
+      {
+        "text": "Kant",
+        "isCorrect": false
+      },
+      {
+        "text": "Hegel",
+        "isCorrect": false
+      },
+      {
+        "text": "Nietzsche",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Sanat Felsefesi",
+    "difficulty": "Easy",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi estetik yargının (güzellik yargısının) temel özelliklerinden biri olarak en doğru şekilde ifade edilebilir?",
+    "explanation": "Estetik yargı, bir nesneyi “güzel” bulma değerlendirmesidir ve klasik estetikte (özellikle Kant’ta) “çıkar gözetmeme” (disinterestedness) önemli bir ölçüttür: Bir şeyi güzel bulmak, onu kullanışlı olduğu için ya da bize fayda sağladığı için değil, salt beğeni üzerinden değerlendirmektir. Ahlaki iyilik estetikle ilişkili olabilir ama güzellik yargısı yalnızca ahlaka indirgenmez; ayrıca estetik yargılar bilimsel deneylerle kesin biçimde kanıtlanan türden değildir.",
+    "options": [
+      {
+        "text": "Tamamen kişisel çıkar ve faydaya dayanır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Nesnenin yalnızca ahlaki açıdan iyi olmasına bağlıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Çıkar gözetmeyen bir beğeniye dayanır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Kesin ve değişmez bilimsel kanıtlarla doğrulanır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Sanat Felsefesi",
+    "difficulty": "Easy",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Siyaset felsefesinde “meşruiyet” kavramı aşağıdakilerden hangisini ifade eder?",
+    "explanation": "Meşruiyet, siyasal iktidarın “yönetme hakkı”nın gerekçelendirilmesi ve toplum tarafından kabul edilmesi anlamına gelir. Bir iktidar güçlü olabilir; ancak meşru sayılabilmesi için yönetme yetkisinin haklı temellere dayandığına dair toplumsal onay (ör. hukuk, rıza, adalet, gelenek gibi dayanaklar) gerekir. Zor kullanma (B) meşruiyetin kendisi değil, iktidarın bir aracı olabilir; kalıtsal geçiş (C) yalnızca bazı yönetim biçimlerine özgüdür; ekonomik hedef (D) ise meşruiyetin tanımı değildir.",
+    "options": [
+      {
+        "text": "Siyasal iktidarın yönetme hakkının toplum tarafından haklı ve kabul edilebilir görülmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Devletin yalnızca zor kullanarak düzeni sağlaması",
+        "isCorrect": false
+      },
+      {
+        "text": "Yönetimin mutlaka kalıtsal (soydan) yolla el değiştirmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Siyasal kararların sadece ekonomik çıkarı artırmayı hedeflemesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Siyaset Felsefesi",
+    "difficulty": "Easy",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdaki düşünür–görüş eşleştirmelerinden hangisi siyaset felsefesi açısından doğrudur?",
+    "explanation": "Hobbes’a göre doğa durumunda herkesin herkesle çatışma ihtimali bulunduğundan güvenlik yoktur; bu nedenle insanlar barış ve güvenlik için yetkilerini güçlü bir egemene devrederek toplumsal sözleşme yaparlar (Leviathan). Locke ise devletin temel amacını yaşam, özgürlük ve mülkiyet gibi doğal hakları korumak olarak görür; özgürlükleri tamamen ortadan kaldırmak (B) Locke’a aykırıdır. Rousseau’da egemenlik “genel irade”ye dayanır; kralın kişisel iradesi (C) değildir. Montesquieu güçler ayrılığını savunur; yetkilerin tek elde toplanması (D) despotizme yol açar.",
+    "options": [
+      {
+        "text": "Thomas Hobbes – Doğa durumunda güvenliğin olmadığı için güçlü bir egemen (Leviathan) gereklidir",
+        "isCorrect": true
+      },
+      {
+        "text": "John Locke – Devletin amacı bireylerin özgürlüklerini tamamen ortadan kaldırmaktır",
+        "isCorrect": false
+      },
+      {
+        "text": "Jean-Jacques Rousseau – Egemenlik yalnızca kralın kişisel iradesine dayanır",
+        "isCorrect": false
+      },
+      {
+        "text": "Montesquieu – Yasama, yürütme ve yargı yetkilerinin tek elde toplanması en iyi yönetimdir",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Siyaset Felsefesi",
+    "difficulty": "Easy",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Varlık felsefesinde (ontoloji) aşağıdaki sorulardan hangisi doğrudan ele alınır?",
+    "explanation": "Ontoloji (varlık felsefesi), varlığın ne olduğu, var olanların türleri ve varlığın temel ilkeleri gibi soruları inceler. \"Bilginin kaynağı\" epistemolojinin; \"doğru davranış\" etiğin; \"güzel\" ise estetiğin konusudur. Bu nedenle ontolojinin doğrudan sorusu, varlığın ne olduğu ve yapısının nasıl olduğudur.",
+    "options": [
+      {
+        "text": "Varlık nedir ve var olanların temel yapısı nasıldır?",
+        "isCorrect": true
+      },
+      {
+        "text": "Bilginin kaynağı duyular mıdır, akıl mıdır?",
+        "isCorrect": false
+      },
+      {
+        "text": "Doğru davranışın ölçütü nedir?",
+        "isCorrect": false
+      },
+      {
+        "text": "Güzelin ölçütleri nelerdir?",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Varlık Felsefesi",
+    "difficulty": "Easy",
+    "subject": "FELSEFE"
+  },
+  {
+    "text": "Aşağıdaki eşleştirmelerden hangisi varlık felsefesinde idealizm anlayışını doğru ifade eder?",
+    "explanation": "İdealizm, varlığın temelinin düşünce, zihin, ruh ya da idea olduğunu savunur; gerçekliğin asıl belirleyicisinin zihinsel olan olduğunu öne çıkarır. \"Varlığın temelinde madde vardır\" ifadesi materyalizme aittir. \"Kesin bilgi mümkün değildir\" ifadesi daha çok kuşkuculukla (septisizm) ilişkilidir. \"Üçüncü bir töz\" iddiası ise idealizmin temel tanımı değildir ve farklı metafizik yaklaşımlara işaret edebilir.",
+    "options": [
+      {
+        "text": "Varlığın temelinde madde vardır; gerçeklik maddi olandır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Varlığın temelinde idea/ruh/zihin vardır; gerçeklik zihinsel olana dayanır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Varlık hakkında kesin bilgi mümkün değildir; yargıdan kaçınmak gerekir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Varlık hem madde hem de düşünceden bağımsız üçüncü bir tözden oluşur.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "TYT",
+    "topic": "Varlık Felsefesi",
+    "difficulty": "Easy",
+    "subject": "FELSEFE"
+  }
+]

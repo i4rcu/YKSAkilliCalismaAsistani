@@ -1,0 +1,380 @@
+[
+  {
+    "text": "Aşağıdakilerden hangisi beşeri sistemler kapsamında yer alan bir faaliyettir?",
+    "explanation": "Beşeri sistemler, insanların yeryüzündeki faaliyetlerini ve bu faaliyetlerin mekânla ilişkisini inceler (nüfus, yerleşme, tarım, sanayi, ulaşım, ticaret vb.). Tarım, insanların üretim amacıyla yaptığı ekonomik bir faaliyettir ve beşeri sistemler içinde değerlendirilir. Deprem, volkanizma ve akarsu aşındırması ise doğal süreçlerdir; fiziki coğrafyanın konusudur.",
+    "options": [
+      {
+        "text": "Tarım (ziraat) faaliyetleri",
+        "isCorrect": true
+      },
+      {
+        "text": "Deprem oluşumu",
+        "isCorrect": false
+      },
+      {
+        "text": "Volkanik püskürme",
+        "isCorrect": false
+      },
+      {
+        "text": "Akarsu aşındırması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Beşeri Sistemler",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi nüfusun dağılışını etkileyen beşeri (insana bağlı) bir faktördür?",
+    "explanation": "Nüfusun dağılışını etkileyen faktörler doğal ve beşeri olarak iki grupta incelenir. Sanayi ve iş olanakları, insanların göç etme ve yerleşme kararlarını doğrudan etkileyen beşeri bir faktördür; bu nedenle nüfusu çekebilir ve yoğunluğu artırabilir. Yükselti, iklim ve yer şekilleri ise doğal faktörlerdir ve genellikle yerleşmeyi zorlaştırarak nüfus yoğunluğunu azaltabilir.",
+    "options": [
+      {
+        "text": "Sanayi ve iş olanaklarının gelişmiş olması",
+        "isCorrect": true
+      },
+      {
+        "text": "Yükseltinin fazla olması",
+        "isCorrect": false
+      },
+      {
+        "text": "İklimin çok soğuk olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Yer şekillerinin engebeli olması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Beşeri Sistemler",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi deprem sırasında yapılması gereken doğru bir davranıştır?",
+    "explanation": "Deprem sırasında en güvenli temel davranış “çök–kapan–tutun” uygulamasıdır. Bu yöntem, düşen eşyalar ve cam kırıkları gibi tehlikelere karşı baş ve boynu korumayı, sarsıntı bitene kadar güvenli bir noktada kalmayı amaçlar. Merdivenlere koşmak ve asansör kullanmak izdiham, düşme ve asansörün sıkışması gibi riskleri artırır. Balkona çıkmak ise düşme ve dış cepheden kopabilecek parçalar nedeniyle tehlikelidir.",
+    "options": [
+      {
+        "text": "Panikle merdivenlere koşup binayı hızla terk etmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Asansörü kullanarak en kısa yoldan dışarı çıkmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Sağlam bir eşyanın yanında “çök–kapan–tutun” pozisyonu almak",
+        "isCorrect": true
+      },
+      {
+        "text": "Balkona çıkıp sarsıntının bitmesini beklemek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Doğal Afetler",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi heyelan (toprak kayması) riskini artıran doğal bir etkendir?",
+    "explanation": "Heyelan, yamaçtaki malzemenin (toprak, kaya, moloz) yerçekimi etkisiyle aşağı doğru hareket etmesidir. Uzun süreli ve şiddetli yağışlar zemini suya doyurarak (doygunluk artırarak) toprağın ağırlığını artırır ve sürtünmeyi/bağlayıcılığı azaltır; bu da özellikle eğimli yamaçlarda kaymayı kolaylaştırır. Deniz seviyesinin yükselmesi daha çok kıyı taşkınları ve kıyı erozyonu ile ilişkilidir. Günlük sıcaklık farkı ve rüzgâr hızının düşük olması heyelan riskini doğrudan artıran temel etkenler değildir.",
+    "options": [
+      {
+        "text": "Eğimli yamaçlarda uzun süreli ve şiddetli yağışların görülmesi",
+        "isCorrect": true
+      },
+      {
+        "text": "Deniz seviyesinin yükselmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Günlük sıcaklık farkının çok az olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Rüzgâr hızının yıl boyunca düşük olması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Doğal Afetler",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Bir ekosistemde enerji akışı ve madde döngüsü ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "Ekosistemlerde enerji akışı tek yönlüdür: Güneş enerjisi üreticiler (bitkiler, algler) tarafından fotosentezle kimyasal enerjiye çevrilir; ardından tüketicilere ve en sonunda ayrıştırıcılara aktarılır. Her trofik düzeyde enerjinin bir kısmı ısı olarak kaybedildiği için enerji ekosistemde sürekli döngü yapmaz. Buna karşılık madde (su, karbon, azot gibi) biyotik ve abiyotik ortam arasında sürekli devinir; yani su döngüsü, karbon döngüsü ve azot döngüsü gibi döngülerle tekrar tekrar kullanılır.",
+    "options": [
+      {
+        "text": "Enerji ekosistemde döngüsel olarak tekrar tekrar kullanılır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Madde ekosistemde tek yönlü akar ve geri dönmez.",
+        "isCorrect": false
+      },
+      {
+        "text": "Enerji akışı genellikle üreticilerden tüketicilere ve ayrıştırıcılara doğru tek yönlüdür; madde ise döngüler hâlinde dolaşır.",
+        "isCorrect": true
+      },
+      {
+        "text": "Hem enerji hem de madde ekosistemde aynı şekilde döngüsel olarak dolaşır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Ekosistem ve Madde Döngüleri",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Azot döngüsünde atmosferdeki serbest azotun (N2) bitkilerin kullanabileceği bileşiklere dönüştürülmesinde temel rol oynayan süreç aşağıdakilerden hangisidir?",
+    "explanation": "Atmosferdeki azotun büyük kısmı N2 hâlindedir ve bitkiler bu formu doğrudan kullanamaz. Azot fiksasyonu, N2’nin amonyak/amonyum gibi bitkilerin dolaylı olarak kullanabileceği bileşiklere dönüştürülmesidir. Bu dönüşüm çoğunlukla bazı bakteriler (ör. baklagillerin köklerindeki simbiyotik bakteriler) tarafından gerçekleştirilir; ayrıca yıldırım gibi doğal olaylar da azotun bağlanmasına katkı sağlayabilir. Fotosentez karbon döngüsüyle, buharlaşma su döngüsüyle ilişkilidir; erozyon ise toprak taşınımı sürecidir.",
+    "options": [
+      {
+        "text": "Azot fiksasyonu (bağlanması)",
+        "isCorrect": true
+      },
+      {
+        "text": "Fotosentez",
+        "isCorrect": false
+      },
+      {
+        "text": "Buharlaşma",
+        "isCorrect": false
+      },
+      {
+        "text": "Erozyon",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Ekosistem ve Madde Döngüleri",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Türkiye’de Akdeniz ikliminin etkili olduğu kıyı kesimlerinde yaygın olarak yetiştirilen tarım ürünü aşağıdakilerden hangisidir?",
+    "explanation": "Akdeniz ikliminde kışlar ılık ve yağışlı, yazlar sıcak ve kuraktır. Don olaylarının az görülmesi ve uzun ve sıcak büyüme dönemi, özellikle turunçgillerin (portakal, limon, mandalina) yetişmesi için elverişlidir. Çay daha çok Doğu Karadeniz’in yıl boyu yağışlı ikliminde; şeker pancarı ve patates ise daha çok iç kesimlerde (karasal iklim koşullarında) yaygın olarak yetiştirilir.",
+    "options": [
+      {
+        "text": "Turunçgiller (portakal, limon vb.)",
+        "isCorrect": true
+      },
+      {
+        "text": "Çay",
+        "isCorrect": false
+      },
+      {
+        "text": "Şeker pancarı",
+        "isCorrect": false
+      },
+      {
+        "text": "Patates",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Türkiye’de Tarım ve Hayvancılık",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Türkiye’de büyükbaş hayvancılığın (sığır) daha yaygın olmasında aşağıdakilerden hangisi en etkili doğal faktördür?",
+    "explanation": "Büyükbaş hayvancılık için en önemli gereksinimlerden biri yem kaynağıdır. Geniş çayır ve mera alanları, hayvanların otlatılmasını ve yem ihtiyacının karşılanmasını kolaylaştırır; bu durum büyükbaş hayvancılığın yaygınlaşmasını destekler. Yaz kuraklığının belirgin olması ot verimini düşürebilir; yükseltinin her yerde düşük olması Türkiye için doğru değildir; toprakların her bölgede tuzlu olması ise genelleme olarak yanlıştır ve hayvancılığı destekleyen bir faktör değildir.",
+    "options": [
+      {
+        "text": "Geniş çayır ve mera alanlarının bulunması",
+        "isCorrect": true
+      },
+      {
+        "text": "Yaz kuraklığının çok belirgin olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Yükseltinin her yerde çok düşük olması",
+        "isCorrect": false
+      },
+      {
+        "text": "Toprakların her bölgede tuzlu olması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Türkiye’de Tarım ve Hayvancılık",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "GAP (Güneydoğu Anadolu Projesi) ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "explanation": "GAP, Güneydoğu Anadolu Bölgesi’nde Fırat ve Dicle nehirleri üzerinde barajlar ve sulama kanalları gibi yatırımlarla tarımsal verimi artırmayı, hidroelektrik enerji üretimini yükseltmeyi ve buna bağlı olarak sanayi, istihdam ve yaşam koşullarını geliştirmeyi amaçlayan bölgesel kalkınma projesidir. Diğer seçenekler ya farklı bölgelere/ürünlere aittir ya da GAP’ın temel hedefleriyle uyuşmaz.",
+    "options": [
+      {
+        "text": "Fırat ve Dicle havzalarında sulama ve hidroelektrik üretimini artırarak bölgesel kalkınmayı hedefler.",
+        "isCorrect": true
+      },
+      {
+        "text": "Yalnızca kıyı turizmini geliştirmeye yönelik bir projedir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sadece Karadeniz Bölgesi’nde çay tarımını artırmayı amaçlar.",
+        "isCorrect": false
+      },
+      {
+        "text": "Türkiye’de nüfusun kıyılardan iç kesimlere göçünü hızlandırmayı temel amaç edinir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Türkiye’nin Bölgeleri ve Bölgesel Kalkınma Projeleri",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi Türkiye’de bölgeler arası gelişmişlik farklarını azaltmaya yönelik bölgesel kalkınma projelerinden biridir?",
+    "explanation": "DOKAP, Doğu Karadeniz Bölümü’nde ekonomik ve sosyal kalkınmayı desteklemek, altyapıyı geliştirmek ve bölgesel potansiyeli değerlendirmek amacıyla yürütülen bir bölgesel kalkınma projesidir. Marmaray, Avrasya Tüneli ve Osmangazi Köprüsü ise ağırlıklı olarak ulaşım altyapısı yatırımlarıdır; doğrudan bir bölgesel kalkınma projesi adı olarak sınıflandırılmaz.",
+    "options": [
+      {
+        "text": "DOKAP (Doğu Karadeniz Projesi)",
+        "isCorrect": true
+      },
+      {
+        "text": "Marmaray Projesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Avrasya Tüneli",
+        "isCorrect": false
+      },
+      {
+        "text": "Osmangazi Köprüsü",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Türkiye’nin Bölgeleri ve Bölgesel Kalkınma Projeleri",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi insan faaliyetlerinin çevre üzerinde oluşturduğu olumsuz etkilere doğrudan bir örnektir?",
+    "explanation": "Sanayi tesislerinden çıkan atıkların akarsulara karışması, insan kaynaklı (beşerî) bir faaliyetin çevreyi kirletmesi nedeniyle doğrudan olumsuz çevresel etkiye örnektir. Diğer seçenekler doğal süreçler veya Dünya’nın hareketleriyle ilgili olup insan faaliyetlerinin doğrudan sonucu değildir.",
+    "options": [
+      {
+        "text": "Sanayi tesislerinden çıkan atıkların akarsulara karışması",
+        "isCorrect": true
+      },
+      {
+        "text": "Mevsimlere bağlı olarak sıcaklıkların değişmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Dünya’nın kendi ekseni etrafında dönmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Dağların yüksek kesimlerinde kar yağışının görülmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Çevre ve İnsan",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi çevreyi korumaya yönelik sürdürülebilir bir uygulamadır?",
+    "explanation": "Atıkları kaynağında ayrıştırmak ve geri dönüşüme göndermek, doğal kaynak kullanımını azaltır, enerji tasarrufu sağlar ve kirliliği düşürür; bu nedenle sürdürülebilir bir uygulamadır. Ormanların tarıma açılması habitat kaybına yol açar; tek kullanımlık plastik tüketimini artırmak atık miktarını yükseltir; arıtılmamış atık suların göle boşaltılması ise su kirliliğine ve ekosistem bozulmasına neden olur.",
+    "options": [
+      {
+        "text": "Atıkları kaynağında ayrıştırarak geri dönüşüme göndermek",
+        "isCorrect": true
+      },
+      {
+        "text": "Orman alanlarını tarım arazisine dönüştürmek",
+        "isCorrect": false
+      },
+      {
+        "text": "Tek kullanımlık plastik tüketimini artırmak",
+        "isCorrect": false
+      },
+      {
+        "text": "Arıtılmamış evsel atık suları göle boşaltmak",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Çevre ve İnsan",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki ülkelerden hangisi yüzölçümü bakımından dünyanın en büyük ülkesidir?",
+    "explanation": "Dünyada yüzölçümü en büyük ülke Rusya Federasyonu’dur. Avrupa ve Asya’ya yayılan geniş toprakları sayesinde yaklaşık 17 milyon km²’lik alanıyla ilk sırada yer alır. Kanada, Çin ve ABD de çok büyük yüzölçümüne sahip ülkeler olsa da Rusya’dan daha küçüktür.",
+    "options": [
+      {
+        "text": "Rusya",
+        "isCorrect": true
+      },
+      {
+        "text": "Kanada",
+        "isCorrect": false
+      },
+      {
+        "text": "Çin",
+        "isCorrect": false
+      },
+      {
+        "text": "ABD",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Ülkeler Coğrafyası",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  },
+  {
+    "text": "Aşağıdaki ülkelerden hangisi hem Asya hem de Avrupa kıtasında toprağı bulunan (kıtalararası) bir ülkedir?",
+    "explanation": "Türkiye kıtalararası bir ülkedir; Trakya (Avrupa) ve Anadolu (Asya) toprakları İstanbul ve Çanakkale boğazlarıyla ayrılır. Japonya tamamen Asya’da yer alan bir ada ülkesidir. Mısır’ın büyük bölümü Afrika’da bulunur; Sina Yarımadası Asya’da olsa da soru seçenekleri içinde klasik kıtalararası örnek olarak Türkiye öne çıkar. İspanya ise Avrupa kıtasındadır.",
+    "options": [
+      {
+        "text": "Türkiye",
+        "isCorrect": true
+      },
+      {
+        "text": "Japonya",
+        "isCorrect": false
+      },
+      {
+        "text": "Mısır",
+        "isCorrect": false
+      },
+      {
+        "text": "İspanya",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Ülkeler Coğrafyası",
+    "section": "Soz",
+    "difficulty": "Easy",
+    "subject": "COĞRAFYA"
+  }
+]

@@ -1,0 +1,326 @@
+[
+  {
+    "text": "Bir araştırmacı, aynı mahallede yaşayan iki gencin kimlik inşasını inceler. Birinci genç, ailesinin ve mahallenin beklentilerine uyum sağlayarak “saygın” görülmek için davranışlarını düzenler. İkinci genç ise sosyal medyada farklı gruplarla etkileşime girerek kendini yeniden tanımlar; mahalledeki etiketlemeleri reddeder ve yeni bir benlik anlatısı kurar. Bu iki durum birlikte değerlendirildiğinde aşağıdaki kuramsal çıkarımlardan hangisi en tutarlıdır?",
+    "explanation": "Senaryoda birinci genç, çevresinin beklentilerine uyum sağlayarak benliğini “toplumsal onay” üzerinden düzenlemektedir; bu, benliğin toplumsal etkileşim ve normlar aracılığıyla şekillendiğini gösterir. İkinci genç ise farklı dijital etkileşim ağları sayesinde mahalledeki etiketlemeleri reddedip yeni bir benlik anlatısı kurmaktadır; bu da bireyin tamamen pasif olmadığını, kimliğin etkileşim içinde müzakere edilebildiğini ve yeniden inşa edilebildiğini gösterir. Bu iki gözlem birlikte, sembolik etkileşimci yaklaşımın (benliğin etkileşimle oluşması) ve bireysel ajansın (kimliğin yeniden kurulabilmesi) bir arada düşünülmesini gerektirir. Diğer seçenekler ya biyolojik determinizm (A), tam toplumsal determinizm (C) ya da tek boyutlu ekonomik indirgemecilik (D) içerdiği için senaryodaki iki yönlü süreci açıklamakta yetersizdir.",
+    "options": [
+      {
+        "text": "Benlik, yalnızca biyolojik özelliklerin belirlediği sabit bir yapıdır; toplumsal etkileşim ikincil önemdedir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Benlik, toplumsal etkileşim içinde oluşur; birey hem toplumsal beklentileri içselleştirir hem de farklı etkileşim ağlarıyla kimliğini müzakere ederek yeniden kurabilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Toplumsal normlar bireyi tamamen belirler; bireyin kimliği üzerinde hiçbir öznel ajansı yoktur.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kimlik, yalnızca ekonomik sınıf konumunun doğrudan yansımasıdır; etkileşim ağları kimlik üzerinde etkisizdir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Birey ve Toplum",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Bir okulda “disiplin sorunu” olarak etiketlenen öğrenciler için yeni bir politika uygulanır: Öğretmenler, bu öğrencileri sınıf içinde daha sık uyarır, daha yakından izler ve küçük hatalarda bile ceza verir. Bir süre sonra bu öğrencilerin devamsızlıklarının arttığı, okul aidiyetlerinin azaldığı ve kuralları ihlal etme davranışlarının daha görünür hâle geldiği gözlenir. Bu bulgular aşağıdaki açıklamalardan hangisini en güçlü biçimde destekler?",
+    "explanation": "Senaryoda okulun “disiplin sorunu” etiketiyle başlattığı yoğun izleme ve cezalandırma, öğrencilerin daha fazla dışlanmasına, aidiyet kaybına ve devamsızlığa yol açmaktadır. Etiketleme kuramına göre sapkınlık yalnızca davranışın kendisiyle değil, davranışa verilen toplumsal tepkilerle de üretilir ve pekişebilir. Öğrenciye yapıştırılan etiket, hem öğrencinin kendini algılayışını (benlik/kimlik) hem de çevrenin ona yönelik beklenti ve tepkilerini değiştirerek “ikincil sapma”yı artırabilir; bu süreç kendini gerçekleştiren kehanetle uyumludur. B ve D seçenekleri indirgemeci biçimde tek bir nedene (genetik ya da ekonomi) bağlar; C ise toplumsal kontrolün her koşulda sapkınlığı azaltacağını varsayar, oysa örnekte kontrolün biçimi ve etkileşimsel sonuçları sapmayı artırmaktadır.",
+    "options": [
+      {
+        "text": "Etiketleme süreçleri, bireyin benlik algısını ve başkalarının tepkilerini etkileyerek sapkın davranışın pekişmesine ve kendini gerçekleştiren kehanete yol açabilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Sapkın davranışın temel nedeni genetik yatkınlıktır; okulun tepkileri davranış üzerinde belirleyici değildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal kontrol mekanizmaları her zaman sapkınlığı azaltır; cezaların artması otomatik olarak uyumu yükseltir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Sapkınlık, yalnızca ekonomik yoksunluğun doğrudan sonucudur; okul içi etkileşimler ikincil önemdedir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Birey ve Toplum",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Bir araştırmacı, büyük bir şehirde artan yalnızlık duygusunu açıklamak için şu iki yaklaşımı birlikte kullanmak istiyor: (i) bireylerin gündelik etkileşimlerinde anlamı nasıl ürettiklerini incelemek, (ii) kentleşme, işgücü piyasası ve konut politikaları gibi makro düzenlemelerin bu etkileşimleri nasıl yapılandırdığını analiz etmek. Bu hedefe en uygun kuramsal çerçeve kombinasyonu aşağıdakilerden hangisidir?",
+    "explanation": "Soru, aynı olguyu hem mikro düzeyde (gündelik etkileşimlerde anlam üretimi) hem de makro düzeyde (ekonomik-siyasal düzenlemeler, kentleşme, konut politikaları) açıklayabilen bir kuramsal kombinasyon arar. Sembolik etkileşimcilik, bireylerin yüz yüze etkileşimlerinde semboller ve tanımlar üzerinden anlamı nasıl kurduklarını; kimlik, rol ve benlik sunumunu nasıl ürettiklerini inceler. Çatışma kuramı ise toplumsal yapıyı güç, kaynak ve çıkar eşitsizlikleri üzerinden analiz eder; kentleşme, işgücü piyasası ve konut politikalarının kimleri nasıl avantajlı/dezavantajlı kıldığını ve bunun sosyal ilişkileri nasıl şekillendirdiğini açıklar. Bu nedenle mikro anlam üretimi ile makro yapısal eşitsizlikleri birlikte ele almak için en uygun kombinasyon sembolik etkileşimcilik + çatışma kuramıdır. Yapısal işlevselcilik makro düzeyi açıklasa da soruda vurgulanan güç/çıkar ve eşitsizlik boyutunu çatışma kuramı kadar merkezileştirmez; diğer seçenekler ise ya düzey uyumu ya da hedeflenen açıklama türü bakımından daha zayıftır.",
+    "options": [
+      {
+        "text": "Sembolik etkileşimcilik + Yapısal işlevselcilik",
+        "isCorrect": false
+      },
+      {
+        "text": "Sembolik etkileşimcilik + Çatışma kuramı",
+        "isCorrect": true
+      },
+      {
+        "text": "Evrimci yaklaşım + Fenomenoloji",
+        "isCorrect": false
+      },
+      {
+        "text": "Pozitivizm + Etnometodoloji",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sosyolojiye Giriş",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Aşağıdaki araştırma tasarımlarından hangisi, sosyolojinin temel ilkelerinden biri olan \"sosyolojik imgelem\"i (kişisel sorunlar ile kamusal meseleler arasındaki bağı kurma) en doğrudan biçimde operasyonelleştirir?",
+    "explanation": "Sosyolojik imgelem, bireylerin yaşadığı \"kişisel sorunların\" (ör. işsizlik deneyimi, geçim sıkıntısı, statü kaybı) yalnızca bireysel özelliklerle açıklanamayacağını; bunların \"kamusal meseleler\" (ekonomik kriz, sektörlerin daralması, eğitim-istihdam uyumsuzluğu, sosyal politika düzenlemeleri) ile bağlantılı olduğunu göstermeyi amaçlar. Doğru seçenek, bireysel anlatıları (mikro düzey deneyim) aynı dönemin istihdam verileri ve politika değişiklikleri (makro düzey yapı) ile birlikte ele alarak bu bağı kurar; böylece kişisel sorun-kamusal mesele ayrımını analitik olarak birleştirir. Diğer seçenekler ya yalnızca bireysel düzeye (psikolojik ölçüm veya çocukluk deneyimleri) odaklanır ya da yapısal bağ kurmadan betimleyici kalır (yalnızca etkileşim ritüelleri). Bu nedenle sosyolojik imgelemi en doğrudan operasyonelleştiren tasarım C seçeneğidir.",
+    "options": [
+      {
+        "text": "Bir üniversitede öğrencilerin sınav kaygısı düzeylerini ölçen tek seferlik anket uygulaması yapmak",
+        "isCorrect": false
+      },
+      {
+        "text": "İşsiz bireylerle derinlemesine görüşmeler yapıp yalnızca çocukluk deneyimlerinin işsizlik algısına etkisini incelemek",
+        "isCorrect": false
+      },
+      {
+        "text": "İşsizlik yaşayan bireylerin deneyimlerini, aynı dönemdeki sektör bazlı istihdam verileri ve sosyal politika değişiklikleriyle birlikte analiz ederek bireysel anlatılar ile yapısal koşullar arasındaki ilişkiyi kurmak",
+        "isCorrect": true
+      },
+      {
+        "text": "Bir mahallede komşuluk ilişkilerini gözlemleyip etkileşim ritüellerini betimlemek",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Sosyolojiye Giriş",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Bir ülkede devlet, sanayileşmeyi hızlandırmak amacıyla zorunlu eğitim süresini uzatmış, kırsaldan kente göçü teşvik eden altyapı yatırımları yapmış ve kadınların işgücüne katılımını artıran yasal düzenlemeler getirmiştir. Bu politikaların kısa vadede aile yapısı ve toplumsal tabakalaşma üzerinde yaratması en olası sonuç aşağıdakilerden hangisidir?",
+    "explanation": "Senaryoda planlı/top-down (yukarıdan aşağı) modernleşme araçları (zorunlu eğitim, altyapı, kadın istihdamını artıran yasalar) birlikte verilmiştir. Bu tür yapısal müdahaleler genellikle kentleşmeyi ve ücretli emeğe dayalı üretimi artırır. Kent yaşamı ve ücretli emek, hane halkı üretiminin ve geniş aile dayanışmasının ekonomik işlevlerini zayıflatır; bu da çekirdek aile modelini yaygınlaştırır. Ayrıca zorunlu eğitimin uzaması ve işgücüne katılımın artması, bireylerin toplumsal konumlarını daha çok eğitim/meslek gibi kazanılmış statüler üzerinden elde etmelerine yol açar; tabakalaşmada meritokratik ölçütlerin ağırlığı artar. Diğer seçenekler, modernleşme ile beklenen yönelimlerin tersini (doğuştan statünün artması, hareketliliğin azalması, kentleşmenin yavaşlaması) iddia ettiği için daha az olasıdır.",
+    "options": [
+      {
+        "text": "Geniş aileden çekirdek aileye geçişin hızlanması ve statü kazanımında eğitimin (kazanılmış statü) ağırlığının artması",
+        "isCorrect": true
+      },
+      {
+        "text": "Akrabalık bağlarının güçlenmesi ve statü kazanımında doğuştan gelen statünün belirleyiciliğinin artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal hareketliliğin azalması ve sınıf farklılıklarının ortadan kalkması",
+        "isCorrect": false
+      },
+      {
+        "text": "Kentleşmenin yavaşlaması ve geleneksel otorite biçimlerinin (karizmatik otorite) yaygınlaşması",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplumsal Değişme ve Gelişme",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Aşağıdaki durumlardan hangisi, toplumsal değişmenin \"kültürel gecikme\" (cultural lag) kavramıyla en iyi açıklanır?",
+    "explanation": "Kültürel gecikme, maddi kültürdeki (teknoloji, üretim araçları) değişmenin maddi olmayan kültürden (normlar, değerler, hukuk, etik) daha hızlı ilerlemesi ve arada uyumsuzluk doğmasıdır. Seçenek A’da teknoloji (AI ile işe alım) hızla yayılırken, onu düzenleyecek hukuk/etik çerçeve geride kalmakta ve bu uyumsuzluk yeni sorunlar üretmektedir; bu, kavramın tipik örneğidir. B demografik değişimdir; C kültürel bütünleşme/uluslaşma süreçleriyle ilgilidir; D ise doğal afet kaynaklı zorunlu göç ve mekânsal değişim örneğidir. Bu seçenekler kültürel gecikmenin temel mekanizması olan \"teknolojik değişim–normatif düzenleme uyumsuzluğu\"nu doğrudan göstermemektedir.",
+    "options": [
+      {
+        "text": "Yapay zekâ destekli işe alım sistemleri yaygınlaştığı hâlde, ayrımcılığı denetleyen mevzuat ve etik standartların bu hızla güncellenememesi nedeniyle yeni eşitsizlik biçimlerinin ortaya çıkması",
+        "isCorrect": true
+      },
+      {
+        "text": "Bir toplumda ekonomik kriz sonrası doğum oranlarının düşmesi ve yaşlı nüfus oranının artması",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir ülkede farklı etnik grupların uzun süreli etkileşim sonucunda ortak bir ulusal kimlik etrafında bütünleşmesi",
+        "isCorrect": false
+      },
+      {
+        "text": "Bir bölgede deprem sonrası nüfusun başka şehirlere göç etmesi ve yerleşim deseninin değişmesi",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplumsal Değişme ve Gelişme",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Bir toplumda aile, eğitim ve din kurumlarının normları büyük ölçüde uyumlu iken; ekonomi kurumu hızlı dönüşüm geçiriyor ve iş güvencesizliği artıyor. Bu süreçte bireylerin aynı anda hem “başarı” (yüksek gelir, statü) hedefini içselleştirip hem de bu hedefe ulaşmak için meşru araçlara erişiminin azaldığı gözleniyor. Bu durumu toplumsal kurumlar arası ilişki ve sonuçları açısından en iyi açıklayan değerlendirme aşağıdakilerden hangisidir?",
+    "explanation": "Soruda, toplumsal kurumlar (aile, eğitim, din, ekonomi) arasındaki ilişkide ekonomi kurumunun hızlı dönüşümüyle ortaya çıkan bir gerilim betimlenmektedir. Diğer kurumlar normatif olarak uyumlu görünse bile, ekonomik alandaki güvencesizlik ve meşru fırsatların daralması, bireylerin kültürel olarak onaylanan hedeflere (başarı, statü) ulaşmak için meşru araçlara erişimini azaltabilir. Bu, Merton’un anomi/gerilim yaklaşımıyla uyumludur: Toplumun hedefleri güçlü biçimde vurgulanırken bu hedeflere ulaşmanın kurumsallaşmış (meşru) yolları eşitsiz veya yetersiz kaldığında anomi ve sapma olasılığı artar. Özellikle hedefleri sürdürüp meşru araçlar yerine alternatif/kuralsız araçlara yönelme “yenilikçilik (innovation)” uyum biçimi olarak açıklanır. Dolayısıyla doğru seçenek, kurumlar arası normatif uyumsuzluğun (özellikle ekonomi ile diğer kurumlar arasında) anomi riskini artırabileceğini ve bunun sapma davranışlarını tetikleyebileceğini vurgulayan seçenektir.",
+    "options": [
+      {
+        "text": "Kurumlar arası işlevsel bütünleşme güçlendiği için toplumsal düzen otomatik olarak pekişir; sapma davranışları azalır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kurumlar arası uyum, ekonomik dönüşümün etkisini nötralize eder; bireyler hedeflerini ve araçlarını aynı anda terk eder.",
+        "isCorrect": false
+      },
+      {
+        "text": "Ekonomi kurumundaki hızlı değişim, diğer kurumlarla normatif uyumsuzluk yaratarak anomi riskini artırır; hedefler korunurken meşru araçlara erişim kısıtlanırsa yenilikçi (innovation) uyum biçimleri ve sapma olasılığı artabilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Bu durum yalnızca mikro düzeyde psikolojik bir sorundur; toplumsal kurumların yapısıyla ilişkilendirilemez.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplumsal Kurumlar",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Bir ülkede eğitim kurumu, “eleştirel düşünme ve yurttaşlık” hedeflerini müfredata ekliyor; ancak siyasal kurum, katılım kanallarını daraltıyor ve ifade özgürlüğünü sınırlıyor. Aynı zamanda medya kurumu yoğun biçimde tek yönlü propaganda üretiyor. Bu durumda toplumsal kurumların işlevleri açısından aşağıdaki çıkarımlardan hangisi en tutarlı değerlendirmedir?",
+    "explanation": "Soru, kurumlar arası etkileşim ve özellikle açık (manifest) ve gizil (latent) işlevler üzerinden analiz gerektirir. Eğitim kurumunun açık işlevi “eleştirel düşünme ve yurttaşlık” gibi demokratik katılımı destekleyen hedefler olabilir. Ancak siyasal kurum katılım kanallarını daraltıp ifade özgürlüğünü sınırladığında ve medya kurumu propaganda ürettiğinde, eğitimde hedeflenen eleştirel yurttaşlık pratikte karşılık bulmayabilir. Bu tür bir kurumlar arası çelişki, eğitim kurumunun gizil işlevlerini (örneğin itaat, mevcut düzene uyum, eleştirelliğin sınırlandırılması) güçlendirebilir: Öğrenciler eleştirel düşünmeyi öğreniyor görünse bile, siyasal ve medya alanındaki kısıtlar nedeniyle bu beceriyi kamusal alanda kullanma fırsatı azalır; eğitim, sistemin yeniden üretimine hizmet eden bir mekanizmaya dönüşebilir. Doğru seçenek bu gerilimi ve gizil işlevlerin güçlenmesi olasılığını tutarlı biçimde ifade eder.",
+    "options": [
+      {
+        "text": "Eğitim kurumunun açık işlevi değiştiği için siyasal ve medya kurumlarının etkisi önemsizleşir; toplumsallaşma tek başına eğitimle gerçekleşir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Kurumlar arası çelişki, eğitim kurumunun gizil işlevlerini (itaat, uyum) güçlendirebilir; eğitimde hedeflenen eleştirel yurttaşlık, siyasal ve medya kurumlarının kısıtlayıcı yapısı nedeniyle pratikte zayıflayabilir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Siyasal katılımın daralması, eğitimde eleştirel düşünmenin otomatik olarak artmasına yol açar; çünkü baskı her zaman demokratikleşmeyi hızlandırır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Medya kurumunun propaganda üretmesi, eğitim kurumunun açık işlevleriyle tamamen uyumludur; bu nedenle toplumsal bütünleşme her koşulda artar.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplumsal Kurumlar",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Bir toplumda aynı anda şu gözlemler yapılmaktadır: (i) Aile, eğitim ve din gibi kurumlar bireylerin davranışlarını öngörülebilir kılan normlar üretmektedir. (ii) Ekonomik alanda üretim ilişkileri, sınıfsal konumları belirleyerek siyasal karar alma süreçlerine erişimi farklılaştırmaktadır. (iii) Bu kurumlar arası ilişkiler, bireylerin niyetlerinden bağımsız biçimde süreklilik gösteren bir düzen yaratmaktadır. Bu durumu toplumsal yapı açısından en iyi açıklayan değerlendirme aşağıdakilerden hangisidir?",
+    "explanation": "Soruda kurumların (aile, eğitim, din) norm üretmesi, ekonomik üretim ilişkilerinin sınıfsal konumları ve siyasal erişimi farklılaştırması ve tüm bunların bireysel niyetlerden bağımsız biçimde süreklilik gösteren bir düzen yaratması vurgulanmaktadır. Bu, toplumsal yapının; kurumlar, roller, normlar ve özellikle ekonomik-siyasal ilişkiler gibi alanlar arasında kurulan görece kalıcı ve düzenli ilişkiler örüntüsü olduğunu gösterir. Doğru seçenek (A), yapıyı hem kısıtlayıcı hem de olanak sağlayıcı (eylemi mümkün kılan) bir çerçeve olarak, kurumlar arası karşılıklı bağımlılık ve süreklilik boyutlarıyla birlikte tanımlar. (B) yapıyı indirgemeci biçimde yalnızca öznel anlamlara indirger; (C) ekonomik-siyasal boyutu dışlayarak yapının temel bileşenlerini göz ardı eder; (D) ise kurumsallaşma ve süreklilik olmadan yapısal açıklama yapılamayacağı gerçeğiyle çelişir.",
+    "options": [
+      {
+        "text": "Toplumsal yapı, kurumlar ve üretim ilişkileri arasındaki karşılıklı bağımlılık üzerinden, bireylerin eylemlerini hem mümkün kılan hem de sınırlayan görece kalıcı örüntüler bütünüdür.",
+        "isCorrect": true
+      },
+      {
+        "text": "Toplumsal yapı, yalnızca bireylerin öznel anlamlandırmalarının toplamıdır; kurumlar bu anlamların dışavurumundan ibarettir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal yapı, sadece kültürel değerlerden oluşur; ekonomik ve siyasal ilişkiler yapının dışında değerlendirilmelidir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal yapı, bireylerin rastlantısal etkileşimlerinin kısa süreli sonucudur; süreklilik ve kurumsallaşma yapısal açıklama için gerekli değildir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplumsal Yapı",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Aşağıdaki araştırma bulguları aynı kentteki iki mahalleyi karşılaştırmaktadır: Mahalle X’te iş bulma, konut kiralama ve belediye hizmetlerine erişim büyük ölçüde akrabalık ve hemşehrilik ağları üzerinden gerçekleşmektedir; Mahalle Y’de ise bu süreçler daha çok resmi prosedürler, yazılı kurallar ve kurumsal aracılar (emlak ofisi, İŞKUR benzeri kurumlar) üzerinden yürümektedir. Araştırmacı, bu farkın toplumsal yapının hangi boyutuna ilişkin en güçlü kanıtı sunduğunu ileri sürmektedir. Bu iddia aşağıdakilerden hangisiyle en iyi temellendirilir?",
+    "explanation": "Soruda iki mahallede kaynaklara erişimin farklı mekanizmalarla gerçekleştiği gösteriliyor: X’te enformel ağlar (akrabalık/hemşehrilik), Y’de formel kurallar ve kurumsal aracılar. Bu, toplumsal yapının yalnızca “kimlerin” var olduğundan değil, “ilişkilerin nasıl düzenlendiğinden” oluştuğunu; formel (yazılı kurallar, bürokratik prosedürler) ve enformel (ağlar, karşılıklılık, tanışıklık) düzenleme biçimlerinin farklı ağırlıklarda işleyebileceğini kanıtlar. Bu farklı işleyiş, fırsatlara erişim kanallarını değiştirerek eşitsizlikleri yeniden üretme veya dönüştürme potansiyeli taşır. (A) bu yapısal boyutu doğrudan yakalar. (B) yapıyı demografiye indirger ve düzenleme mekanizmalarını dışlar. (C) yapının değişkenliğini reddeder ve ampirik bulguyu ölçüm hatasına indirger. (D) ise toplumsal yapının mikro/mezzo düzeyde (mahalle, örgüt, ağ) incelenebileceği gerçeğini göz ardı eder.",
+    "options": [
+      {
+        "text": "Toplumsal yapıda formel ve enformel düzenleme mekanizmaları (kurallar/ağlar) farklı ağırlıklarda işleyebilir; bu da kaynaklara erişim kanallarını ve eşitsizlik biçimlerini dönüştürür.",
+        "isCorrect": true
+      },
+      {
+        "text": "Toplumsal yapı yalnızca demografik özelliklerden (yaş, cinsiyet, eğitim) oluştuğu için mahalleler arası farklar yapısal değil, tamamen bireysel tercihlerle açıklanmalıdır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal yapı, her yerde aynı işlediğinden mahalleler arası farklılıklar ölçüm hatasıdır; kurallar ve ağlar yapısal analizde dikkate alınmaz.",
+        "isCorrect": false
+      },
+      {
+        "text": "Toplumsal yapı sadece makro düzeyde (devlet, sınıf sistemi) incelenebilir; mahalle ölçeğindeki farklılıklar toplumsal yapı kavramının kapsamı dışındadır.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplumsal Yapı",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Bir araştırmacı, farklı mahallelerde yaşayan bireylerin aynı ulusal bayram törenine katılımını incelerken şu bulgulara ulaşmıştır: (i) Törenin resmi protokolü ve sembolleri (bayrak, marş) tüm mahallelerde aynıdır. (ii) Bazı mahallelerde tören sonrası toplu yemek ve yerel müzik eşliğinde kutlama yapılırken, diğerlerinde tören bitince herkes dağılmaktadır. (iii) Katılımcıların bir kısmı töreni “vatandaşlık görevi” olarak görürken, bir kısmı “aile geleneği” olarak tanımlamaktadır. Bu bulguları kültürün bileşenleri açısından en tutarlı biçimde açıklayan seçenek hangisidir?",
+    "explanation": "Bulgular üç farklı kültürel düzeyi birlikte göstermektedir. (i) Resmi protokol, törenin nasıl yapılacağını belirleyen kurallar ve beklentiler içerdiği için kültürün normatif boyutuna (normlar, kurumsallaşmış ritüeller) karşılık gelir; bayrak ve marş gibi semboller de bu normatif düzenin parçası olan ortak simgesel unsurlardır. (ii) Bazı mahallelerde tören sonrası toplu yemek ve yerel müzik gibi pratiklerin eklenmesi, aynı genel kültür içinde farklı grupların kendine özgü uygulamalar geliştirmesi anlamına gelir; bu durum alt kültür farklılaşmasıyla açıklanır. (iii) Törenin “vatandaşlık görevi” ya da “aile geleneği” olarak yorumlanması, bireylerin aynı davranışa farklı anlamlar yüklemesiyle ilgilidir; bu da kültürün bilişsel/sembolik (anlamlandırma, değerler ve yorum çerçeveleri) boyutunu gösterir. Diğer seçeneklerde kavramlar yanlış eşleştirilmiştir: maddi kültür yalnızca fiziksel nesnelerle sınırlıdır; kültürel görelilik, farklı kültürleri kendi bağlamında değerlendirme ilkesidir; karşı-kültür ise baskın değerlere açıkça meydan okuyan örüntülerdir; kültürel gecikme teknoloji-maddi kültür ile manevi kültür arasındaki uyumsuzlukla ilgilidir.",
+    "options": [
+      {
+        "text": "Resmi protokol ve semboller maddi kültür; töreni “vatandaşlık görevi” görme ise kültürel görelilik örneğidir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Resmi protokol ve semboller kültürün normatif boyutuna; tören sonrası yerel kutlama pratikleri alt kültür farklılaşmasına; töreni farklı anlamlandırma ise kültürün bilişsel/sembolik boyutuna işaret eder.",
+        "isCorrect": true
+      },
+      {
+        "text": "Tören sonrası yerel kutlamalar karşı-kültür; töreni “aile geleneği” görme ise kültürel gecikme örneğidir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Bayrak ve marş evrensel kültür; mahalleler arası farklılıklar ise yalnızca toplumsal tabakalaşmanın ekonomik boyutuyla açıklanabilir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplum ve Kültür",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "SOSYOLOJİ"
+  },
+  {
+    "text": "Aşağıdaki senaryoda hangi sosyolojik yorum, kültürün toplumsal bütünleşme ve çatışma boyutlarını birlikte en iyi sentezler? Senaryo: Bir ülkede devlet, ortak dil ve tarih anlatısı üzerinden ulusal kimliği güçlendirmek için eğitim müfredatını standartlaştırır. Bu süreçte bazı etnik gruplar, kendi dillerinin ve tarih anlatılarının görünmez kılındığını savunarak alternatif kültürel dernekler kurar; bir yandan da ulusal bayramlara katılım sürer. Araştırmacı, hem ortak ritüellerin devam ettiğini hem de kimlik temelli gerilimlerin arttığını gözlemler.",
+    "explanation": "Senaryoda iki olgu aynı anda görülmektedir: (1) Ulusal bayramlara katılımın sürmesi, ortak semboller ve ritüellerin toplumsal bütünleşmeye katkı verdiğini (kültürün bütünleştirici işlevi) gösterir. (2) Müfredatın tek bir dil ve tarih anlatısı etrafında standartlaştırılması ise bazı gruplarca dışlayıcı/üstün konumlandırıcı bir “hegemonik kültür” uygulaması olarak algılanmakta; bu da kimlik temelli gerilim ve örgütlenmeyi (dernekleşme) artırmaktadır. Bu durum kültürün yalnızca uyum üretmediğini, aynı zamanda güç ilişkileri üzerinden çatışma da üretebildiğini ortaya koyar. Doğru yorum, işlevselci bütünleşme vurgusunu tamamen reddetmeden, çatışma perspektifinin (eşitsiz temsil, sembolik dışlanma, kültürel hegemonya) açıklayıcılığını da dahil eden sentezdir. Diğer seçenekler kavramsal olarak yetersizdir: (A) gerilimi açıklamaz ve tek kurama indirger; (C) kültürel gecikme teknoloji-maddi kültür ile değerler arasındaki uyumsuzlukla ilgilidir, burada temel mesele temsil ve güçtür; (D) difüzyon dış kültürlerden yayılmayı vurgular, senaryoda ise içsel uluslaşma politikası ve alt kültürlerin görünürlük talebi vardır.",
+    "options": [
+      {
+        "text": "Durum, yalnızca işlevselci yaklaşımla açıklanabilir; standartlaşma toplumsal uyumu artırdığı için gerilimler geçici ve sosyolojik olarak ikincildir.",
+        "isCorrect": false
+      },
+      {
+        "text": "Durum, kültürün hem bütünleştirici (ortak ritüeller ve sembollerle dayanışma) hem de çatışma üretici (hegemonik kültür dayatması ve dışlanma algısı) yönleri olduğunu; bu nedenle ulusal kültür ile etnik alt kültürler arasında müzakere ve güç ilişkileri bulunduğunu gösterir.",
+        "isCorrect": true
+      },
+      {
+        "text": "Durum, kültürel gecikmenin tipik örneğidir; çünkü eğitim teknolojisi hızla değişmiş, değerler geride kalmıştır.",
+        "isCorrect": false
+      },
+      {
+        "text": "Durum, kültürel yayılmanın (difüzyon) sonucudur; farklı gruplar dış kültürlerden etkilenerek ulusal kimliği reddetmektedir.",
+        "isCorrect": false
+      }
+    ],
+    "exam": "AYT",
+    "topic": "Toplum ve Kültür",
+    "section": "Soz",
+    "difficulty": "Hard",
+    "subject": "SOSYOLOJİ"
+  }
+]

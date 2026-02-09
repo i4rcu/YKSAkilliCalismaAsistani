@@ -1,0 +1,884 @@
+[
+  {
+    "id": "4f8d9728",
+    "answer": 3,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "102cd1dc",
+    "answer": 3,
+    "topic": "Soil Types",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "bd8e025e",
+    "answer": 3,
+    "topic": "Coordinate System of Place and Time",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "b69d742c",
+    "answer": 0,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "85683703",
+    "answer": 1,
+    "topic": "Settlement Patterns",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "8fa93dbe",
+    "answer": 3,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "5359dfb2",
+    "answer": 2,
+    "topic": "Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "9f0c2479",
+    "answer": 0,
+    "topic": "Cartography",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "b7e673d4",
+    "answer": 1,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "f8580615",
+    "answer": 0,
+    "topic": "Soil Types",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "9e979a64",
+    "answer": 2,
+    "topic": "Soil Types",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "86c64d5f",
+    "answer": 2,
+    "topic": "Soil Types",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "f0b9fce6",
+    "answer": 3,
+    "topic": "Soil Types",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "ebf95aa8",
+    "answer": 3,
+    "topic": "Soil Types",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "57f1d1eb",
+    "answer": 2,
+    "topic": "Soil Types",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "77afd3d4",
+    "answer": 0,
+    "topic": "Soil Types",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "20eded29",
+    "answer": 3,
+    "topic": "Soil Types",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "8c10509d",
+    "answer": 4,
+    "topic": "Soil Types",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "1de012f8",
+    "answer": 0,
+    "topic": "Soil Types",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "d24d2f38",
+    "answer": 4,
+    "topic": "Soil Types",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "d96e4b3f",
+    "answer": 1,
+    "topic": "Soil Types",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "a90bd9c6",
+    "answer": 2,
+    "topic": "Soil Types",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "998a3b7f",
+    "answer": 3,
+    "topic": "Soil Types",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "f552e786",
+    "answer": 1,
+    "topic": "Soil Types",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "9070ddc2",
+    "answer": 1,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "16628525",
+    "answer": 2,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "ced61eb1",
+    "answer": 0,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "c6ad5aae",
+    "answer": 4,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "84c2d896",
+    "answer": 1,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "7c702631",
+    "answer": 3,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "ad342304",
+    "answer": 2,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "e8a9d424",
+    "answer": 1,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "cd699ecd",
+    "answer": 3,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "ac4671fc",
+    "answer": 3,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "f62bb41f",
+    "answer": 1,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "688da885",
+    "answer": 2,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "f5ed100f",
+    "answer": 1,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "1db153dc",
+    "answer": 1,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "24d138d0",
+    "answer": 0,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "7505f8ef",
+    "answer": 3,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "50934d78",
+    "answer": 0,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "4cc1464d",
+    "answer": 1,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "9140fcfb",
+    "answer": 2,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "264249d3",
+    "answer": 0,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "57de4168",
+    "answer": 0,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "050b5210",
+    "answer": 3,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "61c4a9c3",
+    "answer": 4,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "80d829c4",
+    "answer": 3,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "e9e59e52",
+    "answer": 3,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "accb29f2",
+    "answer": 3,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "874ebd83",
+    "answer": 3,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "c278e585",
+    "answer": 3,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "50cf1ee1",
+    "answer": 1,
+    "topic": "Water Resources",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "796e81b4",
+    "answer": 1,
+    "topic": "Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "7bc4283f",
+    "answer": 4,
+    "topic": "Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "663b4a57",
+    "answer": 3,
+    "topic": "Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "f3a46d6d",
+    "answer": 2,
+    "topic": "Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "10e6341d",
+    "answer": 2,
+    "topic": "Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "167169bb",
+    "answer": 0,
+    "topic": "Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "383e64b9",
+    "answer": 3,
+    "topic": "Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "4cc3e115",
+    "answer": 4,
+    "topic": "Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "45c643a9",
+    "answer": 1,
+    "topic": "Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "1c26f3dd",
+    "answer": 4,
+    "topic": "Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "f56ed8d6",
+    "answer": 0,
+    "topic": "Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "0b1372c7",
+    "answer": 2,
+    "topic": "Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "c90b8803",
+    "answer": 3,
+    "topic": "Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "1215310e",
+    "answer": 1,
+    "topic": "Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "90b49636",
+    "answer": 2,
+    "topic": "Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "58d1f410",
+    "answer": 2,
+    "topic": "Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "f3a26442",
+    "answer": 3,
+    "topic": "Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "82e0abce",
+    "answer": 0,
+    "topic": "Settlement Patterns",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "607526b5",
+    "answer": 2,
+    "topic": "Settlement Patterns",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "d2d9a043",
+    "answer": 0,
+    "topic": "Settlement Patterns",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "35cbe16a",
+    "answer": 2,
+    "topic": "Settlement Patterns",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "028e2461",
+    "answer": 2,
+    "topic": "Settlement Patterns",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "c9adf132",
+    "answer": 2,
+    "topic": "Settlement Patterns",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "f8625235",
+    "answer": 0,
+    "topic": "Settlement Patterns",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "4bbb5070",
+    "answer": 0,
+    "topic": "Settlement Patterns",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "5d0e689e",
+    "answer": 4,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "a956317f",
+    "answer": 2,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "9961b043",
+    "answer": 3,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "3a890138",
+    "answer": 1,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "c6027237",
+    "answer": 1,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "d702e25a",
+    "answer": 0,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "99187cd1",
+    "answer": 3,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "3560fb9a",
+    "answer": 0,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "ad891067",
+    "answer": 4,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "2b3a62b9",
+    "answer": 1,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "4d76893c",
+    "answer": 0,
+    "topic": "Cartography",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "64da810a",
+    "answer": 0,
+    "topic": "Cartography",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "ef1e9152",
+    "answer": 0,
+    "topic": "Cartography",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "35e9ce36",
+    "answer": 0,
+    "topic": "Cartography",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "4fba3090",
+    "answer": 0,
+    "topic": "Cartography",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "ca6b6897",
+    "answer": 3,
+    "topic": "Cartography",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "56bb23e7",
+    "answer": 0,
+    "topic": "Cartography",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "c89da704",
+    "answer": 1,
+    "topic": "Cartography",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "ba48ad41",
+    "answer": 2,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "dc42cd2e",
+    "answer": 4,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "9c9cbb84",
+    "answer": 3,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "4b22f68e",
+    "answer": 3,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "ef0a1533",
+    "answer": 4,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "f356fd7f",
+    "answer": 4,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "d4e9777b",
+    "answer": 4,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "2405801c",
+    "answer": 4,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "0f37a364",
+    "answer": 0,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "a2f32655",
+    "answer": 4,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "eb8ec5bc",
+    "answer": 2,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "9514c362",
+    "answer": 1,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "1d0ac9df",
+    "answer": 4,
+    "topic": "Shape and Movements of the Earth",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "e07c4a71",
+    "answer": 1,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "8b66bb49",
+    "answer": 0,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "d4b7a70b",
+    "answer": 0,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "1100eb79",
+    "answer": 3,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "49db73af",
+    "answer": 3,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "6bee2ddd",
+    "answer": 3,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "737e4dc7",
+    "answer": 1,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "1586d46f",
+    "answer": 1,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "a85a14c2",
+    "answer": 3,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "f0bd874e",
+    "answer": 1,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "625ae4f2",
+    "answer": 3,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "b2d4c6d5",
+    "answer": 1,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "c9f665cf",
+    "answer": 1,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "da4206a8",
+    "answer": 3,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "642a57b7",
+    "answer": 2,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "bc5e2c83",
+    "answer": 1,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "42638d0b",
+    "answer": 3,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "e54e4b56",
+    "answer": 1,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "fdf33e0a",
+    "answer": 1,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "c58038ee",
+    "answer": 3,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "75be30d2",
+    "answer": 0,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "01c0ad16",
+    "answer": 1,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "0f896b2b",
+    "answer": 2,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "6e3ee2c0",
+    "answer": 1,
+    "topic": "Energy Transport Networks",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "a461bf0c",
+    "answer": 1,
+    "topic": "Coordinate System of Place and Time",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "08eafa1c",
+    "answer": 3,
+    "topic": "Coordinate System of Place and Time",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "e2355d86",
+    "answer": 1,
+    "topic": "Coordinate System of Place and Time",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "0c0bd0b9",
+    "answer": 2,
+    "topic": "Coordinate System of Place and Time",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "cb96324f",
+    "answer": 3,
+    "topic": "Coordinate System of Place and Time",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "f492546e",
+    "answer": 0,
+    "topic": "Coordinate System of Place and Time",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "35fa8387",
+    "answer": 0,
+    "topic": "Coordinate System of Place and Time",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "16be6a8a",
+    "answer": 0,
+    "topic": "Coordinate System of Place and Time",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "40fa6fb0",
+    "answer": 1,
+    "topic": "Coordinate System of Place and Time",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "03c9bd9f",
+    "answer": 2,
+    "topic": "Coordinate System of Place and Time",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "bfb7ed05",
+    "answer": 4,
+    "topic": "Coordinate System of Place and Time",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "9e1e663f",
+    "answer": 3,
+    "topic": "Coordinate System of Place and Time",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "539f7d9e",
+    "answer": 1,
+    "topic": "Coordinate System of Place and Time",
+    "subject": "Coğrafya"
+  },
+  {
+    "id": "53fed0d0",
+    "answer": 2,
+    "topic": "Coordinate System of Place and Time",
+    "subject": "Coğrafya"
+  }
+]
